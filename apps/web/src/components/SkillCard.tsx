@@ -7,7 +7,7 @@ interface SkillCardProps {
 
 export default function SkillCard({ skill }: SkillCardProps) {
   return (
-    <Link href={`/skills/${skill.id}`} className="block">
+    <Link href={`/skill?id=${skill.id}`} className="block">
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-4 hover:shadow-md transition-shadow">
         <div className="flex items-start justify-between">
           <h3 className="font-semibold text-gray-900 dark:text-white line-clamp-1">

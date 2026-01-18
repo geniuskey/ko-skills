@@ -1,14 +1,13 @@
+'use client';
+
 import { Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
 
-interface HomeProps {
-  searchParams: Promise<{ q?: string }>;
-}
-
-export default async function Home({ searchParams }: HomeProps) {
-  const params = await searchParams;
-  const searchQuery = params.q;
+function HomeContent() {
+  const searchParams = useSearchParams();
+  const searchQuery = searchParams.get('q') || undefined;
 
   return (
     <div className="space-y-6">
@@ -24,8 +23,20 @@ export default async function Home({ searchParams }: HomeProps) {
         </div>
       </div>
 
-      <Suspense
-        fallback={
+      <SkillList searchQuery={searchQuery} />
+    </div>
+  );
+}
+
+export default function Home() {
+  return (
+    <Suspense
+      fallback={
+        <div className="space-y-6">
+          <div className="text-center space-y-4">
+            <div className="h-9 bg-gray-200 dark:bg-gray-700 rounded w-64 mx-auto animate-pulse" />
+            <div className="h-5 bg-gray-200 dark:bg-gray-700 rounded w-80 mx-auto animate-pulse" />
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[...Array(6)].map((_, i) => (
               <div
@@ -34,10 +45,10 @@ export default async function Home({ searchParams }: HomeProps) {
               />
             ))}
           </div>
-        }
-      >
-        <SkillList searchQuery={searchQuery} />
-      </Suspense>
-    </div>
+        </div>
+      }
+    >
+      <HomeContent />
+    </Suspense>
   );
 }

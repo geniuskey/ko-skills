@@ -1,16 +1,16 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useState, useEffect, useCallback, Suspense } from 'react';
+import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { getSkillById, addBookmark, removeBookmark } from '@/lib/api';
 import NoteEditor from '@/components/NoteEditor';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
-export default function SkillDetailPage() {
-  const params = useParams();
+function SkillDetailContent() {
+  const searchParams = useSearchParams();
   const router = useRouter();
-  const id = params.id as string;
+  const id = searchParams.get('id');
 
   const [skill, setSkill] = useState<SkillDetailResponse['data'] | null>(null);
   const [loading, setLoading] = useState(true);
@@ -18,6 +18,11 @@ export default function SkillDetailPage() {
   const [bookmarkLoading, setBookmarkLoading] = useState(false);
 
   const fetchSkill = useCallback(async () => {
+    if (!id) {
+      setError('Skill ID is required');
+      setLoading(false);
+      return;
+    }
     try {
       const result = await getSkillById(id);
       setSkill(result.data);
@@ -203,5 +208,19 @@ export default function SkillDetailPage() {
         <NoteEditor skillId={skill.id} notes={skill.notes} onUpdate={fetchSkill} />
       </div>
     </div>
+  );
+}
+
+export default function SkillDetailPage() {
+  return (
+    <Suspense fallback={
+      <div className="animate-pulse space-y-4">
+        <div className="h-8 bg-gray-200 dark:bg-gray-700 rounded w-1/3" />
+        <div className="h-4 bg-gray-200 dark:bg-gray-700 rounded w-2/3" />
+        <div className="h-32 bg-gray-200 dark:bg-gray-700 rounded" />
+      </div>
+    }>
+      <SkillDetailContent />
+    </Suspense>
   );
 }
