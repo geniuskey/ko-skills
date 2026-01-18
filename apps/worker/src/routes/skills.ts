@@ -1,0 +1,141 @@
+import { Hono } from 'hono';
+import { SkillsListQuerySchema } from '@ko-skills/shared';
+import type { Env } from '../types';
+import { getFromCache, setCache, buildCacheKey } from '../services/cache';
+
+const skills = new Hono<{ Bindings: Env }>();
+
+// GET /api/skills - List skills
+skills.get('/', async (c) => {
+  const query = c.req.query();
+  const parsed = SkillsListQuerySchema.safeParse(query);
+
+  if (!parsed.success) {
+    return c.json({ error: { code: 'INVALID_PARAMS', message: parsed.error.message } }, 400);
+  }
+
+  const { lang, sort, tag, page, limit } = parsed.data;
+  const offset = (page - 1) * limit;
+
+  // Check cache
+  const cacheKey = buildCacheKey('skills:list', { lang, sort, tag, page, limit });
+  const cached = await getFromCache(c.env, cacheKey);
+  if (cached) {
+    return c.json(cached);
+  }
+
+  // Build query
+  let whereClause = '1=1';
+  const params: (string | number)[] = [];
+
+  if (lang === 'ko') {
+    whereClause += ' AND is_korean = 1';
+  }
+
+  if (tag) {
+    whereClause += ' AND id IN (SELECT skill_id FROM skill_tags WHERE tag = ?)';
+    params.push(tag);
+  }
+
+  // Sort
+  let orderBy: string;
+  switch (sort) {
+    case 'stars':
+      orderBy = 'stars DESC';
+      break;
+    case 'recent':
+      orderBy = 'last_updated_at DESC NULLS LAST';
+      break;
+    case 'score':
+    default:
+      orderBy = 'quality_score DESC';
+  }
+
+  // Count total
+  const countQuery = `SELECT COUNT(*) as total FROM skills WHERE ${whereClause}`;
+  const countResult = await c.env.DB.prepare(countQuery).bind(...params).first<{ total: number }>();
+  const total = countResult?.total ?? 0;
+
+  // Fetch skills
+  const selectQuery = `
+    SELECT id, title, description, source_url, repo_url, author, license, stars,
+           last_updated_at, language_declared, is_korean, quality_score, created_at, updated_at
+    FROM skills
+    WHERE ${whereClause}
+    ORDER BY ${orderBy}
+    LIMIT ? OFFSET ?
+  `;
+
+  const { results } = await c.env.DB.prepare(selectQuery)
+    .bind(...params, limit, offset)
+    .all();
+
+  const response = {
+    data: results?.map((row) => ({
+      ...row,
+      is_korean: row.is_korean === 1,
+    })) ?? [],
+    pagination: {
+      page,
+      limit,
+      total,
+      totalPages: Math.ceil(total / limit),
+    },
+  };
+
+  // Cache response
+  await setCache(c.env, cacheKey, response, 300);
+
+  return c.json(response);
+});
+
+// GET /api/skills/:id - Get skill details
+skills.get('/:id', async (c) => {
+  const id = c.req.param('id');
+
+  // Get skill
+  const skill = await c.env.DB.prepare(
+    `SELECT id, title, description, source_url, repo_url, author, license, stars,
+            last_updated_at, language_declared, is_korean, quality_score, content_hash, created_at, updated_at
+     FROM skills WHERE id = ?`
+  )
+    .bind(id)
+    .first();
+
+  if (!skill) {
+    return c.json({ error: { code: 'NOT_FOUND', message: 'Skill not found' } }, 404);
+  }
+
+  // Get tags
+  const { results: tagResults } = await c.env.DB.prepare(
+    'SELECT tag FROM skill_tags WHERE skill_id = ?'
+  )
+    .bind(id)
+    .all();
+  const tags = tagResults?.map((r) => r.tag as string) ?? [];
+
+  // Check bookmark
+  const bookmark = await c.env.DB.prepare('SELECT 1 FROM bookmarks WHERE skill_id = ?')
+    .bind(id)
+    .first();
+  const isBookmarked = !!bookmark;
+
+  // Get notes
+  const { results: noteResults } = await c.env.DB.prepare(
+    'SELECT id, skill_id, note, created_at, updated_at FROM notes WHERE skill_id = ? ORDER BY created_at DESC'
+  )
+    .bind(id)
+    .all();
+
+  return c.json({
+    data: {
+      ...skill,
+      is_korean: skill.is_korean === 1,
+      tags,
+      isBookmarked,
+      notes: noteResults ?? [],
+    },
+  });
+});
+
+export default skills;

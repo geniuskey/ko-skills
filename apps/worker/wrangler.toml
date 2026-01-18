@@ -1,0 +1,27 @@
+name = "ko-skills-worker"
+main = "src/index.ts"
+compatibility_date = "2024-05-01"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "ko-skills-db"
+database_id = "bc43afdd-72c6-4a5f-a1c7-ce06a1c257f9"
+migrations_dir = "../../db/migrations"
+
+# KV Namespace binding
+[[kv_namespaces]]
+binding = "CACHE"
+id = "c364ffbdefa040a8b0a4b44a168570ef"
+
+# Scheduled triggers (daily ingestion)
+[triggers]
+crons = ["0 0 * * *"]
+
+# Environment variables
+[vars]
+ENVIRONMENT = "development"
+
+# Production overrides
+[env.production]
+vars = { ENVIRONMENT = "production" }

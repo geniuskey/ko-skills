@@ -1,0 +1,58 @@
+import { z } from 'zod';
+
+export const SkillSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  description: z.string().nullable(),
+  source_url: z.string().url(),
+  repo_url: z.string().url().nullable(),
+  author: z.string().nullable(),
+  license: z.string().nullable(),
+  stars: z.number().int().default(0),
+  last_updated_at: z.string().datetime().nullable(),
+  language_declared: z.string().nullable(),
+  is_korean: z.boolean().default(false),
+  quality_score: z.number().default(0),
+  content_hash: z.string().nullable(),
+  created_at: z.string().datetime(),
+  updated_at: z.string().datetime(),
+});
+
+export const SkillInsertSchema = SkillSchema.omit({
+  created_at: true,
+  updated_at: true,
+}).partial({
+  is_korean: true,
+  quality_score: true,
+  content_hash: true,
+});
+
+export const SkillTagSchema = z.object({
+  skill_id: z.string(),
+  tag: z.string(),
+});
+
+export const BookmarkSchema = z.object({
+  skill_id: z.string(),
+  created_at: z.string().datetime(),
+});
+
+export const NoteSchema = z.object({
+  id: z.number().int(),
+  skill_id: z.string(),
+  note: z.string(),
+  created_at: z.string().datetime(),
+  updated_at: z.string().datetime(),
+});
+
+export const NoteInsertSchema = NoteSchema.pick({
+  skill_id: true,
+  note: true,
+});
+
+export type Skill = z.infer<typeof SkillSchema>;
+export type SkillInsert = z.infer<typeof SkillInsertSchema>;
+export type SkillTag = z.infer<typeof SkillTagSchema>;
+export type Bookmark = z.infer<typeof BookmarkSchema>;
+export type Note = z.infer<typeof NoteSchema>;
+export type NoteInsert = z.infer<typeof NoteInsertSchema>;

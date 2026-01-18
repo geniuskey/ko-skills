@@ -1,0 +1,25 @@
+{
+  "name": "@ko-skills/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply ko-skills-db --local",
+    "db:migrate:prod": "wrangler d1 migrations apply ko-skills-db --remote",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ko-skills/shared": "workspace:*",
+    "hono": "^4.4.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240512.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "wrangler": "^3.57.0"
+  }
+}

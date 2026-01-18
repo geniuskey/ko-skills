@@ -1,0 +1,28 @@
+{
+  "name": "ko-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "pnpm --filter @ko-skills/web dev",
+    "dev:worker": "pnpm --filter @ko-skills/worker dev",
+    "build": "pnpm -r build",
+    "build:web": "pnpm --filter @ko-skills/web build",
+    "build:worker": "pnpm --filter @ko-skills/worker build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "test": "pnpm -r test",
+    "db:migrate": "pnpm --filter @ko-skills/worker db:migrate"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

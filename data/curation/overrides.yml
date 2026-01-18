@@ -1,0 +1,33 @@
+# Ko-Skills 큐레이션 오버라이드 설정
+# 이 파일에서 스킬의 언어, 점수, 태그 등을 수동으로 설정할 수 있습니다.
+
+# 스킬별 오버라이드
+skills: []
+  # 예시:
+  # - id: "skill-123"
+  #   force_include: true
+  #   language_override: "ko"
+  #   manual_score: 95
+  #   tags:
+  #     - "productivity"
+  #     - "automation"
+  #
+  # - id: "skill-456"
+  #   force_exclude: true
+  #   reason: "duplicate"
+
+# 패턴 기반 오버라이드
+patterns: []
+  # 예시:
+  # - source_url_pattern: "github.com/korean-dev/*"
+  #   language_override: "ko"
+  #
+  # - author_pattern: "korean-author"
+  #   language_override: "ko"
+  #   manual_score_boost: 10
+
+# 태그 매핑
+tag_mappings: {}
+  # 예시:
+  # "automation": "자동화"
+  # "productivity": "생산성"
