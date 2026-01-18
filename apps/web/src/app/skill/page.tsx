@@ -78,6 +78,11 @@ function SkillDetailContent() {
     );
   }
 
+  // 한국어 우선 표시
+  const title = skill.title_ko || skill.title;
+  const description = skill.description_ko || skill.description;
+  const content = skill.content_ko;
+
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       {/* Back button */}
@@ -95,7 +100,7 @@ function SkillDetailContent() {
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
         <div className="flex items-start justify-between">
           <div>
-            <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{skill.title}</h1>
+            <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{title}</h1>
             <div className="flex items-center gap-4 mt-2 text-sm text-gray-500 dark:text-gray-400">
               {skill.author && <span>작성자: {skill.author}</span>}
               <span className="flex items-center gap-1">
@@ -133,8 +138,8 @@ function SkillDetailContent() {
         </div>
 
         {/* Description */}
-        {skill.description && (
-          <p className="mt-4 text-gray-700 dark:text-gray-300">{skill.description}</p>
+        {description && (
+          <p className="mt-4 text-gray-700 dark:text-gray-300">{description}</p>
         )}
 
         {/* Tags */}
@@ -202,6 +207,18 @@ function SkillDetailContent() {
           )}
         </div>
       </div>
+
+      {/* Korean Content */}
+      {content && (
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-4">상세 내용</h2>
+          <div className="prose dark:prose-invert max-w-none">
+            <pre className="whitespace-pre-wrap text-sm text-gray-700 dark:text-gray-300 font-sans">
+              {content}
+            </pre>
+          </div>
+        </div>
+      )}
 
       {/* Notes section */}
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">

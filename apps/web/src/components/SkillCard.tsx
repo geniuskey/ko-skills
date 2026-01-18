@@ -6,12 +6,16 @@ interface SkillCardProps {
 }
 
 export default function SkillCard({ skill }: SkillCardProps) {
+  // 한국어 우선 표시
+  const title = skill.title_ko || skill.title;
+  const description = skill.description_ko || skill.description;
+
   return (
     <Link href={`/skill?id=${skill.id}`} className="block">
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-4 hover:shadow-md transition-shadow">
         <div className="flex items-start justify-between">
           <h3 className="font-semibold text-gray-900 dark:text-white line-clamp-1">
-            {skill.title}
+            {title}
           </h3>
           <div className="flex items-center gap-1 text-yellow-500 text-sm">
             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
@@ -20,9 +24,9 @@ export default function SkillCard({ skill }: SkillCardProps) {
             <span>{skill.stars}</span>
           </div>
         </div>
-        {skill.description && (
+        {description && (
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400 line-clamp-2">
-            {skill.description}
+            {description}
           </p>
         )}
         <div className="mt-3 flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
