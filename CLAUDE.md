@@ -1,7 +1,7 @@
 # CLAUDE.md — ko-skills
 
 ## 1) Project Overview
-**ko-skills** is a personal curation site that collects and presents high-quality **Korean-language skills** sourced from SkillsMP.  
+**ko-skills** is a personal curation site that collects and presents high-quality **Korean-language skills** sourced from [SkillsMP](https://skillsmp.com/).  
 Primary goals:
 - Build a fast, searchable “Korean skills library” for personal use.
 - Provide reliable attribution (original source links, authors, repositories, licenses when available).
