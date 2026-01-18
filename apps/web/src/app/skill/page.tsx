@@ -5,6 +5,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { getSkillById, addBookmark, removeBookmark } from '@/lib/api';
 import NoteEditor from '@/components/NoteEditor';
+import MarkdownViewer from '@/components/MarkdownViewer';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
 function SkillDetailContent() {
@@ -212,11 +213,7 @@ function SkillDetailContent() {
       {content && (
         <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
           <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-4">상세 내용</h2>
-          <div className="prose dark:prose-invert max-w-none">
-            <pre className="whitespace-pre-wrap text-sm text-gray-700 dark:text-gray-300 font-sans">
-              {content}
-            </pre>
-          </div>
+          <MarkdownViewer content={content} />
         </div>
       )}
 
