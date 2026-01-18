@@ -1,4 +1,4 @@
-import { SkillsMPApiResponseSchema, type SkillsMPSkill } from '@ko-skills/shared';
+import { SkillsMPApiResponseSchema, SkillsMPSkillSchema, type SkillsMPSkill } from '@ko-skills/shared';
 import type { Env } from '../types';
 
 const REQUEST_TIMEOUT = 10000; // 10 seconds
@@ -94,4 +94,38 @@ export async function fetchAllSkills(
   }
 
   return allSkills;
+}
+
+export async function fetchSkillById(
+  env: Env,
+  skillId: string
+): Promise<SkillsMPSkill | null> {
+  const url = new URL(`${env.SKILLSMP_API_URL || 'https://api.skillsmp.com'}/skills/${skillId}`);
+
+  try {
+    const response = await fetchWithRetry(url.toString(), {
+      headers: {
+        Authorization: `Bearer ${env.SKILLSMP_API_KEY}`,
+        'Content-Type': 'application/json',
+      },
+    });
+
+    if (!response.ok) {
+      if (response.status === 404) return null;
+      throw new Error(`SkillsMP API error: ${response.status} ${response.statusText}`);
+    }
+
+    const data = await response.json();
+    const parsed = SkillsMPSkillSchema.safeParse(data);
+
+    if (!parsed.success) {
+      console.error('SkillsMP API response validation error:', parsed.error);
+      return null;
+    }
+
+    return parsed.data;
+  } catch (error) {
+    console.error(`Failed to fetch skill ${skillId}:`, error);
+    return null;
+  }
 }

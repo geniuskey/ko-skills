@@ -6,6 +6,7 @@ import skills from './routes/skills';
 import bookmarks from './routes/bookmarks';
 import notes from './routes/notes';
 import search from './routes/search';
+import sync from './routes/sync';
 import { handleScheduled } from './scheduled/ingest';
 
 const app = new Hono<{ Bindings: Env }>();
@@ -29,6 +30,7 @@ app.route('/api/skills', skills);
 app.route('/api/bookmarks', bookmarks);
 app.route('/api/notes', notes);
 app.route('/api/search', search);
+app.route('/api/sync', sync);
 
 // 404 handler
 app.notFound((c) =>

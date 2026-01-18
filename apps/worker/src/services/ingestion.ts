@@ -4,7 +4,7 @@ import {
   type SkillsMPSkill,
 } from '@ko-skills/shared';
 import type { Env } from '../types';
-import { fetchAllSkills } from './skillsmp';
+import { fetchAllSkills, fetchSkillById } from './skillsmp';
 import { invalidateCache } from './cache';
 
 function generateContentHash(skill: SkillsMPSkill): string {
@@ -117,4 +117,74 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
 
   console.log(`Ingestion complete: ${inserted} inserted, ${updated} updated`);
   return { inserted, updated };
+}
+
+/**
+ * Sync only metadata (stars, quality_score) for existing skills in DB.
+ * This preserves Korean content fields (title_ko, description_ko, content_ko).
+ */
+export async function syncSkillMetadata(env: Env): Promise<{ synced: number; failed: number }> {
+  console.log('Starting skill metadata sync...');
+
+  // Get all skill IDs from our DB
+  const { results } = await env.DB.prepare(
+    'SELECT id, description, content_ko FROM skills'
+  ).all<{ id: string; description: string | null; content_ko: string | null }>();
+
+  if (!results || results.length === 0) {
+    console.log('No skills to sync');
+    return { synced: 0, failed: 0 };
+  }
+
+  let synced = 0;
+  let failed = 0;
+
+  for (const dbSkill of results) {
+    try {
+      const apiSkill = await fetchSkillById(env, dbSkill.id);
+
+      if (!apiSkill) {
+        console.log(`Skill ${dbSkill.id} not found in SkillsMP API`);
+        failed++;
+        continue;
+      }
+
+      // Calculate new quality score using API data + our content
+      const qualityScore = calculateQualityScore({
+        stars: apiSkill.stars ?? 0,
+        last_updated_at: apiSkill.updatedAt ?? null,
+        description: apiSkill.description ?? dbSkill.description,
+        content: dbSkill.content_ko ?? apiSkill.content,
+      });
+
+      // Update only metadata fields (preserve Korean content)
+      await env.DB.prepare(
+        `UPDATE skills SET
+          stars = ?,
+          last_updated_at = ?,
+          quality_score = ?,
+          updated_at = datetime('now')
+        WHERE id = ?`
+      )
+        .bind(
+          apiSkill.stars ?? 0,
+          apiSkill.updatedAt ?? null,
+          qualityScore,
+          dbSkill.id
+        )
+        .run();
+
+      synced++;
+      console.log(`Synced ${dbSkill.id}: stars=${apiSkill.stars}, score=${qualityScore.toFixed(1)}`);
+    } catch (error) {
+      console.error(`Failed to sync skill ${dbSkill.id}:`, error);
+      failed++;
+    }
+  }
+
+  // Invalidate caches
+  await invalidateCache(env, 'skills:list:*');
+
+  console.log(`Metadata sync complete: ${synced} synced, ${failed} failed`);
+  return { synced, failed };
 }

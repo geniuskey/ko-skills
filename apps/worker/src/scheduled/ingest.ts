@@ -1,5 +1,5 @@
 import type { Env } from '../types';
-import { ingestSkills } from '../services/ingestion';
+import { syncSkillMetadata } from '../services/ingestion';
 
 export async function handleScheduled(
   _event: ScheduledEvent,
@@ -9,10 +9,11 @@ export async function handleScheduled(
   ctx.waitUntil(
     (async () => {
       try {
-        const result = await ingestSkills(env);
-        console.log('Scheduled ingestion completed:', result);
+        // Sync only metadata (stars, quality_score) - preserves Korean content
+        const result = await syncSkillMetadata(env);
+        console.log('Scheduled metadata sync completed:', result);
       } catch (error) {
-        console.error('Scheduled ingestion failed:', error);
+        console.error('Scheduled metadata sync failed:', error);
       }
     })()
   );

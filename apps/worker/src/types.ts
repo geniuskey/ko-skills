@@ -3,6 +3,7 @@ export interface Env {
   CACHE: KVNamespace;
   SKILLSMP_API_KEY: string;
   SKILLSMP_API_URL: string;
+  ADMIN_API_KEY?: string;
   ENVIRONMENT: string;
 }
 
