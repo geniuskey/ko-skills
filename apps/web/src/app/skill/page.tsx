@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getSkillById, addBookmark, removeBookmark } from '@/lib/api';
+import { getSkillById, addBookmark, removeBookmark, likeSkill } from '@/lib/api';
 import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer from '@/components/MarkdownViewer';
 import type { SkillDetailResponse } from '@ko-skills/shared';
@@ -17,6 +17,7 @@ function SkillDetailContent() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [bookmarkLoading, setBookmarkLoading] = useState(false);
+  const [likeLoading, setLikeLoading] = useState(false);
 
   const fetchSkill = useCallback(async () => {
     if (!id) {
@@ -52,6 +53,19 @@ function SkillDetailContent() {
       console.error('Bookmark error:', err);
     } finally {
       setBookmarkLoading(false);
+    }
+  };
+
+  const handleLike = async () => {
+    if (!skill) return;
+    setLikeLoading(true);
+    try {
+      const result = await likeSkill(skill.id);
+      setSkill({ ...skill, stars: result.stars });
+    } catch (err) {
+      console.error('Like error:', err);
+    } finally {
+      setLikeLoading(false);
     }
   };
 
@@ -104,38 +118,45 @@ function SkillDetailContent() {
             <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{title}</h1>
             <div className="flex items-center gap-4 mt-2 text-sm text-gray-500 dark:text-gray-400">
               {skill.author && <span>작성자: {skill.author}</span>}
-              <span className="flex items-center gap-1">
-                <svg className="w-4 h-4 text-yellow-500" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                </svg>
-                {skill.stars}
-              </span>
-              <span>점수: {skill.quality_score.toFixed(1)}</span>
             </div>
           </div>
-          <button
-            onClick={handleBookmark}
-            disabled={bookmarkLoading}
-            className={`p-2 rounded-full ${
-              skill.isBookmarked
-                ? 'bg-yellow-100 text-yellow-600 dark:bg-yellow-900 dark:text-yellow-300'
-                : 'bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300'
-            } hover:opacity-80 disabled:opacity-50`}
-          >
-            <svg
-              className="w-6 h-6"
-              fill={skill.isBookmarked ? 'currentColor' : 'none'}
-              stroke="currentColor"
-              viewBox="0 0 24 24"
+          <div className="flex items-center gap-2">
+            {/* Like button */}
+            <button
+              onClick={handleLike}
+              disabled={likeLoading}
+              className="flex items-center gap-1 px-3 py-2 rounded-full bg-red-50 text-red-500 dark:bg-red-900/30 dark:text-red-400 hover:bg-red-100 dark:hover:bg-red-900/50 disabled:opacity-50 transition-colors"
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"
-              />
-            </svg>
-          </button>
+              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path fillRule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clipRule="evenodd" />
+              </svg>
+              <span className="font-medium">{skill.stars}</span>
+            </button>
+            {/* Bookmark button */}
+            <button
+              onClick={handleBookmark}
+              disabled={bookmarkLoading}
+              className={`p-2 rounded-full ${
+                skill.isBookmarked
+                  ? 'bg-yellow-100 text-yellow-600 dark:bg-yellow-900 dark:text-yellow-300'
+                  : 'bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300'
+              } hover:opacity-80 disabled:opacity-50`}
+            >
+              <svg
+                className="w-6 h-6"
+                fill={skill.isBookmarked ? 'currentColor' : 'none'}
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"
+                />
+              </svg>
+            </button>
+          </div>
         </div>
 
         {/* Description */}

@@ -11,11 +11,10 @@ export const SkillSchema = z.object({
   repo_url: z.string().url().nullable(),
   author: z.string().nullable(),
   license: z.string().nullable(),
-  stars: z.number().int().default(0),
+  stars: z.number().int().default(0), // User likes on ko-skills
   last_updated_at: z.string().datetime().nullable(),
   language_declared: z.string().nullable(),
   is_korean: z.boolean().default(false),
-  quality_score: z.number().default(0),
   content_hash: z.string().nullable(),
   created_at: z.string().datetime(),
   updated_at: z.string().datetime(),
@@ -26,7 +25,6 @@ export const SkillInsertSchema = SkillSchema.omit({
   updated_at: true,
 }).partial({
   is_korean: true,
-  quality_score: true,
   content_hash: true,
 });
 

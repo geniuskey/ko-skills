@@ -1,7 +1,4 @@
-import {
-  detectKorean,
-  calculateQualityScore,
-} from '@ko-skills/shared';
+import { detectKorean } from '@ko-skills/shared';
 import type { Env } from '../types';
 import { fetchAllSkillsFromGitHub, fetchSkillById, type GitHubSkill } from './github';
 import { invalidateCache } from './cache';
@@ -47,18 +44,10 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
       content: skill.content,
     });
 
-    // Calculate quality score
-    const qualityScore = calculateQualityScore({
-      stars: skill.stars,
-      last_updated_at: skill.updatedAt,
-      description: skill.description,
-      content: skill.content,
-    });
-
-    // Upsert skill
+    // Upsert skill (stars is NOT updated - it's user likes now)
     await env.DB.prepare(
-      `INSERT INTO skills (id, title, description, source_url, repo_url, author, license, stars, last_updated_at, language_declared, is_korean, quality_score, content_hash, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+      `INSERT INTO skills (id, title, description, source_url, repo_url, author, license, stars, last_updated_at, language_declared, is_korean, content_hash, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, ?, datetime('now'))
        ON CONFLICT(id) DO UPDATE SET
          title = excluded.title,
          description = excluded.description,
@@ -66,11 +55,9 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
          repo_url = excluded.repo_url,
          author = excluded.author,
          license = excluded.license,
-         stars = excluded.stars,
          last_updated_at = excluded.last_updated_at,
          language_declared = excluded.language_declared,
          is_korean = excluded.is_korean,
-         quality_score = excluded.quality_score,
          content_hash = excluded.content_hash,
          updated_at = datetime('now')`
     )
@@ -82,11 +69,9 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
         skill.repository ?? null,
         skill.author ?? null,
         skill.license ?? null,
-        skill.stars ?? 0,
         skill.updatedAt ?? null,
         null, // language_declared
         isKorean ? 1 : 0,
-        qualityScore,
         contentHash
       )
       .run();
@@ -106,16 +91,14 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
 }
 
 /**
- * Sync only metadata (stars, quality_score) for existing skills in DB.
- * This preserves Korean content fields (title_ko, description_ko, content_ko).
+ * Sync metadata from GitHub (last_updated_at).
+ * Stars are NOT synced - they represent user likes on ko-skills.
  */
 export async function syncSkillMetadata(env: Env): Promise<{ synced: number; failed: number }> {
-  console.log('Starting skill metadata sync...');
+  console.log('Starting skill metadata sync from GitHub...');
 
   // Get all skill IDs from our DB
-  const { results } = await env.DB.prepare(
-    'SELECT id, description, content_ko FROM skills'
-  ).all<{ id: string; description: string | null; content_ko: string | null }>();
+  const { results } = await env.DB.prepare('SELECT id FROM skills').all<{ id: string }>();
 
   if (!results || results.length === 0) {
     console.log('No skills to sync');
@@ -135,33 +118,18 @@ export async function syncSkillMetadata(env: Env): Promise<{ synced: number; fai
         continue;
       }
 
-      // Calculate new quality score using API data + our content
-      const qualityScore = calculateQualityScore({
-        stars: apiSkill.stars ?? 0,
-        last_updated_at: apiSkill.updatedAt ?? null,
-        description: apiSkill.description ?? dbSkill.description,
-        content: dbSkill.content_ko ?? apiSkill.content,
-      });
-
-      // Update only metadata fields (preserve Korean content)
+      // Update only last_updated_at (NOT stars - those are user likes)
       await env.DB.prepare(
         `UPDATE skills SET
-          stars = ?,
           last_updated_at = ?,
-          quality_score = ?,
           updated_at = datetime('now')
         WHERE id = ?`
       )
-        .bind(
-          apiSkill.stars ?? 0,
-          apiSkill.updatedAt ?? null,
-          qualityScore,
-          dbSkill.id
-        )
+        .bind(apiSkill.updatedAt ?? null, dbSkill.id)
         .run();
 
       synced++;
-      console.log(`Synced ${dbSkill.id}: stars=${apiSkill.stars}, score=${qualityScore.toFixed(1)}`);
+      console.log(`Synced ${dbSkill.id}: last_updated=${apiSkill.updatedAt}`);
     } catch (error) {
       console.error(`Failed to sync skill ${dbSkill.id}:`, error);
       failed++;

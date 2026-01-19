@@ -40,15 +40,12 @@ skills.get('/', async (c) => {
   // Sort
   let orderBy: string;
   switch (sort) {
-    case 'stars':
-      orderBy = 'stars DESC';
-      break;
     case 'recent':
-      orderBy = 'last_updated_at DESC NULLS LAST';
+      orderBy = 'created_at DESC';
       break;
-    case 'score':
+    case 'stars':
     default:
-      orderBy = 'quality_score DESC';
+      orderBy = 'stars DESC, created_at DESC';
   }
 
   // Count total
@@ -59,7 +56,7 @@ skills.get('/', async (c) => {
   // Fetch skills
   const selectQuery = `
     SELECT id, title, title_ko, description, description_ko, source_url, repo_url, author, license, stars,
-           last_updated_at, language_declared, is_korean, quality_score, created_at, updated_at
+           last_updated_at, language_declared, is_korean, created_at, updated_at
     FROM skills
     WHERE ${whereClause}
     ORDER BY ${orderBy}
@@ -96,7 +93,7 @@ skills.get('/:id', async (c) => {
   // Get skill
   const skill = await c.env.DB.prepare(
     `SELECT id, title, title_ko, description, description_ko, content_ko, source_url, repo_url, author, license, stars,
-            last_updated_at, language_declared, is_korean, quality_score, content_hash, created_at, updated_at
+            last_updated_at, language_declared, is_korean, content_hash, created_at, updated_at
      FROM skills WHERE id = ?`
   )
     .bind(id)
@@ -136,6 +133,49 @@ skills.get('/:id', async (c) => {
       notes: noteResults ?? [],
     },
   });
+});
+
+// POST /api/skills/:id/like - Like a skill (increment stars)
+skills.post('/:id/like', async (c) => {
+  const id = c.req.param('id');
+
+  // Check if skill exists
+  const skill = await c.env.DB.prepare('SELECT id, stars FROM skills WHERE id = ?')
+    .bind(id)
+    .first<{ id: string; stars: number }>();
+
+  if (!skill) {
+    return c.json({ error: { code: 'NOT_FOUND', message: 'Skill not found' } }, 404);
+  }
+
+  // Increment stars
+  await c.env.DB.prepare('UPDATE skills SET stars = stars + 1, updated_at = datetime("now") WHERE id = ?')
+    .bind(id)
+    .run();
+
+  return c.json({ success: true, stars: skill.stars + 1 });
+});
+
+// DELETE /api/skills/:id/like - Unlike a skill (decrement stars)
+skills.delete('/:id/like', async (c) => {
+  const id = c.req.param('id');
+
+  // Check if skill exists
+  const skill = await c.env.DB.prepare('SELECT id, stars FROM skills WHERE id = ?')
+    .bind(id)
+    .first<{ id: string; stars: number }>();
+
+  if (!skill) {
+    return c.json({ error: { code: 'NOT_FOUND', message: 'Skill not found' } }, 404);
+  }
+
+  // Decrement stars (minimum 0)
+  const newStars = Math.max(0, skill.stars - 1);
+  await c.env.DB.prepare('UPDATE skills SET stars = ?, updated_at = datetime("now") WHERE id = ?')
+    .bind(newStars, id)
+    .run();
+
+  return c.json({ success: true, stars: newStars });
 });
 
 export default skills;

@@ -10,12 +10,12 @@ interface SkillListProps {
   searchQuery?: string;
 }
 
-type SortOption = 'score' | 'stars' | 'recent';
+type SortOption = 'stars' | 'recent';
 
 export default function SkillList({ initialData, searchQuery }: SkillListProps) {
   const [skills, setSkills] = useState<Skill[]>(initialData?.data || []);
   const [pagination, setPagination] = useState(initialData?.pagination);
-  const [sort, setSort] = useState<SortOption>('score');
+  const [sort, setSort] = useState<SortOption>('stars');
   const [loading, setLoading] = useState(!initialData);
   const [error, setError] = useState<string | null>(null);
 
@@ -78,7 +78,7 @@ export default function SkillList({ initialData, searchQuery }: SkillListProps) 
           {pagination?.total || 0}개의 스킬
         </p>
         <div className="flex gap-2">
-          {(['score', 'stars', 'recent'] as SortOption[]).map((option) => (
+          {(['stars', 'recent'] as SortOption[]).map((option) => (
             <button
               key={option}
               onClick={() => setSort(option)}
@@ -88,7 +88,7 @@ export default function SkillList({ initialData, searchQuery }: SkillListProps) 
                   : 'bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300'
               }`}
             >
-              {option === 'score' ? '점수순' : option === 'stars' ? '인기순' : '최신순'}
+              {option === 'stars' ? '인기순' : '최신순'}
             </button>
           ))}
         </div>

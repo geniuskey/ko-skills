@@ -23,23 +23,23 @@ search.get('/', async (c) => {
   // Count total matches
   const countResult = await c.env.DB.prepare(
     `SELECT COUNT(*) as total FROM skills
-     WHERE is_korean = 1 AND (title LIKE ? OR description LIKE ?)`
+     WHERE is_korean = 1 AND (title LIKE ? OR title_ko LIKE ? OR description LIKE ? OR description_ko LIKE ?)`
   )
-    .bind(searchPattern, searchPattern)
+    .bind(searchPattern, searchPattern, searchPattern, searchPattern)
     .first<{ total: number }>();
 
   const total = countResult?.total ?? 0;
 
   // Fetch matching skills
   const { results } = await c.env.DB.prepare(
-    `SELECT id, title, description, source_url, repo_url, author, license, stars,
-            last_updated_at, is_korean, quality_score, created_at, updated_at
+    `SELECT id, title, title_ko, description, description_ko, source_url, repo_url, author, license, stars,
+            last_updated_at, is_korean, created_at, updated_at
      FROM skills
-     WHERE is_korean = 1 AND (title LIKE ? OR description LIKE ?)
-     ORDER BY quality_score DESC
+     WHERE is_korean = 1 AND (title LIKE ? OR title_ko LIKE ? OR description LIKE ? OR description_ko LIKE ?)
+     ORDER BY stars DESC, created_at DESC
      LIMIT ? OFFSET ?`
   )
-    .bind(searchPattern, searchPattern, limit, offset)
+    .bind(searchPattern, searchPattern, searchPattern, searchPattern, limit, offset)
     .all();
 
   return c.json({

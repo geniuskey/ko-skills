@@ -25,7 +25,7 @@ async function fetchAPI<T>(endpoint: string, options: RequestInit = {}): Promise
 
 export interface SkillsParams {
   lang?: 'ko' | 'all';
-  sort?: 'score' | 'stars' | 'recent';
+  sort?: 'stars' | 'recent';
   tag?: string;
   page?: number;
   limit?: number;
@@ -90,4 +90,12 @@ export async function updateNote(noteId: number, note: string) {
 
 export async function deleteNote(noteId: number) {
   return fetchAPI(`/api/notes/${noteId}`, { method: 'DELETE' });
+}
+
+export async function likeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
+  return fetchAPI(`/api/skills/${skillId}/like`, { method: 'POST' });
+}
+
+export async function unlikeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
+  return fetchAPI(`/api/skills/${skillId}/like`, { method: 'DELETE' });
 }
