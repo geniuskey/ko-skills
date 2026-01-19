@@ -1,13 +1,12 @@
 import {
   detectKorean,
   calculateQualityScore,
-  type SkillsMPSkill,
 } from '@ko-skills/shared';
 import type { Env } from '../types';
-import { fetchAllSkills, fetchSkillById } from './skillsmp';
+import { fetchAllSkillsFromGitHub, fetchSkillById, type GitHubSkill } from './github';
 import { invalidateCache } from './cache';
 
-function generateContentHash(skill: SkillsMPSkill): string {
+function generateContentHash(skill: GitHubSkill): string {
   const content = [skill.name, skill.description, skill.content, skill.updatedAt].join('|');
   let hash = 0;
   for (let i = 0; i < content.length; i++) {
@@ -19,10 +18,10 @@ function generateContentHash(skill: SkillsMPSkill): string {
 }
 
 export async function ingestSkills(env: Env): Promise<{ inserted: number; updated: number }> {
-  console.log('Starting skill ingestion...');
+  console.log('Starting skill ingestion from GitHub...');
 
-  const skills = await fetchAllSkills(env);
-  console.log(`Fetched ${skills.length} skills from SkillsMP`);
+  const skills = await fetchAllSkillsFromGitHub(env);
+  console.log(`Fetched ${skills.length} skills from GitHub`);
 
   let inserted = 0;
   let updated = 0;
@@ -40,9 +39,9 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
       continue;
     }
 
-    // Determine if Korean
+    // Determine if Korean (GitHub skills are English by default)
     const isKorean = detectKorean({
-      languageDeclared: skill.language,
+      languageDeclared: null,
       title: skill.name,
       description: skill.description,
       content: skill.content,
@@ -85,7 +84,7 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
         skill.license ?? null,
         skill.stars ?? 0,
         skill.updatedAt ?? null,
-        skill.language ?? null,
+        null, // language_declared
         isKorean ? 1 : 0,
         qualityScore,
         contentHash
@@ -96,19 +95,6 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
       updated++;
     } else {
       inserted++;
-    }
-
-    // Upsert tags
-    if (skill.tags && skill.tags.length > 0) {
-      // Delete existing tags
-      await env.DB.prepare('DELETE FROM skill_tags WHERE skill_id = ?').bind(skill.id).run();
-
-      // Insert new tags
-      for (const tag of skill.tags) {
-        await env.DB.prepare('INSERT INTO skill_tags (skill_id, tag) VALUES (?, ?)')
-          .bind(skill.id, tag)
-          .run();
-      }
     }
   }
 
@@ -144,7 +130,7 @@ export async function syncSkillMetadata(env: Env): Promise<{ synced: number; fai
       const apiSkill = await fetchSkillById(env, dbSkill.id);
 
       if (!apiSkill) {
-        console.log(`Skill ${dbSkill.id} not found in SkillsMP API`);
+        console.log(`Skill ${dbSkill.id} not found in GitHub`);
         failed++;
         continue;
       }
