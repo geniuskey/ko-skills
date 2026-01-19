@@ -92,7 +92,7 @@ skills.get('/:id', async (c) => {
 
   // Get skill
   const skill = await c.env.DB.prepare(
-    `SELECT id, title, title_ko, description, description_ko, content_ko, source_url, repo_url, author, license, stars,
+    `SELECT id, title, title_ko, description, description_ko, content, content_ko, source_url, repo_url, author, license, stars,
             last_updated_at, language_declared, is_korean, content_hash, created_at, updated_at
      FROM skills WHERE id = ?`
   )
