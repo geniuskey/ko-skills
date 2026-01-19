@@ -5,7 +5,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { getSkillById, addBookmark, removeBookmark, likeSkill } from '@/lib/api';
 import NoteEditor from '@/components/NoteEditor';
-import MarkdownViewer from '@/components/MarkdownViewer';
+import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
 function SkillDetailContent() {
@@ -19,6 +19,7 @@ function SkillDetailContent() {
   const [bookmarkLoading, setBookmarkLoading] = useState(false);
   const [likeLoading, setLikeLoading] = useState(false);
   const [contentLang, setContentLang] = useState<'ko' | 'en'>('ko');
+  const [viewMode, setViewMode] = useState<ViewMode>('preview');
 
   const fetchSkill = useCallback(async () => {
     if (!id) {
@@ -196,35 +197,61 @@ function SkillDetailContent() {
         )}
       </div>
 
-      {/* Content with EN/KO toggle */}
+      {/* Content with Preview/MD and EN/KO toggles */}
       {(skill.content || skill.content_ko) && (
         <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-xl font-bold text-gray-900 dark:text-white">상세 내용</h2>
-            {skill.content && skill.content_ko && (
+            <div className="flex items-center gap-2">
+              {/* Preview/MD toggle */}
               <div className="flex items-center gap-1 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg">
                 <button
-                  onClick={() => setContentLang('ko')}
+                  onClick={() => setViewMode('preview')}
                   className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-                    contentLang === 'ko'
+                    viewMode === 'preview'
                       ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                       : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
                   }`}
                 >
-                  KO
+                  Preview
                 </button>
                 <button
-                  onClick={() => setContentLang('en')}
+                  onClick={() => setViewMode('md')}
                   className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-                    contentLang === 'en'
+                    viewMode === 'md'
                       ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                       : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
                   }`}
                 >
-                  EN
+                  MD
                 </button>
               </div>
-            )}
+              {/* KO/EN toggle */}
+              {skill.content && skill.content_ko && (
+                <div className="flex items-center gap-1 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg">
+                  <button
+                    onClick={() => setContentLang('ko')}
+                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                      contentLang === 'ko'
+                        ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
+                        : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
+                    }`}
+                  >
+                    KO
+                  </button>
+                  <button
+                    onClick={() => setContentLang('en')}
+                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                      contentLang === 'en'
+                        ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
+                        : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
+                    }`}
+                  >
+                    EN
+                  </button>
+                </div>
+              )}
+            </div>
           </div>
           <MarkdownViewer
             content={
@@ -232,6 +259,7 @@ function SkillDetailContent() {
                 ? skill.content_ko
                 : skill.content || skill.content_ko || ''
             }
+            viewMode={viewMode}
           />
         </div>
       )}

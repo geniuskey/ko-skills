@@ -6,15 +6,19 @@ import remarkGfm from 'remark-gfm';
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { oneDark, oneLight } from 'react-syntax-highlighter/dist/cjs/styles/prism';
 
-type ViewMode = 'preview' | 'md';
+export type ViewMode = 'preview' | 'md';
 
 interface MarkdownViewerProps {
   content: string;
   className?: string;
+  viewMode?: ViewMode;
+  showToggle?: boolean;
 }
 
-export default function MarkdownViewer({ content, className = '' }: MarkdownViewerProps) {
-  const [viewMode, setViewMode] = useState<ViewMode>('preview');
+export default function MarkdownViewer({ content, className = '', viewMode: controlledViewMode, showToggle = true }: MarkdownViewerProps) {
+  const [internalViewMode, setInternalViewMode] = useState<ViewMode>('preview');
+  const viewMode = controlledViewMode ?? internalViewMode;
+  const setViewMode = setInternalViewMode;
   const [isDark, setIsDark] = useState(false);
 
   // Detect dark mode
@@ -147,22 +151,24 @@ export default function MarkdownViewer({ content, className = '' }: MarkdownView
 
   return (
     <div className={className}>
-      {/* View mode toggle */}
-      <div className="flex items-center gap-1 mb-4 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg w-fit">
-        {viewModeButtons.map(({ mode, label }) => (
-          <button
-            key={mode}
-            onClick={() => setViewMode(mode)}
-            className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
-              viewMode === mode
-                ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
-                : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
+      {/* View mode toggle - only show if showToggle is true and no controlled viewMode */}
+      {showToggle && !controlledViewMode && (
+        <div className="flex items-center gap-1 mb-4 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg w-fit">
+          {viewModeButtons.map(({ mode, label }) => (
+            <button
+              key={mode}
+              onClick={() => setViewMode(mode)}
+              className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                viewMode === mode
+                  ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
+                  : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Content */}
       {viewMode === 'md' && (
