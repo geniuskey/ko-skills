@@ -46,11 +46,12 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
 
     // Upsert skill (stars is NOT updated - it's user likes now)
     await env.DB.prepare(
-      `INSERT INTO skills (id, title, description, source_url, repo_url, author, license, stars, last_updated_at, language_declared, is_korean, content_hash, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, ?, datetime('now'))
+      `INSERT INTO skills (id, title, description, content, source_url, repo_url, author, license, stars, last_updated_at, language_declared, is_korean, content_hash, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, ?, datetime('now'))
        ON CONFLICT(id) DO UPDATE SET
          title = excluded.title,
          description = excluded.description,
+         content = excluded.content,
          source_url = excluded.source_url,
          repo_url = excluded.repo_url,
          author = excluded.author,
@@ -65,6 +66,7 @@ export async function ingestSkills(env: Env): Promise<{ inserted: number; update
         skill.id,
         skill.name,
         skill.description ?? null,
+        skill.content ?? null,
         skill.url,
         skill.repository ?? null,
         skill.author ?? null,

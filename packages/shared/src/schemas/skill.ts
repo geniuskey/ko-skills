@@ -6,6 +6,7 @@ export const SkillSchema = z.object({
   title_ko: z.string().nullable(),
   description: z.string().nullable(),
   description_ko: z.string().nullable(),
+  content: z.string().nullable(),
   content_ko: z.string().nullable(),
   source_url: z.string().url(),
   repo_url: z.string().url().nullable(),
