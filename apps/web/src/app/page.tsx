@@ -13,10 +13,10 @@ function HomeContent() {
     <div className="space-y-6">
       <div className="text-center space-y-4">
         <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-          한국어 스킬 라이브러리
+          에이전트 스킬 라이브러리
         </h1>
         <p className="text-gray-600 dark:text-gray-400">
-          고품질 한국어 스킬을 검색하고 북마크하세요
+          AI 에이전트 스킬을 검색하고 북마크하세요 (한국어 버전)
         </p>
         <div className="flex justify-center">
           <SearchBar initialQuery={searchQuery} />

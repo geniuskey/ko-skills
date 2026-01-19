@@ -3,8 +3,8 @@ import Link from 'next/link';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Ko-Skills - 한국어 스킬 라이브러리',
-  description: '고품질 한국어 스킬을 검색하고 관리하세요',
+  title: 'Ko-Skills - 에이전트 스킬 라이브러리 (한국어)',
+  description: 'AI 에이전트 스킬을 검색하고 관리하세요',
 };
 
 export default function RootLayout({
