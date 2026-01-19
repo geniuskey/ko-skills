@@ -3,6 +3,7 @@ export interface Env {
   CACHE: KVNamespace;
   GITHUB_TOKEN?: string;
   ADMIN_API_KEY?: string;
+  ANTHROPIC_API_KEY?: string;
   ENVIRONMENT: string;
 }
 
