@@ -3,7 +3,8 @@
 import { useState, useEffect, useCallback, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getSkillById, addBookmark, removeBookmark, likeSkill } from '@/lib/api';
+import { getSkillById, likeSkill } from '@/lib/api';
+import { isBookmarked as checkBookmarked, toggleBookmark } from '@/lib/bookmarks';
 import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
 import type { SkillDetailResponse } from '@ko-skills/shared';
@@ -16,7 +17,7 @@ function SkillDetailContent() {
   const [skill, setSkill] = useState<SkillDetailResponse['data'] | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [bookmarkLoading, setBookmarkLoading] = useState(false);
+  const [isBookmarked, setIsBookmarked] = useState(false);
   const [likeLoading, setLikeLoading] = useState(false);
   const [contentLang, setContentLang] = useState<'ko' | 'en'>('ko');
   const [viewMode, setViewMode] = useState<ViewMode>('preview');
@@ -30,6 +31,8 @@ function SkillDetailContent() {
     try {
       const result = await getSkillById(id);
       setSkill(result.data);
+      // Check bookmark status from localStorage
+      setIsBookmarked(checkBookmarked(id));
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to load skill');
     } finally {
@@ -41,21 +44,10 @@ function SkillDetailContent() {
     fetchSkill();
   }, [fetchSkill]);
 
-  const handleBookmark = async () => {
+  const handleBookmark = () => {
     if (!skill) return;
-    setBookmarkLoading(true);
-    try {
-      if (skill.isBookmarked) {
-        await removeBookmark(skill.id);
-      } else {
-        await addBookmark(skill.id);
-      }
-      await fetchSkill();
-    } catch (err) {
-      console.error('Bookmark error:', err);
-    } finally {
-      setBookmarkLoading(false);
-    }
+    const newState = toggleBookmark(skill.id);
+    setIsBookmarked(newState);
   };
 
   const handleLike = async () => {
@@ -136,16 +128,16 @@ function SkillDetailContent() {
             {/* Bookmark button */}
             <button
               onClick={handleBookmark}
-              disabled={bookmarkLoading}
               className={`p-2 rounded-full ${
-                skill.isBookmarked
+                isBookmarked
                   ? 'bg-yellow-100 text-yellow-600 dark:bg-yellow-900 dark:text-yellow-300'
                   : 'bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300'
-              } hover:opacity-80 disabled:opacity-50`}
+              } hover:opacity-80`}
+              title={isBookmarked ? '북마크 해제' : '북마크 추가'}
             >
               <svg
                 className="w-6 h-6"
-                fill={skill.isBookmarked ? 'currentColor' : 'none'}
+                fill={isBookmarked ? 'currentColor' : 'none'}
                 stroke="currentColor"
                 viewBox="0 0 24 24"
               >
