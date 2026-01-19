@@ -6,7 +6,7 @@ import remarkGfm from 'remark-gfm';
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { oneDark, oneLight } from 'react-syntax-highlighter/dist/cjs/styles/prism';
 
-type ViewMode = 'md' | 'split' | 'preview';
+type ViewMode = 'preview' | 'md';
 
 interface MarkdownViewerProps {
   content: string;
@@ -26,9 +26,8 @@ export default function MarkdownViewer({ content, className = '' }: MarkdownView
   }
 
   const viewModeButtons: { mode: ViewMode; label: string }[] = [
-    { mode: 'md', label: 'MD' },
-    { mode: 'split', label: 'Split' },
     { mode: 'preview', label: 'Preview' },
+    { mode: 'md', label: 'MD' },
   ];
 
   const renderMarkdown = () => (
@@ -173,27 +172,6 @@ export default function MarkdownViewer({ content, className = '' }: MarkdownView
       {viewMode === 'preview' && (
         <div className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
           {renderMarkdown()}
-        </div>
-      )}
-
-      {viewMode === 'split' && (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div className="border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden">
-            <div className="bg-gray-50 dark:bg-gray-800 px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 border-b border-gray-200 dark:border-gray-700">
-              Markdown
-            </div>
-            <div className="p-4 max-h-[600px] overflow-y-auto">
-              {renderRawMarkdown()}
-            </div>
-          </div>
-          <div className="border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden">
-            <div className="bg-gray-50 dark:bg-gray-800 px-3 py-2 text-sm font-medium text-gray-600 dark:text-gray-400 border-b border-gray-200 dark:border-gray-700">
-              Preview
-            </div>
-            <div className="p-4 max-h-[600px] overflow-y-auto prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
-              {renderMarkdown()}
-            </div>
-          </div>
         </div>
       )}
     </div>
