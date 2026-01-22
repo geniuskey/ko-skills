@@ -17,6 +17,11 @@ const SkillInputSchema = z.object({
   repo_url: z.string().url().nullable().optional(),
   author: z.string().nullable().optional(),
   license: z.string().nullable().optional(),
+  stars: z.number().int().min(0).optional(),
+});
+
+const StarsUpdateSchema = z.object({
+  stars: z.number().int().min(0),
 });
 
 // Middleware: Check admin password
@@ -168,6 +173,84 @@ admin.get('/skills', async (c) => {
   ).all();
 
   return c.json({ data: results || [] });
+});
+
+// PATCH /api/admin/skills/:id/stars - Update skill stars
+admin.patch('/skills/:id/stars', async (c) => {
+  const id = c.req.param('id');
+  const body = await c.req.json();
+
+  const parsed = StarsUpdateSchema.safeParse(body);
+  if (!parsed.success) {
+    return c.json(
+      { error: { code: 'VALIDATION_ERROR', message: parsed.error.errors[0].message } },
+      400
+    );
+  }
+
+  try {
+    const result = await c.env.DB.prepare(
+      'UPDATE skills SET stars = ?, updated_at = datetime(\'now\') WHERE id = ?'
+    )
+      .bind(parsed.data.stars, id)
+      .run();
+
+    if (result.meta.changes === 0) {
+      return c.json({ error: { code: 'NOT_FOUND', message: 'Skill not found' } }, 404);
+    }
+
+    await invalidateCache(c.env, 'skills:*');
+
+    return c.json({ success: true, message: 'Stars updated', id, stars: parsed.data.stars });
+  } catch (error) {
+    console.error('Admin stars update error:', error);
+    return c.json(
+      { error: { code: 'DB_ERROR', message: 'Failed to update stars' } },
+      500
+    );
+  }
+});
+
+// PATCH /api/admin/skills/batch-stars - Batch update stars by repo
+admin.patch('/skills/batch-stars', async (c) => {
+  const body = await c.req.json();
+
+  const BatchStarsSchema = z.object({
+    updates: z.array(z.object({
+      repo_url: z.string(),
+      stars: z.number().int().min(0),
+    })),
+  });
+
+  const parsed = BatchStarsSchema.safeParse(body);
+  if (!parsed.success) {
+    return c.json(
+      { error: { code: 'VALIDATION_ERROR', message: parsed.error.errors[0].message } },
+      400
+    );
+  }
+
+  try {
+    let updated = 0;
+    for (const update of parsed.data.updates) {
+      const result = await c.env.DB.prepare(
+        'UPDATE skills SET stars = ?, updated_at = datetime(\'now\') WHERE repo_url = ?'
+      )
+        .bind(update.stars, update.repo_url)
+        .run();
+      updated += result.meta.changes || 0;
+    }
+
+    await invalidateCache(c.env, 'skills:*');
+
+    return c.json({ success: true, message: `Updated ${updated} skills` });
+  } catch (error) {
+    console.error('Admin batch stars update error:', error);
+    return c.json(
+      { error: { code: 'DB_ERROR', message: 'Failed to update stars' } },
+      500
+    );
+  }
 });
 
 export default admin;

@@ -112,22 +112,85 @@ async function main() {
       }
 
       // Determine source URL based on skill origin
-      let sourceUrl = `https://github.com/anthropics/skills/tree/main/skills/${skillId}`;
+      const repoMappings = {
+        // GitHub Copilot skills
+        'appinsights-instrumentation': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'azure-resource-visualizer': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'azure-role-selector': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'azure-static-web-apps': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'github-issues': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'microsoft-code-reference': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'microsoft-docs': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'nuget-manager': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'snowflake-semanticview': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'vscode-ext-commands': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'vscode-ext-localization': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'web-design-reviewer': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        'copilot-webapp-testing': { repo: 'github/awesome-copilot', author: 'GitHub' },
+        // n8n skills
+        'create-pr': { repo: 'n8n-io/n8n', author: 'n8n' },
+        // prompts.chat skills
+        'prompt-lookup': { repo: 'f/awesome-chatgpt-prompts', author: 'prompts.chat' },
+        'skill-lookup': { repo: 'f/awesome-chatgpt-prompts', author: 'prompts.chat' },
+        // Next.js skills
+        'nextjs-cache-components': { repo: 'vercel/next.js', author: 'Vercel' },
+        'nextjs-update-docs': { repo: 'vercel/next.js', author: 'Vercel' },
+        // Electron skills
+        'electron-chromium-upgrade': { repo: 'electron/electron', author: 'Electron' },
+        // Bun skills
+        'bun-file-io': { repo: 'oven-sh/bun', author: 'Oven' },
+        // Sentry skills
+        'sentry-migration': { repo: 'getsentry/sentry', author: 'Sentry' },
+        // Payload CMS skills
+        'payload-translations': { repo: 'payloadcms/payload', author: 'Payload' },
+        // Context7 skills
+        'context7-docs-lookup': { repo: 'upstash/context7', author: 'Upstash' },
+        // Ghost skills
+        'ghost-database-migration': { repo: 'TryGhost/Ghost', author: 'Ghost' },
+        // Gemini skills
+        'gemini-skill-creator': { repo: 'anthropics/claude-code', author: 'Google' },
+        // Dify skills
+        'dify-component-refactoring': { repo: 'langgenius/dify', author: 'Dify' },
+        'dify-frontend-code-review': { repo: 'langgenius/dify', author: 'Dify' },
+        'dify-frontend-testing': { repo: 'langgenius/dify', author: 'Dify' },
+        'dify-orpc-contract-first': { repo: 'langgenius/dify', author: 'Dify' },
+        // Vercel skills
+        'vercel-react-best-practices': { repo: 'vercel/next.js', author: 'Vercel' },
+        'web-design-guidelines': { repo: 'vercel/next.js', author: 'Vercel' },
+        // Metabase skills
+        'metabase-malli-schemas': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-analytics-events': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-clojure-review': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-clojure-write': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-docs-review': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-docs-write': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-typescript-review': { repo: 'metabase/metabase', author: 'Metabase' },
+        'metabase-typescript-write': { repo: 'metabase/metabase', author: 'Metabase' },
+        // tldraw skills
+        'tldraw-write-docs': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        'tldraw-write-e2e-tests': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        'tldraw-write-example': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        'tldraw-write-unit-tests': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        'tldraw-write-issue': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        'tldraw-write-pr': { repo: 'tldraw/tldraw', author: 'tldraw' },
+        // 33 JS Concepts skills
+        'js-concept-workflow': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        'js-fact-check': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        'js-resource-curator': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        'js-seo-review': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        'js-test-writer': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        'js-write-concept': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+      };
+
+      const mapping = repoMappings[skillId];
       let repoUrl = 'https://github.com/anthropics/skills';
+      let sourceUrl = `https://github.com/anthropics/skills/tree/main/skills/${skillId}`;
       let author = 'Anthropic';
 
-      // Check if it's a GitHub Copilot skill
-      const copilotSkills = [
-        'appinsights-instrumentation', 'azure-resource-visualizer', 'azure-role-selector',
-        'azure-static-web-apps', 'github-issues', 'microsoft-code-reference', 'microsoft-docs',
-        'nuget-manager', 'snowflake-semanticview', 'vscode-ext-commands', 'vscode-ext-localization',
-        'web-design-reviewer', 'copilot-webapp-testing'
-      ];
-
-      if (copilotSkills.includes(skillId)) {
-        sourceUrl = `https://github.com/github/awesome-copilot/tree/main/skills/${skillId}`;
-        repoUrl = 'https://github.com/github/awesome-copilot';
-        author = 'GitHub';
+      if (mapping) {
+        repoUrl = `https://github.com/${mapping.repo}`;
+        sourceUrl = `https://github.com/${mapping.repo}`;
+        author = mapping.author;
       }
 
       const skillData = {
