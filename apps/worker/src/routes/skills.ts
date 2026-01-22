@@ -91,6 +91,40 @@ skills.get('/', async (c) => {
   return c.json(response);
 });
 
+// GET /api/skills/repos - Get unique repositories with skill counts
+// NOTE: This route must be defined BEFORE /:id to avoid "repos" being matched as an ID
+skills.get('/repos', async (c) => {
+  const cacheKey = 'skills:repos';
+  const cached = await getFromCache(c.env, cacheKey);
+  if (cached) {
+    return c.json(cached);
+  }
+
+  const { results } = await c.env.DB.prepare(
+    `SELECT repo_url, COUNT(*) as skill_count, SUM(stars) as total_stars
+     FROM skills
+     WHERE repo_url IS NOT NULL AND is_korean = 1
+     GROUP BY repo_url
+     ORDER BY total_stars DESC`
+  ).all();
+
+  const repos = (results ?? []).map((row: Record<string, unknown>) => {
+    const repoUrl = row.repo_url as string;
+    const match = repoUrl.match(/github\.com\/([^/]+\/[^/]+)/);
+    return {
+      repo_url: repoUrl,
+      repo_name: match ? match[1] : repoUrl,
+      skill_count: row.skill_count as number,
+      total_stars: row.total_stars as number,
+    };
+  });
+
+  const response = { data: repos };
+  await setCache(c.env, cacheKey, response, 300);
+
+  return c.json(response);
+});
+
 // GET /api/skills/:id - Get skill details
 skills.get('/:id', async (c) => {
   const id = c.req.param('id');
@@ -181,39 +215,6 @@ skills.delete('/:id/like', async (c) => {
     .run();
 
   return c.json({ success: true, stars: newStars });
-});
-
-// GET /api/skills/repos - Get unique repositories with skill counts
-skills.get('/repos', async (c) => {
-  const cacheKey = 'skills:repos';
-  const cached = await getFromCache(c.env, cacheKey);
-  if (cached) {
-    return c.json(cached);
-  }
-
-  const { results } = await c.env.DB.prepare(
-    `SELECT repo_url, COUNT(*) as skill_count, SUM(stars) as total_stars
-     FROM skills
-     WHERE repo_url IS NOT NULL AND is_korean = 1
-     GROUP BY repo_url
-     ORDER BY total_stars DESC`
-  ).all();
-
-  const repos = (results ?? []).map((row: Record<string, unknown>) => {
-    const repoUrl = row.repo_url as string;
-    const match = repoUrl.match(/github\.com\/([^/]+\/[^/]+)/);
-    return {
-      repo_url: repoUrl,
-      repo_name: match ? match[1] : repoUrl,
-      skill_count: row.skill_count as number,
-      total_stars: row.total_stars as number,
-    };
-  });
-
-  const response = { data: repos };
-  await setCache(c.env, cacheKey, response, 300);
-
-  return c.json(response);
 });
 
 export default skills;
