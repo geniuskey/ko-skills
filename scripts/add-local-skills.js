@@ -180,6 +180,25 @@ async function main() {
         'js-seo-review': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
         'js-test-writer': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
         'js-write-concept': { repo: 'leonardomso/33-js-concepts', author: '33 JS Concepts' },
+        // Anthropic frontend-design skill
+        'frontend-design': { repo: 'anthropics/claude-code', author: 'Anthropic' },
+        // Context7 skills
+        'context7-docs-lookup': { repo: 'upstash/context7', author: 'Upstash' },
+        // browser-use skills
+        'browser-use': { repo: 'browser-use/browser-use', author: 'browser-use' },
+        // Gemini CLI skills
+        'gemini-code-reviewer': { repo: 'google-gemini/gemini-cli', author: 'Google' },
+        // Agno skills
+        'agno-code-review': { repo: 'agno-agi/agno', author: 'Agno' },
+        'agno-git-workflow': { repo: 'agno-agi/agno', author: 'Agno' },
+        // Bit CLI skills
+        'bit-cli': { repo: 'teambit/bit', author: 'Bit' },
+        // RustFS skills
+        'rustfs-coding-guidelines': { repo: 'rustfs/rustfs', author: 'RustFS' },
+        'rustfs-rust-daily': { repo: 'rustfs/rustfs', author: 'RustFS' },
+        // Claude Flow skills
+        'claude-flow-skill-builder': { repo: 'ruvnet/claude-flow', author: 'ruvnet' },
+        'claude-flow-pair-programming': { repo: 'ruvnet/claude-flow', author: 'ruvnet' },
       };
 
       const mapping = repoMappings[skillId];
