@@ -2,8 +2,6 @@
  * localStorage-based bookmark management
  */
 
-import type { Skill } from '@ko-skills/shared';
-
 const STORAGE_KEY = 'ko-skills-bookmarks';
 
 export interface LocalBookmark {
