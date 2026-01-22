@@ -100,8 +100,36 @@ function SkillDetailContent() {
   const title = skill.title_ko || skill.title;
   const description = skill.description_ko || skill.description;
 
+  // JSON-LD structured data for skill
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: title,
+    description: description || '',
+    applicationCategory: 'AI Agent Skill',
+    operatingSystem: 'Cross-platform',
+    author: skill.author ? {
+      '@type': 'Organization',
+      name: skill.author,
+    } : undefined,
+    aggregateRating: skill.stars > 0 ? {
+      '@type': 'AggregateRating',
+      ratingValue: Math.min(5, Math.max(1, Math.log10(skill.stars + 1) + 1)),
+      ratingCount: skill.stars,
+      bestRating: 5,
+      worstRating: 1,
+    } : undefined,
+    url: `https://ko-skills.pages.dev/skill?id=${skill.id}`,
+    inLanguage: 'ko-KR',
+  };
+
   return (
     <div className="max-w-4xl mx-auto space-y-6">
+      {/* JSON-LD Structured Data */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* Back button */}
       <Link
         href="/"

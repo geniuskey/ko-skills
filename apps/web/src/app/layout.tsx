@@ -2,9 +2,76 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import './globals.css';
 
+const siteUrl = 'https://ko-skills.pages.dev';
+
 export const metadata: Metadata = {
-  title: 'Ko-Skills - 에이전트 스킬 라이브러리 (한국어)',
-  description: 'AI 에이전트 스킬을 검색하고 관리하세요',
+  title: {
+    default: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
+    template: '%s | Ko-Skills',
+  },
+  description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 프론트엔드 디자인, 코드 리뷰, Git 워크플로우, 브라우저 자동화 등 70개 이상의 스킬을 검색하고 활용하세요.',
+  keywords: ['AI 에이전트', '스킬', 'Claude', 'ChatGPT', 'Gemini', '프롬프트', '한국어', '개발 도구', 'MCP', 'Skills'],
+  authors: [{ name: 'Euiyun Kim' }],
+  creator: 'Euiyun Kim',
+  metadataBase: new URL(siteUrl),
+  openGraph: {
+    type: 'website',
+    locale: 'ko_KR',
+    url: siteUrl,
+    siteName: 'Ko-Skills',
+    title: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
+    description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 70개 이상의 스킬을 검색하고 활용하세요.',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
+    description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음',
+    images: ['/og-image.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  alternates: {
+    canonical: siteUrl,
+  },
+};
+
+// JSON-LD Structured Data for WebSite
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Ko-Skills',
+  description: 'AI 에이전트를 위한 고품질 한국어 스킬 라이브러리',
+  url: siteUrl,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${siteUrl}/?q={search_term_string}`,
+    },
+    'query-input': 'required name=search_term_string',
+  },
+  publisher: {
+    '@type': 'Person',
+    name: 'Euiyun Kim',
+  },
+  inLanguage: 'ko-KR',
 };
 
 export default function RootLayout({
@@ -14,6 +81,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ko">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body className="min-h-screen bg-gray-50 dark:bg-gray-900">
         <header className="bg-white dark:bg-gray-800 shadow-sm">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
