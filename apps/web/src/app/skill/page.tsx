@@ -7,6 +7,8 @@ import { getSkillById, likeSkill } from '@/lib/api';
 import { isBookmarked as checkBookmarked, toggleBookmark } from '@/lib/bookmarks';
 import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
+import CopyButton from '@/components/CopyButton';
+import ShareButtons from '@/components/ShareButtons';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
 // Format stars count (e.g., 1234 -> 1.2k, 12345 -> 12.3k)
@@ -151,6 +153,15 @@ function SkillDetailContent() {
             </div>
           </div>
           <div className="flex items-center gap-2">
+            {/* Copy button */}
+            <CopyButton
+              content={
+                contentLang === 'ko' && skill.content_ko
+                  ? skill.content_ko
+                  : skill.content || skill.content_ko || ''
+              }
+              label="복사"
+            />
             {/* Star button */}
             <button
               onClick={handleLike}
@@ -224,6 +235,15 @@ function SkillDetailContent() {
             </a>
           </div>
         )}
+
+        {/* Share buttons */}
+        <div className="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
+          <ShareButtons
+            title={title}
+            description={description || undefined}
+            url={`https://ko-skills.pages.dev/skill?id=${skill.id}`}
+          />
+        </div>
       </div>
 
       {/* Content with Preview/MD and EN/KO toggles */}

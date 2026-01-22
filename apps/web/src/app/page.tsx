@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
 import RepoBadges from '@/components/RepoBadges';
+import TrendingSection from '@/components/TrendingSection';
 
 function HomeContent() {
   const searchParams = useSearchParams();
@@ -25,6 +26,24 @@ function HomeContent() {
         </div>
         <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
       </div>
+
+      {/* Trending sections - only show when not searching */}
+      {!searchQuery && !selectedRepo && (
+        <div className="space-y-6">
+          <TrendingSection
+            title="인기 스킬"
+            sort="stars"
+            badge="HOT"
+            badgeColor="red"
+          />
+          <TrendingSection
+            title="새로운 스킬"
+            sort="recent"
+            badge="NEW"
+            badgeColor="green"
+          />
+        </div>
+      )}
 
       <SkillList searchQuery={searchQuery} repoFilter={selectedRepo} />
     </div>
