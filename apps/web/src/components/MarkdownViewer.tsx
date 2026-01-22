@@ -8,6 +8,49 @@ import { oneDark, oneLight } from 'react-syntax-highlighter/dist/cjs/styles/pris
 
 export type ViewMode = 'preview' | 'md';
 
+interface FrontmatterData {
+  [key: string]: string;
+}
+
+// Parse YAML frontmatter from markdown content
+function parseFrontmatter(content: string): { frontmatter: FrontmatterData | null; body: string } {
+  const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);
+  if (!frontmatterMatch) {
+    return { frontmatter: null, body: content };
+  }
+
+  const frontmatterText = frontmatterMatch[1];
+  const body = content.slice(frontmatterMatch[0].length).trim();
+
+  const frontmatter: FrontmatterData = {};
+  const lines = frontmatterText.split('\n');
+
+  for (const line of lines) {
+    const colonIndex = line.indexOf(':');
+    if (colonIndex > 0) {
+      const key = line.slice(0, colonIndex).trim();
+      let value = line.slice(colonIndex + 1).trim();
+      // Remove surrounding quotes if present
+      if ((value.startsWith('"') && value.endsWith('"')) ||
+          (value.startsWith("'") && value.endsWith("'"))) {
+        value = value.slice(1, -1);
+      }
+      frontmatter[key] = value;
+    }
+  }
+
+  return { frontmatter, body };
+}
+
+// Label mapping for frontmatter keys
+const frontmatterLabels: Record<string, string> = {
+  name: '이름',
+  description: '설명',
+  license: '라이선스',
+  author: '작성자',
+  version: '버전',
+};
+
 interface MarkdownViewerProps {
   content: string;
   className?: string;
@@ -21,6 +64,9 @@ export default function MarkdownViewer({ content, className = '', viewMode: cont
   const setViewMode = setInternalViewMode;
   const [isDark, setIsDark] = useState(false);
 
+  // Parse frontmatter and body
+  const { frontmatter, body } = parseFrontmatter(content);
+
   // Detect dark mode
   if (typeof window !== 'undefined') {
     const darkModeQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -33,6 +79,29 @@ export default function MarkdownViewer({ content, className = '', viewMode: cont
     { mode: 'preview', label: 'Preview' },
     { mode: 'md', label: 'MD' },
   ];
+
+  const renderFrontmatterTable = () => {
+    if (!frontmatter || Object.keys(frontmatter).length === 0) return null;
+
+    return (
+      <div className="mb-6 overflow-x-auto">
+        <table className="w-full border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden">
+          <tbody>
+            {Object.entries(frontmatter).map(([key, value]) => (
+              <tr key={key} className="border-b border-gray-200 dark:border-gray-700 last:border-b-0">
+                <td className="px-4 py-3 bg-gray-50 dark:bg-gray-800 font-medium text-sm text-gray-700 dark:text-gray-300 w-32 whitespace-nowrap">
+                  {frontmatterLabels[key] || key}
+                </td>
+                <td className="px-4 py-3 text-sm text-gray-700 dark:text-gray-300">
+                  {value}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+  };
 
   const renderMarkdown = () => (
     <ReactMarkdown
@@ -139,7 +208,7 @@ export default function MarkdownViewer({ content, className = '', viewMode: cont
         ),
       }}
     >
-      {content}
+      {body}
     </ReactMarkdown>
   );
 
@@ -177,6 +246,7 @@ export default function MarkdownViewer({ content, className = '', viewMode: cont
 
       {viewMode === 'preview' && (
         <div className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
+          {renderFrontmatterTable()}
           {renderMarkdown()}
         </div>
       )}
