@@ -8,11 +8,12 @@ import { getSkills, searchSkills, type SkillsParams } from '@/lib/api';
 interface SkillListProps {
   initialData?: SkillListResponse;
   searchQuery?: string;
+  repoFilter?: string | null;
 }
 
 type SortOption = 'stars' | 'recent';
 
-export default function SkillList({ initialData, searchQuery }: SkillListProps) {
+export default function SkillList({ initialData, searchQuery, repoFilter }: SkillListProps) {
   const [skills, setSkills] = useState<Skill[]>(initialData?.data || []);
   const [pagination, setPagination] = useState(initialData?.pagination);
   const [sort, setSort] = useState<SortOption>('stars');
@@ -25,6 +26,9 @@ export default function SkillList({ initialData, searchQuery }: SkillListProps) 
       setError(null);
       try {
         const params: SkillsParams = { sort, lang: 'ko' };
+        if (repoFilter) {
+          params.repo = repoFilter;
+        }
         const result = searchQuery
           ? await searchSkills(searchQuery)
           : await getSkills(params);
@@ -38,14 +42,18 @@ export default function SkillList({ initialData, searchQuery }: SkillListProps) 
     };
 
     fetchSkills();
-  }, [sort, searchQuery]);
+  }, [sort, searchQuery, repoFilter]);
 
   const handlePageChange = async (page: number) => {
     setLoading(true);
     try {
+      const params: SkillsParams = { sort, lang: 'ko', page };
+      if (repoFilter) {
+        params.repo = repoFilter;
+      }
       const result = searchQuery
         ? await searchSkills(searchQuery, page)
-        : await getSkills({ sort, lang: 'ko', page });
+        : await getSkills(params);
       setSkills(result.data);
       setPagination(result.pagination);
       window.scrollTo({ top: 0, behavior: 'smooth' });

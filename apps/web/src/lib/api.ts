@@ -27,8 +27,16 @@ export interface SkillsParams {
   lang?: 'ko' | 'all';
   sort?: 'stars' | 'recent';
   tag?: string;
+  repo?: string;
   page?: number;
   limit?: number;
+}
+
+export interface RepoInfo {
+  repo_url: string;
+  repo_name: string;
+  skill_count: number;
+  total_stars: number;
 }
 
 export async function getSkills(params: SkillsParams = {}): Promise<SkillListResponse> {
@@ -36,11 +44,16 @@ export async function getSkills(params: SkillsParams = {}): Promise<SkillListRes
   if (params.lang) searchParams.set('lang', params.lang);
   if (params.sort) searchParams.set('sort', params.sort);
   if (params.tag) searchParams.set('tag', params.tag);
+  if (params.repo) searchParams.set('repo', params.repo);
   if (params.page) searchParams.set('page', String(params.page));
   if (params.limit) searchParams.set('limit', String(params.limit));
 
   const query = searchParams.toString();
   return fetchAPI<SkillListResponse>(`/api/skills${query ? `?${query}` : ''}`);
+}
+
+export async function getRepos(): Promise<{ data: RepoInfo[] }> {
+  return fetchAPI<{ data: RepoInfo[] }>('/api/skills/repos');
 }
 
 export async function getSkillById(id: string): Promise<SkillDetailResponse> {

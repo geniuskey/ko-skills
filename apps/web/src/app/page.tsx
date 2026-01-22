@@ -1,13 +1,15 @@
 'use client';
 
-import { Suspense } from 'react';
+import { Suspense, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
+import RepoBadges from '@/components/RepoBadges';
 
 function HomeContent() {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get('q') || undefined;
+  const [selectedRepo, setSelectedRepo] = useState<string | null>(null);
 
   return (
     <div className="space-y-6">
@@ -21,9 +23,10 @@ function HomeContent() {
         <div className="flex justify-center">
           <SearchBar initialQuery={searchQuery} />
         </div>
+        <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
       </div>
 
-      <SkillList searchQuery={searchQuery} />
+      <SkillList searchQuery={searchQuery} repoFilter={selectedRepo} />
     </div>
   );
 }

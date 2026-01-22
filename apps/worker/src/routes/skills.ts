@@ -14,11 +14,11 @@ skills.get('/', async (c) => {
     return c.json({ error: { code: 'INVALID_PARAMS', message: parsed.error.message } }, 400);
   }
 
-  const { lang, sort, tag, page, limit } = parsed.data;
+  const { lang, sort, tag, repo, page, limit } = parsed.data;
   const offset = (page - 1) * limit;
 
   // Check cache
-  const cacheKey = buildCacheKey('skills:list', { lang, sort, tag, page, limit });
+  const cacheKey = buildCacheKey('skills:list', { lang, sort, tag, repo, page, limit });
   const cached = await getFromCache(c.env, cacheKey);
   if (cached) {
     return c.json(cached);
@@ -35,6 +35,11 @@ skills.get('/', async (c) => {
   if (tag) {
     whereClause += ' AND id IN (SELECT skill_id FROM skill_tags WHERE tag = ?)';
     params.push(tag);
+  }
+
+  if (repo) {
+    whereClause += ' AND repo_url LIKE ?';
+    params.push(`%${repo}%`);
   }
 
   // Sort
@@ -176,6 +181,39 @@ skills.delete('/:id/like', async (c) => {
     .run();
 
   return c.json({ success: true, stars: newStars });
+});
+
+// GET /api/skills/repos - Get unique repositories with skill counts
+skills.get('/repos', async (c) => {
+  const cacheKey = 'skills:repos';
+  const cached = await getFromCache(c.env, cacheKey);
+  if (cached) {
+    return c.json(cached);
+  }
+
+  const { results } = await c.env.DB.prepare(
+    `SELECT repo_url, COUNT(*) as skill_count, SUM(stars) as total_stars
+     FROM skills
+     WHERE repo_url IS NOT NULL AND is_korean = 1
+     GROUP BY repo_url
+     ORDER BY total_stars DESC`
+  ).all();
+
+  const repos = (results ?? []).map((row: Record<string, unknown>) => {
+    const repoUrl = row.repo_url as string;
+    const match = repoUrl.match(/github\.com\/([^/]+\/[^/]+)/);
+    return {
+      repo_url: repoUrl,
+      repo_name: match ? match[1] : repoUrl,
+      skill_count: row.skill_count as number,
+      total_stars: row.total_stars as number,
+    };
+  });
+
+  const response = { data: repos };
+  await setCache(c.env, cacheKey, response, 300);
+
+  return c.json(response);
 });
 
 export default skills;

@@ -6,6 +6,7 @@ export const SkillsListQuerySchema = z.object({
   lang: z.enum(['ko', 'all']).default('ko'),
   sort: z.enum(['stars', 'recent']).default('stars'), // stars = user likes
   tag: z.string().optional(),
+  repo: z.string().optional(), // Filter by repo_url (e.g., "github.com/owner/repo")
   page: z.coerce.number().int().positive().default(1),
   limit: z.coerce.number().int().positive().max(100).default(20),
 });
