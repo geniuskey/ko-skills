@@ -11,12 +11,25 @@ const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN; // Optional, but helps with rate limits
 
 async function fetchAllSkills() {
-  const response = await fetch(`${API_URL}/api/skills?limit=200`);
-  if (!response.ok) {
-    throw new Error(`Failed to fetch skills: ${response.status}`);
+  const allSkills = [];
+  let page = 1;
+  const limit = 100;
+
+  while (true) {
+    const response = await fetch(`${API_URL}/api/skills?limit=${limit}&page=${page}`);
+    if (!response.ok) {
+      throw new Error(`Failed to fetch skills: ${response.status}`);
+    }
+    const data = await response.json();
+    allSkills.push(...data.data);
+
+    if (data.pagination.page >= data.pagination.totalPages) {
+      break;
+    }
+    page++;
   }
-  const data = await response.json();
-  return data.data;
+
+  return allSkills;
 }
 
 async function fetchGitHubStars(repoFullName) {
