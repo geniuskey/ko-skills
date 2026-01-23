@@ -66,9 +66,9 @@ export async function getSkills(params: SkillsParams = {}): Promise<SkillListRes
     skills = skills.filter(s => s.is_korean);
   }
 
-  // Filter by repo
+  // Filter by repo (params.repo is repo_name like "n8n-io/n8n")
   if (params.repo) {
-    skills = skills.filter(s => s.repo_url === params.repo);
+    skills = skills.filter(s => s.repo_url?.includes(params.repo!));
   }
 
   // Filter by tags (OR logic - skill must have at least one selected tag)
