@@ -2,10 +2,10 @@
 
 import { Suspense, useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
-import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
 import RepoBadges from '@/components/RepoBadges';
 import TagFilter from '@/components/TagFilter';
+import MobileSearch from '@/components/MobileSearch';
 
 function HomeContent() {
   const searchParams = useSearchParams();
@@ -24,20 +24,21 @@ function HomeContent() {
   return (
     <div className="space-y-4">
       {/* Compact Hero Section */}
-      <div className="relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-800 dark:to-indigo-800 rounded-xl p-4 md:p-6 text-white">
-        <div className="relative flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-          <div className="flex-1">
-            <h1 className="text-xl md:text-2xl font-bold flex items-center gap-2">
-              에이전트 스킬 라이브러리
-              <span className="text-xs font-normal px-2 py-0.5 bg-white/20 rounded-full">76개</span>
-            </h1>
-            <p className="text-white/70 text-sm mt-1 hidden md:block">
-              AI 에이전트를 위한 고품질 한국어 스킬
-            </p>
-          </div>
-          <div className="w-full md:w-auto md:min-w-[320px]">
-            <SearchBar initialQuery={searchQuery} />
-          </div>
+      <div className="relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-800 dark:to-indigo-800 rounded-xl p-4 text-white">
+        <div className="flex items-center justify-between gap-3">
+          <h1 className="text-lg md:text-xl font-bold flex items-center gap-2">
+            에이전트 스킬 라이브러리
+            <span className="text-xs font-normal px-2 py-0.5 bg-white/20 rounded-full">76개</span>
+          </h1>
+          <p className="text-white/70 text-sm hidden md:block">
+            AI 에이전트를 위한 고품질 한국어 스킬
+          </p>
+        </div>
+        {/* Mobile search */}
+        <div className="mt-3 md:hidden">
+          <Suspense fallback={<div className="h-10 bg-white/10 rounded-lg animate-pulse" />}>
+            <MobileSearch />
+          </Suspense>
         </div>
         <div className="mt-3">
           <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />

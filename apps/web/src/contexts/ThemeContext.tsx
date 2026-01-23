@@ -9,6 +9,7 @@ interface ThemeContextType {
   theme: Theme;
   resolvedTheme: ResolvedTheme;
   setTheme: (theme: Theme) => void;
+  mounted: boolean;
 }
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
@@ -71,6 +72,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   }, [theme, mounted]);
 
   const setTheme = (newTheme: Theme) => {
+    if (!mounted) return;
     setThemeState(newTheme);
     localStorage.setItem('theme', newTheme);
     const resolved = resolveTheme(newTheme);
@@ -78,13 +80,8 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     applyTheme(resolved);
   };
 
-  // Prevent flash by not rendering until mounted
-  if (!mounted) {
-    return null;
-  }
-
   return (
-    <ThemeContext.Provider value={{ theme, resolvedTheme, setTheme }}>
+    <ThemeContext.Provider value={{ theme, resolvedTheme, setTheme, mounted }}>
       {children}
     </ThemeContext.Provider>
   );

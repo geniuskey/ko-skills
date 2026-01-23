@@ -3,7 +3,7 @@
 import { useTheme } from '@/contexts/ThemeContext';
 
 export default function ThemeToggle() {
-  const { resolvedTheme, setTheme, theme } = useTheme();
+  const { resolvedTheme, setTheme, theme, mounted } = useTheme();
 
   const cycleTheme = () => {
     // Cycle through: system -> light -> dark -> system
@@ -15,6 +15,19 @@ export default function ThemeToggle() {
       setTheme('system');
     }
   };
+
+  // Show a placeholder until mounted to avoid hydration mismatch
+  if (!mounted) {
+    return (
+      <button
+        className="p-2 rounded-lg bg-gray-100 dark:bg-gray-700"
+        aria-label="테마 전환"
+        disabled
+      >
+        <div className="w-5 h-5" />
+      </button>
+    );
+  }
 
   return (
     <button

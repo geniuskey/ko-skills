@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { ThemeProvider } from '@/contexts/ThemeContext';
 import { ToastProvider } from '@/contexts/ToastContext';
 import ThemeToggle from '@/components/ThemeToggle';
+import HeaderSearch from '@/components/HeaderSearch';
 import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
 import MobileNav from '@/components/MobileNav';
@@ -129,12 +131,17 @@ export default function RootLayout({
               본문으로 건너뛰기
             </a>
             <header className="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-40">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-                <nav className="flex items-center justify-between">
-                  <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+                <nav className="flex items-center gap-4">
+                  <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white flex-shrink-0">
                     Ko-Skills
                   </Link>
-                  <div className="flex items-center gap-4">
+                  <div className="flex-1 max-w-md hidden md:block">
+                    <Suspense fallback={<div className="h-8 bg-gray-100 dark:bg-gray-700 rounded-lg animate-pulse" />}>
+                      <HeaderSearch />
+                    </Suspense>
+                  </div>
+                  <div className="flex items-center gap-4 ml-auto">
                     <Link
                       href="/"
                       className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
