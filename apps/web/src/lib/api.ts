@@ -71,11 +71,11 @@ export async function getSkills(params: SkillsParams = {}): Promise<SkillListRes
     skills = skills.filter(s => s.repo_url === params.repo);
   }
 
-  // Filter by tags (AND logic - skill must have all selected tags)
+  // Filter by tags (OR logic - skill must have at least one selected tag)
   if (params.tags && params.tags.length > 0) {
     skills = skills.filter(s => {
       const skillTags = (s as Skill & { tags?: string[] }).tags || [];
-      return params.tags!.every(tag => skillTags.includes(tag));
+      return params.tags!.some(tag => skillTags.includes(tag));
     });
   }
 

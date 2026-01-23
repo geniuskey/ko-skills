@@ -5,6 +5,7 @@ import { ToastProvider } from '@/contexts/ToastContext';
 import ThemeToggle from '@/components/ThemeToggle';
 import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
+import MobileNav from '@/components/MobileNav';
 import './globals.css';
 
 const siteUrl = 'https://ko-skills.pages.dev';
@@ -108,7 +109,7 @@ export default function RootLayout({
         />
         <ThemeProvider>
           <ToastProvider>
-            <header className="bg-white dark:bg-gray-800 shadow-sm">
+            <header className="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-40">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                 <nav className="flex items-center justify-between">
                   <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white">
@@ -117,13 +118,13 @@ export default function RootLayout({
                   <div className="flex items-center gap-4">
                     <Link
                       href="/"
-                      className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
+                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
                     >
                       홈
                     </Link>
                     <Link
                       href="/bookmarks"
-                      className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
+                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
                     >
                       북마크
                     </Link>
@@ -132,12 +133,13 @@ export default function RootLayout({
                 </nav>
               </div>
             </header>
-            <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">{children}</main>
-            <footer className="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-auto">
+            <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24 md:pb-8">{children}</main>
+            <footer className="hidden md:block bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-auto">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-sm text-gray-500">
                 © 2026 Euiyun Kim
               </div>
             </footer>
+            <MobileNav />
             <ToastContainer />
             <ScrollToTop />
           </ToastProvider>
