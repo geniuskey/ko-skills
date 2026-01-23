@@ -2,20 +2,19 @@ import type { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ko-skills.pages.dev';
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ko-skills.vercel.app';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Static pages
   const staticPages: MetadataRoute.Sitemap = [
     {
-      url: `${siteUrl}${basePath}/`,
+      url: siteUrl,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 1,
     },
     {
-      url: `${siteUrl}${basePath}/bookmarks/`,
+      url: `${siteUrl}/bookmarks`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.5,
@@ -28,7 +27,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const skillsData = JSON.parse(fs.readFileSync(skillsPath, 'utf-8'));
 
     const skillPages: MetadataRoute.Sitemap = skillsData.data.map((skill: { id: string; updated_at?: string }) => ({
-      url: `${siteUrl}${basePath}/skill/?id=${skill.id}`,
+      url: `${siteUrl}/skill?id=${skill.id}`,
       lastModified: skill.updated_at ? new Date(skill.updated_at) : new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.8,
