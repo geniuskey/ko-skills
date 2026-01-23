@@ -1,193 +1,31 @@
-import type {
-  Skill,
-  SkillListResponse,
-  SkillDetailResponse,
-  BookmarkListResponse,
-} from '@ko-skills/shared';
+/**
+ * API Layer
+ *
+ * Re-exports data provider functions for backward compatibility.
+ * Also includes client-side only functions (likes, notes) that use localStorage.
+ */
 
-// Cache for skills data
-let skillsCache: Skill[] | null = null;
-const skillDetailsCache: Map<string, SkillDetailResponse['data']> = new Map();
+// Re-export everything from data provider
+export {
+  getSkills,
+  getSkillById,
+  searchSkills,
+  getRelatedSkills,
+  getAdjacentSkills,
+  getRepos,
+  getTags,
+  getBookmarks,
+  isDynamicMode,
+  isStaticMode,
+} from './data';
 
-async function fetchJSON<T>(path: string): Promise<T> {
-  const response = await fetch(path);
-  if (!response.ok) {
-    throw new Error(`Failed to fetch ${path}: ${response.status}`);
-  }
-  return response.json();
-}
-
-async function loadSkills(): Promise<Skill[]> {
-  if (skillsCache) return skillsCache;
-
-  const result = await fetchJSON<SkillListResponse>('/data/skills.json');
-  skillsCache = result.data;
-  return skillsCache;
-}
-
-export interface SkillsParams {
-  lang?: 'ko' | 'all';
-  sort?: 'stars' | 'recent';
-  tags?: string[];
-  repo?: string;
-  page?: number;
-  limit?: number;
-}
-
-export interface RepoInfo {
-  repo_url: string;
-  repo_name: string;
-  skill_count: number;
-  total_stars: number;
-}
-
-export interface TagInfo {
-  name: string;
-  count: number;
-}
-
-// Cache for tags data
-let tagsCache: TagInfo[] | null = null;
-
-export async function getTags(): Promise<{ data: TagInfo[] }> {
-  if (tagsCache) {
-    return { data: tagsCache };
-  }
-  const result = await fetchJSON<{ data: TagInfo[] }>('/data/tags.json');
-  tagsCache = result.data;
-  return result;
-}
-
-export async function getSkills(params: SkillsParams = {}): Promise<SkillListResponse> {
-  let skills = await loadSkills();
-
-  // Filter by language (all skills are Korean in this static version)
-  if (params.lang === 'ko') {
-    skills = skills.filter(s => s.is_korean);
-  }
-
-  // Filter by repo (params.repo is repo_name like "n8n-io/n8n")
-  if (params.repo) {
-    skills = skills.filter(s => s.repo_url?.includes(params.repo!));
-  }
-
-  // Filter by tags (OR logic - skill must have at least one selected tag)
-  if (params.tags && params.tags.length > 0) {
-    skills = skills.filter(s => {
-      const skillTags = (s as Skill & { tags?: string[] }).tags || [];
-      return params.tags!.some(tag => skillTags.includes(tag));
-    });
-  }
-
-  // Sort
-  if (params.sort === 'stars') {
-    skills = [...skills].sort((a, b) => b.stars - a.stars);
-  } else if (params.sort === 'recent') {
-    skills = [...skills].sort((a, b) =>
-      new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
-    );
-  }
-
-  // Pagination
-  const page = params.page || 1;
-  const limit = params.limit || 20;
-  const start = (page - 1) * limit;
-  const paginatedSkills = skills.slice(start, start + limit);
-
-  return {
-    data: paginatedSkills,
-    pagination: {
-      page,
-      limit,
-      total: skills.length,
-      totalPages: Math.ceil(skills.length / limit),
-    },
-  };
-}
-
-export async function getRepos(): Promise<{ data: RepoInfo[] }> {
-  return fetchJSON<{ data: RepoInfo[] }>('/data/repos.json');
-}
-
-export async function getSkillById(id: string): Promise<SkillDetailResponse> {
-  // Check cache first
-  if (skillDetailsCache.has(id)) {
-    return { data: skillDetailsCache.get(id)! };
-  }
-
-  try {
-    const result = await fetchJSON<SkillDetailResponse>(`/data/skills/${id}.json`);
-    skillDetailsCache.set(id, result.data);
-    return result;
-  } catch {
-    throw new Error(`Skill not found: ${id}`);
-  }
-}
-
-export async function searchSkills(
-  q: string,
-  page = 1,
-  limit = 20
-): Promise<SkillListResponse & { query: string }> {
-  const skills = await loadSkills();
-  const query = q.toLowerCase();
-
-  // Search in title, title_ko, description, description_ko
-  const filtered = skills.filter(skill => {
-    const title = (skill.title || '').toLowerCase();
-    const titleKo = (skill.title_ko || '').toLowerCase();
-    const desc = (skill.description || '').toLowerCase();
-    const descKo = (skill.description_ko || '').toLowerCase();
-    const author = (skill.author || '').toLowerCase();
-
-    return (
-      title.includes(query) ||
-      titleKo.includes(query) ||
-      desc.includes(query) ||
-      descKo.includes(query) ||
-      author.includes(query) ||
-      skill.id.toLowerCase().includes(query)
-    );
-  });
-
-  const start = (page - 1) * limit;
-  const paginatedSkills = filtered.slice(start, start + limit);
-
-  return {
-    data: paginatedSkills,
-    pagination: {
-      page,
-      limit,
-      total: filtered.length,
-      totalPages: Math.ceil(filtered.length / limit),
-    },
-    query: q,
-  };
-}
+export type { SkillsParams, RepoInfo, TagInfo } from './data';
 
 // Bookmarks are now fully managed in localStorage (see lib/bookmarks.ts)
 // These functions are kept for API compatibility but delegate to localStorage
 
-import { getBookmarks as getLocalBookmarks } from './bookmarks';
+// Note: bookmarks are managed via lib/bookmarks.ts, imported functions kept for compatibility
 
-export async function getBookmarks(): Promise<BookmarkListResponse> {
-  const bookmarks = getLocalBookmarks();
-  const skills = await loadSkills();
-
-  // Get skill data for bookmarked items
-  const bookmarkedSkills = bookmarks
-    .map(b => {
-      const skill = skills.find(s => s.id === b.skill_id);
-      return skill ? { skill_id: b.skill_id, created_at: b.created_at, skill } : null;
-    })
-    .filter((s): s is { skill_id: string; created_at: string; skill: Skill } => s !== null);
-
-  return {
-    data: bookmarkedSkills,
-  };
-}
-
-// No-op functions for API compatibility (bookmarks managed locally)
 export async function addBookmark(_skillId: string): Promise<{ success: boolean }> {
   // Bookmarks are managed via lib/bookmarks.ts
   return { success: true };
@@ -302,57 +140,4 @@ export async function unlikeSkill(skillId: string): Promise<{ success: boolean; 
   const liked = getLikedSkillIds().filter(id => id !== skillId);
   saveLikedSkillIds(liked);
   return { success: true, stars: Math.max(0, liked.length) };
-}
-
-// Get related skills based on matching tags
-export async function getRelatedSkills(
-  skillId: string,
-  tags: string[],
-  limit = 4
-): Promise<Skill[]> {
-  const skills = await loadSkills();
-
-  // Score each skill by number of matching tags
-  const scored = skills
-    .filter(s => s.id !== skillId) // Exclude current skill
-    .map(s => {
-      const skillTags = (s as Skill & { tags?: string[] }).tags || [];
-      const matchCount = tags.filter(tag => skillTags.includes(tag)).length;
-      return { skill: s, score: matchCount };
-    })
-    .filter(item => item.score > 0) // Only include skills with at least one matching tag
-    .sort((a, b) => {
-      // Sort by match count, then by stars
-      if (b.score !== a.score) return b.score - a.score;
-      return b.skill.stars - a.skill.stars;
-    });
-
-  return scored.slice(0, limit).map(item => item.skill);
-}
-
-// Get adjacent skills for prev/next navigation
-export async function getAdjacentSkills(
-  skillId: string,
-  sort: 'stars' | 'recent' = 'stars'
-): Promise<{ prev: Skill | null; next: Skill | null }> {
-  let skills = await loadSkills();
-
-  // Sort skills
-  if (sort === 'stars') {
-    skills = [...skills].sort((a, b) => b.stars - a.stars);
-  } else {
-    skills = [...skills].sort((a, b) =>
-      new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
-    );
-  }
-
-  const currentIndex = skills.findIndex(s => s.id === skillId);
-  if (currentIndex === -1) {
-    return { prev: null, next: null };
-  }
-
-  return {
-    prev: currentIndex > 0 ? skills[currentIndex - 1] : null,
-    next: currentIndex < skills.length - 1 ? skills[currentIndex + 1] : null,
-  };
 }

@@ -38,3 +38,8 @@ coverage/
 
 # TypeScript
 *.tsbuildinfo
+
+# SQLite database (dynamic mode)
+*.db
+*.db-journal
+apps/web/data/

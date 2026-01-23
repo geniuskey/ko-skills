@@ -1,0 +1,80 @@
+# Ko-Skills Docker Compose
+# For self-hosted intranet deployments
+
+version: '3.8'
+
+services:
+  # Main Application
+  app:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    container_name: ko-skills
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Mode
+      - MODE=dynamic
+      - NEXT_PUBLIC_MODE=dynamic
+
+      # Database (SQLite file in volume)
+      - DATABASE_URL=file:/app/data/ko-skills.db
+
+      # LLM API for translation (configure one of these)
+      # Option 1: Ollama (local, see ollama service below)
+      - LLM_API_URL=http://ollama:11434/v1
+      - LLM_MODEL=llama3.1:8b
+
+      # Option 2: OpenAI
+      # - LLM_API_URL=https://api.openai.com/v1
+      # - LLM_API_KEY=${OPENAI_API_KEY}
+      # - LLM_MODEL=gpt-4
+
+      # Option 3: Anthropic (via proxy or compatible endpoint)
+      # - LLM_API_URL=https://api.anthropic.com/v1
+      # - LLM_API_KEY=${ANTHROPIC_API_KEY}
+      # - LLM_MODEL=claude-sonnet-4-20250514
+
+      # GitHub Token (optional, for higher API rate limits)
+      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
+
+      # Admin password
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-admin123}
+    volumes:
+      # Persist database
+      - ko-skills-data:/app/data
+    depends_on:
+      - ollama
+    networks:
+      - ko-skills-network
+
+  # Ollama for local LLM (optional)
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ko-skills-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    # Uncomment for GPU support (NVIDIA)
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+    networks:
+      - ko-skills-network
+
+volumes:
+  ko-skills-data:
+    driver: local
+  ollama-data:
+    driver: local
+
+networks:
+  ko-skills-network:
+    driver: bridge

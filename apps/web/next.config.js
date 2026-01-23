@@ -5,6 +5,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Enable standalone output for Docker deployments
+  output: process.env.NEXT_PUBLIC_MODE === 'dynamic' ? 'standalone' : undefined,
 };
 
 module.exports = nextConfig;
