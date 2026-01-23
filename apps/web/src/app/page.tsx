@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useState } from 'react';
+import { Suspense, useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
 import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
@@ -11,8 +11,16 @@ import TagFilter from '@/components/TagFilter';
 function HomeContent() {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get('q') || undefined;
+  const tagFromUrl = searchParams.get('tag');
   const [selectedRepo, setSelectedRepo] = useState<string | null>(null);
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
+
+  // Initialize tags from URL parameter
+  useEffect(() => {
+    if (tagFromUrl) {
+      setSelectedTags([tagFromUrl]);
+    }
+  }, [tagFromUrl]);
 
   return (
     <div className="space-y-6">

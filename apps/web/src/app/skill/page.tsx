@@ -10,6 +10,8 @@ import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
 import CopyButton from '@/components/CopyButton';
 import ShareButtons from '@/components/ShareButtons';
+import RelatedSkills from '@/components/RelatedSkills';
+import SkillNavigation from '@/components/SkillNavigation';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
 interface Note {
@@ -232,12 +234,13 @@ function SkillDetailContent() {
         {skill.tags.length > 0 && (
           <div className="mt-4 flex flex-wrap gap-2">
             {skill.tags.map((tag) => (
-              <span
+              <Link
                 key={tag}
-                className="px-2 py-1 text-xs bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 rounded"
+                href={`/?tag=${encodeURIComponent(tag)}`}
+                className="px-2 py-1 text-xs bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 rounded hover:bg-blue-100 hover:text-blue-600 dark:hover:bg-blue-900/30 dark:hover:text-blue-400 transition-colors"
               >
                 {tag}
-              </span>
+              </Link>
             ))}
           </div>
         )}
@@ -340,6 +343,16 @@ function SkillDetailContent() {
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
         <NoteEditor skillId={skill.id} notes={notes} onUpdate={fetchNotes} />
       </div>
+
+      {/* Related skills */}
+      {skill.tags.length > 0 && (
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+          <RelatedSkills skillId={skill.id} tags={skill.tags} />
+        </div>
+      )}
+
+      {/* Prev/Next navigation */}
+      <SkillNavigation skillId={skill.id} />
     </div>
   );
 }

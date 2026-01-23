@@ -303,3 +303,56 @@ export async function unlikeSkill(skillId: string): Promise<{ success: boolean; 
   saveLikedSkillIds(liked);
   return { success: true, stars: Math.max(0, liked.length) };
 }
+
+// Get related skills based on matching tags
+export async function getRelatedSkills(
+  skillId: string,
+  tags: string[],
+  limit = 4
+): Promise<Skill[]> {
+  const skills = await loadSkills();
+
+  // Score each skill by number of matching tags
+  const scored = skills
+    .filter(s => s.id !== skillId) // Exclude current skill
+    .map(s => {
+      const skillTags = (s as Skill & { tags?: string[] }).tags || [];
+      const matchCount = tags.filter(tag => skillTags.includes(tag)).length;
+      return { skill: s, score: matchCount };
+    })
+    .filter(item => item.score > 0) // Only include skills with at least one matching tag
+    .sort((a, b) => {
+      // Sort by match count, then by stars
+      if (b.score !== a.score) return b.score - a.score;
+      return b.skill.stars - a.skill.stars;
+    });
+
+  return scored.slice(0, limit).map(item => item.skill);
+}
+
+// Get adjacent skills for prev/next navigation
+export async function getAdjacentSkills(
+  skillId: string,
+  sort: 'stars' | 'recent' = 'stars'
+): Promise<{ prev: Skill | null; next: Skill | null }> {
+  let skills = await loadSkills();
+
+  // Sort skills
+  if (sort === 'stars') {
+    skills = [...skills].sort((a, b) => b.stars - a.stars);
+  } else {
+    skills = [...skills].sort((a, b) =>
+      new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
+    );
+  }
+
+  const currentIndex = skills.findIndex(s => s.id === skillId);
+  if (currentIndex === -1) {
+    return { prev: null, next: null };
+  }
+
+  return {
+    prev: currentIndex > 0 ? skills[currentIndex - 1] : null,
+    next: currentIndex < skills.length - 1 ? skills[currentIndex + 1] : null,
+  };
+}
