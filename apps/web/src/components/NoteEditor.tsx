@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { createNote, updateNote, deleteNote } from '@/lib/api';
+import { useToast } from '@/contexts/ToastContext';
 
 interface Note {
   id: number;
@@ -21,6 +22,7 @@ export default function NoteEditor({ skillId, notes, onUpdate }: NoteEditorProps
   const [editingId, setEditingId] = useState<number | null>(null);
   const [editingText, setEditingText] = useState('');
   const [loading, setLoading] = useState(false);
+  const toast = useToast();
 
   const handleCreate = async () => {
     if (!newNote.trim()) return;
@@ -29,8 +31,10 @@ export default function NoteEditor({ skillId, notes, onUpdate }: NoteEditorProps
       await createNote(skillId, newNote);
       setNewNote('');
       onUpdate();
+      toast.success('노트가 추가되었습니다');
     } catch (error) {
       console.error('Failed to create note:', error);
+      toast.error('노트 추가에 실패했습니다');
     } finally {
       setLoading(false);
     }
@@ -44,8 +48,10 @@ export default function NoteEditor({ skillId, notes, onUpdate }: NoteEditorProps
       setEditingId(null);
       setEditingText('');
       onUpdate();
+      toast.success('노트가 수정되었습니다');
     } catch (error) {
       console.error('Failed to update note:', error);
+      toast.error('노트 수정에 실패했습니다');
     } finally {
       setLoading(false);
     }
@@ -57,8 +63,10 @@ export default function NoteEditor({ skillId, notes, onUpdate }: NoteEditorProps
     try {
       await deleteNote(noteId);
       onUpdate();
+      toast.success('노트가 삭제되었습니다');
     } catch (error) {
       console.error('Failed to delete note:', error);
+      toast.error('노트 삭제에 실패했습니다');
     } finally {
       setLoading(false);
     }

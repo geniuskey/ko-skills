@@ -5,6 +5,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { getSkillById, likeSkill, getNotes } from '@/lib/api';
 import { isBookmarked as checkBookmarked, toggleBookmark } from '@/lib/bookmarks';
+import { useToast } from '@/contexts/ToastContext';
 import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
 import CopyButton from '@/components/CopyButton';
@@ -30,6 +31,7 @@ function formatStars(stars: number): string {
 function SkillDetailContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
+  const toast = useToast();
   const id = searchParams.get('id');
 
   const [skill, setSkill] = useState<SkillDetailResponse['data'] | null>(null);
@@ -79,6 +81,7 @@ function SkillDetailContent() {
     if (!skill) return;
     const newState = toggleBookmark(skill.id);
     setIsBookmarked(newState);
+    toast.success(newState ? '북마크에 추가되었습니다' : '북마크에서 제거되었습니다');
   };
 
   const handleLike = async () => {

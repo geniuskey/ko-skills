@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useToast } from '@/contexts/ToastContext';
 
 interface ShareButtonsProps {
   title: string;
@@ -9,7 +9,7 @@ interface ShareButtonsProps {
 }
 
 export default function ShareButtons({ title, description, url }: ShareButtonsProps) {
-  const [copied, setCopied] = useState(false);
+  const toast = useToast();
 
   const shareText = `${title}\n\n${description || ''}\n\n#AI에이전트 #스킬 #KoSkills`;
   const encodedUrl = encodeURIComponent(url);
@@ -18,31 +18,35 @@ export default function ShareButtons({ title, description, url }: ShareButtonsPr
   const handleCopyUrl = async () => {
     try {
       await navigator.clipboard.writeText(url);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      toast.success('URL이 복사되었습니다');
     } catch {
       // Fallback
-      const textArea = document.createElement('textarea');
-      textArea.value = url;
-      textArea.style.position = 'fixed';
-      textArea.style.left = '-9999px';
-      document.body.appendChild(textArea);
-      textArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(textArea);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = url;
+        textArea.style.position = 'fixed';
+        textArea.style.left = '-9999px';
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        toast.success('URL이 복사되었습니다');
+      } catch {
+        toast.error('URL 복사에 실패했습니다');
+      }
     }
   };
 
   const shareToTwitter = () => {
     const twitterUrl = `https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`;
     window.open(twitterUrl, '_blank', 'width=550,height=420');
+    toast.info('X (Twitter) 공유 창이 열렸습니다');
   };
 
   const shareToLinkedIn = () => {
     const linkedInUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
     window.open(linkedInUrl, '_blank', 'width=550,height=420');
+    toast.info('LinkedIn 공유 창이 열렸습니다');
   };
 
   return (
@@ -76,23 +80,13 @@ export default function ShareButtons({ title, description, url }: ShareButtonsPr
       {/* Copy URL */}
       <button
         onClick={handleCopyUrl}
-        className={`p-2 rounded-lg transition-colors ${
-          copied
-            ? 'bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400'
-            : 'bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600'
-        }`}
-        title={copied ? 'URL 복사됨!' : 'URL 복사'}
+        className="p-2 rounded-lg bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
+        title="URL 복사"
         aria-label="URL 복사"
       >
-        {copied ? (
-          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-          </svg>
-        ) : (
-          <svg className="w-4 h-4 text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
-          </svg>
-        )}
+        <svg className="w-4 h-4 text-gray-700 dark:text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+        </svg>
       </button>
     </div>
   );
