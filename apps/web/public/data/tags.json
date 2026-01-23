@@ -1,0 +1,284 @@
+{
+  "data": [
+    {
+      "name": "문서",
+      "count": 11
+    },
+    {
+      "name": "작성",
+      "count": 8
+    },
+    {
+      "name": "코드리뷰",
+      "count": 6
+    },
+    {
+      "name": "디자인",
+      "count": 6
+    },
+    {
+      "name": "테스트",
+      "count": 6
+    },
+    {
+      "name": "Frontend",
+      "count": 6
+    },
+    {
+      "name": "JavaScript",
+      "count": 6
+    },
+    {
+      "name": "빌드",
+      "count": 5
+    },
+    {
+      "name": "Git",
+      "count": 5
+    },
+    {
+      "name": "스킬",
+      "count": 4
+    },
+    {
+      "name": "Azure",
+      "count": 4
+    },
+    {
+      "name": "Web",
+      "count": 4
+    },
+    {
+      "name": "자동화",
+      "count": 3
+    },
+    {
+      "name": "생성",
+      "count": 3
+    },
+    {
+      "name": "검색",
+      "count": 3
+    },
+    {
+      "name": "데이터베이스",
+      "count": 3
+    },
+    {
+      "name": "VSCode",
+      "count": 3
+    },
+    {
+      "name": "AI",
+      "count": 2
+    },
+    {
+      "name": "모니터링",
+      "count": 2
+    },
+    {
+      "name": "클라우드",
+      "count": 2
+    },
+    {
+      "name": "PR",
+      "count": 2
+    },
+    {
+      "name": "마이그레이션",
+      "count": 2
+    },
+    {
+      "name": "Issue",
+      "count": 2
+    },
+    {
+      "name": "학습",
+      "count": 2
+    },
+    {
+      "name": "Clojure",
+      "count": 2
+    },
+    {
+      "name": "TypeScript",
+      "count": 2
+    },
+    {
+      "name": "Next.js",
+      "count": 2
+    },
+    {
+      "name": "다국어",
+      "count": 2
+    },
+    {
+      "name": "Rust",
+      "count": 2
+    },
+    {
+      "name": "브라우저",
+      "count": 1
+    },
+    {
+      "name": "Python",
+      "count": 1
+    },
+    {
+      "name": "페어프로그래밍",
+      "count": 1
+    },
+    {
+      "name": "아트",
+      "count": 1
+    },
+    {
+      "name": "알고리즘",
+      "count": 1
+    },
+    {
+      "name": "CLI",
+      "count": 1
+    },
+    {
+      "name": "브랜딩",
+      "count": 1
+    },
+    {
+      "name": "Bun",
+      "count": 1
+    },
+    {
+      "name": "Canvas",
+      "count": 1
+    },
+    {
+      "name": "리팩토링",
+      "count": 1
+    },
+    {
+      "name": "API",
+      "count": 1
+    },
+    {
+      "name": "Contract",
+      "count": 1
+    },
+    {
+      "name": "협업",
+      "count": 1
+    },
+    {
+      "name": "Word",
+      "count": 1
+    },
+    {
+      "name": "Electron",
+      "count": 1
+    },
+    {
+      "name": "워크플로우",
+      "count": 1
+    },
+    {
+      "name": "커뮤니케이션",
+      "count": 1
+    },
+    {
+      "name": "리소스",
+      "count": 1
+    },
+    {
+      "name": "SEO",
+      "count": 1
+    },
+    {
+      "name": "MCP",
+      "count": 1
+    },
+    {
+      "name": "분석",
+      "count": 1
+    },
+    {
+      "name": "이벤트",
+      "count": 1
+    },
+    {
+      "name": "리뷰",
+      "count": 1
+    },
+    {
+      "name": "스키마",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "CMS",
+      "count": 1
+    },
+    {
+      "name": "PDF",
+      "count": 1
+    },
+    {
+      "name": "PowerPoint",
+      "count": 1
+    },
+    {
+      "name": "프롬프트",
+      "count": 1
+    },
+    {
+      "name": "Slack",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "테마",
+      "count": 1
+    },
+    {
+      "name": "E2E",
+      "count": 1
+    },
+    {
+      "name": "예제",
+      "count": 1
+    },
+    {
+      "name": "단위테스트",
+      "count": 1
+    },
+    {
+      "name": "React",
+      "count": 1
+    },
+    {
+      "name": "확장",
+      "count": 1
+    },
+    {
+      "name": "빌더",
+      "count": 1
+    },
+    {
+      "name": "Excel",
+      "count": 1
+    }
+  ]
+}

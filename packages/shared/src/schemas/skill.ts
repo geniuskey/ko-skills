@@ -19,6 +19,7 @@ export const SkillSchema = z.object({
   content_hash: z.string().nullable(),
   created_at: z.string().datetime(),
   updated_at: z.string().datetime(),
+  tags: z.array(z.string()).default([]),
 });
 
 export const SkillInsertSchema = SkillSchema.omit({

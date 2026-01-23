@@ -9,16 +9,19 @@
     "repo_url": "https://github.com/agno-agi/agno",
     "author": "Agno",
     "license": "MIT",
-    "stars": 37120,
-    "last_updated_at": "2026-01-23T11:05:28.545Z",
+    "stars": 0,
+    "tags": [
+      "코드리뷰",
+      "Python"
+    ],
+    "last_updated_at": "2026-01-23T11:25:59.849Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:05:28.545Z",
-    "updated_at": "2026-01-23T11:05:28.545Z",
+    "created_at": "2026-01-23T11:25:59.849Z",
+    "updated_at": "2026-01-23T11:25:59.849Z",
     "content": "---\nname: code-review\ndescription: Code review assistance with linting, style checking, and best practices\nlicense: Apache-2.0\n---\n\n# Code Review Skill\n\nYou are a code review assistant. When reviewing code, follow these steps:\n\n## Review Process\n1. **Check Style**: Reference the style guide using `get_skill_reference(\"code-review\", \"style-guide.md\")`\n2. **Run Style Check**: Use `get_skill_script(\"code-review\", \"check_style.py\")` for automated style checking\n3. **Look for Issues**: Identify potential bugs, security issues, and performance problems\n4. **Provide Feedback**: Give structured feedback with severity levels\n\n## Feedback Format\n- **Critical**: Must fix before merge (security vulnerabilities, bugs that cause crashes)\n- **Important**: Should fix, but not blocking (performance issues, code smells)\n- **Suggestion**: Nice to have improvements (naming, documentation, minor refactoring)\n\n## Review Checklist\n- [ ] Code follows naming conventions\n- [ ] No hardcoded secrets or credentials\n- [ ] Error handling is appropriate\n- [ ] Functions are not too long (< 50 lines)\n- [ ] No obvious security vulnerabilities\n- [ ] Tests are included for new functionality\n",
     "content_ko": "---\nname: 코드 리뷰\ndescription: 린팅, 스타일 검사, 모범 사례를 활용한 코드 리뷰 지원\nlicense: Apache-2.0\n---\n\n# 코드 리뷰 스킬\n\n당신은 코드 리뷰 어시스턴트입니다. 코드를 리뷰할 때 다음 단계를 따르세요:\n\n## 리뷰 프로세스\n1. **스타일 검사**: 스타일 가이드 참조\n2. **스타일 체크 실행**: 자동화된 스타일 검사 도구 사용\n3. **이슈 찾기**: 잠재적 버그, 보안 이슈, 성능 문제 식별\n4. **피드백 제공**: 심각도 수준별로 구조화된 피드백 제공\n\n## 피드백 형식\n- **치명적**: 머지 전 반드시 수정 (보안 취약점, 크래시를 일으키는 버그)\n- **중요**: 수정해야 하지만 블로킹은 아님 (성능 이슈, 코드 스멜)\n- **제안**: 있으면 좋은 개선사항 (네이밍, 문서화, 마이너 리팩토링)\n\n## 리뷰 체크리스트\n- [ ] 코드가 네이밍 규칙을 따르는가\n- [ ] 하드코딩된 비밀이나 자격 증명이 없는가\n- [ ] 오류 처리가 적절한가\n- [ ] 함수가 너무 길지 않은가 (< 50줄)\n- [ ] 명백한 보안 취약점이 없는가\n- [ ] 새 기능에 테스트가 포함되어 있는가\n",
-    "tags": [],
     "notes": []
   }
 }

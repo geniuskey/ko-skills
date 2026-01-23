@@ -9,16 +9,19 @@
     "repo_url": "https://github.com/payloadcms/payload",
     "author": "Payload",
     "license": "MIT",
-    "stars": 40102,
-    "last_updated_at": "2026-01-23T11:05:28.545Z",
+    "stars": 0,
+    "tags": [
+      "다국어",
+      "CMS"
+    ],
+    "last_updated_at": "2026-01-23T11:25:59.849Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:05:28.545Z",
-    "updated_at": "2026-01-23T11:05:28.545Z",
+    "created_at": "2026-01-23T11:25:59.849Z",
+    "updated_at": "2026-01-23T11:25:59.849Z",
     "content": "---\nname: payload-translations\ndescription: \"Guide for generating translations in Payload CMS. Use when adding new translation strings to core packages or plugins. Covers the translation workflow and scaffolding new plugin translations.\"\n---\n\n# Payload CMS Translation Generation\n\nPayload maintains separate translation systems for core packages and plugins.\n\n## Core Translations\n\nFor core Payload packages (ui, payload, next):\n\n1. **Add English translations**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **Add client key path** (if browser-accessible)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // Use colon notation\n   'namespace:newKey'\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## Plugin Translations\n\nFor plugin packages:\n\n1. **Verify translations folder exists**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **Add English translations** (namespaced under plugin name)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## Scaffolding New Plugin Translations\n\nIf a plugin lacks translation infrastructure, create:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # Translation type definitions\n├── index.ts          # Export translations and types\n└── languages/\n    └── en.ts         # English source strings\n```\n\nAlso create:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- Add npm script to `tools/scripts/package.json`\n\n## Requirements\n\n**Environment variable required:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\nThe system uses OpenAI to translate English source strings into other languages automatically.\n",
     "content_ko": "---\nname: payload-translations\ndescription: \"Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다.\"\n---\n\n# Payload CMS 번역 생성\n\nPayload는 코어 패키지와 플러그인을 위한 별도의 번역 시스템을 유지합니다.\n\n## 코어 번역\n\n코어 Payload 패키지(ui, payload, next)용:\n\n1. **영어 번역 추가**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **클라이언트 키 경로 추가** (브라우저 접근 가능한 경우)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // 콜론 표기법 사용\n   'namespace:newKey'\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## 플러그인 번역\n\n플러그인 패키지용:\n\n1. **번역 폴더 존재 확인**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **영어 번역 추가** (플러그인 이름으로 네임스페이스 지정)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## 새 플러그인 번역 스캐폴딩\n\n플러그인에 번역 인프라가 없는 경우 생성:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # 번역 타입 정의\n├── index.ts          # 번역 및 타입 내보내기\n└── languages/\n    └── en.ts         # 영어 원본 문자열\n```\n\n추가로 생성:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- `tools/scripts/package.json`에 npm 스크립트 추가\n\n## 요구 사항\n\n**환경 변수 필수:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\n시스템은 OpenAI를 사용하여 영어 원본 문자열을 다른 언어로 자동 번역합니다.\n",
-    "tags": [],
     "notes": []
   }
 }

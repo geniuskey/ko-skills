@@ -28,7 +28,7 @@ async function loadSkills(): Promise<Skill[]> {
 export interface SkillsParams {
   lang?: 'ko' | 'all';
   sort?: 'stars' | 'recent';
-  tag?: string;
+  tags?: string[];
   repo?: string;
   page?: number;
   limit?: number;
@@ -39,6 +39,23 @@ export interface RepoInfo {
   repo_name: string;
   skill_count: number;
   total_stars: number;
+}
+
+export interface TagInfo {
+  name: string;
+  count: number;
+}
+
+// Cache for tags data
+let tagsCache: TagInfo[] | null = null;
+
+export async function getTags(): Promise<{ data: TagInfo[] }> {
+  if (tagsCache) {
+    return { data: tagsCache };
+  }
+  const result = await fetchJSON<{ data: TagInfo[] }>('/data/tags.json');
+  tagsCache = result.data;
+  return result;
 }
 
 export async function getSkills(params: SkillsParams = {}): Promise<SkillListResponse> {
@@ -54,8 +71,13 @@ export async function getSkills(params: SkillsParams = {}): Promise<SkillListRes
     skills = skills.filter(s => s.repo_url === params.repo);
   }
 
-  // Filter by tag (not supported in static version since we don't have tags)
-  // Could be added later if needed
+  // Filter by tags (AND logic - skill must have all selected tags)
+  if (params.tags && params.tags.length > 0) {
+    skills = skills.filter(s => {
+      const skillTags = (s as Skill & { tags?: string[] }).tags || [];
+      return params.tags!.every(tag => skillTags.includes(tag));
+    });
+  }
 
   // Sort
   if (params.sort === 'stars') {

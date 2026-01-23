@@ -9,11 +9,12 @@ interface SkillListProps {
   initialData?: SkillListResponse;
   searchQuery?: string;
   repoFilter?: string | null;
+  tagFilters?: string[];
 }
 
 type SortOption = 'stars' | 'recent';
 
-export default function SkillList({ initialData, searchQuery, repoFilter }: SkillListProps) {
+export default function SkillList({ initialData, searchQuery, repoFilter, tagFilters = [] }: SkillListProps) {
   const [skills, setSkills] = useState<Skill[]>(initialData?.data || []);
   const [pagination, setPagination] = useState(initialData?.pagination);
   const [sort, setSort] = useState<SortOption>('stars');
@@ -29,6 +30,9 @@ export default function SkillList({ initialData, searchQuery, repoFilter }: Skil
         if (repoFilter) {
           params.repo = repoFilter;
         }
+        if (tagFilters.length > 0) {
+          params.tags = tagFilters;
+        }
         const result = searchQuery
           ? await searchSkills(searchQuery)
           : await getSkills(params);
@@ -42,7 +46,7 @@ export default function SkillList({ initialData, searchQuery, repoFilter }: Skil
     };
 
     fetchSkills();
-  }, [sort, searchQuery, repoFilter]);
+  }, [sort, searchQuery, repoFilter, tagFilters]);
 
   const handlePageChange = async (page: number) => {
     setLoading(true);
@@ -50,6 +54,9 @@ export default function SkillList({ initialData, searchQuery, repoFilter }: Skil
       const params: SkillsParams = { sort, lang: 'ko', page };
       if (repoFilter) {
         params.repo = repoFilter;
+      }
+      if (tagFilters.length > 0) {
+        params.tags = tagFilters;
       }
       const result = searchQuery
         ? await searchSkills(searchQuery, page)
@@ -114,7 +121,11 @@ export default function SkillList({ initialData, searchQuery, repoFilter }: Skil
         </div>
       ) : skills.length === 0 ? (
         <div className="text-center py-8 text-gray-500">
-          {searchQuery ? '검색 결과가 없습니다.' : '스킬이 없습니다.'}
+          {searchQuery
+            ? '검색 결과가 없습니다.'
+            : tagFilters.length > 0
+            ? '선택한 태그와 일치하는 스킬이 없습니다.'
+            : '스킬이 없습니다.'}
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">

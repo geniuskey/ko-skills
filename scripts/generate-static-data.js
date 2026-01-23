@@ -112,6 +112,134 @@ const repoMappings = {
 // Default repo for skills without explicit mapping
 const DEFAULT_REPO = 'anthropics/skills';
 
+// Tag mappings for skills
+const skillTags = {
+  // Code Review
+  'agno-code-review': ['코드리뷰', 'Python'],
+  'dify-frontend-code-review': ['코드리뷰', 'Frontend'],
+  'gemini-code-reviewer': ['코드리뷰'],
+  'metabase-clojure-review': ['코드리뷰', 'Clojure'],
+  'metabase-typescript-review': ['코드리뷰', 'TypeScript'],
+  'web-design-reviewer': ['코드리뷰', '디자인'],
+
+  // Documentation
+  'metabase-docs-review': ['문서', '리뷰'],
+  'metabase-docs-write': ['문서', '작성'],
+  'tldraw-write-docs': ['문서', '작성'],
+  'nextjs-update-docs': ['문서', 'Next.js'],
+  'microsoft-docs': ['문서', 'Microsoft'],
+  'context7-docs-lookup': ['문서', '검색'],
+
+  // Testing
+  'copilot-webapp-testing': ['테스트', 'Web'],
+  'webapp-testing': ['테스트', 'Web'],
+  'dify-frontend-testing': ['테스트', 'Frontend'],
+  'tldraw-write-e2e-tests': ['테스트', 'E2E'],
+  'tldraw-write-unit-tests': ['테스트', '단위테스트'],
+  'js-test-writer': ['테스트', 'JavaScript'],
+
+  // Git & PR
+  'create-pr': ['Git', 'PR'],
+  'tldraw-write-pr': ['Git', 'PR'],
+  'tldraw-write-issue': ['Git', 'Issue'],
+  'agno-git-workflow': ['Git', '워크플로우'],
+  'github-issues': ['Git', 'Issue'],
+
+  // Frontend & Design
+  'frontend-design': ['Frontend', '디자인'],
+  'web-design-guidelines': ['Frontend', '디자인'],
+  'canvas-design': ['디자인', 'Canvas'],
+  'brand-guidelines': ['디자인', '브랜딩'],
+  'theme-factory': ['디자인', '테마'],
+  'vercel-react-best-practices': ['Frontend', 'React'],
+  'dify-component-refactoring': ['Frontend', '리팩토링'],
+
+  // Office & Documents
+  'pdf': ['문서', 'PDF'],
+  'docx': ['문서', 'Word'],
+  'xlsx': ['문서', 'Excel'],
+  'pptx': ['문서', 'PowerPoint'],
+  'doc-coauthoring': ['문서', '협업'],
+
+  // Prompts & Skills
+  'prompt-lookup': ['프롬프트', '검색'],
+  'skill-lookup': ['스킬', '검색'],
+  'skill-creator': ['스킬', '생성'],
+  'gemini-skill-creator': ['스킬', '생성'],
+  'claude-flow-skill-builder': ['스킬', '생성'],
+
+  // Database & Backend
+  'ghost-database-migration': ['데이터베이스', '마이그레이션'],
+  'sentry-migration': ['마이그레이션', '모니터링'],
+  'metabase-malli-schemas': ['데이터베이스', '스키마'],
+  'metabase-analytics-events': ['분석', '이벤트'],
+  'snowflake-semanticview': ['데이터베이스', 'Snowflake'],
+
+  // Azure & Cloud
+  'azure-resource-visualizer': ['Azure', '클라우드'],
+  'azure-role-selector': ['Azure', '클라우드'],
+  'azure-static-web-apps': ['Azure', 'Web'],
+  'appinsights-instrumentation': ['Azure', '모니터링'],
+
+  // JavaScript & Concepts
+  'js-concept-workflow': ['JavaScript', '학습'],
+  'js-fact-check': ['JavaScript', '학습'],
+  'js-resource-curator': ['JavaScript', '리소스'],
+  'js-seo-review': ['JavaScript', 'SEO'],
+  'js-write-concept': ['JavaScript', '작성'],
+
+  // Automation & Browser
+  'browser-use': ['자동화', '브라우저'],
+  'slack-gif-creator': ['자동화', 'Slack'],
+  'internal-comms': ['자동화', '커뮤니케이션'],
+
+  // Build & Tools
+  'bun-file-io': ['빌드', 'Bun'],
+  'electron-chromium-upgrade': ['빌드', 'Electron'],
+  'nextjs-cache-components': ['빌드', 'Next.js'],
+  'bit-cli': ['빌드', 'CLI'],
+  'nuget-manager': ['빌드', 'NuGet'],
+
+  // Code Writing
+  'metabase-clojure-write': ['작성', 'Clojure'],
+  'metabase-typescript-write': ['작성', 'TypeScript'],
+  'tldraw-write-example': ['작성', '예제'],
+  'rustfs-coding-guidelines': ['작성', 'Rust'],
+  'rustfs-rust-daily': ['작성', 'Rust'],
+
+  // VS Code & Extensions
+  'vscode-ext-commands': ['VSCode', '확장'],
+  'vscode-ext-localization': ['VSCode', '다국어'],
+  'microsoft-code-reference': ['VSCode', '레퍼런스'],
+
+  // MCP & AI
+  'mcp-builder': ['MCP', 'AI'],
+  'claude-flow-pair-programming': ['AI', '페어프로그래밍'],
+  'dify-orpc-contract-first': ['API', 'Contract'],
+
+  // Others
+  'algorithmic-art': ['아트', '알고리즘'],
+  'web-artifacts-builder': ['Web', '빌더'],
+  'payload-translations': ['다국어', 'CMS'],
+};
+
+// Infer tags from skill ID if not explicitly mapped
+function inferTags(skillId, description) {
+  const tags = [];
+  const id = skillId.toLowerCase();
+  const desc = (description || '').toLowerCase();
+
+  // Category inference
+  if (id.includes('review') || desc.includes('review')) tags.push('리뷰');
+  if (id.includes('test') || desc.includes('test')) tags.push('테스트');
+  if (id.includes('doc') || desc.includes('document')) tags.push('문서');
+  if (id.includes('write') || desc.includes('write')) tags.push('작성');
+  if (id.includes('design') || desc.includes('design')) tags.push('디자인');
+  if (id.includes('pr') || id.includes('git')) tags.push('Git');
+
+  return [...new Set(tags)]; // Remove duplicates
+}
+
 /**
  * Fetch GitHub stars for a repository
  */
@@ -231,6 +359,9 @@ async function main() {
     // Get stars from the fetched data
     const stars = repoStarsMap.get(repoName) || 0;
 
+    // Get tags - use explicit mapping or infer from ID/description
+    const tags = skillTags[skillId] || inferTags(skillId, enParsed.description || koParsed.description);
+
     const skill = {
       id: skillId,
       title: enParsed.name || skillId,
@@ -242,6 +373,7 @@ async function main() {
       author: author,
       license: 'MIT',
       stars: stars,
+      tags: tags,
       last_updated_at: now,
       language_declared: 'ko',
       is_korean: true,
@@ -258,11 +390,10 @@ async function main() {
       ...skill,
       content: enContent,
       content_ko: koContent,
-      tags: [],
       notes: [],
     };
 
-    console.log(`  ${skillId}: ${stars.toLocaleString()} stars (${author})`);
+    console.log(`  ${skillId}: ${stars.toLocaleString()} stars (${author}) [${tags.join(', ')}]`);
   }
 
   // Sort by stars (descending), then by title_ko
@@ -323,13 +454,31 @@ async function main() {
     JSON.stringify({ data: repos }, null, 2)
   );
 
+  // Generate tags list with counts
+  const tagMap = new Map();
+  for (const skill of skills) {
+    for (const tag of skill.tags || []) {
+      tagMap.set(tag, (tagMap.get(tag) || 0) + 1);
+    }
+  }
+  const tags = Array.from(tagMap.entries())
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count);
+
+  fs.writeFileSync(
+    path.join(OUTPUT_DIR, 'tags.json'),
+    JSON.stringify({ data: tags }, null, 2)
+  );
+
   console.log('\n' + '─'.repeat(50));
   console.log(`Generated ${skills.length} skills`);
+  console.log(`Generated ${tags.length} unique tags`);
   console.log(`Output directory: ${OUTPUT_DIR}`);
   console.log('Files:');
   console.log('  - skills.json (list)');
   console.log(`  - skills/*.json (${Object.keys(skillDetails).length} detail files)`);
   console.log('  - repos.json');
+  console.log('  - tags.json');
 }
 
 main().catch(console.error);

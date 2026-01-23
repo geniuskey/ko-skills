@@ -6,11 +6,13 @@ import SearchBar from '@/components/SearchBar';
 import SkillList from '@/components/SkillList';
 import RepoBadges from '@/components/RepoBadges';
 import TrendingSection from '@/components/TrendingSection';
+import TagFilter from '@/components/TagFilter';
 
 function HomeContent() {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get('q') || undefined;
   const [selectedRepo, setSelectedRepo] = useState<string | null>(null);
+  const [selectedTags, setSelectedTags] = useState<string[]>([]);
 
   return (
     <div className="space-y-6">
@@ -27,8 +29,13 @@ function HomeContent() {
         <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
       </div>
 
-      {/* Trending sections - only show when not searching */}
-      {!searchQuery && !selectedRepo && (
+      {/* Tag filter */}
+      <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-4">
+        <TagFilter selectedTags={selectedTags} onTagsChange={setSelectedTags} />
+      </div>
+
+      {/* Trending sections - only show when not searching or filtering */}
+      {!searchQuery && !selectedRepo && selectedTags.length === 0 && (
         <div className="space-y-6">
           <TrendingSection
             title="인기 스킬"
@@ -45,7 +52,7 @@ function HomeContent() {
         </div>
       )}
 
-      <SkillList searchQuery={searchQuery} repoFilter={selectedRepo} />
+      <SkillList searchQuery={searchQuery} repoFilter={selectedRepo} tagFilters={selectedTags} />
     </div>
   );
 }
