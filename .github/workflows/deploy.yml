@@ -26,8 +26,6 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
-        with:
-          version: 9
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -38,10 +36,13 @@ jobs:
       - name: Install dependencies
         run: pnpm install
 
+      - name: Build shared package
+        run: pnpm --filter @ko-skills/shared build
+
       - name: Generate static data
         run: node scripts/generate-static-data.js
 
-      - name: Build
+      - name: Build web app
         run: pnpm --filter @ko-skills/web build
         env:
           # Set base path for GitHub Pages project site (e.g., /repo-name)
