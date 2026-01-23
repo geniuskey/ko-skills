@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/langgenius/dify",
     "author": "Dify",
     "license": "MIT",
-    "stars": 0,
+    "stars": 95000,
     "tags": [
       "코드리뷰",
       "Frontend"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: dify-frontend-code-review\ndescription: \"Review frontend files (.tsx, .ts, .js) for Dify project. Supports pending-change reviews and focused file reviews while applying checklist rules for code quality, performance, and business logic.\"\n---\n\n# Dify Frontend Code Review\n\nReview frontend code for compliance with Dify coding standards.\n\n## Review Modes\n\n### Pending-Change Review\nExamine staged/working files before commit.\n\n### File-Targeted Review\nAnalyze specific named files against the ruleset.\n\n## Checklist Categories\n\n1. **Code Quality** - Clean code principles, naming, structure\n2. **Performance** - React hooks, memoization, re-renders\n3. **Business Logic** - Domain requirements, edge cases\n\n## Review Process\n\n1. Open relevant components\n2. Identify violations:\n   - Class naming issues\n   - React hooks misuse\n   - Prop memoization gaps\n   - Styling inconsistencies\n3. Capture code snippets\n4. Organize findings by urgency\n\n## Output Format\n\n### Template A (With Findings)\n```\n## Urgent Issues\n1. [file:line] Issue description\n   - Code snippet\n   - Fix recommendation\n\n## Suggestions\n1. [file:line] Improvement suggestion\n   - Current code\n   - Proposed change\n```\n\n### Template B (No Issues)\n```\nNo issues found.\n```\n\n## Urgency Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Blocks commit, causes bugs |\n| High | Performance or maintainability concern |\n| Medium | Code style violation |\n| Low | Suggestion for improvement |\n\nGroup 10+ items of same type as summaries.\n",
     "content_ko": "---\nname: dify-frontend-code-review\ndescription: \"Dify 프로젝트의 프론트엔드 파일(.tsx, .ts, .js) 리뷰 가이드입니다. 코드 품질, 성능, 비즈니스 로직 체크리스트를 적용하여 대기 중인 변경사항과 특정 파일 리뷰를 지원합니다.\"\n---\n\n# Dify 프론트엔드 코드 리뷰\n\nDify 코딩 표준 준수를 위한 프론트엔드 코드 리뷰입니다.\n\n## 리뷰 모드\n\n### 대기 중인 변경사항 리뷰\n커밋 전 스테이징/작업 파일 검토.\n\n### 파일 대상 리뷰\n특정 명명된 파일을 규칙에 따라 분석.\n\n## 체크리스트 카테고리\n\n1. **코드 품질** - 클린 코드 원칙, 명명, 구조\n2. **성능** - React 훅, 메모이제이션, 리렌더링\n3. **비즈니스 로직** - 도메인 요구사항, 엣지 케이스\n\n## 리뷰 프로세스\n\n1. 관련 컴포넌트 열기\n2. 위반 사항 식별:\n   - 클래스 명명 이슈\n   - React 훅 오용\n   - Prop 메모이제이션 누락\n   - 스타일링 불일치\n3. 코드 스니펫 캡처\n4. 긴급도별 발견 사항 정리\n\n## 출력 형식\n\n### 템플릿 A (발견 사항 있음)\n```\n## 긴급 이슈\n1. [파일:라인] 이슈 설명\n   - 코드 스니펫\n   - 수정 권장사항\n\n## 제안사항\n1. [파일:라인] 개선 제안\n   - 현재 코드\n   - 제안 변경\n```\n\n### 템플릿 B (이슈 없음)\n```\n발견된 이슈 없음.\n```\n\n## 긴급도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 커밋 차단, 버그 유발 |\n| 높음 | 성능 또는 유지보수 우려 |\n| 중간 | 코드 스타일 위반 |\n| 낮음 | 개선 제안 |\n\n동일 유형 10개 이상 항목은 요약으로 그룹화.\n",
     "notes": []

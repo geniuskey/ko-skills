@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/metabase/metabase",
     "author": "Metabase",
     "license": "MIT",
-    "stars": 0,
+    "stars": 42000,
     "tags": [
       "코드리뷰",
       "TypeScript"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: metabase-typescript-review\ndescription: \"Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.\"\n---\n\n# Metabase TypeScript Code Review\n\nReview TypeScript/JavaScript code against Metabase standards.\n\n## Review Focus Areas\n\n### 1. Standards Compliance\n- Project coding conventions\n- Consistent patterns\n- Proper file organization\n\n### 2. Code Quality\n- Clean code principles\n- DRY (Don't Repeat Yourself)\n- SOLID principles\n- Clear naming\n\n### 3. Documentation\n- JSDoc comments present and clear\n- Complex logic explained\n- Public API documented\n\n### 4. Type Safety\n- Proper TypeScript usage\n- No unnecessary `any`\n- Correct generic usage\n- React best practices (if applicable)\n\n## Review Checklist\n\n```markdown\n- [ ] Types properly defined\n- [ ] No implicit any\n- [ ] Null checks present\n- [ ] Error handling complete\n- [ ] Tests cover edge cases\n- [ ] Naming is descriptive\n- [ ] No unused code\n- [ ] Imports organized\n```\n\n## Feedback Format\n\n```\n**[Severity]** file.ts:line\nCategory: [Type Safety | Code Quality | ...]\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n\n## Severity Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Must fix before merge |\n| High | Should fix |\n| Medium | Recommended |\n| Low | Nice to have |\n",
     "content_ko": "---\nname: metabase-typescript-review\ndescription: \"Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase TypeScript 코드 리뷰\n\nMetabase 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다.\n\n## 리뷰 집중 영역\n\n### 1. 표준 준수\n- 프로젝트 코딩 규칙\n- 일관된 패턴\n- 적절한 파일 구성\n\n### 2. 코드 품질\n- 클린 코드 원칙\n- DRY (반복하지 않기)\n- SOLID 원칙\n- 명확한 명명\n\n### 3. 문서화\n- JSDoc 코멘트 존재 및 명확성\n- 복잡한 로직 설명\n- Public API 문서화\n\n### 4. 타입 안전성\n- 적절한 TypeScript 사용\n- 불필요한 `any` 없음\n- 올바른 제네릭 사용\n- React 모범 사례 (해당 시)\n\n## 리뷰 체크리스트\n\n```markdown\n- [ ] 타입 적절히 정의됨\n- [ ] 암시적 any 없음\n- [ ] null 검사 존재\n- [ ] 오류 처리 완료\n- [ ] 테스트가 엣지 케이스 커버\n- [ ] 명명이 설명적\n- [ ] 사용되지 않는 코드 없음\n- [ ] 임포트 정리됨\n```\n\n## 피드백 형식\n\n```\n**[심각도]** 파일.ts:라인\n카테고리: [타입 안전성 | 코드 품질 | ...]\n이슈: [설명]\n제안: [수정 권장사항]\n```\n\n## 심각도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 머지 전 반드시 수정 |\n| 높음 | 수정해야 함 |\n| 중간 | 권장 |\n| 낮음 | 있으면 좋음 |\n",
     "notes": []

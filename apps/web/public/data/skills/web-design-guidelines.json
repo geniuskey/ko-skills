@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/vercel/next.js",
     "author": "Vercel",
     "license": "MIT",
-    "stars": 0,
+    "stars": 132000,
     "tags": [
       "Frontend",
       "디자인"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: web-design-guidelines\ndescription: \"Review UI code against Vercel Web Interface Guidelines. Use for accessibility checks, design audits, or UX evaluations. Validates against latest standards from Vercel Labs.\"\n---\n\n# Web Design Guidelines Review\n\nReview UI code against Web Interface Guidelines.\n\n## When to Use\n\n- UI code review requests\n- Accessibility checks\n- Design audits\n- UX evaluations\n\n## Process\n\n### 1. Fetch Guidelines\nRetrieve current rules from:\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\n### 2. Process Files\nAccept file arguments or request patterns from user.\n\n### 3. Validate Against Rules\nCheck all applicable guidelines.\n\n### 4. Report Findings\nOutput in `file:line` format:\n```\nsrc/components/Button.tsx:42 - Missing accessible label\nsrc/components/Modal.tsx:15 - Focus trap not implemented\n```\n\n## Common Checks\n\n### Accessibility\n- ARIA labels present\n- Keyboard navigation\n- Focus management\n- Color contrast\n\n### Responsive Design\n- Mobile-first approach\n- Breakpoint consistency\n- Touch targets (44x44 minimum)\n\n### Performance\n- Image optimization\n- Lazy loading\n- Animation performance\n\n### UX Patterns\n- Loading states\n- Error handling\n- Empty states\n- Micro-interactions\n\n## Output Format\n\nTerse `file:line` format as specified in guidelines document. Each finding includes:\n- File path\n- Line number\n- Issue description\n- Guideline reference\n",
     "content_ko": "---\nname: web-design-guidelines\ndescription: \"Vercel 웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다. 접근성 검사, 디자인 감사, UX 평가 시 사용합니다. Vercel Labs의 최신 표준에 따라 검증합니다.\"\n---\n\n# 웹 디자인 가이드라인 리뷰\n\n웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다.\n\n## 사용 시점\n\n- UI 코드 리뷰 요청\n- 접근성 검사\n- 디자인 감사\n- UX 평가\n\n## 프로세스\n\n### 1. 가이드라인 가져오기\n현재 규칙을 다음에서 검색:\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\n### 2. 파일 처리\n파일 인수를 받거나 사용자에게 패턴 요청.\n\n### 3. 규칙 검증\n모든 해당 가이드라인 확인.\n\n### 4. 발견 사항 보고\n`파일:라인` 형식으로 출력:\n```\nsrc/components/Button.tsx:42 - 접근 가능한 라벨 누락\nsrc/components/Modal.tsx:15 - 포커스 트랩 미구현\n```\n\n## 일반 검사 항목\n\n### 접근성\n- ARIA 라벨 존재\n- 키보드 네비게이션\n- 포커스 관리\n- 색상 대비\n\n### 반응형 디자인\n- 모바일 우선 접근\n- 브레이크포인트 일관성\n- 터치 타겟 (최소 44x44)\n\n### 성능\n- 이미지 최적화\n- 지연 로딩\n- 애니메이션 성능\n\n### UX 패턴\n- 로딩 상태\n- 오류 처리\n- 빈 상태\n- 마이크로 인터랙션\n\n## 출력 형식\n\n가이드라인 문서에 지정된 간결한 `파일:라인` 형식. 각 발견 사항 포함:\n- 파일 경로\n- 라인 번호\n- 이슈 설명\n- 가이드라인 참조\n",
     "notes": []

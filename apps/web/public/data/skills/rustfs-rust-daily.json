@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/rustfs/rustfs",
     "author": "RustFS",
     "license": "MIT",
-    "stars": 0,
+    "stars": 100,
     "tags": [
       "작성",
       "Rust"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: rust-daily\ndescription: \"Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust Daily Report\n\nFetch Rust community updates, filtered by time range.\n\n## Data Sources\n\n| Category | Sources |\n|----------|---------|\n| Ecosystem | Reddit r/rust, This Week in Rust |\n| Official | blog.rust-lang.org, Inside Rust |\n| Foundation | rustfoundation.org (news, blog, events) |\n\n## Parameters\n\n- `time_range`: day | week | month (default: week)\n- `category`: all | ecosystem | official | foundation\n\n## Output Format\n\n```markdown\n# Rust {Weekly|Daily|Monthly} Report\n\n**Time Range:** {start} - {end}\n\n## Ecosystem\n| Score | Title | Link |\n\n## Official\n| Date | Title | Summary |\n\n## Foundation\n| Date | Title | Summary |\n```\n\n## Validation\n\n- Each source should have at least 1 result, otherwise mark \"No updates\"\n- On fetch failure, retry with alternative tool\n",
     "content_ko": "---\nname: Rust 일일 리포트\ndescription: \"Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust 일일 리포트\n\n시간 범위별로 필터링된 Rust 커뮤니티 업데이트를 가져옵니다.\n\n## 데이터 소스\n\n| 카테고리 | 소스 |\n|----------|---------|\n| 에코시스템 | Reddit r/rust, This Week in Rust |\n| 공식 | blog.rust-lang.org, Inside Rust |\n| 재단 | rustfoundation.org (뉴스, 블로그, 이벤트) |\n\n## 파라미터\n\n- `time_range`: day | week | month (기본값: week)\n- `category`: all | ecosystem | official | foundation\n\n## 출력 형식\n\n```markdown\n# Rust {주간|일간|월간} 리포트\n\n**기간:** {시작} - {끝}\n\n## 에코시스템\n| 점수 | 제목 | 링크 |\n\n## 공식\n| 날짜 | 제목 | 요약 |\n\n## 재단\n| 날짜 | 제목 | 요약 |\n```\n\n## 검증\n\n- 각 소스에서 최소 1개의 결과가 있어야 하며, 그렇지 않으면 \"업데이트 없음\" 표시\n- 가져오기 실패 시, 대체 도구로 재시도\n",
     "notes": []

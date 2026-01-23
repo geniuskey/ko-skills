@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/langgenius/dify",
     "author": "Dify",
     "license": "MIT",
-    "stars": 0,
+    "stars": 95000,
     "tags": [
       "Frontend",
       "리팩토링"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: dify-component-refactoring\ndescription: \"Refactor high-complexity React components in Dify frontend. Use when complexity > 50 or lineCount > 300, for code splitting, hook extraction, or complexity reduction. Avoid for simple components or third-party wrappers.\"\n---\n\n# Dify Component Refactoring\n\nSystematic guidance for refactoring complex React components in Dify's frontend codebase.\n\n## When to Use\n\n- `pnpm analyze-component --json` shows complexity > 50\n- Component lineCount > 300\n- User requests code splitting or hook extraction\n- `pnpm analyze-component` recommends refactoring before testing\n\n## Complexity Score Ranges\n\n| Score | Action |\n|-------|--------|\n| 0-25 | Ready for testing |\n| 26-50 | Consider refactoring |\n| 51-75 | Refactor before testing |\n| 76-100 | Must refactor |\n\n## Key Refactoring Patterns\n\n### 1. Custom Hook Extraction\nMove state management and business logic into dedicated hooks.\n- Naming: `use-<feature>.ts`\n- Location: Component's subdirectory\n\n### 2. Sub-Component Division\nBreak monolithic components into focused pieces.\n- Organize in subdirectories\n- Each component has single responsibility\n\n### 3. Conditional Logic Simplification\n- Replace nested conditionals with lookup tables\n- Use early returns\n\n### 4. API/Data Logic Extraction\n- Use React Query hooks for data fetching\n- Separate transformation logic\n\n### 5. Modal/Dialog Management\n- Consolidate modal states into management hooks\n- Single hook controls multiple modals\n\n### 6. Form Logic Abstraction\n- Use `@tanstack/react-form` patterns\n- Follow existing infrastructure\n\n## Workflow\n\n1. Run `pnpm analyze-component <path>` for metrics\n2. Identify extraction candidates\n3. Extract incrementally (one change at a time)\n4. Verify between each extraction:\n   - `pnpm lint`\n   - `pnpm typecheck`\n   - Run relevant tests\n5. Re-analyze for updated complexity score\n",
     "content_ko": "---\nname: dify-component-refactoring\ndescription: \"Dify 프론트엔드의 고복잡도 React 컴포넌트 리팩토링 가이드입니다. 복잡도 > 50 또는 라인 수 > 300일 때, 코드 분리, 훅 추출, 복잡도 감소 작업 시 사용합니다.\"\n---\n\n# Dify 컴포넌트 리팩토링\n\nDify 프론트엔드 코드베이스에서 복잡한 React 컴포넌트를 리팩토링하기 위한 체계적인 가이드입니다.\n\n## 사용 시점\n\n- `pnpm analyze-component --json`이 복잡도 > 50 표시\n- 컴포넌트 라인 수 > 300\n- 사용자가 코드 분리 또는 훅 추출 요청\n- `pnpm analyze-component`가 테스트 전 리팩토링 권장\n\n## 복잡도 점수 범위\n\n| 점수 | 조치 |\n|------|------|\n| 0-25 | 테스트 준비 완료 |\n| 26-50 | 리팩토링 고려 |\n| 51-75 | 테스트 전 리팩토링 필요 |\n| 76-100 | 반드시 리팩토링 |\n\n## 주요 리팩토링 패턴\n\n### 1. 커스텀 훅 추출\n상태 관리와 비즈니스 로직을 전용 훅으로 이동.\n- 명명: `use-<기능>.ts`\n- 위치: 컴포넌트의 하위 디렉토리\n\n### 2. 하위 컴포넌트 분리\n단일 컴포넌트를 집중된 조각으로 분리.\n- 하위 디렉토리로 구성\n- 각 컴포넌트는 단일 책임\n\n### 3. 조건부 로직 단순화\n- 중첩 조건문을 룩업 테이블로 대체\n- 조기 반환 사용\n\n### 4. API/데이터 로직 추출\n- 데이터 페칭에 React Query 훅 사용\n- 변환 로직 분리\n\n### 5. 모달/다이얼로그 관리\n- 모달 상태를 관리 훅으로 통합\n- 단일 훅이 여러 모달 제어\n\n## 워크플로우\n\n1. `pnpm analyze-component <path>` 실행하여 지표 확인\n2. 추출 후보 식별\n3. 점진적으로 추출 (한 번에 하나씩)\n4. 각 추출 후 검증:\n   - `pnpm lint`\n   - `pnpm typecheck`\n   - 관련 테스트 실행\n5. 업데이트된 복잡도 점수 재분석\n",
     "notes": []

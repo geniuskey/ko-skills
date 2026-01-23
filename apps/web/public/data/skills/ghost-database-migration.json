@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/TryGhost/Ghost",
     "author": "Ghost",
     "license": "MIT",
-    "stars": 0,
+    "stars": 48000,
     "tags": [
       "데이터베이스",
       "마이그레이션"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: ghost-database-migration\ndescription: \"Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.\"\n---\n\n# Ghost Database Migration Guide\n\nHow to create database migrations in Ghost CMS.\n\n## Migration Structure\n\nGhost uses Knex.js for database migrations. Migrations are located in:\n```\ncore/server/data/migrations/versions/\n```\n\n## Creating a Migration\n\n### 1. Create Migration File\n```javascript\n// Format: {version}.{sequence}-{description}.js\n// Example: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. Common Migration Types\n\n**Add Column:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**Drop Column:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**Add Index:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. Run Migrations\n```bash\n# Development\nyarn knex-migrator migrate\n\n# Check status\nyarn knex-migrator health\n```\n\n## Best Practices\n\n1. **Always make migrations reversible** - Include both up and down functions\n2. **Test on both MySQL and SQLite** - Ghost supports both databases\n3. **Keep migrations small** - One change per migration file\n4. **Use provided utilities** - Prefer Ghost's migration helpers over raw Knex\n",
     "content_ko": "---\nname: ghost-database-migration\ndescription: \"Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.\"\n---\n\n# Ghost 데이터베이스 마이그레이션 가이드\n\nGhost CMS에서 데이터베이스 마이그레이션 생성 방법입니다.\n\n## 마이그레이션 구조\n\nGhost는 데이터베이스 마이그레이션에 Knex.js를 사용합니다. 마이그레이션 위치:\n```\ncore/server/data/migrations/versions/\n```\n\n## 마이그레이션 생성\n\n### 1. 마이그레이션 파일 생성\n```javascript\n// 형식: {version}.{sequence}-{description}.js\n// 예시: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. 일반적인 마이그레이션 유형\n\n**컬럼 추가:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**컬럼 삭제:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**인덱스 추가:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. 마이그레이션 실행\n```bash\n# 개발 환경\nyarn knex-migrator migrate\n\n# 상태 확인\nyarn knex-migrator health\n```\n\n## 모범 사례\n\n1. **항상 마이그레이션을 되돌릴 수 있게 작성** - up과 down 함수 모두 포함\n2. **MySQL과 SQLite 모두에서 테스트** - Ghost는 두 데이터베이스 모두 지원\n3. **마이그레이션을 작게 유지** - 마이그레이션 파일당 하나의 변경\n4. **제공된 유틸리티 사용** - 순수 Knex보다 Ghost의 마이그레이션 헬퍼 선호\n",
     "notes": []

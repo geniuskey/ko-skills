@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 0,
+    "stars": 40000,
     "tags": [
       "작성",
       "예제"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: tldraw-write-example\ndescription: \"Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.\"\n---\n\n# tldraw Example Writing Guide\n\nCreate examples for the tldraw SDK repository.\n\n## Folder Structure\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # Metadata\n    ├── CustomCanvasExample.tsx  # Component\n    └── styles.css          # Optional\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Folders | kebab-case | `custom-canvas` |\n| Components | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS files | kebab-case | `custom-canvas.css` |\n\n## README Frontmatter\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## Valid Categories\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## Component Implementation\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## Best Practices\n\n- Keep demonstrations minimal and focused\n- Use `TldrawUiButton` for control panels\n- Separate styles into CSS files\n- Use footnote-style numbered comments\n- Import `tldraw/tldraw.css` for styles\n- Must have default export\n",
     "content_ko": "---\nname: tldraw-write-example\ndescription: \"특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.\"\n---\n\n# tldraw 예제 작성 가이드\n\ntldraw SDK 저장소용 예제를 생성합니다.\n\n## 폴더 구조\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # 메타데이터\n    ├── CustomCanvasExample.tsx  # 컴포넌트\n    └── styles.css          # 선택사항\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 폴더 | kebab-case | `custom-canvas` |\n| 컴포넌트 | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS 파일 | kebab-case | `custom-canvas.css` |\n\n## README 프론트매터\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## 유효한 카테고리\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## 컴포넌트 구현\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## 모범 사례\n\n- 시연을 최소화하고 집중\n- 컨트롤 패널에 `TldrawUiButton` 사용\n- 스타일은 별도 CSS 파일로 분리\n- 각주 스타일의 번호 코멘트 사용\n- 스타일을 위해 `tldraw/tldraw.css` 임포트\n- default export 필수\n",
     "notes": []

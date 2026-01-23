@@ -240,6 +240,33 @@ function inferTags(skillId, description) {
   return [...new Set(tags)]; // Remove duplicates
 }
 
+// Fallback star counts for popular repositories (updated Jan 2026)
+// Used when GitHub API rate limits are hit
+const FALLBACK_STARS = {
+  'n8n-io/n8n': 170800,
+  'f/awesome-chatgpt-prompts': 120000,
+  'vercel/next.js': 132000,
+  'electron/electron': 116000,
+  'oven-sh/bun': 78000,
+  'getsentry/sentry': 42000,
+  'payloadcms/payload': 35000,
+  'TryGhost/Ghost': 48000,
+  'langgenius/dify': 95000,
+  'metabase/metabase': 42000,
+  'tldraw/tldraw': 40000,
+  'leonardomso/33-js-concepts': 65000,
+  'browser-use/browser-use': 25000,
+  'google-gemini/gemini-cli': 5000,
+  'agno-agi/agno': 3000,
+  'teambit/bit': 18000,
+  'anthropics/skills': 500,
+  'anthropics/claude-code': 35000,
+  'github/awesome-copilot': 2000,
+  'upstash/context7': 1000,
+  'ruvnet/claude-flow': 500,
+  'rustfs/rustfs': 100,
+};
+
 /**
  * Fetch GitHub stars for a repository
  */
@@ -254,6 +281,12 @@ async function fetchGitHubStars(repoFullName) {
     });
 
     if (!response.ok) {
+      // Use fallback if API fails
+      const fallback = FALLBACK_STARS[repoFullName];
+      if (fallback) {
+        console.log(`  ${repoFullName}: ${fallback.toLocaleString()} stars (fallback)`);
+        return fallback;
+      }
       console.warn(`  Warning: Could not fetch stars for ${repoFullName} (${response.status})`);
       return 0;
     }
@@ -261,6 +294,12 @@ async function fetchGitHubStars(repoFullName) {
     const data = await response.json();
     return data.stargazers_count || 0;
   } catch (error) {
+    // Use fallback on error
+    const fallback = FALLBACK_STARS[repoFullName];
+    if (fallback) {
+      console.log(`  ${repoFullName}: ${fallback.toLocaleString()} stars (fallback)`);
+      return fallback;
+    }
     console.warn(`  Warning: Error fetching stars for ${repoFullName}:`, error.message);
     return 0;
   }

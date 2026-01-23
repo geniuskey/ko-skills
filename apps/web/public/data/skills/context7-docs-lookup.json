@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/upstash/context7",
     "author": "Upstash",
     "license": "MIT",
-    "stars": 0,
+    "stars": 1000,
     "tags": [
       "문서",
       "검색"
     ],
-    "last_updated_at": "2026-01-23T11:25:59.849Z",
+    "last_updated_at": "2026-01-23T11:55:32.609Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:25:59.849Z",
-    "updated_at": "2026-01-23T11:25:59.849Z",
+    "created_at": "2026-01-23T11:55:32.609Z",
+    "updated_at": "2026-01-23T11:55:32.609Z",
     "content": "---\nname: context7-docs-lookup\ndescription: \"Fetches current documentation for libraries, frameworks, and APIs using Context7 MCP. Use instead of relying on training data when answering setup, configuration, or API questions about specific libraries.\"\n---\n\n# Context7 Documentation Lookup\n\nFetch current documentation for libraries, frameworks, and APIs rather than relying on training data.\n\n## When to Use\n\nActivate when users ask about:\n- Setup/configuration (\"How do I configure Next.js middleware?\")\n- Code involving libraries (\"Write a Prisma query for...\")\n- API references (\"What are the Supabase auth methods?\")\n- Specific frameworks (React, Vue, Svelte, Express, Tailwind, etc.)\n\n## Workflow\n\n### Step 1: Identify the Library\n```\nresolve-library-id(\n  libraryName: \"library from question\",\n  query: \"user's full question\"\n)\n```\n\n### Step 2: Choose Best Match\nSelect from results based on:\n- Name accuracy\n- Benchmark scores (higher = better documentation quality)\n- Version specificity if mentioned\n\n### Step 3: Retrieve Documentation\n```\nquery-docs(\n  libraryId: \"selected-library-id\",\n  query: \"user's specific question\"\n)\n```\n\n### Step 4: Respond with Current Information\n- Incorporate fetched documentation\n- Include relevant code examples\n- Reference library versions when applicable\n\n## Key Principles\n\n### Specificity Matters\nPass the complete user question for optimal results.\n\n### Honor Version Requests\nIf users specify versions, use corresponding library IDs.\n\n### Prioritize Official Sources\nChoose primary packages over community alternatives when multiple options exist.\n\n## Supported Libraries\n\nCommon libraries with documentation available:\n- React, Vue, Svelte, Angular\n- Next.js, Nuxt, SvelteKit\n- Express, Fastify, Hono\n- Prisma, Drizzle, TypeORM\n- Tailwind CSS, shadcn/ui\n- Supabase, Firebase\n- And many more...\n",
     "content_ko": "---\nname: context7-docs-lookup\ndescription: \"Context7 MCP를 사용하여 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다. 특정 라이브러리의 설정, 구성, API 질문에 답할 때 훈련 데이터 대신 사용합니다.\"\n---\n\n# Context7 문서 조회\n\n훈련 데이터에 의존하지 않고 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다.\n\n## 사용 시점\n\n사용자가 다음에 대해 질문할 때 활성화:\n- 설정/구성 (\"Next.js 미들웨어는 어떻게 구성하나요?\")\n- 라이브러리 관련 코드 (\"Prisma 쿼리를 작성해줘...\")\n- API 참조 (\"Supabase 인증 메서드는 뭐가 있나요?\")\n- 특정 프레임워크 (React, Vue, Svelte, Express, Tailwind 등)\n\n## 워크플로우\n\n### 1단계: 라이브러리 식별\n```\nresolve-library-id(\n  libraryName: \"질문에 나온 라이브러리\",\n  query: \"사용자의 전체 질문\"\n)\n```\n\n### 2단계: 최적 매치 선택\n다음을 기준으로 결과에서 선택:\n- 이름 정확도\n- 벤치마크 점수 (높을수록 문서 품질 좋음)\n- 언급된 경우 버전 특정성\n\n### 3단계: 문서 검색\n```\nquery-docs(\n  libraryId: \"선택된-라이브러리-id\",\n  query: \"사용자의 구체적 질문\"\n)\n```\n\n### 4단계: 최신 정보로 응답\n- 가져온 문서 내용 반영\n- 관련 코드 예제 포함\n- 해당 시 라이브러리 버전 참조\n\n## 핵심 원칙\n\n### 구체성이 중요\n최적의 결과를 위해 사용자 질문 전체를 전달.\n\n### 버전 요청 존중\n사용자가 버전을 지정하면 해당 라이브러리 ID 사용.\n\n### 공식 소스 우선\n여러 옵션이 있을 때 커뮤니티 대안보다 기본 패키지 선택.\n\n## 지원 라이브러리\n\n문서가 제공되는 일반적인 라이브러리:\n- React, Vue, Svelte, Angular\n- Next.js, Nuxt, SvelteKit\n- Express, Fastify, Hono\n- Prisma, Drizzle, TypeORM\n- Tailwind CSS, shadcn/ui\n- Supabase, Firebase\n- 그 외 다수...\n",
     "notes": []
