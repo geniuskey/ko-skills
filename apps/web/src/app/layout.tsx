@@ -4,6 +4,7 @@ import { ThemeProvider } from '@/contexts/ThemeContext';
 import { ToastProvider } from '@/contexts/ToastContext';
 import ThemeToggle from '@/components/ThemeToggle';
 import ToastContainer from '@/components/Toast';
+import ScrollToTop from '@/components/ScrollToTop';
 import './globals.css';
 
 const siteUrl = 'https://ko-skills.pages.dev';
@@ -138,6 +139,7 @@ export default function RootLayout({
               </div>
             </footer>
             <ToastContainer />
+            <ScrollToTop />
           </ToastProvider>
         </ThemeProvider>
       </body>

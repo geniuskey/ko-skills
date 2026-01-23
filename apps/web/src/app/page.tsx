@@ -24,17 +24,46 @@ function HomeContent() {
 
   return (
     <div className="space-y-6">
-      <div className="text-center space-y-4">
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
-          에이전트 스킬 라이브러리
-        </h1>
-        <p className="text-gray-600 dark:text-gray-400">
-          AI 에이전트 스킬을 검색하고 북마크하세요 (한국어 버전)
-        </p>
-        <div className="flex justify-center">
-          <SearchBar initialQuery={searchQuery} />
+      {/* Hero Section */}
+      <div className="relative overflow-hidden bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 dark:from-blue-900 dark:via-purple-900 dark:to-indigo-900 rounded-2xl p-8 md:p-12 text-white">
+        {/* Background decoration */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute -top-1/2 -right-1/4 w-96 h-96 bg-white/10 rounded-full blur-3xl" />
+          <div className="absolute -bottom-1/2 -left-1/4 w-96 h-96 bg-white/10 rounded-full blur-3xl" />
         </div>
-        <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
+
+        <div className="relative text-center space-y-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/20 rounded-full text-sm mb-2">
+            <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
+            <span>76개의 AI 스킬 보유</span>
+          </div>
+          <h1 className="text-3xl md:text-4xl font-bold">
+            에이전트 스킬 라이브러리
+          </h1>
+          <p className="text-white/80 max-w-xl mx-auto">
+            Claude, Copilot, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬을 검색하고 활용하세요
+          </p>
+          <div className="flex justify-center pt-2">
+            <SearchBar initialQuery={searchQuery} />
+          </div>
+          <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
+        </div>
+
+        {/* Stats */}
+        <div className="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-white/20">
+          <div className="text-center">
+            <div className="text-2xl md:text-3xl font-bold">76</div>
+            <div className="text-sm text-white/70">스킬</div>
+          </div>
+          <div className="text-center">
+            <div className="text-2xl md:text-3xl font-bold">22</div>
+            <div className="text-sm text-white/70">레포지토리</div>
+          </div>
+          <div className="text-center">
+            <div className="text-2xl md:text-3xl font-bold">70</div>
+            <div className="text-sm text-white/70">태그</div>
+          </div>
+        </div>
       </div>
 
       {/* Tag filter */}
