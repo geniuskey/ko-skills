@@ -1,26 +1,31 @@
 import type {
+  Skill,
   SkillListResponse,
   SkillDetailResponse,
   BookmarkListResponse,
 } from '@ko-skills/shared';
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8787';
+// Base path for static files (supports GitHub Pages subdirectory deployment)
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
-async function fetchAPI<T>(endpoint: string, options: RequestInit = {}): Promise<T> {
-  const response = await fetch(`${API_BASE}${endpoint}`, {
-    ...options,
-    headers: {
-      'Content-Type': 'application/json',
-      ...options.headers,
-    },
-  });
+// Cache for skills data
+let skillsCache: Skill[] | null = null;
+const skillDetailsCache: Map<string, SkillDetailResponse['data']> = new Map();
 
+async function fetchJSON<T>(path: string): Promise<T> {
+  const response = await fetch(`${BASE_PATH}${path}`);
   if (!response.ok) {
-    const error = await response.json().catch(() => ({ message: 'Request failed' }));
-    throw new Error(error.error?.message || error.message || 'Request failed');
+    throw new Error(`Failed to fetch ${path}: ${response.status}`);
   }
-
   return response.json();
+}
+
+async function loadSkills(): Promise<Skill[]> {
+  if (skillsCache) return skillsCache;
+
+  const result = await fetchJSON<SkillListResponse>('/data/skills.json');
+  skillsCache = result.data;
+  return skillsCache;
 }
 
 export interface SkillsParams {
@@ -40,24 +45,64 @@ export interface RepoInfo {
 }
 
 export async function getSkills(params: SkillsParams = {}): Promise<SkillListResponse> {
-  const searchParams = new URLSearchParams();
-  if (params.lang) searchParams.set('lang', params.lang);
-  if (params.sort) searchParams.set('sort', params.sort);
-  if (params.tag) searchParams.set('tag', params.tag);
-  if (params.repo) searchParams.set('repo', params.repo);
-  if (params.page) searchParams.set('page', String(params.page));
-  if (params.limit) searchParams.set('limit', String(params.limit));
+  let skills = await loadSkills();
 
-  const query = searchParams.toString();
-  return fetchAPI<SkillListResponse>(`/api/skills${query ? `?${query}` : ''}`);
+  // Filter by language (all skills are Korean in this static version)
+  if (params.lang === 'ko') {
+    skills = skills.filter(s => s.is_korean);
+  }
+
+  // Filter by repo
+  if (params.repo) {
+    skills = skills.filter(s => s.repo_url === params.repo);
+  }
+
+  // Filter by tag (not supported in static version since we don't have tags)
+  // Could be added later if needed
+
+  // Sort
+  if (params.sort === 'stars') {
+    skills = [...skills].sort((a, b) => b.stars - a.stars);
+  } else if (params.sort === 'recent') {
+    skills = [...skills].sort((a, b) =>
+      new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
+    );
+  }
+
+  // Pagination
+  const page = params.page || 1;
+  const limit = params.limit || 20;
+  const start = (page - 1) * limit;
+  const paginatedSkills = skills.slice(start, start + limit);
+
+  return {
+    data: paginatedSkills,
+    pagination: {
+      page,
+      limit,
+      total: skills.length,
+      totalPages: Math.ceil(skills.length / limit),
+    },
+  };
 }
 
 export async function getRepos(): Promise<{ data: RepoInfo[] }> {
-  return fetchAPI<{ data: RepoInfo[] }>('/api/skills/repos');
+  return fetchJSON<{ data: RepoInfo[] }>('/data/repos.json');
 }
 
 export async function getSkillById(id: string): Promise<SkillDetailResponse> {
-  return fetchAPI<SkillDetailResponse>(`/api/skills/${id}`);
+  // Check cache first
+  if (skillDetailsCache.has(id)) {
+    return { data: skillDetailsCache.get(id)! };
+  }
+
+  try {
+    const result = await fetchJSON<SkillDetailResponse>(`/data/skills/${id}.json`);
+    skillDetailsCache.set(id, result.data);
+    return result;
+  } catch {
+    throw new Error(`Skill not found: ${id}`);
+  }
 }
 
 export async function searchSkills(
@@ -65,50 +110,177 @@ export async function searchSkills(
   page = 1,
   limit = 20
 ): Promise<SkillListResponse & { query: string }> {
-  const searchParams = new URLSearchParams({ q, page: String(page), limit: String(limit) });
-  return fetchAPI(`/api/search?${searchParams.toString()}`);
+  const skills = await loadSkills();
+  const query = q.toLowerCase();
+
+  // Search in title, title_ko, description, description_ko
+  const filtered = skills.filter(skill => {
+    const title = (skill.title || '').toLowerCase();
+    const titleKo = (skill.title_ko || '').toLowerCase();
+    const desc = (skill.description || '').toLowerCase();
+    const descKo = (skill.description_ko || '').toLowerCase();
+    const author = (skill.author || '').toLowerCase();
+
+    return (
+      title.includes(query) ||
+      titleKo.includes(query) ||
+      desc.includes(query) ||
+      descKo.includes(query) ||
+      author.includes(query) ||
+      skill.id.toLowerCase().includes(query)
+    );
+  });
+
+  const start = (page - 1) * limit;
+  const paginatedSkills = filtered.slice(start, start + limit);
+
+  return {
+    data: paginatedSkills,
+    pagination: {
+      page,
+      limit,
+      total: filtered.length,
+      totalPages: Math.ceil(filtered.length / limit),
+    },
+    query: q,
+  };
 }
+
+// Bookmarks are now fully managed in localStorage (see lib/bookmarks.ts)
+// These functions are kept for API compatibility but delegate to localStorage
+
+import { getBookmarks as getLocalBookmarks } from './bookmarks';
 
 export async function getBookmarks(): Promise<BookmarkListResponse> {
-  return fetchAPI<BookmarkListResponse>('/api/bookmarks');
+  const bookmarks = getLocalBookmarks();
+  const skills = await loadSkills();
+
+  // Get skill data for bookmarked items
+  const bookmarkedSkills = bookmarks
+    .map(b => {
+      const skill = skills.find(s => s.id === b.skill_id);
+      return skill ? { skill_id: b.skill_id, created_at: b.created_at, skill } : null;
+    })
+    .filter((s): s is { skill_id: string; created_at: string; skill: Skill } => s !== null);
+
+  return {
+    data: bookmarkedSkills,
+  };
 }
 
-export async function addBookmark(skillId: string): Promise<{ success: boolean }> {
-  return fetchAPI(`/api/bookmarks/${skillId}`, { method: 'POST' });
+// No-op functions for API compatibility (bookmarks managed locally)
+export async function addBookmark(_skillId: string): Promise<{ success: boolean }> {
+  // Bookmarks are managed via lib/bookmarks.ts
+  return { success: true };
 }
 
-export async function removeBookmark(skillId: string): Promise<{ success: boolean }> {
-  return fetchAPI(`/api/bookmarks/${skillId}`, { method: 'DELETE' });
+export async function removeBookmark(_skillId: string): Promise<{ success: boolean }> {
+  // Bookmarks are managed via lib/bookmarks.ts
+  return { success: true };
+}
+
+// Notes are now managed in localStorage
+const NOTES_STORAGE_KEY = 'ko-skills-notes';
+
+interface LocalNote {
+  id: number;
+  skill_id: string;
+  note: string;
+  created_at: string;
+  updated_at: string;
+}
+
+function getLocalNotes(): LocalNote[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const data = localStorage.getItem(NOTES_STORAGE_KEY);
+    return data ? JSON.parse(data) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveLocalNotes(notes: LocalNote[]): void {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notes));
 }
 
 export async function getNotes(skillId: string) {
-  return fetchAPI<{ data: Array<{ id: number; note: string; created_at: string }> }>(
-    `/api/notes/${skillId}`
-  );
+  const notes = getLocalNotes().filter(n => n.skill_id === skillId);
+  return { data: notes };
 }
 
 export async function createNote(skillId: string, note: string) {
-  return fetchAPI(`/api/notes/${skillId}`, {
-    method: 'POST',
-    body: JSON.stringify({ note }),
-  });
+  const notes = getLocalNotes();
+  const now = new Date().toISOString();
+  const newNote: LocalNote = {
+    id: Date.now(),
+    skill_id: skillId,
+    note,
+    created_at: now,
+    updated_at: now,
+  };
+  notes.unshift(newNote);
+  saveLocalNotes(notes);
+  return { success: true, data: newNote };
 }
 
 export async function updateNote(noteId: number, note: string) {
-  return fetchAPI(`/api/notes/${noteId}`, {
-    method: 'PUT',
-    body: JSON.stringify({ note }),
-  });
+  const notes = getLocalNotes();
+  const index = notes.findIndex(n => n.id === noteId);
+  if (index === -1) {
+    throw new Error('Note not found');
+  }
+  notes[index] = {
+    ...notes[index],
+    note,
+    updated_at: new Date().toISOString(),
+  };
+  saveLocalNotes(notes);
+  return { success: true, data: notes[index] };
 }
 
 export async function deleteNote(noteId: number) {
-  return fetchAPI(`/api/notes/${noteId}`, { method: 'DELETE' });
+  const notes = getLocalNotes().filter(n => n.id !== noteId);
+  saveLocalNotes(notes);
+  return { success: true };
+}
+
+// Like functionality using localStorage
+const LIKES_STORAGE_KEY = 'ko-skills-likes';
+
+function getLikedSkillIds(): string[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const data = localStorage.getItem(LIKES_STORAGE_KEY);
+    return data ? JSON.parse(data) : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveLikedSkillIds(ids: string[]): void {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem(LIKES_STORAGE_KEY, JSON.stringify(ids));
+}
+
+export function isLiked(skillId: string): boolean {
+  return getLikedSkillIds().includes(skillId);
 }
 
 export async function likeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
-  return fetchAPI(`/api/skills/${skillId}/like`, { method: 'POST' });
+  const liked = getLikedSkillIds();
+  if (!liked.includes(skillId)) {
+    liked.push(skillId);
+    saveLikedSkillIds(liked);
+  }
+  // In static mode, we can't actually update the star count on the server
+  // Just return a fake increment
+  return { success: true, stars: liked.length };
 }
 
 export async function unlikeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
-  return fetchAPI(`/api/skills/${skillId}/like`, { method: 'DELETE' });
+  const liked = getLikedSkillIds().filter(id => id !== skillId);
+  saveLikedSkillIds(liked);
+  return { success: true, stars: Math.max(0, liked.length) };
 }
