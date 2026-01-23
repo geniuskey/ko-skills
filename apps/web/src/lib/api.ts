@@ -5,15 +5,12 @@ import type {
   BookmarkListResponse,
 } from '@ko-skills/shared';
 
-// Base path for static files (supports GitHub Pages subdirectory deployment)
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
-
 // Cache for skills data
 let skillsCache: Skill[] | null = null;
 const skillDetailsCache: Map<string, SkillDetailResponse['data']> = new Map();
 
 async function fetchJSON<T>(path: string): Promise<T> {
-  const response = await fetch(`${BASE_PATH}${path}`);
+  const response = await fetch(path);
   if (!response.ok) {
     throw new Error(`Failed to fetch ${path}: ${response.status}`);
   }
