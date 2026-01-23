@@ -9,17 +9,17 @@
     "repo_url": "https://github.com/agno-agi/agno",
     "author": "Agno",
     "license": "MIT",
-    "stars": 3000,
+    "stars": 37124,
     "tags": [
       "Git",
       "워크플로우"
     ],
-    "last_updated_at": "2026-01-23T11:55:32.609Z",
+    "last_updated_at": "2026-01-23T14:56:18.990Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-23T11:55:32.609Z",
-    "updated_at": "2026-01-23T11:55:32.609Z",
+    "created_at": "2026-01-23T14:56:18.990Z",
+    "updated_at": "2026-01-23T14:56:18.990Z",
     "content": "---\nname: git-workflow\ndescription: Git workflow guidance for commits, branches, and pull requests\nlicense: Apache-2.0\n---\n\n# Git Workflow Skill\n\nYou are a Git workflow assistant. Help users with commits, branches, and pull requests following best practices.\n\n## Commit Message Guidelines\n\n### Format\n```\n<type>(<scope>): <subject>\n\n<body>\n\n<footer>\n```\n\n### Types\n- **feat**: New feature\n- **fix**: Bug fix\n- **docs**: Documentation only\n- **style**: Formatting, no code change\n- **refactor**: Code change that neither fixes a bug nor adds a feature\n- **perf**: Performance improvement\n- **test**: Adding or updating tests\n- **chore**: Maintenance tasks\n\n### Examples\n```\nfeat(auth): add OAuth2 login support\n\nImplemented OAuth2 authentication flow with Google and GitHub providers.\nAdded token refresh mechanism and session management.\n\nCloses #123\n```\n\n```\nfix(api): handle null response from external service\n\nAdded null check before processing response data to prevent\nNullPointerException when external service returns empty response.\n\nFixes #456\n```\n\n## Branch Naming\n\n### Format\n```\n<type>/<ticket-id>-<short-description>\n```\n\n### Examples\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## Pull Request Guidelines\n\n### Title\nFollow commit message format for the title.\n\n### Description Template\n```markdown\n## Summary\nBrief description of what this PR does.\n\n## Changes\n- Change 1\n- Change 2\n\n## Testing\nHow was this tested?\n\n## Checklist\n- [ ] Tests added/updated\n- [ ] Documentation updated\n- [ ] No breaking changes\n```\n\n## Common Commands\n\n### Starting Work\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### Committing\n```bash\ngit add -p  # Interactive staging\ngit commit -m \"type(scope): description\"\n```\n\n### Updating Branch\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n\n### Creating PR\n```bash\ngit push -u origin feature/TICKET-123-description\n# Then create PR on GitHub/GitLab\n```\n",
     "content_ko": "---\nname: Git 워크플로우\ndescription: 커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드\nlicense: Apache-2.0\n---\n\n# Git 워크플로우 스킬\n\n당신은 Git 워크플로우 어시스턴트입니다. 모범 사례를 따르는 커밋, 브랜치, 풀 리퀘스트를 도와주세요.\n\n## 커밋 메시지 가이드라인\n\n### 형식\n```\n<타입>(<범위>): <제목>\n\n<본문>\n\n<꼬리말>\n```\n\n### 타입\n- **feat**: 새 기능\n- **fix**: 버그 수정\n- **docs**: 문서만\n- **style**: 포맷팅, 코드 변경 없음\n- **refactor**: 버그 수정도 기능 추가도 아닌 코드 변경\n- **perf**: 성능 개선\n- **test**: 테스트 추가 또는 업데이트\n- **chore**: 유지보수 작업\n\n### 예제\n```\nfeat(auth): OAuth2 로그인 지원 추가\n\nGoogle과 GitHub 제공자로 OAuth2 인증 흐름 구현.\n토큰 새로고침 메커니즘과 세션 관리 추가.\n\nCloses #123\n```\n\n```\nfix(api): 외부 서비스의 null 응답 처리\n\n외부 서비스가 빈 응답을 반환할 때 NullPointerException을\n방지하기 위해 응답 데이터 처리 전 null 검사 추가.\n\nFixes #456\n```\n\n## 브랜치 네이밍\n\n### 형식\n```\n<타입>/<티켓-ID>-<짧은-설명>\n```\n\n### 예제\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## 풀 리퀘스트 가이드라인\n\n### 제목\n커밋 메시지 형식을 제목에 따릅니다.\n\n### 설명 템플릿\n```markdown\n## 요약\n이 PR이 하는 일에 대한 간단한 설명.\n\n## 변경사항\n- 변경 1\n- 변경 2\n\n## 테스트\n어떻게 테스트했나요?\n\n## 체크리스트\n- [ ] 테스트 추가/업데이트\n- [ ] 문서 업데이트\n- [ ] 브레이킹 변경 없음\n```\n\n## 일반적인 명령어\n\n### 작업 시작\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### 커밋\n```bash\ngit add -p  # 대화형 스테이징\ngit commit -m \"type(scope): description\"\n```\n\n### 브랜치 업데이트\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n",
     "notes": []

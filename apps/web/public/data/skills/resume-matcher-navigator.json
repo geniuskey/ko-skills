@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "resume-matcher-navigator",
+    "title": "resume-matcher-navigator",
+    "title_ko": "resume-matcher-navigator",
+    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
+    "description_ko": null,
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
+    "license": "MIT",
+    "stars": 25749,
+    "tags": [
+      "탐색",
+      "구조"
+    ],
+    "last_updated_at": "2026-01-23T14:56:18.990Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-23T14:56:18.990Z",
+    "updated_at": "2026-01-23T14:56:18.990Z",
+    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

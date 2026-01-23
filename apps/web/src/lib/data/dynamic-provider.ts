@@ -124,7 +124,7 @@ export const dynamicProvider: DataProvider = {
       data: {
         ...toApiSkill(skill),
         isBookmarked: skill.bookmarks.length > 0,
-        notes: skill.notes.map(n => ({
+        notes: skill.notes.map((n: { id: number; skill_id: string; note: string; created_at: Date; updated_at: Date }) => ({
           id: n.id,
           skill_id: n.skill_id,
           note: n.note,

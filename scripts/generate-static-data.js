@@ -107,6 +107,35 @@ const repoMappings = {
   'rustfs-rust-daily': { repo: 'rustfs/rustfs', author: 'RustFS' },
   'claude-flow-skill-builder': { repo: 'ruvnet/claude-flow', author: 'ruvnet' },
   'claude-flow-pair-programming': { repo: 'ruvnet/claude-flow', author: 'ruvnet' },
+  // obra/superpowers
+  'superpowers-brainstorming': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-dispatching-parallel-agents': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-executing-plans': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-finishing-branch': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-tdd': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-systematic-debugging': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-verification': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-git-worktrees': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-writing-plans': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-subagent-development': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  'superpowers-code-review': { repo: 'obra/superpowers', author: 'Jesse Vincent' },
+  // cockroachdb/cockroach
+  'cockroachdb-backport-assistant': { repo: 'cockroachdb/cockroach', author: 'CockroachDB' },
+  'cockroachdb-commit-helper': { repo: 'cockroachdb/cockroach', author: 'CockroachDB' },
+  // anthropics/claude-cookbooks
+  'anthropic-cookbook-audit': { repo: 'anthropics/claude-cookbooks', author: 'Anthropic' },
+  // remotion-dev/remotion
+  'remotion-make-pr': { repo: 'remotion-dev/remotion', author: 'Remotion' },
+  'remotion-web-renderer-test': { repo: 'remotion-dev/remotion', author: 'Remotion' },
+  'remotion-writing-docs': { repo: 'remotion-dev/remotion', author: 'Remotion' },
+  // nrwl/nx
+  'nx-run-generator': { repo: 'nrwl/nx', author: 'Nx' },
+  // srbhr/Resume-Matcher
+  'resume-matcher-design-principles': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
+  'resume-matcher-fastapi': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
+  'resume-matcher-nextjs-performance': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
+  'resume-matcher-tailwind-patterns': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
+  'resume-matcher-navigator': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
 };
 
 // Default repo for skills without explicit mapping
@@ -221,6 +250,41 @@ const skillTags = {
   'algorithmic-art': ['아트', '알고리즘'],
   'web-artifacts-builder': ['Web', '빌더'],
   'payload-translations': ['다국어', 'CMS'],
+
+  // obra/superpowers
+  'superpowers-brainstorming': ['브레인스토밍', '디자인'],
+  'superpowers-dispatching-parallel-agents': ['에이전트', '병렬처리'],
+  'superpowers-executing-plans': ['계획', '실행'],
+  'superpowers-finishing-branch': ['Git', '브랜치'],
+  'superpowers-tdd': ['테스트', 'TDD'],
+  'superpowers-systematic-debugging': ['디버깅', '분석'],
+  'superpowers-verification': ['검증', '완료'],
+  'superpowers-git-worktrees': ['Git', 'Worktree'],
+  'superpowers-writing-plans': ['계획', '작성'],
+  'superpowers-subagent-development': ['에이전트', '개발'],
+  'superpowers-code-review': ['코드리뷰', '피드백'],
+
+  // cockroachdb/cockroach
+  'cockroachdb-backport-assistant': ['Git', 'Backport'],
+  'cockroachdb-commit-helper': ['Git', 'Commit'],
+
+  // anthropics/claude-cookbooks
+  'anthropic-cookbook-audit': ['문서', '감사'],
+
+  // remotion-dev/remotion
+  'remotion-make-pr': ['Git', 'PR'],
+  'remotion-web-renderer-test': ['테스트', '비디오'],
+  'remotion-writing-docs': ['문서', '작성'],
+
+  // nrwl/nx
+  'nx-run-generator': ['빌드', 'Nx'],
+
+  // srbhr/Resume-Matcher
+  'resume-matcher-design-principles': ['디자인', 'UI'],
+  'resume-matcher-fastapi': ['Python', 'FastAPI'],
+  'resume-matcher-nextjs-performance': ['Next.js', '성능'],
+  'resume-matcher-tailwind-patterns': ['Tailwind', 'CSS'],
+  'resume-matcher-navigator': ['탐색', '구조'],
 };
 
 // Infer tags from skill ID if not explicitly mapped
@@ -265,6 +329,12 @@ const FALLBACK_STARS = {
   'upstash/context7': 1000,
   'ruvnet/claude-flow': 500,
   'rustfs/rustfs': 100,
+  'obra/superpowers': 500,
+  'cockroachdb/cockroach': 30000,
+  'anthropics/claude-cookbooks': 3000,
+  'remotion-dev/remotion': 22000,
+  'nrwl/nx': 25000,
+  'srbhr/Resume-Matcher': 6000,
 };
 
 /**

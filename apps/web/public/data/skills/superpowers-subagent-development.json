@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "superpowers-subagent-development",
+    "title": "superpowers-subagent-development",
+    "title_ko": "superpowers-subagent-development",
+    "description": "Use when executing implementation plans with independent tasks in the current session",
+    "description_ko": null,
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
+    "license": "MIT",
+    "stars": 34259,
+    "tags": [
+      "에이전트",
+      "개발"
+    ],
+    "last_updated_at": "2026-01-23T14:56:18.990Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-23T14:56:18.990Z",
+    "updated_at": "2026-01-23T14:56:18.990Z",
+    "content": "---\nname: superpowers-subagent-development\ndescription: Use when executing implementation plans with independent tasks in the current session\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Subagent-Driven Development\n\nExecute plan by dispatching fresh subagent per task, with two-stage review after each: spec compliance review first, then code quality review.\n\n**Core principle:** Fresh subagent per task + two-stage review (spec then quality) = high quality, fast iteration\n\n## When to Use\n\n- Have implementation plan with mostly independent tasks\n- Want to stay in this session (no context switch)\n- Need fresh context per task (no confusion)\n\n**vs. Executing Plans (parallel session):**\n- Same session (no context switch)\n- Fresh subagent per task (no context pollution)\n- Two-stage review after each task\n- Faster iteration (no human-in-loop between tasks)\n\n## The Process\n\n1. **Read plan, extract all tasks with full text, create TodoWrite**\n\n2. **Per Task:**\n   - Dispatch implementer subagent with full task text + context\n   - Implementer implements, tests, commits, self-reviews\n   - Dispatch spec reviewer subagent\n   - If spec issues found → Implementer fixes → Re-review\n   - Dispatch code quality reviewer subagent\n   - If quality issues found → Implementer fixes → Re-review\n   - Mark task complete\n\n3. **After all tasks:**\n   - Dispatch final code reviewer for entire implementation\n   - Use finishing-a-development-branch skill\n\n## Advantages\n\n**vs. Manual execution:**\n- Subagents follow TDD naturally\n- Fresh context per task (no confusion)\n- Parallel-safe (subagents don't interfere)\n\n**Quality gates:**\n- Self-review catches issues before handoff\n- Two-stage review: spec compliance, then code quality\n- Review loops ensure fixes actually work\n\n## Red Flags\n\n**Never:**\n- Skip reviews (spec compliance OR code quality)\n- Proceed with unfixed issues\n- Dispatch multiple implementation subagents in parallel\n- Make subagent read plan file (provide full text instead)\n- **Start code quality review before spec compliance is approved**\n- Move to next task while either review has open issues\n\n**If subagent asks questions:**\n- Answer clearly and completely\n- Provide additional context if needed\n- Don't rush them into implementation\n\n**If reviewer finds issues:**\n- Implementer (same subagent) fixes them\n- Reviewer reviews again\n- Repeat until approved\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "cockroachdb-commit-helper",
+    "title": "cockroachdb-commit-helper",
+    "title_ko": "cockroachdb-commit-helper",
+    "description": "Help create git commits and PRs with properly formatted messages and release notes following CockroachDB conventions. Use when committing changes or creating pull requests.",
+    "description_ko": null,
+    "source_url": "https://github.com/cockroachdb/cockroach",
+    "repo_url": "https://github.com/cockroachdb/cockroach",
+    "author": "CockroachDB",
+    "license": "MIT",
+    "stars": 31771,
+    "tags": [
+      "Git",
+      "Commit"
+    ],
+    "last_updated_at": "2026-01-23T14:56:18.990Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-23T14:56:18.990Z",
+    "updated_at": "2026-01-23T14:56:18.990Z",
+    "content": "---\nname: cockroachdb-commit-helper\ndescription: Help create git commits and PRs with properly formatted messages and release notes following CockroachDB conventions. Use when committing changes or creating pull requests.\nauthor: cockroachdb\nrepo_url: https://github.com/cockroachdb/cockroach\n---\n\n# CockroachDB Commit Helper\n\nHelp the user create properly formatted commit messages and release notes that follow CockroachDB conventions.\n\n## Workflow\n\n1. **Analyze the changes**: Run `git diff --staged` or `git diff` to understand what was modified\n2. **Determine the package prefix**: Identify the primary package affected\n3. **Ask the user** for issue/epic number and release note category\n4. **Write the subject line**: Imperative mood, no period, under 72 characters\n5. **Write the body**: Explain the before/after, why the change was needed\n6. **Add issue references**: Include Resolves/Epic as appropriate\n7. **Write the release note**: Clear, user-focused description of the change\n8. **Create the commit** using the properly formatted message\n\n## Commit Message Structure\n\n```\npackage: imperative title without period\n\nDetailed explanation of what changed, why it changed, and\nhow it impacts users. Explain the problem that existed\nbefore and how this commit solves it.\n\nResolves: #123\nEpic: CRDB-357\n\nRelease note (category): Description of user-facing change\nin past or present tense.\n```\n\n**Key Requirements:**\n- **Must** include release note annotation (even if \"Release note: None\")\n- **Must** include issue or epic reference\n- **Must** separate subject from body with blank line\n- **Recommended** prefix subject with affected package/area\n\n## Release Note Categories\n\n- `backward-incompatible change` - Breaking changes to stable interfaces\n- `enterprise change` - Features requiring enterprise license\n- `ops change` - Commands/endpoints for operators\n- `cli change` - Commands for developers/contributors\n- `sql change` - SQL statements, functions, system catalogs\n- `ui change` - DB Console changes\n- `security update` - Security feature changes\n- `performance improvement` - Performance enhancements\n- `bug fix` - Problem fixes\n- `general change` - Changes that don't fit elsewhere\n\n## Issue References\n- `Resolves: #123` - Auto-closes issue on PR merge\n- `See also: #456, #789` - Cross-references issues\n- `Epic: CRDB-357` - Links to epic\n\n## Pull Request Guidelines\n- **Create PRs from your personal fork**, not directly on cockroachdb/cockroach\n- **Single-commit PRs**: PR title should match commit title, PR body should match commit body\n",
+    "content_ko": null,
+    "notes": []
+  }
+}
