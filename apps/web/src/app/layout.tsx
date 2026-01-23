@@ -6,6 +6,7 @@ import ThemeToggle from '@/components/ThemeToggle';
 import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
 import MobileNav from '@/components/MobileNav';
+import KeyboardShortcuts from '@/components/KeyboardShortcuts';
 import './globals.css';
 
 const siteUrl = 'https://ko-skills.pages.dev';
@@ -109,6 +110,13 @@ export default function RootLayout({
         />
         <ThemeProvider>
           <ToastProvider>
+            {/* Skip to content link for accessibility */}
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg focus:outline-none"
+            >
+              본문으로 건너뛰기
+            </a>
             <header className="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-40">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
                 <nav className="flex items-center justify-between">
@@ -133,7 +141,7 @@ export default function RootLayout({
                 </nav>
               </div>
             </header>
-            <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24 md:pb-8">{children}</main>
+            <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24 md:pb-8" tabIndex={-1}>{children}</main>
             <footer className="hidden md:block bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-auto">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center text-sm text-gray-500">
                 © 2026 Euiyun Kim
@@ -142,6 +150,7 @@ export default function RootLayout({
             <MobileNav />
             <ToastContainer />
             <ScrollToTop />
+            <KeyboardShortcuts />
           </ToastProvider>
         </ThemeProvider>
       </body>
