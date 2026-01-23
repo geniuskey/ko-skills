@@ -1,43 +1,42 @@
 import type { MetadataRoute } from 'next';
+import fs from 'fs';
+import path from 'path';
 
-const siteUrl = 'https://ko-skills.pages.dev';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ko-skills.pages.dev';
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Static pages
   const staticPages: MetadataRoute.Sitemap = [
     {
-      url: siteUrl,
+      url: `${siteUrl}${basePath}/`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 1,
     },
     {
-      url: `${siteUrl}/bookmarks`,
+      url: `${siteUrl}${basePath}/bookmarks/`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.5,
     },
   ];
 
-  // Fetch all skills for dynamic pages
+  // Read skills from static JSON file
   try {
-    const response = await fetch(
-      `${process.env.NEXT_PUBLIC_API_URL || 'https://ko-skills-worker.geniuskey.workers.dev'}/api/skills?limit=100`
-    );
+    const skillsPath = path.join(process.cwd(), 'public', 'data', 'skills.json');
+    const skillsData = JSON.parse(fs.readFileSync(skillsPath, 'utf-8'));
 
-    if (response.ok) {
-      const data = await response.json();
-      const skillPages: MetadataRoute.Sitemap = data.data.map((skill: { id: string; updated_at?: string }) => ({
-        url: `${siteUrl}/skill?id=${skill.id}`,
-        lastModified: skill.updated_at ? new Date(skill.updated_at) : new Date(),
-        changeFrequency: 'weekly' as const,
-        priority: 0.8,
-      }));
+    const skillPages: MetadataRoute.Sitemap = skillsData.data.map((skill: { id: string; updated_at?: string }) => ({
+      url: `${siteUrl}${basePath}/skill/?id=${skill.id}`,
+      lastModified: skill.updated_at ? new Date(skill.updated_at) : new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    }));
 
-      return [...staticPages, ...skillPages];
-    }
+    return [...staticPages, ...skillPages];
   } catch (error) {
-    console.error('Failed to fetch skills for sitemap:', error);
+    console.error('Failed to read skills for sitemap:', error);
   }
 
   return staticPages;

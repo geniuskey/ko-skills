@@ -3,13 +3,20 @@
 import { useState, useEffect, useCallback, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getSkillById, likeSkill } from '@/lib/api';
+import { getSkillById, likeSkill, getNotes } from '@/lib/api';
 import { isBookmarked as checkBookmarked, toggleBookmark } from '@/lib/bookmarks';
 import NoteEditor from '@/components/NoteEditor';
 import MarkdownViewer, { type ViewMode } from '@/components/MarkdownViewer';
 import CopyButton from '@/components/CopyButton';
 import ShareButtons from '@/components/ShareButtons';
 import type { SkillDetailResponse } from '@ko-skills/shared';
+
+interface Note {
+  id: number;
+  note: string;
+  created_at: string;
+  updated_at: string;
+}
 
 // Format stars count (e.g., 1234 -> 1.2k, 12345 -> 12.3k)
 function formatStars(stars: number): string {
@@ -26,12 +33,23 @@ function SkillDetailContent() {
   const id = searchParams.get('id');
 
   const [skill, setSkill] = useState<SkillDetailResponse['data'] | null>(null);
+  const [notes, setNotes] = useState<Note[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [isBookmarked, setIsBookmarked] = useState(false);
   const [likeLoading, setLikeLoading] = useState(false);
   const [contentLang, setContentLang] = useState<'ko' | 'en'>('ko');
   const [viewMode, setViewMode] = useState<ViewMode>('preview');
+
+  const fetchNotes = useCallback(async () => {
+    if (!id) return;
+    try {
+      const result = await getNotes(id);
+      setNotes(result.data);
+    } catch (err) {
+      console.error('Failed to load notes:', err);
+    }
+  }, [id]);
 
   const fetchSkill = useCallback(async () => {
     if (!id) {
@@ -44,12 +62,14 @@ function SkillDetailContent() {
       setSkill(result.data);
       // Check bookmark status from localStorage
       setIsBookmarked(checkBookmarked(id));
+      // Load notes from localStorage
+      await fetchNotes();
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to load skill');
     } finally {
       setLoading(false);
     }
-  }, [id]);
+  }, [id, fetchNotes]);
 
   useEffect(() => {
     fetchSkill();
@@ -315,7 +335,7 @@ function SkillDetailContent() {
 
       {/* Notes section */}
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
-        <NoteEditor skillId={skill.id} notes={skill.notes} onUpdate={fetchSkill} />
+        <NoteEditor skillId={skill.id} notes={notes} onUpdate={fetchNotes} />
       </div>
     </div>
   );

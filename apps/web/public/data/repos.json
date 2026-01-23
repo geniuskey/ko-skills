@@ -1,0 +1,136 @@
+{
+  "data": [
+    {
+      "repo_url": "https://github.com/anthropics/skills",
+      "repo_name": "anthropics/skills",
+      "skill_count": 15,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "repo_name": "github/awesome-copilot",
+      "skill_count": 13,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/metabase/metabase",
+      "repo_name": "metabase/metabase",
+      "skill_count": 8,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/leonardomso/33-js-concepts",
+      "repo_name": "leonardomso/33-js-concepts",
+      "skill_count": 6,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/tldraw/tldraw",
+      "repo_name": "tldraw/tldraw",
+      "skill_count": 6,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/langgenius/dify",
+      "repo_name": "langgenius/dify",
+      "skill_count": 4,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/vercel/next.js",
+      "repo_name": "vercel/next.js",
+      "skill_count": 4,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/ruvnet/claude-flow",
+      "repo_name": "ruvnet/claude-flow",
+      "skill_count": 2,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/agno-agi/agno",
+      "repo_name": "agno-agi/agno",
+      "skill_count": 2,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/anthropics/claude-code",
+      "repo_name": "anthropics/claude-code",
+      "skill_count": 2,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
+      "repo_name": "f/awesome-chatgpt-prompts",
+      "skill_count": 2,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/rustfs/rustfs",
+      "repo_name": "rustfs/rustfs",
+      "skill_count": 2,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/browser-use/browser-use",
+      "repo_name": "browser-use/browser-use",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/google-gemini/gemini-cli",
+      "repo_name": "google-gemini/gemini-cli",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/teambit/bit",
+      "repo_name": "teambit/bit",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/oven-sh/bun",
+      "repo_name": "oven-sh/bun",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/upstash/context7",
+      "repo_name": "upstash/context7",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/n8n-io/n8n",
+      "repo_name": "n8n-io/n8n",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/electron/electron",
+      "repo_name": "electron/electron",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/TryGhost/Ghost",
+      "repo_name": "TryGhost/Ghost",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/payloadcms/payload",
+      "repo_name": "payloadcms/payload",
+      "skill_count": 1,
+      "total_stars": 0
+    },
+    {
+      "repo_url": "https://github.com/getsentry/sentry",
+      "repo_name": "getsentry/sentry",
+      "skill_count": 1,
+      "total_stars": 0
+    }
+  ]
+}

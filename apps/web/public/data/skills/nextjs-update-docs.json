@@ -1,0 +1,24 @@
+{
+  "data": {
+    "id": "nextjs-update-docs",
+    "title": "nextjs-update-docs",
+    "title_ko": "nextjs-update-docs",
+    "description": "Guide for updating Next.js documentation based on code changes. Use when you need to update docs after modifying Next.js source code, creating new features, or fixing documentation issues.",
+    "description_ko": "코드 변경에 따른 Next.js 문서 업데이트 가이드입니다. Next.js 소스 코드 수정 후 문서 업데이트, 새 기능 생성, 또는 문서 이슈 수정 시 사용합니다.",
+    "source_url": "https://github.com/vercel/next.js",
+    "repo_url": "https://github.com/vercel/next.js",
+    "author": "Vercel",
+    "license": "MIT",
+    "stars": 0,
+    "last_updated_at": "2026-01-23T00:09:05.394Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-23T00:09:05.394Z",
+    "updated_at": "2026-01-23T00:09:05.394Z",
+    "content": "---\nname: nextjs-update-docs\ndescription: \"Guide for updating Next.js documentation based on code changes. Use when you need to update docs after modifying Next.js source code, creating new features, or fixing documentation issues.\"\n---\n\n# Next.js Documentation Updater\n\nHelps update Next.js documentation based on code changes.\n\n## Core Workflows\n\n### Analyze Changes\nReview what files changed on your branch using `git diff` and map them to documentation files.\n\n### Update Existing Docs\nModify documentation with user confirmation at each step:\n- Update props documentation\n- Document behavior changes\n- Update code examples\n\n### Scaffold New Features\nCreate documentation for entirely new features using appropriate templates and conventions.\n\n## Key Resources\n\nReference files to consult:\n- `references/DOC-CONVENTIONS.md` - Complete frontmatter and formatting rules\n- `references/CODE-TO-DOCS-MAPPING.md` - Source code to documentation mapping\n\n## Quick Actions\n\n1. Identify which documentation files correspond to your code changes\n2. Review and update API reference docs with proper formatting\n3. Create new guides or feature documentation\n4. Validate changes with linting and formatting checks\n\n## How to Start\n\n- Share your changes or PR description\n- Ask to analyze specific files on your branch\n- Follow the step-by-step documentation update process\n",
+    "content_ko": "---\nname: nextjs-update-docs\ndescription: \"코드 변경에 따른 Next.js 문서 업데이트 가이드입니다. Next.js 소스 코드 수정 후 문서 업데이트, 새 기능 생성, 또는 문서 이슈 수정 시 사용합니다.\"\n---\n\n# Next.js 문서 업데이터\n\n코드 변경에 따른 Next.js 문서 업데이트를 도와줍니다.\n\n## 핵심 워크플로우\n\n### 변경 사항 분석\n`git diff`를 사용하여 브랜치에서 변경된 파일을 검토하고 문서 파일에 매핑합니다.\n\n### 기존 문서 업데이트\n각 단계에서 사용자 확인을 받으며 문서를 수정합니다:\n- Props 문서 업데이트\n- 동작 변경 사항 문서화\n- 코드 예제 업데이트\n\n### 새 기능 스캐폴딩\n적절한 템플릿과 규칙을 사용하여 완전히 새로운 기능에 대한 문서를 생성합니다.\n\n## 주요 리소스\n\n참조할 파일:\n- `references/DOC-CONVENTIONS.md` - 완전한 프론트매터 및 포맷팅 규칙\n- `references/CODE-TO-DOCS-MAPPING.md` - 소스 코드에서 문서로의 매핑\n\n## 빠른 작업\n\n1. 코드 변경에 해당하는 문서 파일 식별\n2. 적절한 포맷팅으로 API 참조 문서 검토 및 업데이트\n3. 새 가이드 또는 기능 문서 생성\n4. 린팅 및 포맷팅 검사로 변경 사항 검증\n\n## 시작 방법\n\n- 변경 사항 또는 PR 설명 공유\n- 브랜치의 특정 파일 분석 요청\n- 단계별 문서 업데이트 프로세스 따르기\n",
+    "tags": [],
+    "notes": []
+  }
+}

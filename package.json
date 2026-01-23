@@ -9,6 +9,8 @@
     "build": "pnpm -r build",
     "build:web": "pnpm --filter @ko-skills/web build",
     "build:worker": "pnpm --filter @ko-skills/worker build",
+    "build:static": "node scripts/generate-static-data.js && pnpm --filter @ko-skills/web build",
+    "generate-data": "node scripts/generate-static-data.js",
     "lint": "eslint . --ext .ts,.tsx",
     "format": "prettier --write .",
     "test": "pnpm -r test",
