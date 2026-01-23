@@ -109,8 +109,66 @@ const repoMappings = {
   'claude-flow-pair-programming': { repo: 'ruvnet/claude-flow', author: 'ruvnet' },
 };
 
-function main() {
+// Default repo for skills without explicit mapping
+const DEFAULT_REPO = 'anthropics/skills';
+
+/**
+ * Fetch GitHub stars for a repository
+ */
+async function fetchGitHubStars(repoFullName) {
+  try {
+    const response = await fetch(`https://api.github.com/repos/${repoFullName}`, {
+      headers: {
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'ko-skills-generator',
+        ...(process.env.GITHUB_TOKEN ? { 'Authorization': `token ${process.env.GITHUB_TOKEN}` } : {}),
+      },
+    });
+
+    if (!response.ok) {
+      console.warn(`  Warning: Could not fetch stars for ${repoFullName} (${response.status})`);
+      return 0;
+    }
+
+    const data = await response.json();
+    return data.stargazers_count || 0;
+  } catch (error) {
+    console.warn(`  Warning: Error fetching stars for ${repoFullName}:`, error.message);
+    return 0;
+  }
+}
+
+/**
+ * Fetch stars for all unique repositories
+ */
+async function fetchAllRepoStars() {
+  // Collect unique repos
+  const uniqueRepos = new Set([DEFAULT_REPO]);
+  for (const mapping of Object.values(repoMappings)) {
+    uniqueRepos.add(mapping.repo);
+  }
+
+  console.log(`\nFetching GitHub stars for ${uniqueRepos.size} repositories...\n`);
+
+  const starsMap = new Map();
+
+  for (const repo of uniqueRepos) {
+    const stars = await fetchGitHubStars(repo);
+    starsMap.set(repo, stars);
+    console.log(`  ${repo}: ${stars.toLocaleString()} stars`);
+
+    // Small delay to avoid rate limiting
+    await new Promise(resolve => setTimeout(resolve, 100));
+  }
+
+  return starsMap;
+}
+
+async function main() {
   console.log('Generating static data for GitHub Pages...\n');
+
+  // Fetch GitHub stars first
+  const repoStarsMap = await fetchAllRepoStars();
 
   // Ensure output directory exists
   if (!fs.existsSync(OUTPUT_DIR)) {
@@ -131,7 +189,7 @@ function main() {
     ...koFiles.map(f => path.basename(f, '.md'))
   ]);
 
-  console.log(`Found ${skillIds.size} unique skills\n`);
+  console.log(`\nProcessing ${skillIds.size} skills...\n`);
 
   const skills = [];
   const skillDetails = {};
@@ -158,15 +216,20 @@ function main() {
 
     // Determine source URL and author
     const mapping = repoMappings[skillId];
-    let repoUrl = 'https://github.com/anthropics/skills';
-    let sourceUrl = `https://github.com/anthropics/skills/tree/main/skills/${skillId}`;
+    let repoName = DEFAULT_REPO;
+    let repoUrl = `https://github.com/${DEFAULT_REPO}`;
+    let sourceUrl = `https://github.com/${DEFAULT_REPO}/tree/main/skills/${skillId}`;
     let author = 'Anthropic';
 
     if (mapping) {
+      repoName = mapping.repo;
       repoUrl = `https://github.com/${mapping.repo}`;
       sourceUrl = `https://github.com/${mapping.repo}`;
       author = mapping.author;
     }
+
+    // Get stars from the fetched data
+    const stars = repoStarsMap.get(repoName) || 0;
 
     const skill = {
       id: skillId,
@@ -178,7 +241,7 @@ function main() {
       repo_url: repoUrl,
       author: author,
       license: 'MIT',
-      stars: 0,
+      stars: stars,
       last_updated_at: now,
       language_declared: 'ko',
       is_korean: true,
@@ -199,29 +262,32 @@ function main() {
       notes: [],
     };
 
-    console.log(`Processed: ${skillId}`);
+    console.log(`  ${skillId}: ${stars.toLocaleString()} stars (${author})`);
   }
 
-  // Sort by title_ko
-  skills.sort((a, b) => (a.title_ko || a.title).localeCompare(b.title_ko || b.title, 'ko'));
+  // Sort by stars (descending), then by title_ko
+  skills.sort((a, b) => {
+    if (b.stars !== a.stars) return b.stars - a.stars;
+    return (a.title_ko || a.title).localeCompare(b.title_ko || b.title, 'ko');
+  });
 
   // Generate repo list
   const repoMap = new Map();
   for (const skill of skills) {
     const repoUrl = skill.repo_url;
     if (!repoMap.has(repoUrl)) {
+      const repoName = repoUrl.replace('https://github.com/', '');
       repoMap.set(repoUrl, {
         repo_url: repoUrl,
-        repo_name: repoUrl.replace('https://github.com/', ''),
+        repo_name: repoName,
         skill_count: 0,
-        total_stars: 0,
+        total_stars: repoStarsMap.get(repoName) || 0,
       });
     }
     const repo = repoMap.get(repoUrl);
     repo.skill_count++;
-    repo.total_stars += skill.stars;
   }
-  const repos = Array.from(repoMap.values()).sort((a, b) => b.skill_count - a.skill_count);
+  const repos = Array.from(repoMap.values()).sort((a, b) => b.total_stars - a.total_stars);
 
   // Write skills list
   const skillsListOutput = {
@@ -257,7 +323,7 @@ function main() {
     JSON.stringify({ data: repos }, null, 2)
   );
 
-  console.log('\n---');
+  console.log('\n' + '─'.repeat(50));
   console.log(`Generated ${skills.length} skills`);
   console.log(`Output directory: ${OUTPUT_DIR}`);
   console.log('Files:');
@@ -266,4 +332,4 @@ function main() {
   console.log('  - repos.json');
 }
 
-main();
+main().catch(console.error);
