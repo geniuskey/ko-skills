@@ -7,6 +7,7 @@ import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
 import MobileNav from '@/components/MobileNav';
 import KeyboardShortcuts from '@/components/KeyboardShortcuts';
+import InstallPrompt from '@/components/InstallPrompt';
 import './globals.css';
 
 const siteUrl = 'https://ko-skills.pages.dev';
@@ -89,6 +90,16 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
+        {/* PWA Meta Tags */}
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#3b82f6" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="apple-mobile-web-app-title" content="Ko-Skills" />
+        <link rel="apple-touch-icon" href="/icons/icon-192x192.svg" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="msapplication-TileColor" content="#3b82f6" />
+        <meta name="msapplication-tap-highlight" content="no" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -151,6 +162,7 @@ export default function RootLayout({
             <ToastContainer />
             <ScrollToTop />
             <KeyboardShortcuts />
+            <InstallPrompt />
           </ToastProvider>
         </ThemeProvider>
       </body>
