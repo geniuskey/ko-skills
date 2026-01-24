@@ -1,0 +1,6 @@
+name = "ko-skills"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "out"
+
+[vars]
+NEXT_PUBLIC_MODE = "static"

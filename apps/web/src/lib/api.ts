@@ -15,8 +15,6 @@ export {
   getRepos,
   getTags,
   getBookmarks,
-  isDynamicMode,
-  isStaticMode,
 } from './data';
 
 export type { SkillsParams, RepoInfo, TagInfo } from './data';
