@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { ThemeProvider } from '@/contexts/ThemeContext';
@@ -11,6 +12,8 @@ import MobileNav from '@/components/MobileNav';
 import KeyboardShortcuts from '@/components/KeyboardShortcuts';
 import InstallPrompt from '@/components/InstallPrompt';
 import './globals.css';
+
+const GA_TRACKING_ID = 'G-HP75SY6RD2';
 
 const siteUrl = 'https://ko-skills.pages.dev';
 
@@ -92,6 +95,19 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
+        {/* Google Analytics */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_TRACKING_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_TRACKING_ID}');
+          `}
+        </Script>
         {/* PWA Meta Tags */}
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#3b82f6" />
