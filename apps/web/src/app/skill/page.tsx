@@ -12,6 +12,7 @@ import CopyButton from '@/components/CopyButton';
 import ShareButtons from '@/components/ShareButtons';
 import RelatedSkills from '@/components/RelatedSkills';
 import SkillNavigation from '@/components/SkillNavigation';
+import InstallGuide from '@/components/InstallGuide';
 import type { SkillDetailResponse } from '@ko-skills/shared';
 
 interface Note {
@@ -259,6 +260,13 @@ function SkillDetailContent() {
               </svg>
               GitHub에서 보기
             </a>
+          </div>
+        )}
+
+        {/* Install guide */}
+        {skill.slug && (
+          <div className="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
+            <InstallGuide slug={skill.slug} />
           </div>
         )}
 
