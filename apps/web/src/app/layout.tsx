@@ -190,7 +190,11 @@ export default function RootLayout({
                 try {
                   var theme = localStorage.getItem('theme') || 'system';
                   var isDark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-                  if (isDark) document.documentElement.classList.add('dark');
+                  if (isDark) {
+                    document.documentElement.classList.add('dark');
+                  } else {
+                    document.documentElement.classList.remove('dark');
+                  }
                 } catch (e) {}
               })();
             `,
@@ -217,12 +221,6 @@ export default function RootLayout({
                     </Suspense>
                   </div>
                   <div className="flex items-center gap-4 ml-auto">
-                    <Link
-                      href="/"
-                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
-                    >
-                      홈
-                    </Link>
                     <Link
                       href="/bookmarks"
                       className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
