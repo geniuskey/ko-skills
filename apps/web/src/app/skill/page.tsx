@@ -264,9 +264,9 @@ function SkillDetailContent() {
         )}
 
         {/* Install guide */}
-        {skill.slug && (
+        {skill.repo_url && (
           <div className="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
-            <InstallGuide slug={skill.slug} />
+            <InstallGuide repo={skill.repo_url.replace('https://github.com/', '')} />
           </div>
         )}
 

@@ -3,22 +3,27 @@
 import { useState } from 'react';
 
 interface InstallGuideProps {
-  slug: string;
+  repo: string; // owner/repo format (e.g., "vercel/next.js")
 }
 
-export default function InstallGuide({ slug }: InstallGuideProps) {
+export default function InstallGuide({ repo }: InstallGuideProps) {
   const [copied, setCopied] = useState<string | null>(null);
 
   const commands = [
     {
       id: 'npx',
       label: 'npx',
-      command: `npx @anthropic-ai/skills add ${slug}`,
+      command: `npx skills add ${repo}`,
     },
     {
-      id: 'claude',
-      label: 'Claude Code',
-      command: `/skill add ${slug}`,
+      id: 'bunx',
+      label: 'bunx',
+      command: `bunx skills add ${repo}`,
+    },
+    {
+      id: 'pnpm',
+      label: 'pnpm',
+      command: `pnpm dlx skills add ${repo}`,
     },
   ];
 
