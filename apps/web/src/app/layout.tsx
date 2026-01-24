@@ -22,10 +22,25 @@ export const metadata: Metadata = {
     default: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
     template: '%s | Ko-Skills',
   },
-  description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 프론트엔드 디자인, 코드 리뷰, Git 워크플로우, 브라우저 자동화 등 70개 이상의 스킬을 검색하고 활용하세요.',
-  keywords: ['AI 에이전트', '스킬', 'Claude', 'ChatGPT', 'Gemini', '프롬프트', '한국어', '개발 도구', 'MCP', 'Skills'],
+  description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 프론트엔드 디자인, 코드 리뷰, Git 워크플로우, 브라우저 자동화 등 99개 이상의 스킬을 검색하고 활용하세요.',
+  keywords: [
+    'AI 에이전트',
+    'AI Skills',
+    'Claude Skills',
+    'ChatGPT 프롬프트',
+    'Gemini',
+    'MCP',
+    '한국어 AI 스킬',
+    '프롬프트 엔지니어링',
+    '개발 도구',
+    '코드 리뷰',
+    'Git 워크플로우',
+    '프론트엔드',
+    'AI 자동화',
+  ],
   authors: [{ name: 'Euiyun Kim' }],
   creator: 'Euiyun Kim',
+  publisher: 'Ko-Skills',
   metadataBase: new URL(siteUrl),
   openGraph: {
     type: 'website',
@@ -33,7 +48,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: 'Ko-Skills',
     title: 'Ko-Skills - AI 에이전트 스킬 라이브러리',
-    description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 70개 이상의 스킬을 검색하고 활용하세요.',
+    description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 고품질 한국어 스킬 모음. 99개 이상의 스킬을 검색하고 활용하세요.',
     images: [
       {
         url: '/og-image.png',
@@ -63,12 +78,15 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteUrl,
   },
+  category: 'technology',
+  classification: 'AI Tools',
 };
 
 // JSON-LD Structured Data for WebSite
-const jsonLd = {
+const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
+  '@id': `${siteUrl}/#website`,
   name: 'Ko-Skills',
   description: 'AI 에이전트를 위한 고품질 한국어 스킬 라이브러리',
   url: siteUrl,
@@ -85,6 +103,39 @@ const jsonLd = {
     name: 'Euiyun Kim',
   },
   inLanguage: 'ko-KR',
+};
+
+// JSON-LD for SoftwareApplication (the skill library itself)
+const softwareJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  '@id': `${siteUrl}/#application`,
+  name: 'Ko-Skills',
+  description: 'Claude, ChatGPT, Gemini 등 AI 에이전트를 위한 한국어 스킬 라이브러리',
+  url: siteUrl,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'Web',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'KRW',
+  },
+  author: {
+    '@type': 'Person',
+    name: 'Euiyun Kim',
+  },
+  inLanguage: 'ko-KR',
+};
+
+// JSON-LD for ItemList (collection of skills)
+const itemListJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  '@id': `${siteUrl}/#skills`,
+  name: 'AI 에이전트 스킬 목록',
+  description: '99개 이상의 고품질 한국어 AI 스킬',
+  numberOfItems: 99,
+  itemListOrder: 'https://schema.org/ItemListOrderDescending',
 };
 
 export default function RootLayout({
@@ -119,7 +170,7 @@ export default function RootLayout({
         <meta name="msapplication-tap-highlight" content="no" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([websiteJsonLd, softwareJsonLd, itemListJsonLd]) }}
         />
       </head>
       <body className="min-h-screen bg-gray-50 dark:bg-gray-900" suppressHydrationWarning>

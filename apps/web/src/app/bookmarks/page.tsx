@@ -6,6 +6,9 @@ import { getBookmarks, removeBookmark, type LocalBookmark } from '@/lib/bookmark
 import { getSkillById } from '@/lib/api';
 import type { Skill } from '@ko-skills/shared';
 
+// Note: Metadata must be in a separate file for client components
+// See bookmarks/metadata.ts
+
 interface BookmarkWithSkill extends LocalBookmark {
   skill?: Skill;
 }
