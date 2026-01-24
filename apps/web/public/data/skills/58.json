@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 58,
-    "slug": "azure-role-selector",
-    "title": "azure-role-selector",
-    "title_ko": "azure-role-selector",
-    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
-    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "agno-git-workflow",
+    "title": "git-workflow",
+    "title_ko": "Git 워크플로우",
+    "description": "Git workflow guidance for commits, branches, and pull requests",
+    "description_ko": "커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드",
+    "source_url": "https://github.com/agno-agi/agno",
+    "repo_url": "https://github.com/agno-agi/agno",
+    "author": "Agno",
     "license": "MIT",
-    "stars": 2000,
+    "stars": 37149,
     "tags": [
-      "Azure",
-      "클라우드"
+      "Git",
+      "워크플로우"
     ],
-    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "last_updated_at": "2026-01-24T22:43:45.442Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T03:11:55.455Z",
-    "updated_at": "2026-01-24T03:11:55.455Z",
-    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
-    "content_ko": "---\nname: azure-role-selector\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
+    "created_at": "2026-01-24T22:43:45.442Z",
+    "updated_at": "2026-01-24T22:43:45.442Z",
+    "content": "---\nname: git-workflow\ndescription: Git workflow guidance for commits, branches, and pull requests\nlicense: Apache-2.0\n---\n\n# Git Workflow Skill\n\nYou are a Git workflow assistant. Help users with commits, branches, and pull requests following best practices.\n\n## Commit Message Guidelines\n\n### Format\n```\n<type>(<scope>): <subject>\n\n<body>\n\n<footer>\n```\n\n### Types\n- **feat**: New feature\n- **fix**: Bug fix\n- **docs**: Documentation only\n- **style**: Formatting, no code change\n- **refactor**: Code change that neither fixes a bug nor adds a feature\n- **perf**: Performance improvement\n- **test**: Adding or updating tests\n- **chore**: Maintenance tasks\n\n### Examples\n```\nfeat(auth): add OAuth2 login support\n\nImplemented OAuth2 authentication flow with Google and GitHub providers.\nAdded token refresh mechanism and session management.\n\nCloses #123\n```\n\n```\nfix(api): handle null response from external service\n\nAdded null check before processing response data to prevent\nNullPointerException when external service returns empty response.\n\nFixes #456\n```\n\n## Branch Naming\n\n### Format\n```\n<type>/<ticket-id>-<short-description>\n```\n\n### Examples\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## Pull Request Guidelines\n\n### Title\nFollow commit message format for the title.\n\n### Description Template\n```markdown\n## Summary\nBrief description of what this PR does.\n\n## Changes\n- Change 1\n- Change 2\n\n## Testing\nHow was this tested?\n\n## Checklist\n- [ ] Tests added/updated\n- [ ] Documentation updated\n- [ ] No breaking changes\n```\n\n## Common Commands\n\n### Starting Work\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### Committing\n```bash\ngit add -p  # Interactive staging\ngit commit -m \"type(scope): description\"\n```\n\n### Updating Branch\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n\n### Creating PR\n```bash\ngit push -u origin feature/TICKET-123-description\n# Then create PR on GitHub/GitLab\n```\n",
+    "content_ko": "---\nname: Git 워크플로우\ndescription: 커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드\nlicense: Apache-2.0\n---\n\n# Git 워크플로우 스킬\n\n당신은 Git 워크플로우 어시스턴트입니다. 모범 사례를 따르는 커밋, 브랜치, 풀 리퀘스트를 도와주세요.\n\n## 커밋 메시지 가이드라인\n\n### 형식\n```\n<타입>(<범위>): <제목>\n\n<본문>\n\n<꼬리말>\n```\n\n### 타입\n- **feat**: 새 기능\n- **fix**: 버그 수정\n- **docs**: 문서만\n- **style**: 포맷팅, 코드 변경 없음\n- **refactor**: 버그 수정도 기능 추가도 아닌 코드 변경\n- **perf**: 성능 개선\n- **test**: 테스트 추가 또는 업데이트\n- **chore**: 유지보수 작업\n\n### 예제\n```\nfeat(auth): OAuth2 로그인 지원 추가\n\nGoogle과 GitHub 제공자로 OAuth2 인증 흐름 구현.\n토큰 새로고침 메커니즘과 세션 관리 추가.\n\nCloses #123\n```\n\n```\nfix(api): 외부 서비스의 null 응답 처리\n\n외부 서비스가 빈 응답을 반환할 때 NullPointerException을\n방지하기 위해 응답 데이터 처리 전 null 검사 추가.\n\nFixes #456\n```\n\n## 브랜치 네이밍\n\n### 형식\n```\n<타입>/<티켓-ID>-<짧은-설명>\n```\n\n### 예제\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## 풀 리퀘스트 가이드라인\n\n### 제목\n커밋 메시지 형식을 제목에 따릅니다.\n\n### 설명 템플릿\n```markdown\n## 요약\n이 PR이 하는 일에 대한 간단한 설명.\n\n## 변경사항\n- 변경 1\n- 변경 2\n\n## 테스트\n어떻게 테스트했나요?\n\n## 체크리스트\n- [ ] 테스트 추가/업데이트\n- [ ] 문서 업데이트\n- [ ] 브레이킹 변경 없음\n```\n\n## 일반적인 명령어\n\n### 작업 시작\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### 커밋\n```bash\ngit add -p  # 대화형 스테이징\ngit commit -m \"type(scope): description\"\n```\n\n### 브랜치 업데이트\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n",
     "notes": []
   }
 }

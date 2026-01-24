@@ -136,6 +136,8 @@ const repoMappings = {
   'resume-matcher-nextjs-performance': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
   'resume-matcher-tailwind-patterns': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
   'resume-matcher-navigator': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
+  // supabase/agent-skills
+  'supabase-postgres-best-practices': { repo: 'supabase/agent-skills', author: 'Supabase' },
 };
 
 // Default repo for skills without explicit mapping
@@ -285,6 +287,8 @@ const skillTags = {
   'resume-matcher-nextjs-performance': ['Next.js', '성능'],
   'resume-matcher-tailwind-patterns': ['Tailwind', 'CSS'],
   'resume-matcher-navigator': ['탐색', '구조'],
+  // supabase/agent-skills
+  'supabase-postgres-best-practices': ['데이터베이스', 'PostgreSQL', 'Supabase'],
 };
 
 // Infer tags from skill ID if not explicitly mapped
@@ -335,6 +339,7 @@ const FALLBACK_STARS = {
   'remotion-dev/remotion': 22000,
   'nrwl/nx': 25000,
   'srbhr/Resume-Matcher': 6000,
+  'supabase/agent-skills': 500,
 };
 
 /**

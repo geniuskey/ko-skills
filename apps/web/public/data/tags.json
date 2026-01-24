@@ -41,11 +41,15 @@
       "count": 4
     },
     {
-      "name": "Azure",
+      "name": "Web",
       "count": 4
     },
     {
-      "name": "Web",
+      "name": "데이터베이스",
+      "count": 4
+    },
+    {
+      "name": "Azure",
       "count": 4
     },
     {
@@ -53,23 +57,19 @@
       "count": 3
     },
     {
-      "name": "Next.js",
-      "count": 3
-    },
-    {
       "name": "검색",
       "count": 3
     },
     {
-      "name": "데이터베이스",
-      "count": 3
-    },
-    {
-      "name": "생성",
+      "name": "Next.js",
       "count": 3
     },
     {
       "name": "자동화",
+      "count": 3
+    },
+    {
+      "name": "생성",
       "count": 3
     },
     {
@@ -78,6 +78,10 @@
     },
     {
       "name": "학습",
+      "count": 2
+    },
+    {
+      "name": "AI",
       "count": 2
     },
     {
@@ -97,11 +101,11 @@
       "count": 2
     },
     {
-      "name": "모니터링",
+      "name": "Issue",
       "count": 2
     },
     {
-      "name": "Issue",
+      "name": "모니터링",
       "count": 2
     },
     {
@@ -110,14 +114,6 @@
     },
     {
       "name": "Python",
-      "count": 2
-    },
-    {
-      "name": "클라우드",
-      "count": 2
-    },
-    {
-      "name": "AI",
       "count": 2
     },
     {
@@ -133,15 +129,15 @@
       "count": 2
     },
     {
-      "name": "React",
-      "count": 1
+      "name": "클라우드",
+      "count": 2
     },
     {
       "name": "프롬프트",
       "count": 1
     },
     {
-      "name": "Electron",
+      "name": "React",
       "count": 1
     },
     {
@@ -157,7 +153,15 @@
       "count": 1
     },
     {
+      "name": "Electron",
+      "count": 1
+    },
+    {
       "name": "Bun",
+      "count": 1
+    },
+    {
+      "name": "브라우저",
       "count": 1
     },
     {
@@ -166,118 +170,6 @@
     },
     {
       "name": "SEO",
-      "count": 1
-    },
-    {
-      "name": "이벤트",
-      "count": 1
-    },
-    {
-      "name": "리뷰",
-      "count": 1
-    },
-    {
-      "name": "스키마",
-      "count": 1
-    },
-    {
-      "name": "E2E",
-      "count": 1
-    },
-    {
-      "name": "예제",
-      "count": 1
-    },
-    {
-      "name": "단위테스트",
-      "count": 1
-    },
-    {
-      "name": "CMS",
-      "count": 1
-    },
-    {
-      "name": "Backport",
-      "count": 1
-    },
-    {
-      "name": "Commit",
-      "count": 1
-    },
-    {
-      "name": "브라우저",
-      "count": 1
-    },
-    {
-      "name": "Nx",
-      "count": 1
-    },
-    {
-      "name": "비디오",
-      "count": 1
-    },
-    {
-      "name": "CLI",
-      "count": 1
-    },
-    {
-      "name": "UI",
-      "count": 1
-    },
-    {
-      "name": "FastAPI",
-      "count": 1
-    },
-    {
-      "name": "탐색",
-      "count": 1
-    },
-    {
-      "name": "구조",
-      "count": 1
-    },
-    {
-      "name": "성능",
-      "count": 1
-    },
-    {
-      "name": "Tailwind",
-      "count": 1
-    },
-    {
-      "name": "CSS",
-      "count": 1
-    },
-    {
-      "name": "감사",
-      "count": 1
-    },
-    {
-      "name": "워크플로우",
-      "count": 1
-    },
-    {
-      "name": "레퍼런스",
-      "count": 1
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "NuGet",
-      "count": 1
-    },
-    {
-      "name": "Snowflake",
-      "count": 1
-    },
-    {
-      "name": "확장",
-      "count": 1
-    },
-    {
-      "name": "페어프로그래밍",
       "count": 1
     },
     {
@@ -325,6 +217,50 @@
       "count": 1
     },
     {
+      "name": "테마",
+      "count": 1
+    },
+    {
+      "name": "빌더",
+      "count": 1
+    },
+    {
+      "name": "Excel",
+      "count": 1
+    },
+    {
+      "name": "이벤트",
+      "count": 1
+    },
+    {
+      "name": "리뷰",
+      "count": 1
+    },
+    {
+      "name": "스키마",
+      "count": 1
+    },
+    {
+      "name": "E2E",
+      "count": 1
+    },
+    {
+      "name": "예제",
+      "count": 1
+    },
+    {
+      "name": "단위테스트",
+      "count": 1
+    },
+    {
+      "name": "CMS",
+      "count": 1
+    },
+    {
+      "name": "워크플로우",
+      "count": 1
+    },
+    {
       "name": "브레인스토밍",
       "count": 1
     },
@@ -369,15 +305,87 @@
       "count": 1
     },
     {
-      "name": "테마",
+      "name": "Backport",
       "count": 1
     },
     {
-      "name": "빌더",
+      "name": "Commit",
       "count": 1
     },
     {
-      "name": "Excel",
+      "name": "감사",
+      "count": 1
+    },
+    {
+      "name": "비디오",
+      "count": 1
+    },
+    {
+      "name": "Nx",
+      "count": 1
+    },
+    {
+      "name": "UI",
+      "count": 1
+    },
+    {
+      "name": "FastAPI",
+      "count": 1
+    },
+    {
+      "name": "탐색",
+      "count": 1
+    },
+    {
+      "name": "구조",
+      "count": 1
+    },
+    {
+      "name": "성능",
+      "count": 1
+    },
+    {
+      "name": "Tailwind",
+      "count": 1
+    },
+    {
+      "name": "CSS",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "확장",
+      "count": 1
+    },
+    {
+      "name": "CLI",
+      "count": 1
+    },
+    {
+      "name": "페어프로그래밍",
+      "count": 1
+    },
+    {
+      "name": "PostgreSQL",
+      "count": 1
+    },
+    {
+      "name": "Supabase",
       "count": 1
     }
   ]

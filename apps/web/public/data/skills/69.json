@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 69,
-    "slug": "context7-docs-lookup",
-    "title": "context7-docs-lookup",
-    "title_ko": "context7-docs-lookup",
-    "description": "Fetches current documentation for libraries, frameworks, and APIs using Context7 MCP. Use instead of relying on training data when answering setup, configuration, or API questions about specific libraries.",
-    "description_ko": "Context7 MCP를 사용하여 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다. 특정 라이브러리의 설정, 구성, API 질문에 답할 때 훈련 데이터 대신 사용합니다.",
-    "source_url": "https://github.com/upstash/context7",
-    "repo_url": "https://github.com/upstash/context7",
-    "author": "Upstash",
+    "slug": "superpowers-writing-plans",
+    "title": "superpowers-writing-plans",
+    "title_ko": "superpowers-writing-plans",
+    "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+    "description_ko": null,
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 1000,
+    "stars": 35244,
     "tags": [
-      "문서",
-      "검색"
+      "계획",
+      "작성"
     ],
-    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "last_updated_at": "2026-01-24T22:43:45.442Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T03:11:55.455Z",
-    "updated_at": "2026-01-24T03:11:55.455Z",
-    "content": "---\nname: context7-docs-lookup\ndescription: \"Fetches current documentation for libraries, frameworks, and APIs using Context7 MCP. Use instead of relying on training data when answering setup, configuration, or API questions about specific libraries.\"\n---\n\n# Context7 Documentation Lookup\n\nFetch current documentation for libraries, frameworks, and APIs rather than relying on training data.\n\n## When to Use\n\nActivate when users ask about:\n- Setup/configuration (\"How do I configure Next.js middleware?\")\n- Code involving libraries (\"Write a Prisma query for...\")\n- API references (\"What are the Supabase auth methods?\")\n- Specific frameworks (React, Vue, Svelte, Express, Tailwind, etc.)\n\n## Workflow\n\n### Step 1: Identify the Library\n```\nresolve-library-id(\n  libraryName: \"library from question\",\n  query: \"user's full question\"\n)\n```\n\n### Step 2: Choose Best Match\nSelect from results based on:\n- Name accuracy\n- Benchmark scores (higher = better documentation quality)\n- Version specificity if mentioned\n\n### Step 3: Retrieve Documentation\n```\nquery-docs(\n  libraryId: \"selected-library-id\",\n  query: \"user's specific question\"\n)\n```\n\n### Step 4: Respond with Current Information\n- Incorporate fetched documentation\n- Include relevant code examples\n- Reference library versions when applicable\n\n## Key Principles\n\n### Specificity Matters\nPass the complete user question for optimal results.\n\n### Honor Version Requests\nIf users specify versions, use corresponding library IDs.\n\n### Prioritize Official Sources\nChoose primary packages over community alternatives when multiple options exist.\n\n## Supported Libraries\n\nCommon libraries with documentation available:\n- React, Vue, Svelte, Angular\n- Next.js, Nuxt, SvelteKit\n- Express, Fastify, Hono\n- Prisma, Drizzle, TypeORM\n- Tailwind CSS, shadcn/ui\n- Supabase, Firebase\n- And many more...\n",
-    "content_ko": "---\nname: context7-docs-lookup\ndescription: \"Context7 MCP를 사용하여 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다. 특정 라이브러리의 설정, 구성, API 질문에 답할 때 훈련 데이터 대신 사용합니다.\"\n---\n\n# Context7 문서 조회\n\n훈련 데이터에 의존하지 않고 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다.\n\n## 사용 시점\n\n사용자가 다음에 대해 질문할 때 활성화:\n- 설정/구성 (\"Next.js 미들웨어는 어떻게 구성하나요?\")\n- 라이브러리 관련 코드 (\"Prisma 쿼리를 작성해줘...\")\n- API 참조 (\"Supabase 인증 메서드는 뭐가 있나요?\")\n- 특정 프레임워크 (React, Vue, Svelte, Express, Tailwind 등)\n\n## 워크플로우\n\n### 1단계: 라이브러리 식별\n```\nresolve-library-id(\n  libraryName: \"질문에 나온 라이브러리\",\n  query: \"사용자의 전체 질문\"\n)\n```\n\n### 2단계: 최적 매치 선택\n다음을 기준으로 결과에서 선택:\n- 이름 정확도\n- 벤치마크 점수 (높을수록 문서 품질 좋음)\n- 언급된 경우 버전 특정성\n\n### 3단계: 문서 검색\n```\nquery-docs(\n  libraryId: \"선택된-라이브러리-id\",\n  query: \"사용자의 구체적 질문\"\n)\n```\n\n### 4단계: 최신 정보로 응답\n- 가져온 문서 내용 반영\n- 관련 코드 예제 포함\n- 해당 시 라이브러리 버전 참조\n\n## 핵심 원칙\n\n### 구체성이 중요\n최적의 결과를 위해 사용자 질문 전체를 전달.\n\n### 버전 요청 존중\n사용자가 버전을 지정하면 해당 라이브러리 ID 사용.\n\n### 공식 소스 우선\n여러 옵션이 있을 때 커뮤니티 대안보다 기본 패키지 선택.\n\n## 지원 라이브러리\n\n문서가 제공되는 일반적인 라이브러리:\n- React, Vue, Svelte, Angular\n- Next.js, Nuxt, SvelteKit\n- Express, Fastify, Hono\n- Prisma, Drizzle, TypeORM\n- Tailwind CSS, shadcn/ui\n- Supabase, Firebase\n- 그 외 다수...\n",
+    "created_at": "2026-01-24T22:43:45.442Z",
+    "updated_at": "2026-01-24T22:43:45.442Z",
+    "content": "---\nname: superpowers-writing-plans\ndescription: Use when you have a spec or requirements for a multi-step task, before touching code\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Writing Plans\n\n## Overview\n\nWrite comprehensive implementation plans assuming the engineer has zero context for our codebase. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.\n\n**Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`\n\n## Bite-Sized Task Granularity\n\n**Each step is one action (2-5 minutes):**\n- \"Write the failing test\" - step\n- \"Run it to make sure it fails\" - step\n- \"Implement the minimal code to make the test pass\" - step\n- \"Run the tests and make sure they pass\" - step\n- \"Commit\" - step\n\n## Plan Document Header\n\n```markdown\n# [Feature Name] Implementation Plan\n\n**Goal:** [One sentence describing what this builds]\n\n**Architecture:** [2-3 sentences about approach]\n\n**Tech Stack:** [Key technologies/libraries]\n\n---\n```\n\n## Task Structure\n\n```markdown\n### Task N: [Component Name]\n\n**Files:**\n- Create: `exact/path/to/file.py`\n- Modify: `exact/path/to/existing.py:123-145`\n- Test: `tests/exact/path/to/test.py`\n\n**Step 1: Write the failing test**\n\n[Code block with test]\n\n**Step 2: Run test to verify it fails**\n\nRun: `pytest tests/path/test.py::test_name -v`\nExpected: FAIL with \"function not defined\"\n\n**Step 3: Write minimal implementation**\n\n[Code block with implementation]\n\n**Step 4: Run test to verify it passes**\n\n**Step 5: Commit**\n```\n\n## Remember\n- Exact file paths always\n- Complete code in plan (not \"add validation\")\n- Exact commands with expected output\n- DRY, YAGNI, TDD, frequent commits\n\n## Execution Handoff\n\nAfter saving the plan, offer execution choice:\n\n**1. Subagent-Driven (this session)** - Dispatch fresh subagent per task, review between tasks\n\n**2. Parallel Session (separate)** - Open new session with executing-plans, batch execution with checkpoints\n",
+    "content_ko": null,
     "notes": []
   }
 }

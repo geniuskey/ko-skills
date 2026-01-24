@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 14,
-    "slug": "js-concept-workflow",
-    "title": "js-concept-workflow",
-    "title_ko": "js-concept-workflow",
-    "description": "Orchestrate five specialized skills to create comprehensive JavaScript concept documentation. Use for creating new concept pages or complete rewrites from research to publication.",
-    "description_ko": "포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다.",
-    "source_url": "https://github.com/leonardomso/33-js-concepts",
-    "repo_url": "https://github.com/leonardomso/33-js-concepts",
-    "author": "33 JS Concepts",
+    "slug": "bun-file-io",
+    "title": "bun-file-io",
+    "title_ko": "bun-file-io",
+    "description": "Use when working on file operations like reading, writing, scanning, or deleting files in Bun. Summarizes preferred file APIs and patterns. Notes when to use filesystem helpers for directories.",
+    "description_ko": "Bun 프로젝트에서 파일 읽기, 쓰기, 스캔, 삭제 등의 파일 작업 시 사용합니다. 선호되는 파일 API와 패턴을 요약하고 디렉토리용 파일시스템 헬퍼 사용 시점을 안내합니다.",
+    "source_url": "https://github.com/oven-sh/bun",
+    "repo_url": "https://github.com/oven-sh/bun",
+    "author": "Oven",
     "license": "MIT",
-    "stars": 65000,
+    "stars": 86692,
     "tags": [
-      "JavaScript",
-      "학습"
+      "빌드",
+      "Bun"
     ],
-    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "last_updated_at": "2026-01-24T22:43:45.442Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T03:11:55.455Z",
-    "updated_at": "2026-01-24T03:11:55.455Z",
-    "content": "---\nname: js-concept-workflow\ndescription: \"Orchestrate five specialized skills to create comprehensive JavaScript concept documentation. Use for creating new concept pages or complete rewrites from research to publication.\"\n---\n\n# JavaScript Concept Workflow\n\nOrchestrate five phases to create comprehensive JavaScript concept documentation.\n\n## When to Use\n\n- Creating entirely new concept pages\n- Complete rewrites of existing pages\n- NOT for partial updates (use individual skills)\n\n## Five-Phase Process\n\n### Phase 1: Resource Curation\nIdentify quality learning resources:\n- 2-4 MDN references\n- 4-6 articles\n- 3-4 videos\n- Verify all links\n- Write specific descriptions\n\n### Phase 2: Concept Writing\nProduce full documentation:\n- Frontmatter\n- Opening hook\n- Code examples\n- Learning objectives\n- Main content sections\n- Key takeaways\n- Knowledge checks\n- Related concepts\n\n### Phase 3: Test Writing\nGenerate comprehensive tests:\n- Cover all testable code examples\n- Organize by category\n- Include source line references\n- Follow Vitest patterns\n\n### Phase 4: Fact Checking\nVerify accuracy:\n- Execute code tests\n- Validate external links\n- Audit technical claims\n- Identify misconceptions\n\n### Phase 5: SEO Review\nOptimize for search:\n- Title (50-60 chars)\n- Meta description (150-160 chars)\n- Keyword placement\n- Content structure\n- Target score: 24+/27\n\n## Execution Flow\n\n```\nPhase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5\n(Research)  (Write)   (Test)   (Verify)  (Optimize)\n```\n\nEach phase depends on the previous one.\n\n## Time Investment\n\nTotal: 2-5 hours depending on concept complexity.\n",
-    "content_ko": "---\nname: js-concept-workflow\ndescription: \"포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다.\"\n---\n\n# JavaScript 개념 워크플로우\n\n포괄적인 JavaScript 개념 문서를 생성하기 위해 5단계를 조율합니다.\n\n## 사용 시점\n\n- 완전히 새로운 개념 페이지 생성\n- 기존 페이지의 완전 재작성\n- 부분 업데이트에는 사용하지 않음 (개별 스킬 사용)\n\n## 5단계 프로세스\n\n### 1단계: 리소스 큐레이션\n품질 높은 학습 자료 식별:\n- 2-4개 MDN 참조\n- 4-6개 아티클\n- 3-4개 비디오\n- 모든 링크 검증\n- 구체적인 설명 작성\n\n### 2단계: 개념 작성\n전체 문서 생성:\n- 프론트매터\n- 오프닝 훅\n- 코드 예제\n- 학습 목표\n- 주요 콘텐츠 섹션\n- 핵심 요점\n- 지식 확인\n- 관련 개념\n\n### 3단계: 테스트 작성\n포괄적인 테스트 생성:\n- 모든 테스트 가능한 코드 예제 커버\n- 카테고리별 구성\n- 소스 라인 참조 포함\n- Vitest 패턴 따르기\n\n### 4단계: 팩트 체크\n정확성 검증:\n- 코드 테스트 실행\n- 외부 링크 검증\n- 기술적 주장 감사\n- 오해 식별\n\n### 5단계: SEO 리뷰\n검색 최적화:\n- 제목 (50-60자)\n- 메타 설명 (150-160자)\n- 키워드 배치\n- 콘텐츠 구조\n- 목표 점수: 24+/27\n\n## 실행 흐름\n\n```\n1단계 → 2단계 → 3단계 → 4단계 → 5단계\n(리서치)  (작성)   (테스트)  (검증)  (최적화)\n```\n\n각 단계는 이전 단계에 의존합니다.\n\n## 소요 시간\n\n총: 개념 복잡도에 따라 2-5시간.\n",
+    "created_at": "2026-01-24T22:43:45.442Z",
+    "updated_at": "2026-01-24T22:43:45.442Z",
+    "content": "---\nname: bun-file-io\ndescription: \"Use when working on file operations like reading, writing, scanning, or deleting files in Bun. Summarizes preferred file APIs and patterns. Notes when to use filesystem helpers for directories.\"\n---\n\n# Bun File I/O\n\nPreferred file APIs and patterns for Bun projects.\n\n## When to Use\n\n- Editing file I/O or scans in Bun projects\n- Handling directory operations or external tools\n\n## Bun File APIs\n\n### Reading Files\n```typescript\n// Bun.file(path) is lazy; call methods to read\nconst file = Bun.file(path)\nawait file.text()        // Read as text\nawait file.json()        // Parse as JSON\nawait file.arrayBuffer() // Read as buffer\nawait file.bytes()       // Read as Uint8Array\nawait file.stream()      // Get ReadableStream\nawait file.exists()      // Check existence\n```\n\n### File Metadata\n```typescript\nfile.size  // File size in bytes\nfile.type  // MIME type\nfile.name  // File name\n```\n\n### Writing Files\n```typescript\n// Bun.write supports strings, buffers, Blobs, Responses, files\nawait Bun.write(dest, input)\n\n// For incremental writes\nconst writer = file.writer()\n```\n\n### Deleting Files\n```typescript\nawait Bun.file(path).delete()\n```\n\n### File Scanning with Glob\n```typescript\nconst glob = new Bun.Glob(\"**/*.ts\")\nconst files = await Array.fromAsync(\n  glob.scan({ cwd, absolute: true, onlyFiles: true, dot: false })\n)\n```\n\n### Running External Tools\n```typescript\nconst binary = Bun.which(\"tool-name\")\nconst proc = Bun.spawn([binary, ...args])\nconst output = await Bun.readableStreamToText(proc.stderr)\n```\n\n## When to Use node:fs\n\nUse `node:fs/promises` for directory operations:\n- `mkdir`, `readdir`\n- Recursive operations\n\n## Best Practices\n\n1. **Prefer Bun APIs over Node fs** for file access\n2. **Check existence** with `Bun.file(...).exists()` before reading\n3. **Use MIME checks** via `file.type` for binary/large files\n4. **Use Bun.Glob** + `Array.fromAsync` for file scans\n5. **Use path.join/resolve** for path manipulation\n6. **Prefer promise .catch()** over try/catch when possible\n",
+    "content_ko": "---\nname: bun-file-io\ndescription: \"Bun 프로젝트에서 파일 읽기, 쓰기, 스캔, 삭제 등의 파일 작업 시 사용합니다. 선호되는 파일 API와 패턴을 요약하고 디렉토리용 파일시스템 헬퍼 사용 시점을 안내합니다.\"\n---\n\n# Bun 파일 I/O\n\nBun 프로젝트를 위한 선호 파일 API와 패턴입니다.\n\n## 사용 시점\n\n- Bun 프로젝트에서 파일 I/O나 스캔 작업 편집 시\n- 디렉토리 작업이나 외부 도구 처리 시\n\n## Bun 파일 API\n\n### 파일 읽기\n```typescript\n// Bun.file(path)는 지연 로딩; 메서드 호출로 읽기\nconst file = Bun.file(path)\nawait file.text()        // 텍스트로 읽기\nawait file.json()        // JSON으로 파싱\nawait file.arrayBuffer() // 버퍼로 읽기\nawait file.bytes()       // Uint8Array로 읽기\nawait file.stream()      // ReadableStream 얻기\nawait file.exists()      // 존재 여부 확인\n```\n\n### 파일 메타데이터\n```typescript\nfile.size  // 파일 크기(바이트)\nfile.type  // MIME 타입\nfile.name  // 파일 이름\n```\n\n### 파일 쓰기\n```typescript\n// Bun.write는 문자열, 버퍼, Blob, Response, 파일 지원\nawait Bun.write(dest, input)\n\n// 증분 쓰기용\nconst writer = file.writer()\n```\n\n### 파일 삭제\n```typescript\nawait Bun.file(path).delete()\n```\n\n### Glob으로 파일 스캔\n```typescript\nconst glob = new Bun.Glob(\"**/*.ts\")\nconst files = await Array.fromAsync(\n  glob.scan({ cwd, absolute: true, onlyFiles: true, dot: false })\n)\n```\n\n### 외부 도구 실행\n```typescript\nconst binary = Bun.which(\"tool-name\")\nconst proc = Bun.spawn([binary, ...args])\nconst output = await Bun.readableStreamToText(proc.stderr)\n```\n\n## node:fs 사용 시점\n\n디렉토리 작업에는 `node:fs/promises` 사용:\n- `mkdir`, `readdir`\n- 재귀 작업\n\n## 모범 사례\n\n1. **파일 접근 시 Node fs보다 Bun API 선호**\n2. **읽기 전 `Bun.file(...).exists()`로 존재 여부 확인**\n3. **바이너리/대용량 파일은 `file.type`으로 MIME 확인**\n4. **파일 스캔 시 Bun.Glob + `Array.fromAsync` 사용**\n5. **경로 조작에 path.join/resolve 사용**\n6. **가능하면 try/catch 대신 promise .catch() 선호**\n",
     "notes": []
   }
 }

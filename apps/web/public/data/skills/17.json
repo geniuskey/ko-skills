@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 17,
-    "slug": "js-seo-review",
-    "title": "js-seo-review",
-    "title_ko": "js-seo-review",
-    "description": "Audit JavaScript concept documentation for search visibility. Evaluates title tags, meta descriptions, keyword placement, content structure, and internal linking.",
-    "description_ko": "JavaScript 개념 문서의 검색 가시성 감사입니다. 제목 태그, 메타 설명, 키워드 배치, 콘텐츠 구조, 내부 링크를 평가합니다.",
+    "slug": "js-fact-check",
+    "title": "js-fact-check",
+    "title_ko": "js-fact-check",
+    "description": "Verify technical accuracy of JavaScript concept pages. Check code examples, MDN/ECMAScript compliance, and external resources to prevent misinformation.",
+    "description_ko": "JavaScript 개념 페이지의 기술적 정확성 검증입니다. 코드 예제, MDN/ECMAScript 준수, 외부 리소스를 확인하여 잘못된 정보를 방지합니다.",
     "source_url": "https://github.com/leonardomso/33-js-concepts",
     "repo_url": "https://github.com/leonardomso/33-js-concepts",
     "author": "33 JS Concepts",
     "license": "MIT",
-    "stars": 65000,
+    "stars": 66184,
     "tags": [
       "JavaScript",
-      "SEO"
+      "학습"
     ],
-    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "last_updated_at": "2026-01-24T22:43:45.442Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T03:11:55.455Z",
-    "updated_at": "2026-01-24T03:11:55.455Z",
-    "content": "---\nname: js-seo-review\ndescription: \"Audit JavaScript concept documentation for search visibility. Evaluates title tags, meta descriptions, keyword placement, content structure, and internal linking.\"\n---\n\n# JavaScript SEO Audit\n\nSystematic SEO audit for JavaScript concept documentation.\n\n## Scoring Categories (30 points)\n\n| Category | Points |\n|----------|--------|\n| Title Tag | 4 |\n| Meta Description | 4 |\n| Keyword Placement | 5 |\n| Content Structure | 6 |\n| Featured Snippets | 4 |\n| Internal Linking | 4 |\n| Technical SEO | 3 |\n\n## Title Tag Standards (50-60 chars)\n\nFormula: `[Concept]: [What You'll Understand] in JavaScript`\n\nRequirements:\n- Primary keyword in opening half\n- \"in JavaScript\" at end\n- Compelling value proposition\n\n## Meta Description (150-160 chars)\n\n- Start with action verb (Learn/Understand/Discover)\n- Include primary + secondary keywords\n- Promise specific learnable outcomes\n\n## Content Structure\n\n- Opening questions\n- Early code examples (within 200 words)\n- \"What you'll learn\" info box\n- Concise paragraphs (2-4 sentences)\n- Minimum 1,500 words\n- Bolded terms on first mention\n\n## Featured Snippet Optimization\n\n| Type | Format |\n|------|--------|\n| Definition | 40-60 word paragraph under H2 |\n| How-to | Numbered steps |\n| Comparison | Table with clear headers |\n\n## Internal Linking\n\n- 3-5 body links to related concepts\n- Descriptive anchor text\n- Prerequisite warnings with links\n- Four-card Related Concepts section\n\n## Technical Requirements\n\n- Single H1 tag\n- Keywords in URL slug\n- Lowercase hyphenated URLs\n- Connected via at least one other page\n",
-    "content_ko": "---\nname: js-seo-review\ndescription: \"JavaScript 개념 문서의 검색 가시성 감사입니다. 제목 태그, 메타 설명, 키워드 배치, 콘텐츠 구조, 내부 링크를 평가합니다.\"\n---\n\n# JavaScript SEO 감사\n\nJavaScript 개념 문서를 위한 체계적인 SEO 감사입니다.\n\n## 점수 카테고리 (30점)\n\n| 카테고리 | 점수 |\n|---------|------|\n| 제목 태그 | 4 |\n| 메타 설명 | 4 |\n| 키워드 배치 | 5 |\n| 콘텐츠 구조 | 6 |\n| 추천 스니펫 | 4 |\n| 내부 링크 | 4 |\n| 기술 SEO | 3 |\n\n## 제목 태그 표준 (50-60자)\n\n공식: `[개념]: [이해할 내용] in JavaScript`\n\n요구사항:\n- 주요 키워드는 앞부분에\n- 끝에 \"in JavaScript\"\n- 설득력 있는 가치 제안\n\n## 메타 설명 (150-160자)\n\n- 행동 동사로 시작 (Learn/Understand/Discover)\n- 주요 + 보조 키워드 포함\n- 구체적인 학습 결과 약속\n\n## 콘텐츠 구조\n\n- 오프닝 질문\n- 초기 코드 예제 (200단어 이내)\n- \"배울 내용\" 정보 박스\n- 간결한 단락 (2-4문장)\n- 최소 1,500단어\n- 첫 언급 시 용어 굵게\n\n## 추천 스니펫 최적화\n\n| 유형 | 형식 |\n|------|------|\n| 정의 | H2 아래 40-60단어 단락 |\n| 방법 | 번호 매긴 단계 |\n| 비교 | 명확한 헤더가 있는 테이블 |\n\n## 내부 링크\n\n- 관련 개념으로 3-5개 본문 링크\n- 설명적 앵커 텍스트\n- 링크가 포함된 선행 요구사항 경고\n- 4개 카드 관련 개념 섹션\n\n## 기술 요구사항\n\n- 단일 H1 태그\n- URL 슬러그에 키워드\n- 소문자 하이픈 URL\n- 최소 하나의 다른 페이지에서 연결\n",
+    "created_at": "2026-01-24T22:43:45.442Z",
+    "updated_at": "2026-01-24T22:43:45.442Z",
+    "content": "---\nname: js-fact-check\ndescription: \"Verify technical accuracy of JavaScript concept pages. Check code examples, MDN/ECMAScript compliance, and external resources to prevent misinformation.\"\n---\n\n# JavaScript Fact Checker\n\nVerify technical accuracy in JavaScript documentation.\n\n## Five-Phase Methodology\n\n### Phase 1: Code Example Verification\n- Test all code blocks for correct output\n- Validate both \"correct\" (✓) and \"wrong\" (❌) examples\n- Run project test suite\n- Flag untested examples\n\n### Phase 2: MDN Documentation\n- Validate all MDN links (200 status)\n- Cross-reference API descriptions\n- Check for deprecated methods\n- Verify browser compatibility claims\n\n### Phase 3: ECMAScript Spec Compliance\nFor edge cases and behavioral claims:\n- Check against https://tc39.es/ecma262/\n- Focus on type coercion, equality, execution\n\n### Phase 4: External Resources\n- Confirm links load (no 404s)\n- Verify content accuracy\n- Check publication dates (prefer post-2015 for ES6+)\n- Flag paywalls or anti-patterns\n\n### Phase 5: Technical Claims Audit\nReview prose for:\n- Unsupported \"always/never\" claims\n- Unverified performance assertions\n- Vague browser behavior descriptions\n- Oversimplified comparisons\n\n## Common Misconceptions\n\n| Claim | Reality |\n|-------|---------|\n| \"typeof null is 'null'\" | Returns 'object' |\n| \"== only checks value\" | Performs type coercion |\n| \"const prevents mutation\" | Only prevents reassignment |\n| \"arrow functions have no this\" | They inherit from enclosing scope |\n\n## Report Template\n\n```markdown\n## Fact-Check Report\n\n### Code Examples\n- [ ] All examples tested\n- [ ] Output matches documentation\n\n### Links\n- [ ] MDN links valid\n- [ ] External links accessible\n\n### Technical Claims\n- [ ] No unsupported assertions\n- [ ] Spec-compliant descriptions\n```\n",
+    "content_ko": "---\nname: js-fact-check\ndescription: \"JavaScript 개념 페이지의 기술적 정확성 검증입니다. 코드 예제, MDN/ECMAScript 준수, 외부 리소스를 확인하여 잘못된 정보를 방지합니다.\"\n---\n\n# JavaScript 팩트 체커\n\nJavaScript 문서의 기술적 정확성을 검증합니다.\n\n## 5단계 방법론\n\n### 1단계: 코드 예제 검증\n- 모든 코드 블록의 정확한 출력 테스트\n- \"정답\" (✓)과 \"오답\" (❌) 예제 모두 검증\n- 프로젝트 테스트 스위트 실행\n- 테스트되지 않은 예제 플래그\n\n### 2단계: MDN 문서\n- 모든 MDN 링크 검증 (200 상태)\n- API 설명 교차 참조\n- 폐기된 메서드 확인\n- 브라우저 호환성 주장 검증\n\n### 3단계: ECMAScript 스펙 준수\n엣지 케이스와 동작 주장의 경우:\n- https://tc39.es/ecma262/ 확인\n- 타입 강제, 동등성, 실행에 집중\n\n### 4단계: 외부 리소스\n- 링크 로드 확인 (404 없음)\n- 콘텐츠 정확성 검증\n- 발행일 확인 (ES6+ 콘텐츠는 2015년 이후 선호)\n- 페이월이나 안티 패턴 플래그\n\n### 5단계: 기술적 주장 감사\n산문에서 다음 검토:\n- 지원되지 않는 \"항상/절대\" 주장\n- 검증되지 않은 성능 주장\n- 모호한 브라우저 동작 설명\n- 지나치게 단순화된 비교\n\n## 일반적인 오해\n\n| 주장 | 현실 |\n|------|------|\n| \"typeof null은 'null'\" | 'object' 반환 |\n| \"==는 값만 확인\" | 타입 강제 수행 |\n| \"const는 변경 방지\" | 재할당만 방지 |\n| \"화살표 함수는 this 없음\" | 둘러싸는 스코프에서 상속 |\n\n## 리포트 템플릿\n\n```markdown\n## 팩트 체크 리포트\n\n### 코드 예제\n- [ ] 모든 예제 테스트됨\n- [ ] 출력이 문서와 일치\n\n### 링크\n- [ ] MDN 링크 유효\n- [ ] 외부 링크 접근 가능\n\n### 기술적 주장\n- [ ] 지원되지 않는 주장 없음\n- [ ] 스펙 준수 설명\n```\n",
     "notes": []
   }
 }
