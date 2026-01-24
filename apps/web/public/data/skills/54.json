@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 54,
+    "slug": "anthropic-cookbook-audit",
+    "title": "anthropic-cookbook-audit",
+    "title_ko": "anthropic-cookbook-audit",
+    "description": "Audit an Anthropic Cookbook notebook based on a rubric. Use whenever a notebook review or audit is requested.",
+    "description_ko": null,
+    "source_url": "https://github.com/anthropics/claude-cookbooks",
+    "repo_url": "https://github.com/anthropics/claude-cookbooks",
+    "author": "Anthropic",
+    "license": "MIT",
+    "stars": 3000,
+    "tags": [
+      "문서",
+      "감사"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: anthropic-cookbook-audit\ndescription: Audit an Anthropic Cookbook notebook based on a rubric. Use whenever a notebook review or audit is requested.\nauthor: anthropics\nrepo_url: https://github.com/anthropics/claude-cookbooks\n---\n\n# Cookbook Audit\n\n## Instructions\n\nReview the requested Cookbook notebook using the style guide and rubric. Provide a score based on scoring guidelines and recommendations on improving the cookbook.\n\n## Workflow\n\n1. **Identify the notebook**: Ask user for path if not provided\n2. **Run automated checks**: Use validation script to catch technical issues\n3. **Review markdown output**: Check generated markdown for easier review\n4. **Manual review**: Evaluate against style guide and rubric\n5. **Score each dimension**: Apply scoring guidelines objectively\n6. **Generate report**: Follow the audit report format\n7. **Provide specific examples**: Show concrete improvements\n\n## Audit Report Format\n\n### Executive Summary\n- **Overall Score**: X/20\n- **Key Strengths** (2-3 bullet points)\n- **Critical Issues** (2-3 bullet points)\n\n### Detailed Scoring\n\n#### 1. Narrative Quality: X/5\n[Brief justification with specific examples]\n\n#### 2. Code Quality: X/5\n[Brief justification with specific examples]\n\n#### 3. Technical Accuracy: X/5\n[Brief justification with specific examples]\n\n#### 4. Actionability & Understanding: X/5\n[Brief justification with specific examples]\n\n### Specific Recommendations\n[Prioritized, actionable list of improvements]\n\n## Quick Reference Checklist\n\n**Introduction**\n- [ ] Hooks with the problem being solved\n- [ ] Explains why it matters\n- [ ] Lists learning objectives as bullet points\n- [ ] Focuses on value delivered, not machinery built\n\n**Prerequisites & Setup**\n- [ ] Lists required knowledge clearly\n- [ ] Uses %%capture for pip install\n- [ ] Uses dotenv.load_dotenv() not os.environ\n- [ ] Defines MODEL constant at top\n\n**Code Quality**\n- [ ] All code blocks have explanatory text before them\n- [ ] No hardcoded API keys\n- [ ] Comments explain \"why\" not \"what\"\n- [ ] Model name defined as constant\n\n**Conclusion**\n- [ ] Maps back to learning objectives\n- [ ] Summarizes what was accomplished\n- [ ] Suggests ways to apply lessons\n\n## Content Philosophy\n\nCookbooks are primarily action-oriented:\n- **Practical focus**: Show users how to accomplish specific tasks\n- **Problem-first framing**: Lead with the problem being solved\n- **Builder's perspective**: Written from the user's point of view\n- **Transferable knowledge**: Teach patterns that apply beyond the example\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

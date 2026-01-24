@@ -12,7 +12,7 @@ interface Note {
 }
 
 interface NoteEditorProps {
-  skillId: string;
+  skillId: number | string;
   notes: Note[];
   onUpdate: () => void;
 }

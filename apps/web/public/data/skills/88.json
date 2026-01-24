@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 88,
+    "slug": "superpowers-git-worktrees",
+    "title": "superpowers-git-worktrees",
+    "title_ko": "superpowers-git-worktrees",
+    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
+    "description_ko": null,
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
+    "license": "MIT",
+    "stars": 500,
+    "tags": [
+      "Git",
+      "Worktree"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: superpowers-git-worktrees\ndescription: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Using Git Worktrees\n\n## Overview\n\nGit worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching.\n\n**Core principle:** Systematic directory selection + safety verification = reliable isolation.\n\n## Directory Selection Process\n\n### 1. Check Existing Directories\n\n```bash\nls -d .worktrees 2>/dev/null     # Preferred (hidden)\nls -d worktrees 2>/dev/null      # Alternative\n```\n\n**If found:** Use that directory.\n\n### 2. Check CLAUDE.md/Project Config\n\nCheck for preference specified in project configuration.\n\n### 3. Ask User\n\nIf no directory exists and no preference specified, ask where to create worktrees.\n\n## Safety Verification\n\n**MUST verify directory is ignored before creating worktree:**\n\n```bash\ngit check-ignore -q .worktrees 2>/dev/null\n```\n\n**If NOT ignored:** Add to .gitignore and commit before proceeding.\n\n## Creation Steps\n\n### 1. Detect Project Name\n\n```bash\nproject=$(basename \"$(git rev-parse --show-toplevel)\")\n```\n\n### 2. Create Worktree\n\n```bash\ngit worktree add \"$path\" -b \"$BRANCH_NAME\"\ncd \"$path\"\n```\n\n### 3. Run Project Setup\n\nAuto-detect and run appropriate setup:\n- Node.js: `npm install`\n- Rust: `cargo build`\n- Python: `pip install -r requirements.txt`\n- Go: `go mod download`\n\n### 4. Verify Clean Baseline\n\nRun tests to ensure worktree starts clean.\n\n**If tests fail:** Report failures, ask whether to proceed or investigate.\n\n### 5. Report Location\n\n```\nWorktree ready at <full-path>\nTests passing (<N> tests, 0 failures)\nReady to implement <feature-name>\n```\n\n## Quick Reference\n\n| Situation | Action |\n|-----------|--------|\n| `.worktrees/` exists | Use it (verify ignored) |\n| `worktrees/` exists | Use it (verify ignored) |\n| Neither exists | Ask user |\n| Directory not ignored | Add to .gitignore + commit |\n| Tests fail during baseline | Report failures + ask |\n\n## Red Flags\n\n**Never:**\n- Create worktree without verifying it's ignored\n- Skip baseline test verification\n- Proceed with failing tests without asking\n- Assume directory location when ambiguous\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

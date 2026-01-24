@@ -1,7 +1,8 @@
 import { z } from 'zod';
 
 export const SkillSchema = z.object({
-  id: z.string(),
+  id: z.number().int(),
+  slug: z.string(),
   title: z.string(),
   title_ko: z.string().nullable(),
   description: z.string().nullable(),
@@ -31,18 +32,18 @@ export const SkillInsertSchema = SkillSchema.omit({
 });
 
 export const SkillTagSchema = z.object({
-  skill_id: z.string(),
+  skill_id: z.number().int(),
   tag: z.string(),
 });
 
 export const BookmarkSchema = z.object({
-  skill_id: z.string(),
+  skill_id: z.number().int(),
   created_at: z.string().datetime(),
 });
 
 export const NoteSchema = z.object({
   id: z.number().int(),
-  skill_id: z.string(),
+  skill_id: z.number().int(),
   note: z.string(),
   created_at: z.string().datetime(),
   updated_at: z.string().datetime(),

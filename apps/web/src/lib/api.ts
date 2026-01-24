@@ -24,12 +24,12 @@ export type { SkillsParams, RepoInfo, TagInfo } from './data';
 
 // Note: bookmarks are managed via lib/bookmarks.ts, imported functions kept for compatibility
 
-export async function addBookmark(_skillId: string): Promise<{ success: boolean }> {
+export async function addBookmark(_skillId: number | string): Promise<{ success: boolean }> {
   // Bookmarks are managed via lib/bookmarks.ts
   return { success: true };
 }
 
-export async function removeBookmark(_skillId: string): Promise<{ success: boolean }> {
+export async function removeBookmark(_skillId: number | string): Promise<{ success: boolean }> {
   // Bookmarks are managed via lib/bookmarks.ts
   return { success: true };
 }
@@ -39,7 +39,7 @@ const NOTES_STORAGE_KEY = 'ko-skills-notes';
 
 interface LocalNote {
   id: number;
-  skill_id: string;
+  skill_id: number;
   note: string;
   created_at: string;
   updated_at: string;
@@ -49,7 +49,13 @@ function getLocalNotes(): LocalNote[] {
   if (typeof window === 'undefined') return [];
   try {
     const data = localStorage.getItem(NOTES_STORAGE_KEY);
-    return data ? JSON.parse(data) : [];
+    if (!data) return [];
+    const notes = JSON.parse(data);
+    // Normalize old string IDs to numbers
+    return notes.map((n: { skill_id: string | number; id: number; note: string; created_at: string; updated_at: string }) => ({
+      ...n,
+      skill_id: typeof n.skill_id === 'string' ? parseInt(n.skill_id, 10) : n.skill_id,
+    }));
   } catch {
     return [];
   }
@@ -60,17 +66,19 @@ function saveLocalNotes(notes: LocalNote[]): void {
   localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(notes));
 }
 
-export async function getNotes(skillId: string) {
-  const notes = getLocalNotes().filter(n => n.skill_id === skillId);
+export async function getNotes(skillId: number | string) {
+  const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
+  const notes = getLocalNotes().filter(n => n.skill_id === numId);
   return { data: notes };
 }
 
-export async function createNote(skillId: string, note: string) {
+export async function createNote(skillId: number | string, note: string) {
+  const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
   const notes = getLocalNotes();
   const now = new Date().toISOString();
   const newNote: LocalNote = {
     id: Date.now(),
-    skill_id: skillId,
+    skill_id: numId,
     note,
     created_at: now,
     updated_at: now,
@@ -104,29 +112,34 @@ export async function deleteNote(noteId: number) {
 // Like functionality using localStorage
 const LIKES_STORAGE_KEY = 'ko-skills-likes';
 
-function getLikedSkillIds(): string[] {
+function getLikedSkillIds(): number[] {
   if (typeof window === 'undefined') return [];
   try {
     const data = localStorage.getItem(LIKES_STORAGE_KEY);
-    return data ? JSON.parse(data) : [];
+    if (!data) return [];
+    const ids = JSON.parse(data);
+    // Normalize old string IDs to numbers
+    return ids.map((id: string | number) => typeof id === 'string' ? parseInt(id, 10) : id);
   } catch {
     return [];
   }
 }
 
-function saveLikedSkillIds(ids: string[]): void {
+function saveLikedSkillIds(ids: number[]): void {
   if (typeof window === 'undefined') return;
   localStorage.setItem(LIKES_STORAGE_KEY, JSON.stringify(ids));
 }
 
-export function isLiked(skillId: string): boolean {
-  return getLikedSkillIds().includes(skillId);
+export function isLiked(skillId: number | string): boolean {
+  const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
+  return getLikedSkillIds().includes(numId);
 }
 
-export async function likeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
+export async function likeSkill(skillId: number | string): Promise<{ success: boolean; stars: number }> {
+  const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
   const liked = getLikedSkillIds();
-  if (!liked.includes(skillId)) {
-    liked.push(skillId);
+  if (!liked.includes(numId)) {
+    liked.push(numId);
     saveLikedSkillIds(liked);
   }
   // In static mode, we can't actually update the star count on the server
@@ -134,8 +147,9 @@ export async function likeSkill(skillId: string): Promise<{ success: boolean; st
   return { success: true, stars: liked.length };
 }
 
-export async function unlikeSkill(skillId: string): Promise<{ success: boolean; stars: number }> {
-  const liked = getLikedSkillIds().filter(id => id !== skillId);
+export async function unlikeSkill(skillId: number | string): Promise<{ success: boolean; stars: number }> {
+  const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
+  const liked = getLikedSkillIds().filter(id => id !== numId);
   saveLikedSkillIds(liked);
   return { success: true, stars: Math.max(0, liked.length) };
 }

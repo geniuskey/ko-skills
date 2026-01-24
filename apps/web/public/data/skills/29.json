@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 29,
+    "slug": "sentry-migration",
+    "title": "sentry-migration",
+    "title_ko": "sentry-migration",
+    "description": "Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.",
+    "description_ko": "Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.",
+    "source_url": "https://github.com/getsentry/sentry",
+    "repo_url": "https://github.com/getsentry/sentry",
+    "author": "Sentry",
+    "license": "MIT",
+    "stars": 42000,
+    "tags": [
+      "마이그레이션",
+      "모니터링"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: sentry-migration\ndescription: \"Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.\"\n---\n\n# Sentry Django Migration Guide\n\nHow to generate and manage Django database migrations in Sentry.\n\n## Creating Migrations\n\n### Basic Command\n```bash\nsentry django makemigrations\n```\n\n### Target Specific App\n```bash\nsentry django makemigrations app_name\n```\n\n### Empty Migration (for custom work)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## Important Guidelines\n\n### New Columns\nUse `db_default=<value>` rather than `default=<value>`:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# For nullable columns\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### Index Creation\nFor larger tables, set post-deployment flag to avoid timeout:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # Index creation may exceed 5s timeout\n```\n\n### Safe Field Deletion (Two-Step Process)\n\n**Step 1: Move to pending**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**Step 2: Delete (in next deployment)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### Safe Table Deletion\nUse `SafeDeleteModel` with same two-step approach.\n\n### Renaming\nAvoid direct renaming in PostgreSQL. Instead use:\n- `db_column` for field names\n- `Meta.db_table` for table names\n\n## Conflict Resolution\n\nWhen migration lockfile conflicts occur:\n```bash\nbin/update-migration <migration_name>\n```\n\nThis automatically:\n- Renames migrations\n- Updates dependencies\n- Resolves lockfile issues\n",
+    "content_ko": "---\nname: sentry-migration\ndescription: \"Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.\"\n---\n\n# Sentry Django 마이그레이션 가이드\n\nSentry에서 Django 데이터베이스 마이그레이션 생성 및 관리 방법입니다.\n\n## 마이그레이션 생성\n\n### 기본 명령\n```bash\nsentry django makemigrations\n```\n\n### 특정 앱 대상\n```bash\nsentry django makemigrations app_name\n```\n\n### 빈 마이그레이션 (커스텀 작업용)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## 중요 가이드라인\n\n### 새 컬럼\n`default=<value>` 대신 `db_default=<value>` 사용:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# nullable 컬럼의 경우\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### 인덱스 생성\n대형 테이블의 경우, 타임아웃 방지를 위해 배포 후 플래그 설정:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # 인덱스 생성이 5초 타임아웃 초과 가능\n```\n\n### 안전한 필드 삭제 (2단계 프로세스)\n\n**1단계: 대기 상태로 이동**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**2단계: 삭제 (다음 배포에서)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### 안전한 테이블 삭제\n동일한 2단계 접근방식으로 `SafeDeleteModel` 사용.\n\n### 이름 변경\nPostgreSQL에서 직접 이름 변경 피하기. 대신 사용:\n- 필드 이름은 `db_column`\n- 테이블 이름은 `Meta.db_table`\n\n## 충돌 해결\n\n마이그레이션 락파일 충돌 발생 시:\n```bash\nbin/update-migration <migration_name>\n```\n\n자동으로 수행되는 작업:\n- 마이그레이션 이름 변경\n- 의존성 업데이트\n- 락파일 이슈 해결\n",
+    "notes": []
+  }
+}

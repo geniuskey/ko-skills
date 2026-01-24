@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 93,
+    "slug": "superpowers-writing-plans",
+    "title": "superpowers-writing-plans",
+    "title_ko": "superpowers-writing-plans",
+    "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+    "description_ko": null,
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
+    "license": "MIT",
+    "stars": 500,
+    "tags": [
+      "계획",
+      "작성"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: superpowers-writing-plans\ndescription: Use when you have a spec or requirements for a multi-step task, before touching code\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Writing Plans\n\n## Overview\n\nWrite comprehensive implementation plans assuming the engineer has zero context for our codebase. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.\n\n**Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`\n\n## Bite-Sized Task Granularity\n\n**Each step is one action (2-5 minutes):**\n- \"Write the failing test\" - step\n- \"Run it to make sure it fails\" - step\n- \"Implement the minimal code to make the test pass\" - step\n- \"Run the tests and make sure they pass\" - step\n- \"Commit\" - step\n\n## Plan Document Header\n\n```markdown\n# [Feature Name] Implementation Plan\n\n**Goal:** [One sentence describing what this builds]\n\n**Architecture:** [2-3 sentences about approach]\n\n**Tech Stack:** [Key technologies/libraries]\n\n---\n```\n\n## Task Structure\n\n```markdown\n### Task N: [Component Name]\n\n**Files:**\n- Create: `exact/path/to/file.py`\n- Modify: `exact/path/to/existing.py:123-145`\n- Test: `tests/exact/path/to/test.py`\n\n**Step 1: Write the failing test**\n\n[Code block with test]\n\n**Step 2: Run test to verify it fails**\n\nRun: `pytest tests/path/test.py::test_name -v`\nExpected: FAIL with \"function not defined\"\n\n**Step 3: Write minimal implementation**\n\n[Code block with implementation]\n\n**Step 4: Run test to verify it passes**\n\n**Step 5: Commit**\n```\n\n## Remember\n- Exact file paths always\n- Complete code in plan (not \"add validation\")\n- Exact commands with expected output\n- DRY, YAGNI, TDD, frequent commits\n\n## Execution Handoff\n\nAfter saving the plan, offer execution choice:\n\n**1. Subagent-Driven (this session)** - Dispatch fresh subagent per task, review between tasks\n\n**2. Parallel Session (separate)** - Open new session with executing-plans, batch execution with checkpoints\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

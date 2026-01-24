@@ -420,21 +420,24 @@ async function main() {
     ? fs.readdirSync(SKILLS_KO_DIR).filter(f => f.endsWith('.md'))
     : [];
 
-  // Create a map of all skills
-  const skillIds = new Set([
+  // Create a map of all skill slugs (original file names)
+  const skillSlugs = new Set([
     ...enFiles.map(f => path.basename(f, '.md')),
     ...koFiles.map(f => path.basename(f, '.md'))
   ]);
 
-  console.log(`\nProcessing ${skillIds.size} skills...\n`);
+  console.log(`\nProcessing ${skillSlugs.size} skills...\n`);
 
   const skills = [];
   const skillDetails = {};
   const now = new Date().toISOString();
 
-  for (const skillId of skillIds) {
-    const enPath = path.join(SKILLS_EN_DIR, `${skillId}.md`);
-    const koPath = path.join(SKILLS_KO_DIR, `${skillId}.md`);
+  // First pass: collect all skills with stars for sorting
+  const skillsTemp = [];
+
+  for (const slug of skillSlugs) {
+    const enPath = path.join(SKILLS_EN_DIR, `${slug}.md`);
+    const koPath = path.join(SKILLS_KO_DIR, `${slug}.md`);
 
     let enContent = null;
     let koContent = null;
@@ -452,10 +455,10 @@ async function main() {
     }
 
     // Determine source URL and author
-    const mapping = repoMappings[skillId];
+    const mapping = repoMappings[slug];
     let repoName = DEFAULT_REPO;
     let repoUrl = `https://github.com/${DEFAULT_REPO}`;
-    let sourceUrl = `https://github.com/${DEFAULT_REPO}/tree/main/skills/${skillId}`;
+    let sourceUrl = `https://github.com/${DEFAULT_REPO}/tree/main/skills/${slug}`;
     let author = 'Anthropic';
 
     if (mapping) {
@@ -469,12 +472,42 @@ async function main() {
     const stars = repoStarsMap.get(repoName) || 0;
 
     // Get tags - use explicit mapping or infer from ID/description
-    const tags = skillTags[skillId] || inferTags(skillId, enParsed.description || koParsed.description);
+    const tags = skillTags[slug] || inferTags(slug, enParsed.description || koParsed.description);
+
+    skillsTemp.push({
+      slug,
+      enContent,
+      koContent,
+      enParsed,
+      koParsed,
+      sourceUrl,
+      repoUrl,
+      repoName,
+      author,
+      stars,
+      tags,
+    });
+  }
+
+  // Sort by stars (descending), then by title_ko for consistent ID assignment
+  skillsTemp.sort((a, b) => {
+    if (b.stars !== a.stars) return b.stars - a.stars;
+    const aTitle = a.koParsed.name || a.enParsed.name || a.slug;
+    const bTitle = b.koParsed.name || b.enParsed.name || b.slug;
+    return aTitle.localeCompare(bTitle, 'ko');
+  });
+
+  // Second pass: assign incremental IDs based on sorted order
+  let nextId = 1;
+
+  for (const item of skillsTemp) {
+    const { slug, enContent, koContent, enParsed, koParsed, sourceUrl, repoUrl, author, stars, tags } = item;
 
     const skill = {
-      id: skillId,
-      title: enParsed.name || skillId,
-      title_ko: koParsed.name || skillId,
+      id: nextId,
+      slug: slug,
+      title: enParsed.name || slug,
+      title_ko: koParsed.name || slug,
       description: enParsed.description,
       description_ko: koParsed.description,
       source_url: sourceUrl,
@@ -494,22 +527,19 @@ async function main() {
     // For list view (without content)
     skills.push(skill);
 
-    // For detail view (with content)
-    skillDetails[skillId] = {
+    // For detail view (with content) - use numeric ID as key
+    skillDetails[nextId] = {
       ...skill,
       content: enContent,
       content_ko: koContent,
       notes: [],
     };
 
-    console.log(`  ${skillId}: ${stars.toLocaleString()} stars (${author}) [${tags.join(', ')}]`);
+    console.log(`  [${nextId}] ${slug}: ${stars.toLocaleString()} stars (${author}) [${tags.join(', ')}]`);
+    nextId++;
   }
 
-  // Sort by stars (descending), then by title_ko
-  skills.sort((a, b) => {
-    if (b.stars !== a.stars) return b.stars - a.stars;
-    return (a.title_ko || a.title).localeCompare(b.title_ko || b.title, 'ko');
-  });
+  // Skills are already sorted from the temp array
 
   // Generate repo list
   const repoMap = new Map();
@@ -550,9 +580,15 @@ async function main() {
     fs.mkdirSync(skillsDir, { recursive: true });
   }
 
-  for (const [skillId, detail] of Object.entries(skillDetails)) {
+  // Clean up old skill files first
+  const existingFiles = fs.readdirSync(skillsDir);
+  for (const file of existingFiles) {
+    fs.unlinkSync(path.join(skillsDir, file));
+  }
+
+  for (const [id, detail] of Object.entries(skillDetails)) {
     fs.writeFileSync(
-      path.join(skillsDir, `${skillId}.json`),
+      path.join(skillsDir, `${id}.json`),
       JSON.stringify({ data: detail }, null, 2)
     );
   }

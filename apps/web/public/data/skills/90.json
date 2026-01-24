@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 90,
+    "slug": "superpowers-systematic-debugging",
+    "title": "superpowers-systematic-debugging",
+    "title_ko": "superpowers-systematic-debugging",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+    "description_ko": null,
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
+    "license": "MIT",
+    "stars": 500,
+    "tags": [
+      "디버깅",
+      "분석"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: superpowers-systematic-debugging\ndescription: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Systematic Debugging\n\n## Overview\n\nRandom fixes waste time and create new bugs. Quick patches mask underlying issues.\n\n**Core principle:** ALWAYS find root cause before attempting fixes. Symptom fixes are failure.\n\n## The Iron Law\n\n```\nNO FIXES WITHOUT ROOT CAUSE INVESTIGATION FIRST\n```\n\nIf you haven't completed Phase 1, you cannot propose fixes.\n\n## When to Use\n\nUse for ANY technical issue:\n- Test failures\n- Bugs in production\n- Unexpected behavior\n- Performance problems\n- Build failures\n- Integration issues\n\n## The Four Phases\n\n### Phase 1: Root Cause Investigation\n\n**BEFORE attempting ANY fix:**\n\n1. **Read Error Messages Carefully**\n   - Don't skip past errors or warnings\n   - Read stack traces completely\n   - Note line numbers, file paths, error codes\n\n2. **Reproduce Consistently**\n   - Can you trigger it reliably?\n   - What are the exact steps?\n\n3. **Check Recent Changes**\n   - What changed that could cause this?\n   - Git diff, recent commits\n\n4. **Gather Evidence**\n   - Add diagnostic instrumentation\n   - Log what data enters/exits components\n\n5. **Trace Data Flow**\n   - Where does bad value originate?\n   - Keep tracing up until you find the source\n\n### Phase 2: Pattern Analysis\n\n1. **Find Working Examples** - Locate similar working code\n2. **Compare Against References** - Read reference implementation COMPLETELY\n3. **Identify Differences** - What's different between working and broken?\n4. **Understand Dependencies** - What other components does this need?\n\n### Phase 3: Hypothesis and Testing\n\n1. **Form Single Hypothesis** - State clearly: \"I think X is the root cause because Y\"\n2. **Test Minimally** - Make the SMALLEST possible change to test hypothesis\n3. **Verify Before Continuing** - Did it work? If not, form NEW hypothesis\n\n### Phase 4: Implementation\n\n1. **Create Failing Test Case** - Simplest possible reproduction\n2. **Implement Single Fix** - Address the root cause identified\n3. **Verify Fix** - Test passes? No other tests broken?\n4. **If 3+ Fixes Failed** - STOP and question the architecture\n\n## Red Flags - STOP and Follow Process\n\nIf you catch yourself thinking:\n- \"Quick fix for now, investigate later\"\n- \"Just try changing X and see if it works\"\n- \"I don't fully understand but this might work\"\n- \"Here are the main problems: [lists fixes without investigation]\"\n\n**ALL of these mean: STOP. Return to Phase 1.**\n\n## The Bottom Line\n\n**No shortcuts for debugging.**\n\nInvestigate. Understand. Then fix.\n",
+    "content_ko": null,
+    "notes": []
+  }
+}

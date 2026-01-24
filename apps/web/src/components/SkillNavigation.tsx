@@ -6,7 +6,7 @@ import type { Skill } from '@ko-skills/shared';
 import { getAdjacentSkills } from '@/lib/api';
 
 interface SkillNavigationProps {
-  skillId: string;
+  skillId: number | string;
 }
 
 export default function SkillNavigation({ skillId }: SkillNavigationProps) {

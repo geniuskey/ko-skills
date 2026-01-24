@@ -6,7 +6,7 @@ import type { Skill } from '@ko-skills/shared';
 import { getRelatedSkills } from '@/lib/api';
 
 interface RelatedSkillsProps {
-  skillId: string;
+  skillId: number | string;
   tags: string[];
 }
 

@@ -14,7 +14,7 @@ export async function getSkills(params?: SkillsParams): Promise<SkillListRespons
   return staticProvider.getSkills(params);
 }
 
-export async function getSkillById(id: string): Promise<SkillDetailResponse> {
+export async function getSkillById(id: string | number): Promise<SkillDetailResponse> {
   return staticProvider.getSkillById(id);
 }
 
@@ -22,11 +22,11 @@ export async function searchSkills(query: string, page?: number, limit?: number)
   return staticProvider.searchSkills(query, page, limit);
 }
 
-export async function getRelatedSkills(skillId: string, tags: string[], limit?: number): Promise<Skill[]> {
+export async function getRelatedSkills(skillId: string | number, tags: string[], limit?: number): Promise<Skill[]> {
   return staticProvider.getRelatedSkills(skillId, tags, limit);
 }
 
-export async function getAdjacentSkills(skillId: string, sort?: 'stars' | 'recent'): Promise<{ prev: Skill | null; next: Skill | null }> {
+export async function getAdjacentSkills(skillId: string | number, sort?: 'stars' | 'recent'): Promise<{ prev: Skill | null; next: Skill | null }> {
   return staticProvider.getAdjacentSkills(skillId, sort);
 }
 

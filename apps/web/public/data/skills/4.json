@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 4,
+    "slug": "vercel-react-best-practices",
+    "title": "vercel-react-best-practices",
+    "title_ko": "vercel-react-best-practices",
+    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code for optimal performance patterns.",
+    "description_ko": "Vercel 엔지니어링의 React 및 Next.js 성능 최적화 가이드라인입니다. 최적의 성능 패턴을 위해 React/Next.js 코드 작성, 리뷰, 리팩토링 시 사용합니다.",
+    "source_url": "https://github.com/vercel/next.js",
+    "repo_url": "https://github.com/vercel/next.js",
+    "author": "Vercel",
+    "license": "MIT",
+    "stars": 132000,
+    "tags": [
+      "Frontend",
+      "React"
+    ],
+    "last_updated_at": "2026-01-24T03:11:55.455Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-24T03:11:55.455Z",
+    "updated_at": "2026-01-24T03:11:55.455Z",
+    "content": "---\nname: vercel-react-best-practices\ndescription: \"React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code for optimal performance patterns.\"\n---\n\n# Vercel React Best Practices\n\nComprehensive performance optimization for React and Next.js applications.\n\n## When to Apply\n\n- Component development\n- Data fetching implementation\n- Code review\n- Refactoring\n- Performance optimization\n\n## Priority Categories (45 rules total)\n\n### 1. Eliminating Waterfalls (CRITICAL)\n- Avoid sequential async calls\n- Parallelize data fetching\n- Use `Promise.all` or `Promise.allSettled`\n\n### 2. Bundle Size Optimization (CRITICAL)\n- Dynamic imports for heavy components\n- Tree-shaking friendly imports\n- Analyze bundle with `@next/bundle-analyzer`\n\n### 3. Server-Side Performance (HIGH)\n- Implement proper caching strategies\n- Optimize serialization\n- Use streaming where applicable\n\n### 4. Client-Side Data Fetching (MEDIUM-HIGH)\n- Deduplicate requests\n- Implement proper cache invalidation\n- Use SWR or React Query patterns\n\n### 5. Re-render Optimization (MEDIUM)\n- Proper state colocation\n- Strategic memoization\n- Avoid prop drilling\n\n### 6. Rendering Performance (MEDIUM)\n- Optimize DOM updates\n- Use CSS containment\n- Virtualize long lists\n\n### 7. JavaScript Performance (LOW-MEDIUM)\n- Avoid unnecessary computations\n- Use Web Workers for heavy tasks\n- Debounce/throttle events\n\n### 8. Advanced Patterns (LOW)\n- Proper ref usage\n- Callback optimization\n- Custom hook patterns\n\n## Rule Format\n\nEach rule contains:\n- Explanation of the issue\n- Incorrect code example\n- Correct code example\n- Contextual references\n",
+    "content_ko": "---\nname: vercel-react-best-practices\ndescription: \"Vercel 엔지니어링의 React 및 Next.js 성능 최적화 가이드라인입니다. 최적의 성능 패턴을 위해 React/Next.js 코드 작성, 리뷰, 리팩토링 시 사용합니다.\"\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 애플리케이션을 위한 종합 성능 최적화입니다.\n\n## 적용 시점\n\n- 컴포넌트 개발\n- 데이터 페칭 구현\n- 코드 리뷰\n- 리팩토링\n- 성능 최적화\n\n## 우선순위 카테고리 (총 45개 규칙)\n\n### 1. 워터폴 제거 (치명적)\n- 순차 비동기 호출 방지\n- 데이터 페칭 병렬화\n- `Promise.all` 또는 `Promise.allSettled` 사용\n\n### 2. 번들 크기 최적화 (치명적)\n- 무거운 컴포넌트 동적 임포트\n- 트리쉐이킹 친화적 임포트\n- `@next/bundle-analyzer`로 번들 분석\n\n### 3. 서버 측 성능 (높음)\n- 적절한 캐싱 전략 구현\n- 직렬화 최적화\n- 해당 시 스트리밍 사용\n\n### 4. 클라이언트 측 데이터 페칭 (중상)\n- 요청 중복 제거\n- 적절한 캐시 무효화 구현\n- SWR 또는 React Query 패턴 사용\n\n### 5. 리렌더링 최적화 (중간)\n- 적절한 상태 배치\n- 전략적 메모이제이션\n- Prop 드릴링 방지\n\n### 6. 렌더링 성능 (중간)\n- DOM 업데이트 최적화\n- CSS 격리 사용\n- 긴 목록 가상화\n\n### 7. JavaScript 성능 (중하)\n- 불필요한 계산 방지\n- 무거운 작업에 Web Workers 사용\n- 이벤트 디바운스/스로틀\n\n### 8. 고급 패턴 (낮음)\n- 적절한 ref 사용\n- 콜백 최적화\n- 커스텀 훅 패턴\n",
+    "notes": []
+  }
+}

@@ -11,7 +11,7 @@ import { getBookmarks as getLocalBookmarks } from '../bookmarks';
 
 // Cache for skills data
 let skillsCache: Skill[] | null = null;
-const skillDetailsCache: Map<string, SkillDetailResponse['data']> = new Map();
+const skillDetailsCache: Map<number, SkillDetailResponse['data']> = new Map();
 let tagsCache: TagInfo[] | null = null;
 
 async function fetchJSON<T>(path: string): Promise<T> {
@@ -78,15 +78,17 @@ export const staticProvider: DataProvider = {
     };
   },
 
-  async getSkillById(id: string): Promise<SkillDetailResponse> {
+  async getSkillById(id: string | number): Promise<SkillDetailResponse> {
+    const numId = typeof id === 'string' ? parseInt(id, 10) : id;
+
     // Check cache first
-    if (skillDetailsCache.has(id)) {
-      return { data: skillDetailsCache.get(id)! };
+    if (skillDetailsCache.has(numId)) {
+      return { data: skillDetailsCache.get(numId)! };
     }
 
     try {
-      const result = await fetchJSON<SkillDetailResponse>(`/data/skills/${id}.json`);
-      skillDetailsCache.set(id, result.data);
+      const result = await fetchJSON<SkillDetailResponse>(`/data/skills/${numId}.json`);
+      skillDetailsCache.set(numId, result.data);
       return result;
     } catch {
       throw new Error(`Skill not found: ${id}`);
@@ -97,13 +99,14 @@ export const staticProvider: DataProvider = {
     const skills = await loadSkills();
     const query = q.toLowerCase();
 
-    // Search in title, title_ko, description, description_ko
+    // Search in title, title_ko, description, description_ko, slug
     const filtered = skills.filter(skill => {
       const title = (skill.title || '').toLowerCase();
       const titleKo = (skill.title_ko || '').toLowerCase();
       const desc = (skill.description || '').toLowerCase();
       const descKo = (skill.description_ko || '').toLowerCase();
       const author = (skill.author || '').toLowerCase();
+      const slug = ((skill as Skill & { slug?: string }).slug || '').toLowerCase();
 
       return (
         title.includes(query) ||
@@ -111,7 +114,7 @@ export const staticProvider: DataProvider = {
         desc.includes(query) ||
         descKo.includes(query) ||
         author.includes(query) ||
-        skill.id.toLowerCase().includes(query)
+        slug.includes(query)
       );
     });
 
@@ -130,12 +133,13 @@ export const staticProvider: DataProvider = {
     };
   },
 
-  async getRelatedSkills(skillId: string, tags: string[], limit = 4): Promise<Skill[]> {
+  async getRelatedSkills(skillId: string | number, tags: string[], limit = 4): Promise<Skill[]> {
     const skills = await loadSkills();
+    const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
 
     // Score each skill by number of matching tags
     const scored = skills
-      .filter(s => s.id !== skillId)
+      .filter(s => s.id !== numId)
       .map(s => {
         const skillTags = (s as Skill & { tags?: string[] }).tags || [];
         const matchCount = tags.filter(tag => skillTags.includes(tag)).length;
@@ -150,8 +154,9 @@ export const staticProvider: DataProvider = {
     return scored.slice(0, limit).map(item => item.skill);
   },
 
-  async getAdjacentSkills(skillId: string, sort: 'stars' | 'recent' = 'stars'): Promise<{ prev: Skill | null; next: Skill | null }> {
+  async getAdjacentSkills(skillId: string | number, sort: 'stars' | 'recent' = 'stars'): Promise<{ prev: Skill | null; next: Skill | null }> {
     let skills = await loadSkills();
+    const numId = typeof skillId === 'string' ? parseInt(skillId, 10) : skillId;
 
     if (sort === 'stars') {
       skills = [...skills].sort((a, b) => b.stars - a.stars);
@@ -161,7 +166,7 @@ export const staticProvider: DataProvider = {
       );
     }
 
-    const currentIndex = skills.findIndex(s => s.id === skillId);
+    const currentIndex = skills.findIndex(s => s.id === numId);
     if (currentIndex === -1) {
       return { prev: null, next: null };
     }
@@ -191,10 +196,11 @@ export const staticProvider: DataProvider = {
 
     const bookmarkedSkills = bookmarks
       .map(b => {
-        const skill = skills.find(s => s.id === b.skill_id);
-        return skill ? { skill_id: b.skill_id, created_at: b.created_at, skill } : null;
+        const numId = typeof b.skill_id === 'string' ? parseInt(b.skill_id, 10) : b.skill_id;
+        const skill = skills.find(s => s.id === numId);
+        return skill ? { skill_id: numId, created_at: b.created_at, skill } : null;
       })
-      .filter((s): s is { skill_id: string; created_at: string; skill: Skill } => s !== null);
+      .filter((s): s is { skill_id: number; created_at: string; skill: Skill } => s !== null);
 
     return { data: bookmarkedSkills };
   },

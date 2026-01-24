@@ -53,7 +53,7 @@ export default function BookmarksPage() {
     return () => window.removeEventListener('bookmarks-changed', handleChange);
   }, [fetchBookmarksWithSkills]);
 
-  const handleRemove = (skillId: string) => {
+  const handleRemove = (skillId: number) => {
     removeBookmark(skillId);
     setBookmarks((prev) => prev.filter((b) => b.skill_id !== skillId));
   };
