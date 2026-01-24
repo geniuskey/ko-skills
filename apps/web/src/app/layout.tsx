@@ -42,6 +42,15 @@ export const metadata: Metadata = {
   creator: 'Euiyun Kim',
   publisher: 'Ko-Skills',
   metadataBase: new URL(siteUrl),
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: [
+      { url: '/icons/icon-192x192.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: '/favicon.svg',
+  },
   openGraph: {
     type: 'website',
     locale: 'ko_KR',
