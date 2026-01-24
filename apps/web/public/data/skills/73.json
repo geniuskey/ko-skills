@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 73,
-    "slug": "remotion-make-pr",
-    "title": "remotion-make-pr",
-    "title_ko": "remotion-make-pr",
-    "description": "Open a pull request for the current feature in Remotion project",
-    "description_ko": null,
+    "slug": "remotion-writing-docs",
+    "title": "remotion-writing-docs",
+    "title_ko": "Remotion 문서 작성",
+    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
+    "description_ko": "Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.",
     "source_url": "https://github.com/remotion-dev/remotion",
     "repo_url": "https://github.com/remotion-dev/remotion",
     "author": "Remotion",
     "license": "MIT",
-    "stars": 29481,
+    "stars": 29490,
     "tags": [
-      "Git",
-      "PR"
+      "문서",
+      "작성"
     ],
-    "last_updated_at": "2026-01-24T23:32:22.685Z",
+    "last_updated_at": "2026-01-24T23:54:50.286Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:32:22.685Z",
-    "updated_at": "2026-01-24T23:32:22.685Z",
-    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
-    "content_ko": null,
+    "created_at": "2026-01-24T23:54:50.286Z",
+    "updated_at": "2026-01-24T23:54:50.286Z",
+    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
+    "content_ko": "---\nname: Remotion 문서 작성\ndescription: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 문서 작성\n\n문서는 `packages/docs/docs`에 `.mdx` 파일로 있습니다.\n\n## 새 페이지 추가\n\n1. `packages/docs/docs`에 새 `.mdx` 파일 생성\n2. `packages/docs/sidebars.ts`에 문서 추가\n3. 아래 가이드라인에 따라 내용 작성\n4. `packages/docs`에서 `bun render-cards.ts` 실행하여 소셜 미리보기 카드 생성\n\n**페이지당 하나의 API**: 각 함수나 API는 전용 문서 페이지가 있어야 합니다.\n\n**공개 API만**: 문서는 공개 API 전용입니다.\n\n**모든 필드에 제목 사용**: 최상위 속성에는 `###`, 중첩 속성에는 `####` 사용.\n\n## 언어 가이드라인\n\n- **간결하게 유지**: 불필요한 단어는 정보 손실을 야기\n- **용어에 링크**: Remotion 특정 용어는 용어 페이지 사용\n- **감정 표현 피하기**: \"좋습니다! 다음으로 넘어가죠...\"와 같은 필러 제거\n- **\"you\"로 지칭**: \"we\" 아님\n- **쉽다고 가정하지 않기**: \"simply\"와 \"just\" 피하기\n\n## 코드 스니펫\n\n### 타입 안전 스니펫 (권장)\n\n`twoslash`를 사용하여 TypeScript에 대해 스니펫 확인:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Import 숨기기\n\n설정 코드를 숨기려면 `// ---cut---` 사용:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## 특수 컴포넌트\n\n### AvailableFrom\n\n기능이 추가된 시점 표시:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### 선택적 매개변수\n\n선택적 매개변수 제목에 `?` 추가:\n\n```md\n### onError?\n\n오류 발생 시 호출됨. 기본값: 오류가 throw됨.\n```\n\n## 문서 검증\n\n```bash\n# 모노레포 루트에서\nbun run build-docs\n```\n\nMDX 구문, twoslash 스니펫, 깨진 링크를 검증합니다.\n",
     "notes": []
   }
 }

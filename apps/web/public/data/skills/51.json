@@ -15,12 +15,12 @@
       "Git",
       "Issue"
     ],
-    "last_updated_at": "2026-01-24T23:32:22.685Z",
+    "last_updated_at": "2026-01-24T23:54:50.286Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:32:22.685Z",
-    "updated_at": "2026-01-24T23:32:22.685Z",
+    "created_at": "2026-01-24T23:54:50.286Z",
+    "updated_at": "2026-01-24T23:54:50.286Z",
     "content": "---\nname: tldraw-write-issue\ndescription: \"Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.\"\n---\n\n# tldraw GitHub Issue Management\n\nStandards for managing GitHub issues in tldraw repository.\n\n## Title Guidelines\n\n- Sentence case (no ALL CAPS)\n- No type prefixes like \"Bug:\" or \"[Feature]\"\n- Enhancement: imperative mood (\"Add padding option\")\n- Bug: describe symptoms\n- Specific and understandable without reading body\n\n## Issue Types\n\n| Type | Description |\n|------|-------------|\n| Bug | Non-functional behavior |\n| Feature | New capabilities |\n| Example | SDK demonstrations |\n| Task | Internal work |\n\n## Label Usage\n\nKeep minimal (1-2 per issue).\n\nCommon labels:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## Issue Body Structure\n\n### Bug Reports\n- Reproduction steps\n- Environment details\n- Expected vs actual behavior\n\n### Feature Requests\n- Problem statement\n- Proposed solution\n- Alternatives considered\n\n### Example Requests\n- API patterns to demonstrate\n- Use case description\n\n## Triage Process\n\n1. Verify new issues\n2. Apply appropriate type\n3. Clean up titles\n4. Review stale issues\n5. Apply \"keep\" labels for retention\n\n## Restrictions\n\n- No type prefixes in titles\n- Don't apply automation labels manually\n- No \"Generated with Claude Code\" in unrelated PRs\n",
     "content_ko": "---\nname: tldraw-write-issue\ndescription: \"tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.\"\n---\n\n# tldraw GitHub 이슈 관리\n\ntldraw 저장소에서 GitHub 이슈 관리 표준입니다.\n\n## 제목 가이드라인\n\n- 문장 대문자 (모두 대문자 금지)\n- \"Bug:\" 또는 \"[Feature]\" 같은 유형 접두사 금지\n- 개선: 명령형 (\"Add padding option\")\n- 버그: 증상 설명\n- 본문 없이도 이해할 수 있게 구체적으로\n\n## 이슈 유형\n\n| 유형 | 설명 |\n|------|------|\n| Bug | 비정상 동작 |\n| Feature | 새 기능 |\n| Example | SDK 시연 |\n| Task | 내부 작업 |\n\n## 라벨 사용\n\n최소화 유지 (이슈당 1-2개).\n\n일반 라벨:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## 이슈 본문 구조\n\n### 버그 리포트\n- 재현 단계\n- 환경 상세\n- 예상 vs 실제 동작\n\n### 기능 요청\n- 문제 진술\n- 제안 솔루션\n- 고려한 대안\n\n### 예제 요청\n- 시연할 API 패턴\n- 사용 사례 설명\n\n## 트리아지 프로세스\n\n1. 새 이슈 검증\n2. 적절한 유형 적용\n3. 제목 정리\n4. 오래된 이슈 검토\n5. 유지 필요 시 \"keep\" 라벨 적용\n\n## 제한사항\n\n- 제목에 유형 접두사 금지\n- 자동화 라벨 수동 적용 금지\n- 관련 없는 PR에 \"Generated with Claude Code\" 금지\n",
     "notes": []

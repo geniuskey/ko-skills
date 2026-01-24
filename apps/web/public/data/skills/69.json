@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 69,
-    "slug": "superpowers-writing-plans",
-    "title": "superpowers-writing-plans",
-    "title_ko": "superpowers-writing-plans",
-    "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
-    "description_ko": null,
+    "slug": "superpowers-git-worktrees",
+    "title": "superpowers-git-worktrees",
+    "title_ko": "Git Worktrees 사용",
+    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
+    "description_ko": "현재 작업 공간에서 격리가 필요한 기능 작업을 시작하거나 구현 계획 실행 전에 사용 - 스마트 디렉토리 선택과 안전 검증으로 격리된 git worktree 생성",
     "source_url": "https://github.com/obra/superpowers",
     "repo_url": "https://github.com/obra/superpowers",
     "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 35256,
+    "stars": 35265,
     "tags": [
-      "계획",
-      "작성"
+      "Git",
+      "Worktree"
     ],
-    "last_updated_at": "2026-01-24T23:32:22.685Z",
+    "last_updated_at": "2026-01-24T23:54:50.286Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:32:22.685Z",
-    "updated_at": "2026-01-24T23:32:22.685Z",
-    "content": "---\nname: superpowers-writing-plans\ndescription: Use when you have a spec or requirements for a multi-step task, before touching code\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Writing Plans\n\n## Overview\n\nWrite comprehensive implementation plans assuming the engineer has zero context for our codebase. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.\n\n**Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`\n\n## Bite-Sized Task Granularity\n\n**Each step is one action (2-5 minutes):**\n- \"Write the failing test\" - step\n- \"Run it to make sure it fails\" - step\n- \"Implement the minimal code to make the test pass\" - step\n- \"Run the tests and make sure they pass\" - step\n- \"Commit\" - step\n\n## Plan Document Header\n\n```markdown\n# [Feature Name] Implementation Plan\n\n**Goal:** [One sentence describing what this builds]\n\n**Architecture:** [2-3 sentences about approach]\n\n**Tech Stack:** [Key technologies/libraries]\n\n---\n```\n\n## Task Structure\n\n```markdown\n### Task N: [Component Name]\n\n**Files:**\n- Create: `exact/path/to/file.py`\n- Modify: `exact/path/to/existing.py:123-145`\n- Test: `tests/exact/path/to/test.py`\n\n**Step 1: Write the failing test**\n\n[Code block with test]\n\n**Step 2: Run test to verify it fails**\n\nRun: `pytest tests/path/test.py::test_name -v`\nExpected: FAIL with \"function not defined\"\n\n**Step 3: Write minimal implementation**\n\n[Code block with implementation]\n\n**Step 4: Run test to verify it passes**\n\n**Step 5: Commit**\n```\n\n## Remember\n- Exact file paths always\n- Complete code in plan (not \"add validation\")\n- Exact commands with expected output\n- DRY, YAGNI, TDD, frequent commits\n\n## Execution Handoff\n\nAfter saving the plan, offer execution choice:\n\n**1. Subagent-Driven (this session)** - Dispatch fresh subagent per task, review between tasks\n\n**2. Parallel Session (separate)** - Open new session with executing-plans, batch execution with checkpoints\n",
-    "content_ko": null,
+    "created_at": "2026-01-24T23:54:50.286Z",
+    "updated_at": "2026-01-24T23:54:50.286Z",
+    "content": "---\nname: superpowers-git-worktrees\ndescription: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Using Git Worktrees\n\n## Overview\n\nGit worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching.\n\n**Core principle:** Systematic directory selection + safety verification = reliable isolation.\n\n## Directory Selection Process\n\n### 1. Check Existing Directories\n\n```bash\nls -d .worktrees 2>/dev/null     # Preferred (hidden)\nls -d worktrees 2>/dev/null      # Alternative\n```\n\n**If found:** Use that directory.\n\n### 2. Check CLAUDE.md/Project Config\n\nCheck for preference specified in project configuration.\n\n### 3. Ask User\n\nIf no directory exists and no preference specified, ask where to create worktrees.\n\n## Safety Verification\n\n**MUST verify directory is ignored before creating worktree:**\n\n```bash\ngit check-ignore -q .worktrees 2>/dev/null\n```\n\n**If NOT ignored:** Add to .gitignore and commit before proceeding.\n\n## Creation Steps\n\n### 1. Detect Project Name\n\n```bash\nproject=$(basename \"$(git rev-parse --show-toplevel)\")\n```\n\n### 2. Create Worktree\n\n```bash\ngit worktree add \"$path\" -b \"$BRANCH_NAME\"\ncd \"$path\"\n```\n\n### 3. Run Project Setup\n\nAuto-detect and run appropriate setup:\n- Node.js: `npm install`\n- Rust: `cargo build`\n- Python: `pip install -r requirements.txt`\n- Go: `go mod download`\n\n### 4. Verify Clean Baseline\n\nRun tests to ensure worktree starts clean.\n\n**If tests fail:** Report failures, ask whether to proceed or investigate.\n\n### 5. Report Location\n\n```\nWorktree ready at <full-path>\nTests passing (<N> tests, 0 failures)\nReady to implement <feature-name>\n```\n\n## Quick Reference\n\n| Situation | Action |\n|-----------|--------|\n| `.worktrees/` exists | Use it (verify ignored) |\n| `worktrees/` exists | Use it (verify ignored) |\n| Neither exists | Ask user |\n| Directory not ignored | Add to .gitignore + commit |\n| Tests fail during baseline | Report failures + ask |\n\n## Red Flags\n\n**Never:**\n- Create worktree without verifying it's ignored\n- Skip baseline test verification\n- Proceed with failing tests without asking\n- Assume directory location when ambiguous\n",
+    "content_ko": "---\nname: Git Worktrees 사용\ndescription: 현재 작업 공간에서 격리가 필요한 기능 작업을 시작하거나 구현 계획 실행 전에 사용 - 스마트 디렉토리 선택과 안전 검증으로 격리된 git worktree 생성\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Git Worktrees 사용\n\n## 개요\n\nGit worktree는 동일한 저장소를 공유하는 격리된 작업 공간을 생성하여 전환 없이 여러 브랜치에서 동시에 작업할 수 있게 합니다.\n\n**핵심 원칙:** 체계적인 디렉토리 선택 + 안전 검증 = 신뢰할 수 있는 격리.\n\n## 디렉토리 선택 프로세스\n\n### 1. 기존 디렉토리 확인\n\n```bash\nls -d .worktrees 2>/dev/null     # 선호 (숨김)\nls -d worktrees 2>/dev/null      # 대안\n```\n\n**발견되면:** 해당 디렉토리 사용.\n\n### 2. CLAUDE.md/프로젝트 설정 확인\n\n프로젝트 설정에 지정된 선호도 확인.\n\n### 3. 사용자에게 질문\n\n디렉토리가 없고 선호도가 지정되지 않았으면 worktree를 어디에 생성할지 질문.\n\n## 안전 검증\n\n**worktree 생성 전에 디렉토리가 무시되는지 반드시 확인:**\n\n```bash\ngit check-ignore -q .worktrees 2>/dev/null\n```\n\n**무시되지 않으면:** 진행 전에 .gitignore에 추가하고 커밋.\n\n## 생성 단계\n\n### 1. 프로젝트 이름 감지\n\n```bash\nproject=$(basename \"$(git rev-parse --show-toplevel)\")\n```\n\n### 2. Worktree 생성\n\n```bash\ngit worktree add \"$path\" -b \"$BRANCH_NAME\"\ncd \"$path\"\n```\n\n### 3. 프로젝트 설정 실행\n\n적절한 설정 자동 감지 및 실행:\n- Node.js: `npm install`\n- Rust: `cargo build`\n- Python: `pip install -r requirements.txt`\n- Go: `go mod download`\n\n### 4. 깨끗한 기준선 확인\n\nworktree가 깨끗하게 시작되는지 확인하기 위해 테스트 실행.\n\n**테스트 실패하면:** 실패 보고, 진행할지 조사할지 질문.\n\n### 5. 위치 보고\n\n```\nWorktree 준비됨: <전체-경로>\n테스트 통과 (<N>개 테스트, 0 실패)\n<기능-이름> 구현 준비됨\n```\n\n## 빠른 참조\n\n| 상황 | 조치 |\n|------|------|\n| `.worktrees/` 존재 | 사용 (무시 확인) |\n| `worktrees/` 존재 | 사용 (무시 확인) |\n| 둘 다 없음 | 사용자에게 질문 |\n| 디렉토리 무시 안 됨 | .gitignore에 추가 + 커밋 |\n| 기준선 중 테스트 실패 | 실패 보고 + 질문 |\n\n## 위험 신호\n\n**절대로:**\n- 무시되는지 확인 없이 worktree 생성\n- 기준선 테스트 검증 건너뛰기\n- 질문 없이 실패하는 테스트로 진행\n- 모호할 때 디렉토리 위치 가정\n",
     "notes": []
   }
 }

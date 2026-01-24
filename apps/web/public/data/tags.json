@@ -117,11 +117,11 @@
       "count": 2
     },
     {
-      "name": "에이전트",
+      "name": "계획",
       "count": 2
     },
     {
-      "name": "계획",
+      "name": "에이전트",
       "count": 2
     },
     {
@@ -261,11 +261,7 @@
       "count": 1
     },
     {
-      "name": "브레인스토밍",
-      "count": 1
-    },
-    {
-      "name": "피드백",
+      "name": "실행",
       "count": 1
     },
     {
@@ -273,27 +269,15 @@
       "count": 1
     },
     {
-      "name": "실행",
-      "count": 1
-    },
-    {
       "name": "브랜치",
       "count": 1
     },
     {
-      "name": "Worktree",
+      "name": "브레인스토밍",
       "count": 1
     },
     {
       "name": "개발",
-      "count": 1
-    },
-    {
-      "name": "디버깅",
-      "count": 1
-    },
-    {
-      "name": "TDD",
       "count": 1
     },
     {
@@ -302,6 +286,22 @@
     },
     {
       "name": "완료",
+      "count": 1
+    },
+    {
+      "name": "디버깅",
+      "count": 1
+    },
+    {
+      "name": "피드백",
+      "count": 1
+    },
+    {
+      "name": "TDD",
+      "count": 1
+    },
+    {
+      "name": "Worktree",
       "count": 1
     },
     {
@@ -329,15 +329,15 @@
       "count": 1
     },
     {
-      "name": "FastAPI",
-      "count": 1
-    },
-    {
       "name": "탐색",
       "count": 1
     },
     {
       "name": "구조",
+      "count": 1
+    },
+    {
+      "name": "FastAPI",
       "count": 1
     },
     {

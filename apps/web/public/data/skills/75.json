@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 75,
-    "slug": "remotion-writing-docs",
-    "title": "remotion-writing-docs",
-    "title_ko": "remotion-writing-docs",
-    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
-    "description_ko": null,
+    "slug": "remotion-make-pr",
+    "title": "remotion-make-pr",
+    "title_ko": "Remotion PR 생성",
+    "description": "Open a pull request for the current feature in Remotion project",
+    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
     "source_url": "https://github.com/remotion-dev/remotion",
     "repo_url": "https://github.com/remotion-dev/remotion",
     "author": "Remotion",
     "license": "MIT",
-    "stars": 29481,
+    "stars": 29490,
     "tags": [
-      "문서",
-      "작성"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-24T23:32:22.685Z",
+    "last_updated_at": "2026-01-24T23:54:50.286Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:32:22.685Z",
-    "updated_at": "2026-01-24T23:32:22.685Z",
-    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
-    "content_ko": null,
+    "created_at": "2026-01-24T23:54:50.286Z",
+    "updated_at": "2026-01-24T23:54:50.286Z",
+    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
+    "content_ko": "---\nname: Remotion PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
     "notes": []
   }
 }

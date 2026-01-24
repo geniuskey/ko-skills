@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 59,
-    "slug": "superpowers-brainstorming",
-    "title": "superpowers-brainstorming",
-    "title_ko": "superpowers-brainstorming",
-    "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
-    "description_ko": null,
+    "slug": "superpowers-executing-plans",
+    "title": "superpowers-executing-plans",
+    "title_ko": "계획 실행",
+    "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+    "description_ko": "작성된 구현 계획을 별도 세션에서 검토 체크포인트와 함께 실행할 때 사용",
     "source_url": "https://github.com/obra/superpowers",
     "repo_url": "https://github.com/obra/superpowers",
     "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 35256,
+    "stars": 35265,
     "tags": [
-      "브레인스토밍",
-      "디자인"
+      "계획",
+      "실행"
     ],
-    "last_updated_at": "2026-01-24T23:32:22.685Z",
+    "last_updated_at": "2026-01-24T23:54:50.286Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:32:22.685Z",
-    "updated_at": "2026-01-24T23:32:22.685Z",
-    "content": "---\nname: superpowers-brainstorming\ndescription: You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Brainstorming Ideas Into Designs\n\n## Overview\n\nHelp turn ideas into fully formed designs and specs through natural collaborative dialogue.\n\nStart by understanding the current project context, then ask questions one at a time to refine the idea. Once you understand what you're building, present the design in small sections (200-300 words), checking after each section whether it looks right so far.\n\n## The Process\n\n**Understanding the idea:**\n- Check out the current project state first (files, docs, recent commits)\n- Ask questions one at a time to refine the idea\n- Prefer multiple choice questions when possible, but open-ended is fine too\n- Only one question per message - if a topic needs more exploration, break it into multiple questions\n- Focus on understanding: purpose, constraints, success criteria\n\n**Exploring approaches:**\n- Propose 2-3 different approaches with trade-offs\n- Present options conversationally with your recommendation and reasoning\n- Lead with your recommended option and explain why\n\n**Presenting the design:**\n- Once you believe you understand what you're building, present the design\n- Break it into sections of 200-300 words\n- Ask after each section whether it looks right so far\n- Cover: architecture, components, data flow, error handling, testing\n- Be ready to go back and clarify if something doesn't make sense\n\n## After the Design\n\n**Documentation:**\n- Write the validated design to `docs/plans/YYYY-MM-DD-<topic>-design.md`\n- Commit the design document to git\n\n**Implementation (if continuing):**\n- Ask: \"Ready to set up for implementation?\"\n- Use git worktrees to create isolated workspace\n- Create detailed implementation plan\n\n## Key Principles\n\n- **One question at a time** - Don't overwhelm with multiple questions\n- **Multiple choice preferred** - Easier to answer than open-ended when possible\n- **YAGNI ruthlessly** - Remove unnecessary features from all designs\n- **Explore alternatives** - Always propose 2-3 approaches before settling\n- **Incremental validation** - Present design in sections, validate each\n- **Be flexible** - Go back and clarify when something doesn't make sense\n",
-    "content_ko": null,
+    "created_at": "2026-01-24T23:54:50.286Z",
+    "updated_at": "2026-01-24T23:54:50.286Z",
+    "content": "---\nname: superpowers-executing-plans\ndescription: Use when you have a written implementation plan to execute in a separate session with review checkpoints\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Executing Plans\n\n## Overview\n\nLoad plan, review critically, execute tasks in batches, report for review between batches.\n\n**Core principle:** Batch execution with checkpoints for architect review.\n\n## The Process\n\n### Step 1: Load and Review Plan\n1. Read plan file\n2. Review critically - identify any questions or concerns about the plan\n3. If concerns: Raise them with your human partner before starting\n4. If no concerns: Create TodoWrite and proceed\n\n### Step 2: Execute Batch\n**Default: First 3 tasks**\n\nFor each task:\n1. Mark as in_progress\n2. Follow each step exactly (plan has bite-sized steps)\n3. Run verifications as specified\n4. Mark as completed\n\n### Step 3: Report\nWhen batch complete:\n- Show what was implemented\n- Show verification output\n- Say: \"Ready for feedback.\"\n\n### Step 4: Continue\nBased on feedback:\n- Apply changes if needed\n- Execute next batch\n- Repeat until complete\n\n### Step 5: Complete Development\n\nAfter all tasks complete and verified:\n- Verify tests pass\n- Present options for merge/PR/keep/discard\n- Execute chosen option\n\n## When to Stop and Ask for Help\n\n**STOP executing immediately when:**\n- Hit a blocker mid-batch (missing dependency, test fails, instruction unclear)\n- Plan has critical gaps preventing starting\n- You don't understand an instruction\n- Verification fails repeatedly\n\n**Ask for clarification rather than guessing.**\n\n## Remember\n- Review plan critically first\n- Follow plan steps exactly\n- Don't skip verifications\n- Reference skills when plan says to\n- Between batches: just report and wait\n- Stop when blocked, don't guess\n",
+    "content_ko": "---\nname: 계획 실행\ndescription: 작성된 구현 계획을 별도 세션에서 검토 체크포인트와 함께 실행할 때 사용\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 계획 실행\n\n## 개요\n\n계획 로드, 비판적 검토, 배치로 작업 실행, 배치 간 검토를 위해 보고.\n\n**핵심 원칙:** 아키텍트 검토를 위한 체크포인트가 있는 배치 실행.\n\n## 프로세스\n\n### 1단계: 계획 로드 및 검토\n1. 계획 파일 읽기\n2. 비판적으로 검토 - 계획에 대한 질문이나 우려 식별\n3. 우려 있으면: 시작 전에 인간 파트너와 제기\n4. 우려 없으면: TodoWrite 생성하고 진행\n\n### 2단계: 배치 실행\n**기본: 처음 3개 작업**\n\n각 작업에 대해:\n1. in_progress로 표시\n2. 각 단계를 정확히 따르기 (계획에 작은 단계가 있음)\n3. 명시된 대로 검증 실행\n4. completed로 표시\n\n### 3단계: 보고\n배치 완료 시:\n- 구현된 것 표시\n- 검증 출력 표시\n- 말하기: \"피드백 준비됨.\"\n\n### 4단계: 계속\n피드백에 따라:\n- 필요하면 변경 적용\n- 다음 배치 실행\n- 완료까지 반복\n\n### 5단계: 개발 완료\n\n모든 작업 완료 및 검증 후:\n- 테스트 통과 확인\n- 병합/PR/유지/폐기 옵션 제시\n- 선택된 옵션 실행\n\n## 멈추고 도움 요청할 때\n\n**즉시 실행 중지:**\n- 배치 중간에 블로커 발생 (누락된 종속성, 테스트 실패, 불명확한 지침)\n- 시작을 방해하는 계획의 치명적 공백\n- 지침을 이해하지 못함\n- 검증이 반복적으로 실패\n\n**추측하지 말고 명확히 요청.**\n\n## 기억하세요\n- 먼저 계획을 비판적으로 검토\n- 계획 단계를 정확히 따르기\n- 검증 건너뛰지 않기\n- 계획이 말할 때 스킬 참조\n- 배치 사이: 그냥 보고하고 기다리기\n- 막히면 멈추고, 추측하지 않기\n",
     "notes": []
   }
 }
