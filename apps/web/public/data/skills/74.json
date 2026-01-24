@@ -10,17 +10,17 @@
     "repo_url": "https://github.com/remotion-dev/remotion",
     "author": "Remotion",
     "license": "MIT",
-    "stars": 29462,
+    "stars": 29481,
     "tags": [
       "테스트",
       "비디오"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: remotion-web-renderer-test\ndescription: Add a test case to the Remotion web renderer using visual snapshot testing\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Web Renderer Test\n\nThe web renderer is in `packages/web-renderer` and the test suite is in `packages/web-renderer/src/test`.\n\nIt uses visual snapshot testing using vitest. A test file can be executed using:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## Example Fixture\n\nEach test is powered by a fixture in `packages/web-renderer/src/test/fixtures`.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## Corresponding Test\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## Adding a New Test\n\n1. Add a new fixture in `packages/web-renderer/src/test/fixtures`\n2. **Important**: Add the fixture to `packages/web-renderer/src/test/Root.tsx` to add a way to preview it\n3. Add a new test in `packages/web-renderer/src/test`\n4. Run `bunx vitest src/test/video.test.tsx` to execute the test\n",
     "content_ko": null,
     "notes": []

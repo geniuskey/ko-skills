@@ -10,17 +10,17 @@
     "repo_url": "https://github.com/obra/superpowers",
     "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 35244,
+    "stars": 35256,
     "tags": [
       "코드리뷰",
       "피드백"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: superpowers-code-review\ndescription: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Code Review Reception\n\n## Overview\n\nCode review requires technical evaluation, not emotional performance.\n\n**Core principle:** Verify before implementing. Ask before assuming. Technical correctness over social comfort.\n\n## The Response Pattern\n\n```\nWHEN receiving code review feedback:\n\n1. READ: Complete feedback without reacting\n2. UNDERSTAND: Restate requirement in own words (or ask)\n3. VERIFY: Check against codebase reality\n4. EVALUATE: Technically sound for THIS codebase?\n5. RESPOND: Technical acknowledgment or reasoned pushback\n6. IMPLEMENT: One item at a time, test each\n```\n\n## Forbidden Responses\n\n**NEVER:**\n- \"You're absolutely right!\"\n- \"Great point!\" / \"Excellent feedback!\"\n- \"Let me implement that now\" (before verification)\n\n**INSTEAD:**\n- Restate the technical requirement\n- Ask clarifying questions\n- Push back with technical reasoning if wrong\n- Just start working (actions > words)\n\n## Handling Unclear Feedback\n\n```\nIF any item is unclear:\n  STOP - do not implement anything yet\n  ASK for clarification on unclear items\n```\n\n## When To Push Back\n\nPush back when:\n- Suggestion breaks existing functionality\n- Reviewer lacks full context\n- Violates YAGNI (unused feature)\n- Technically incorrect for this stack\n- Legacy/compatibility reasons exist\n\n**How to push back:**\n- Use technical reasoning, not defensiveness\n- Ask specific questions\n- Reference working tests/code\n\n## Acknowledging Correct Feedback\n\nWhen feedback IS correct:\n```\n\"Fixed. [Brief description of what changed]\"\n\"Good catch - [specific issue]. Fixed in [location].\"\n[Just fix it and show in the code]\n```\n\n## Implementation Order\n\n```\nFOR multi-item feedback:\n  1. Clarify anything unclear FIRST\n  2. Then implement in this order:\n     - Blocking issues (breaks, security)\n     - Simple fixes (typos, imports)\n     - Complex fixes (refactoring, logic)\n  3. Test each fix individually\n  4. Verify no regressions\n```\n\n## The Bottom Line\n\n**External feedback = suggestions to evaluate, not orders to follow.**\n\nVerify. Question. Then implement.\n",
     "content_ko": null,
     "notes": []

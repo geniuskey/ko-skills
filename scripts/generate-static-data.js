@@ -18,6 +18,40 @@ const SKILLS_EN_DIR = path.join(__dirname, '..', 'data', 'skills-en');
 const SKILLS_KO_DIR = path.join(__dirname, '..', 'data', 'skills-ko');
 const OUTPUT_DIR = path.join(__dirname, '..', 'apps', 'web', 'public', 'data');
 
+/**
+ * Recursively find all .md files in a directory
+ * Returns array of { slug, filePath, repo } objects
+ */
+function findSkillFiles(baseDir) {
+  const results = [];
+
+  function scanDir(dir, repoPath = '') {
+    if (!fs.existsSync(dir)) return;
+
+    const entries = fs.readdirSync(dir, { withFileTypes: true });
+
+    for (const entry of entries) {
+      const fullPath = path.join(dir, entry.name);
+
+      if (entry.isDirectory()) {
+        // Build repo path as we go deeper (owner/repo format)
+        const newRepoPath = repoPath ? `${repoPath}/${entry.name}` : entry.name;
+        scanDir(fullPath, newRepoPath);
+      } else if (entry.isFile() && entry.name.endsWith('.md')) {
+        const slug = path.basename(entry.name, '.md');
+        results.push({
+          slug,
+          filePath: fullPath,
+          repo: repoPath || null,
+        });
+      }
+    }
+  }
+
+  scanDir(baseDir);
+  return results;
+}
+
 function parseMarkdown(content) {
   const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);
   if (!frontmatterMatch) {
@@ -417,18 +451,18 @@ async function main() {
     fs.mkdirSync(OUTPUT_DIR, { recursive: true });
   }
 
-  // Get all skill files
-  const enFiles = fs.existsSync(SKILLS_EN_DIR)
-    ? fs.readdirSync(SKILLS_EN_DIR).filter(f => f.endsWith('.md'))
-    : [];
-  const koFiles = fs.existsSync(SKILLS_KO_DIR)
-    ? fs.readdirSync(SKILLS_KO_DIR).filter(f => f.endsWith('.md'))
-    : [];
+  // Get all skill files from nested directory structure (owner/repo/skill.md)
+  const enSkillFiles = findSkillFiles(SKILLS_EN_DIR);
+  const koSkillFiles = findSkillFiles(SKILLS_KO_DIR);
 
-  // Create a map of all skill slugs (original file names)
+  // Create maps for quick lookup by slug
+  const enFileMap = new Map(enSkillFiles.map(f => [f.slug, f]));
+  const koFileMap = new Map(koSkillFiles.map(f => [f.slug, f]));
+
+  // Get all unique slugs
   const skillSlugs = new Set([
-    ...enFiles.map(f => path.basename(f, '.md')),
-    ...koFiles.map(f => path.basename(f, '.md'))
+    ...enSkillFiles.map(f => f.slug),
+    ...koSkillFiles.map(f => f.slug)
   ]);
 
   console.log(`\nProcessing ${skillSlugs.size} skills...\n`);
@@ -441,37 +475,34 @@ async function main() {
   const skillsTemp = [];
 
   for (const slug of skillSlugs) {
-    const enPath = path.join(SKILLS_EN_DIR, `${slug}.md`);
-    const koPath = path.join(SKILLS_KO_DIR, `${slug}.md`);
+    const enFileInfo = enFileMap.get(slug);
+    const koFileInfo = koFileMap.get(slug);
 
     let enContent = null;
     let koContent = null;
     let enParsed = { name: null, description: null, body: null };
     let koParsed = { name: null, description: null, body: null };
 
-    if (fs.existsSync(enPath)) {
-      enContent = fs.readFileSync(enPath, 'utf-8');
+    if (enFileInfo) {
+      enContent = fs.readFileSync(enFileInfo.filePath, 'utf-8');
       enParsed = parseMarkdown(enContent);
     }
 
-    if (fs.existsSync(koPath)) {
-      koContent = fs.readFileSync(koPath, 'utf-8');
+    if (koFileInfo) {
+      koContent = fs.readFileSync(koFileInfo.filePath, 'utf-8');
       koParsed = parseMarkdown(koContent);
     }
 
-    // Determine source URL and author
+    // Determine source URL and author from repoMappings or directory structure
     const mapping = repoMappings[slug];
-    let repoName = DEFAULT_REPO;
-    let repoUrl = `https://github.com/${DEFAULT_REPO}`;
-    let sourceUrl = `https://github.com/${DEFAULT_REPO}/tree/main/skills/${slug}`;
-    let author = 'Anthropic';
-
-    if (mapping) {
-      repoName = mapping.repo;
-      repoUrl = `https://github.com/${mapping.repo}`;
-      sourceUrl = `https://github.com/${mapping.repo}`;
-      author = mapping.author;
-    }
+    // Use repo from directory structure if available, otherwise fall back to mapping
+    const detectedRepo = enFileInfo?.repo || koFileInfo?.repo;
+    let repoName = detectedRepo || (mapping ? mapping.repo : DEFAULT_REPO);
+    let repoUrl = `https://github.com/${repoName}`;
+    let sourceUrl = repoName === DEFAULT_REPO
+      ? `https://github.com/${DEFAULT_REPO}/tree/main/skills/${slug}`
+      : `https://github.com/${repoName}`;
+    let author = mapping?.author || repoName.split('/')[0];
 
     // Get stars from the fetched data
     const stars = repoStarsMap.get(repoName) || 0;

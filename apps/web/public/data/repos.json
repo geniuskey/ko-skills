@@ -4,49 +4,49 @@
       "repo_url": "https://github.com/n8n-io/n8n",
       "repo_name": "n8n-io/n8n",
       "skill_count": 1,
-      "total_stars": 171043
+      "total_stars": 171046
     },
     {
       "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
       "repo_name": "f/awesome-chatgpt-prompts",
       "skill_count": 2,
-      "total_stars": 143459
+      "total_stars": 143464
     },
     {
       "repo_url": "https://github.com/vercel/next.js",
       "repo_name": "vercel/next.js",
       "skill_count": 4,
-      "total_stars": 137316
+      "total_stars": 137315
     },
     {
       "repo_url": "https://github.com/langgenius/dify",
       "repo_name": "langgenius/dify",
       "skill_count": 4,
-      "total_stars": 127097
+      "total_stars": 127099
     },
     {
       "repo_url": "https://github.com/electron/electron",
       "repo_name": "electron/electron",
       "skill_count": 1,
-      "total_stars": 119879
+      "total_stars": 119880
     },
     {
       "repo_url": "https://github.com/google-gemini/gemini-cli",
       "repo_name": "google-gemini/gemini-cli",
       "skill_count": 1,
-      "total_stars": 92376
+      "total_stars": 92377
     },
     {
       "repo_url": "https://github.com/oven-sh/bun",
       "repo_name": "oven-sh/bun",
       "skill_count": 1,
-      "total_stars": 86692
+      "total_stars": 86691
     },
     {
       "repo_url": "https://github.com/browser-use/browser-use",
       "repo_name": "browser-use/browser-use",
       "skill_count": 1,
-      "total_stars": 76750
+      "total_stars": 76762
     },
     {
       "repo_url": "https://github.com/leonardomso/33-js-concepts",
@@ -58,13 +58,13 @@
       "repo_url": "https://github.com/anthropics/claude-code",
       "repo_name": "anthropics/claude-code",
       "skill_count": 2,
-      "total_stars": 60290
+      "total_stars": 60298
     },
     {
       "repo_url": "https://github.com/anthropics/skills",
       "repo_name": "anthropics/skills",
       "skill_count": 15,
-      "total_stars": 51920
+      "total_stars": 51934
     },
     {
       "repo_url": "https://github.com/TryGhost/Ghost",
@@ -88,7 +88,7 @@
       "repo_url": "https://github.com/upstash/context7",
       "repo_name": "upstash/context7",
       "skill_count": 1,
-      "total_stars": 43348
+      "total_stars": 43353
     },
     {
       "repo_url": "https://github.com/getsentry/sentry",
@@ -100,7 +100,7 @@
       "repo_url": "https://github.com/payloadcms/payload",
       "repo_name": "payloadcms/payload",
       "skill_count": 1,
-      "total_stars": 40142
+      "total_stars": 40143
     },
     {
       "repo_url": "https://github.com/agno-agi/agno",
@@ -112,13 +112,13 @@
       "repo_url": "https://github.com/obra/superpowers",
       "repo_name": "obra/superpowers",
       "skill_count": 11,
-      "total_stars": 35244
+      "total_stars": 35256
     },
     {
       "repo_url": "https://github.com/cockroachdb/cockroach",
       "repo_name": "cockroachdb/cockroach",
       "skill_count": 2,
-      "total_stars": 31778
+      "total_stars": 31779
     },
     {
       "repo_url": "https://github.com/anthropics/claude-cookbooks",
@@ -130,7 +130,7 @@
       "repo_url": "https://github.com/remotion-dev/remotion",
       "repo_name": "remotion-dev/remotion",
       "skill_count": 3,
-      "total_stars": 29462
+      "total_stars": 29481
     },
     {
       "repo_url": "https://github.com/nrwl/nx",
@@ -154,7 +154,7 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "repo_name": "github/awesome-copilot",
       "skill_count": 13,
-      "total_stars": 18810
+      "total_stars": 18814
     },
     {
       "repo_url": "https://github.com/teambit/bit",
@@ -166,13 +166,13 @@
       "repo_url": "https://github.com/ruvnet/claude-flow",
       "repo_name": "ruvnet/claude-flow",
       "skill_count": 2,
-      "total_stars": 12823
+      "total_stars": 12827
     },
     {
       "repo_url": "https://github.com/supabase/agent-skills",
       "repo_name": "supabase/agent-skills",
       "skill_count": 1,
-      "total_stars": 545
+      "total_stars": 548
     }
   ]
 }

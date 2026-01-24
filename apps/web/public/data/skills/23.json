@@ -10,17 +10,17 @@
     "repo_url": "https://github.com/anthropics/claude-code",
     "author": "Google",
     "license": "MIT",
-    "stars": 60290,
+    "stars": 60298,
     "tags": [
       "스킬",
       "생성"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: gemini-skill-creator\ndescription: \"Guide for building skills that extend Gemini CLI with specialized capabilities. Use when creating new skills with workflows, tool integrations, and domain expertise for Gemini.\"\n---\n\n# Gemini CLI Skill Creator\n\nBuild skills—modular packages extending Gemini CLI with specialized capabilities.\n\n## Core Design Principles\n\n### Concise Context Usage\n> \"The context window is a public good.\"\n\nOnly include information Gemini CLI genuinely needs. Every piece must justify its token cost.\n\n### Matched Specificity\nAlign detail levels to task requirements:\n- **Text instructions** - Flexible workflows\n- **Pseudocode** - Preferred patterns with variation\n- **Specific scripts** - Error-prone operations requiring precision\n\n## Skill Structure\n\n### Required: SKILL.md\n```yaml\n---\nname: my-skill\ndescription: Single-line description including triggering contexts\n---\n\n# Instructions in markdown\n```\n\n### Optional Resources\n- **scripts/** - Deterministic code for reliable execution\n- **references/** - Documentation and detailed information\n- **assets/** - Templates, configuration files\n\n## Key Rule\nInformation belongs in either SKILL.md *or* reference files, not duplicated. Keep SKILL.md lean under 500 lines.\n\n## Creation Workflow\n\n1. **Understand** - Gather concrete examples\n2. **Plan** - Identify reusable contents (scripts, references, assets)\n3. **Initialize** - Use `init_skill.cjs` script\n4. **Edit** - Implement SKILL.md and resources\n5. **Package** - Use `package_skill.cjs`\n6. **Install** - Locally or at user level\n7. **Iterate** - Improve based on real usage\n\n## Writing Tips\n\n- Use **imperative form** throughout\n- Description must be **single-line** with triggering contexts\n- Avoid nested references (keep one level deep from SKILL.md)\n- Don't create extraneous files (README, CHANGELOG, etc.)\n- Use **progressive disclosure**: metadata → SKILL.md → resources\n",
     "content_ko": "---\nname: gemini-skill-creator\ndescription: \"Gemini CLI를 전문화된 기능으로 확장하는 스킬 빌드 가이드입니다. Gemini를 위한 워크플로우, 도구 통합, 도메인 전문성을 갖춘 새 스킬 생성 시 사용합니다.\"\n---\n\n# Gemini CLI 스킬 생성기\n\nGemini CLI를 전문화된 기능으로 확장하는 모듈식 패키지인 스킬을 빌드합니다.\n\n## 핵심 설계 원칙\n\n### 간결한 컨텍스트 사용\n> \"컨텍스트 윈도우는 공공재입니다.\"\n\nGemini CLI가 진정으로 필요로 하는 정보만 포함하세요. 모든 조각은 토큰 비용을 정당화해야 합니다.\n\n### 적절한 구체성\n작업 요구 사항에 맞게 세부 수준을 조정:\n- **텍스트 지시** - 유연한 워크플로우\n- **의사코드** - 변형이 있는 선호 패턴\n- **구체적 스크립트** - 정밀도가 필요한 오류 발생 가능 작업\n\n## 스킬 구조\n\n### 필수: SKILL.md\n```yaml\n---\nname: my-skill\ndescription: 트리거 컨텍스트를 포함한 한 줄 설명\n---\n\n# 마크다운으로 작성된 지시사항\n```\n\n### 선택적 리소스\n- **scripts/** - 신뢰할 수 있는 실행을 위한 결정론적 코드\n- **references/** - 문서 및 상세 정보\n- **assets/** - 템플릿, 구성 파일\n\n## 핵심 규칙\n정보는 SKILL.md *또는* 참조 파일 중 하나에만 있어야 하며 중복되지 않아야 합니다. SKILL.md는 500줄 미만으로 간결하게 유지하세요.\n\n## 생성 워크플로우\n\n1. **이해** - 구체적인 예시 수집\n2. **계획** - 재사용 가능한 콘텐츠 식별 (스크립트, 참조, 에셋)\n3. **초기화** - `init_skill.cjs` 스크립트 사용\n4. **편집** - SKILL.md와 리소스 구현\n5. **패키징** - `package_skill.cjs` 사용\n6. **설치** - 로컬 또는 사용자 수준에서\n7. **반복** - 실제 사용에 기반하여 개선\n\n## 작성 팁\n\n- 전체적으로 **명령형** 사용\n- 설명은 트리거 컨텍스트를 포함한 **한 줄**이어야 함\n- 중첩 참조 피하기 (SKILL.md에서 한 단계 깊이만 유지)\n- 불필요한 파일 생성 금지 (README, CHANGELOG 등)\n- **점진적 공개** 사용: 메타데이터 → SKILL.md → 리소스\n",
     "notes": []

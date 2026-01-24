@@ -15,12 +15,12 @@
       "Next.js",
       "성능"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: resume-matcher-nextjs-performance\ndescription: Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 Performance\n\n## Critical Rules (always apply)\n\n### Waterfalls\n- Use `Promise.all()` for independent fetches\n- Wrap slow data in `<Suspense>` boundaries\n- Defer `await` into branches where needed\n\n### Bundle Size\n- NO barrel imports: `import X from 'lucide-react'` ❌\n- YES direct imports: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- Use `next/dynamic` for heavy components (editors, charts, PDF viewers)\n- Defer analytics with `ssr: false`\n\n### Server Actions\n- ALWAYS check auth INSIDE the action, not just middleware\n- Verify resource ownership before mutations\n\n### Production Build\n- Users run `npm run build && npm run start`, NOT `npm run dev`\n- Docker must use standalone output, not dev mode\n\n## Quick Check Before PR\n\n```\n[ ] No sequential awaits for independent data\n[ ] Icons imported directly\n[ ] Heavy components use next/dynamic\n[ ] Server Actions have auth inside\n[ ] Suspense around slow fetches\n```\n\n## Common Patterns\n\n### Parallel Data Fetching\n```typescript\n// BAD - Sequential\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// GOOD - Parallel\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### Dynamic Imports\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
     "content_ko": null,
     "notes": []

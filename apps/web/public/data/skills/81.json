@@ -15,12 +15,12 @@
       "Tailwind",
       "CSS"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: resume-matcher-tailwind-patterns\ndescription: Production-ready Tailwind CSS patterns for common website components including responsive layouts, cards, navigation, forms, and typography.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Tailwind CSS Component Patterns\n\n## Essential Patterns\n\n```tsx\n// Section Container\n<section className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24\">\n\n// Card Base\n<div className=\"bg-card text-card-foreground rounded-lg border border-border p-6\">\n\n// Button Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90 transition-colors\">\n\n// Responsive Grid\n<div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n```\n\n## Spacing Scale\n\n| Usage | Classes | Output |\n|-------|---------|--------|\n| Tight spacing | `gap-2 p-2` | 8px |\n| Standard | `gap-4 p-4` | 16px |\n| Comfortable | `gap-6 p-6` | 24px |\n| Loose | `gap-8 p-8` | 32px |\n| Section spacing | `py-16 sm:py-24` | 64px/96px |\n\n## Responsive Breakpoints\n\n| Breakpoint | Min Width | Example |\n|------------|-----------|---------|\n| Base | 0px | `text-base` |\n| sm | 640px | `sm:text-lg` |\n| md | 768px | `md:grid-cols-2` |\n| lg | 1024px | `lg:px-8` |\n| xl | 1280px | `xl:max-w-7xl` |\n\n## Button Patterns\n\n```tsx\n// Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90\">\n\n// Secondary\n<button className=\"bg-secondary text-secondary-foreground px-4 py-2 rounded-md hover:bg-secondary/80\">\n\n// Outline\n<button className=\"border border-border bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n\n// Ghost\n<button className=\"bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n```\n\n## Form Input\n\n```tsx\n<input\n  className=\"w-full px-3 py-2 bg-background border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary\"\n  placeholder=\"Enter text...\"\n/>\n```\n\n## Critical Rules\n\n### Always Do\n1. Use semantic color tokens (`bg-card`, `text-foreground`)\n2. Apply mobile-first responsive design\n3. Use consistent spacing scale\n4. Add `transition-*` classes for interactions\n\n### Never Do\n1. Use raw Tailwind colors (`bg-blue-500`)\n2. Skip responsive prefixes\n3. Mix spacing scales randomly\n4. Use fixed px values for text\n",
     "content_ko": null,
     "notes": []

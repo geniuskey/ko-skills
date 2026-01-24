@@ -11,17 +11,17 @@
       "repo_url": "https://github.com/n8n-io/n8n",
       "author": "n8n",
       "license": "MIT",
-      "stars": 171043,
+      "stars": 171046,
       "tags": [
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 2,
@@ -34,17 +34,17 @@
       "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
       "author": "prompts.chat",
       "license": "MIT",
-      "stars": 143459,
+      "stars": 143464,
       "tags": [
         "프롬프트",
         "검색"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 3,
@@ -57,17 +57,17 @@
       "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
       "author": "prompts.chat",
       "license": "MIT",
-      "stars": 143459,
+      "stars": 143464,
       "tags": [
         "스킬",
         "검색"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 4,
@@ -80,17 +80,17 @@
       "repo_url": "https://github.com/vercel/next.js",
       "author": "Vercel",
       "license": "MIT",
-      "stars": 137316,
+      "stars": 137315,
       "tags": [
         "빌드",
         "Next.js"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 5,
@@ -103,17 +103,17 @@
       "repo_url": "https://github.com/vercel/next.js",
       "author": "Vercel",
       "license": "MIT",
-      "stars": 137316,
+      "stars": 137315,
       "tags": [
         "문서",
         "Next.js"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 6,
@@ -126,17 +126,17 @@
       "repo_url": "https://github.com/vercel/next.js",
       "author": "Vercel",
       "license": "MIT",
-      "stars": 137316,
+      "stars": 137315,
       "tags": [
         "Frontend",
         "React"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 7,
@@ -149,17 +149,17 @@
       "repo_url": "https://github.com/vercel/next.js",
       "author": "Vercel",
       "license": "MIT",
-      "stars": 137316,
+      "stars": 137315,
       "tags": [
         "Frontend",
         "디자인"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 8,
@@ -172,17 +172,17 @@
       "repo_url": "https://github.com/langgenius/dify",
       "author": "Dify",
       "license": "MIT",
-      "stars": 127097,
+      "stars": 127099,
       "tags": [
         "Frontend",
         "리팩토링"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 9,
@@ -195,17 +195,17 @@
       "repo_url": "https://github.com/langgenius/dify",
       "author": "Dify",
       "license": "MIT",
-      "stars": 127097,
+      "stars": 127099,
       "tags": [
         "코드리뷰",
         "Frontend"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 10,
@@ -218,17 +218,17 @@
       "repo_url": "https://github.com/langgenius/dify",
       "author": "Dify",
       "license": "MIT",
-      "stars": 127097,
+      "stars": 127099,
       "tags": [
         "테스트",
         "Frontend"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 11,
@@ -241,17 +241,17 @@
       "repo_url": "https://github.com/langgenius/dify",
       "author": "Dify",
       "license": "MIT",
-      "stars": 127097,
+      "stars": 127099,
       "tags": [
         "API",
         "Contract"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 12,
@@ -264,17 +264,17 @@
       "repo_url": "https://github.com/electron/electron",
       "author": "Electron",
       "license": "MIT",
-      "stars": 119879,
+      "stars": 119880,
       "tags": [
         "빌드",
         "Electron"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 13,
@@ -287,16 +287,16 @@
       "repo_url": "https://github.com/google-gemini/gemini-cli",
       "author": "Google",
       "license": "MIT",
-      "stars": 92376,
+      "stars": 92377,
       "tags": [
         "코드리뷰"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 14,
@@ -309,17 +309,17 @@
       "repo_url": "https://github.com/oven-sh/bun",
       "author": "Oven",
       "license": "MIT",
-      "stars": 86692,
+      "stars": 86691,
       "tags": [
         "빌드",
         "Bun"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 15,
@@ -332,17 +332,17 @@
       "repo_url": "https://github.com/browser-use/browser-use",
       "author": "browser-use",
       "license": "MIT",
-      "stars": 76750,
+      "stars": 76762,
       "tags": [
         "자동화",
         "브라우저"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 16,
@@ -360,12 +360,12 @@
         "JavaScript",
         "학습"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 17,
@@ -383,12 +383,12 @@
         "JavaScript",
         "학습"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 18,
@@ -406,12 +406,12 @@
         "JavaScript",
         "리소스"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 19,
@@ -429,12 +429,12 @@
         "JavaScript",
         "SEO"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 20,
@@ -452,12 +452,12 @@
         "테스트",
         "JavaScript"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 21,
@@ -475,12 +475,12 @@
         "JavaScript",
         "작성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 22,
@@ -493,17 +493,17 @@
       "repo_url": "https://github.com/anthropics/claude-code",
       "author": "Anthropic",
       "license": "MIT",
-      "stars": 60290,
+      "stars": 60298,
       "tags": [
         "Frontend",
         "디자인"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 23,
@@ -516,17 +516,17 @@
       "repo_url": "https://github.com/anthropics/claude-code",
       "author": "Google",
       "license": "MIT",
-      "stars": 60290,
+      "stars": 60298,
       "tags": [
         "스킬",
         "생성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 24,
@@ -537,19 +537,19 @@
       "description_ko": "시드 랜덤성과 인터랙티브 파라미터 탐색을 사용하여 p5.js로 알고리즘 아트를 만듭니다. 사용자가 코드로 아트 만들기, 제너레이티브 아트, 알고리즘 아트, 플로우 필드 또는 파티클 시스템을 요청할 때 사용합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 알고리즘 아트를 만드세요.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "아트",
         "알고리즘"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 25,
@@ -560,19 +560,19 @@
       "description_ko": "Anthropic의 공식 브랜드 색상과 타이포그래피를 Anthropic의 룩앤필이 필요한 모든 종류의 아티팩트에 적용합니다. 브랜드 색상이나 스타일 가이드라인, 시각적 서식, 회사 디자인 표준이 적용될 때 사용합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "디자인",
         "브랜딩"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 26,
@@ -583,19 +583,19 @@
       "description_ko": "디자인 철학을 사용하여 .png 및 .pdf 문서로 아름다운 비주얼 아트를 만듭니다. 사용자가 포스터, 아트 작품, 디자인 또는 기타 정적 작품을 만들어 달라고 요청할 때 이 스킬을 사용해야 합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 비주얼 디자인을 만드세요.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "디자인",
         "Canvas"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 27,
@@ -606,19 +606,19 @@
       "description_ko": "문서 공동 작성을 위한 구조화된 워크플로우를 통해 사용자를 안내합니다. 사용자가 문서, 제안서, 기술 스펙, 결정 문서 또는 유사한 구조화된 콘텐츠를 작성하고자 할 때 사용합니다. 이 워크플로우는 사용자가 효율적으로 맥락을 전달하고, 반복을 통해 콘텐츠를 다듬고, 문서가 독자에게 작동하는지 확인하도록 돕습니다. 사용자가 문서 작성, 제안서 생성, 스펙 초안 작성 또는 유사한 문서 작업을 언급할 때 트리거됩니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "문서",
         "협업"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 28,
@@ -629,19 +629,19 @@
       "description_ko": "변경 내용 추적, 주석, 서식 유지, 텍스트 추출을 지원하는 종합 문서 생성, 편집 및 분석 도구입니다. Claude가 전문 문서(.docx 파일)로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 문서 생성, (2) 콘텐츠 수정 또는 편집, (3) 변경 내용 추적 작업, (4) 주석 추가, 또는 기타 문서 작업",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "문서",
         "Word"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 29,
@@ -652,19 +652,19 @@
       "description_ko": "회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "자동화",
         "커뮤니케이션"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 30,
@@ -675,19 +675,19 @@
       "description_ko": "LLM이 잘 설계된 도구를 통해 외부 서비스와 상호작용할 수 있게 하는 고품질 MCP (Model Context Protocol) 서버를 만들기 위한 가이드입니다. Python (FastMCP) 또는 Node/TypeScript (MCP SDK)로 외부 API나 서비스를 통합하기 위한 MCP 서버를 빌드할 때 사용합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "MCP",
         "AI"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 31,
@@ -698,19 +698,19 @@
       "description_ko": "텍스트 및 테이블 추출, 새 PDF 생성, 문서 병합/분할, 양식 처리를 위한 종합 PDF 조작 툴킷입니다. Claude가 PDF 양식을 작성하거나 프로그래밍 방식으로 PDF 문서를 대규모로 처리, 생성, 분석해야 할 때 사용합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "문서",
         "PDF"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 32,
@@ -721,19 +721,19 @@
       "description_ko": "프레젠테이션 생성, 편집 및 분석. Claude가 프레젠테이션(.pptx 파일)으로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 프레젠테이션 생성, (2) 콘텐츠 수정 또는 편집, (3) 레이아웃 작업, (4) 주석 또는 발표자 노트 추가, 또는 기타 프레젠테이션 작업",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "문서",
         "PowerPoint"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 33,
@@ -744,19 +744,19 @@
       "description_ko": "효과적인 스킬을 만들기 위한 가이드입니다. 사용자가 특수한 지식, 워크플로우 또는 도구 통합으로 Claude의 기능을 확장하는 새 스킬을 만들거나 기존 스킬을 업데이트하려고 할 때 이 스킬을 사용해야 합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "스킬",
         "생성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 34,
@@ -767,19 +767,19 @@
       "description_ko": "Slack에 최적화된 애니메이션 GIF 생성을 위한 지식과 유틸리티입니다. 제약 조건, 검증 도구, 애니메이션 개념을 제공합니다. \"Slack용으로 X가 Y하는 GIF 만들어줘\" 같은 요청 시 사용합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "자동화",
         "Slack"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 35,
@@ -790,19 +790,19 @@
       "description_ko": "아티팩트에 테마를 적용하기 위한 툴킷입니다. 이러한 아티팩트에는 슬라이드, 문서, 보고서, HTML 랜딩 페이지 등이 포함됩니다. 색상/글꼴이 포함된 10가지 프리셋 테마를 생성된 아티팩트에 적용하거나 즉석에서 새 테마를 생성할 수 있습니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "디자인",
         "테마"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 36,
@@ -813,19 +813,19 @@
       "description_ko": "현대 프론트엔드 웹 기술(React, Tailwind CSS, shadcn/ui)을 사용하여 정교한 다중 컴포넌트 claude.ai HTML 아티팩트를 만들기 위한 도구 모음입니다. 상태 관리, 라우팅 또는 shadcn/ui 컴포넌트가 필요한 복잡한 아티팩트에 사용합니다 - 간단한 단일 파일 HTML/JSX 아티팩트에는 사용하지 마세요.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "Web",
         "빌더"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 37,
@@ -836,19 +836,19 @@
       "description_ko": "Playwright를 사용하여 로컬 웹 애플리케이션과 상호작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 확인, UI 동작 디버깅, 브라우저 스크린샷 캡처, 브라우저 로그 보기를 지원합니다.",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "테스트",
         "Web"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 38,
@@ -859,19 +859,19 @@
       "description_ko": "수식, 서식, 데이터 분석, 시각화를 지원하는 종합 스프레드시트 생성, 편집 및 분석 도구입니다. Claude가 스프레드시트(.xlsx, .xlsm, .csv, .tsv 등)로 다음 작업을 수행해야 할 때 사용합니다: (1) 수식과 서식이 있는 새 스프레드시트 생성, (2) 데이터 읽기 또는 분석, (3) 수식을 유지하면서 기존 스프레드시트 수정, (4) 스프레드시트에서 데이터 분석 및 시각화, 또는 (5) 수식 재계산",
       "source_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
       "repo_url": "https://github.com/anthropics/skills",
-      "author": "Anthropic",
+      "author": "anthropics",
       "license": "MIT",
-      "stars": 51920,
+      "stars": 51934,
       "tags": [
         "문서",
         "Excel"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 39,
@@ -889,12 +889,12 @@
         "데이터베이스",
         "마이그레이션"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 40,
@@ -912,12 +912,12 @@
         "분석",
         "이벤트"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 41,
@@ -935,12 +935,12 @@
         "코드리뷰",
         "Clojure"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 42,
@@ -958,12 +958,12 @@
         "작성",
         "Clojure"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 43,
@@ -981,12 +981,12 @@
         "문서",
         "리뷰"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 44,
@@ -1004,12 +1004,12 @@
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 45,
@@ -1027,12 +1027,12 @@
         "데이터베이스",
         "스키마"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 46,
@@ -1050,12 +1050,12 @@
         "코드리뷰",
         "TypeScript"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 47,
@@ -1073,12 +1073,12 @@
         "작성",
         "TypeScript"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 48,
@@ -1096,12 +1096,12 @@
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 49,
@@ -1119,12 +1119,12 @@
         "테스트",
         "E2E"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 50,
@@ -1142,12 +1142,12 @@
         "작성",
         "예제"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 51,
@@ -1165,12 +1165,12 @@
         "Git",
         "Issue"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 52,
@@ -1188,12 +1188,12 @@
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 53,
@@ -1211,12 +1211,12 @@
         "테스트",
         "단위테스트"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 54,
@@ -1229,17 +1229,17 @@
       "repo_url": "https://github.com/upstash/context7",
       "author": "Upstash",
       "license": "MIT",
-      "stars": 43348,
+      "stars": 43353,
       "tags": [
         "문서",
         "검색"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 55,
@@ -1257,12 +1257,12 @@
         "마이그레이션",
         "모니터링"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 56,
@@ -1275,17 +1275,17 @@
       "repo_url": "https://github.com/payloadcms/payload",
       "author": "Payload",
       "license": "MIT",
-      "stars": 40142,
+      "stars": 40143,
       "tags": [
         "다국어",
         "CMS"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 57,
@@ -1303,12 +1303,12 @@
         "코드리뷰",
         "Python"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 58,
@@ -1326,12 +1326,12 @@
         "Git",
         "워크플로우"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 59,
@@ -1344,17 +1344,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "브레인스토밍",
         "디자인"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 60,
@@ -1367,17 +1367,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "코드리뷰",
         "피드백"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 61,
@@ -1390,17 +1390,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "에이전트",
         "병렬처리"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 62,
@@ -1413,17 +1413,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "계획",
         "실행"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 63,
@@ -1436,17 +1436,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "Git",
         "브랜치"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 64,
@@ -1459,17 +1459,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "Git",
         "Worktree"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 65,
@@ -1482,17 +1482,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "에이전트",
         "개발"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 66,
@@ -1505,17 +1505,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "디버깅",
         "분석"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 67,
@@ -1528,17 +1528,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "테스트",
         "TDD"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 68,
@@ -1551,17 +1551,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "검증",
         "완료"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 69,
@@ -1574,17 +1574,17 @@
       "repo_url": "https://github.com/obra/superpowers",
       "author": "Jesse Vincent",
       "license": "MIT",
-      "stars": 35244,
+      "stars": 35256,
       "tags": [
         "계획",
         "작성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 70,
@@ -1597,17 +1597,17 @@
       "repo_url": "https://github.com/cockroachdb/cockroach",
       "author": "CockroachDB",
       "license": "MIT",
-      "stars": 31778,
+      "stars": 31779,
       "tags": [
         "Git",
         "Backport"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 71,
@@ -1620,17 +1620,17 @@
       "repo_url": "https://github.com/cockroachdb/cockroach",
       "author": "CockroachDB",
       "license": "MIT",
-      "stars": 31778,
+      "stars": 31779,
       "tags": [
         "Git",
         "Commit"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 72,
@@ -1648,12 +1648,12 @@
         "문서",
         "감사"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 73,
@@ -1666,17 +1666,17 @@
       "repo_url": "https://github.com/remotion-dev/remotion",
       "author": "Remotion",
       "license": "MIT",
-      "stars": 29462,
+      "stars": 29481,
       "tags": [
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 74,
@@ -1689,17 +1689,17 @@
       "repo_url": "https://github.com/remotion-dev/remotion",
       "author": "Remotion",
       "license": "MIT",
-      "stars": 29462,
+      "stars": 29481,
       "tags": [
         "테스트",
         "비디오"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 75,
@@ -1712,17 +1712,17 @@
       "repo_url": "https://github.com/remotion-dev/remotion",
       "author": "Remotion",
       "license": "MIT",
-      "stars": 29462,
+      "stars": 29481,
       "tags": [
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 76,
@@ -1740,12 +1740,12 @@
         "빌드",
         "Nx"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 77,
@@ -1763,12 +1763,12 @@
         "디자인",
         "UI"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 78,
@@ -1786,12 +1786,12 @@
         "Python",
         "FastAPI"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 79,
@@ -1809,12 +1809,12 @@
         "탐색",
         "구조"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 80,
@@ -1832,12 +1832,12 @@
         "Next.js",
         "성능"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 81,
@@ -1855,12 +1855,12 @@
         "Tailwind",
         "CSS"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 82,
@@ -1878,12 +1878,12 @@
         "작성",
         "Rust"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 83,
@@ -1901,12 +1901,12 @@
         "작성",
         "Rust"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 84,
@@ -1919,17 +1919,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "Azure",
         "모니터링"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 85,
@@ -1942,17 +1942,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "Azure",
         "클라우드"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 86,
@@ -1965,17 +1965,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "Azure",
         "클라우드"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 87,
@@ -1988,17 +1988,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "Azure",
         "Web"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 88,
@@ -2011,17 +2011,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "테스트",
         "Web"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 89,
@@ -2034,17 +2034,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "Git",
         "Issue"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 90,
@@ -2057,17 +2057,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "VSCode",
         "레퍼런스"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 91,
@@ -2080,17 +2080,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "문서",
         "Microsoft"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 92,
@@ -2103,17 +2103,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "빌드",
         "NuGet"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 93,
@@ -2126,17 +2126,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "데이터베이스",
         "Snowflake"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 94,
@@ -2149,17 +2149,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "VSCode",
         "확장"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 95,
@@ -2172,17 +2172,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "VSCode",
         "다국어"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 96,
@@ -2195,17 +2195,17 @@
       "repo_url": "https://github.com/github/awesome-copilot",
       "author": "GitHub",
       "license": "MIT",
-      "stars": 18810,
+      "stars": 18814,
       "tags": [
         "코드리뷰",
         "디자인"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 97,
@@ -2223,12 +2223,12 @@
         "빌드",
         "CLI"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 98,
@@ -2241,17 +2241,17 @@
       "repo_url": "https://github.com/ruvnet/claude-flow",
       "author": "ruvnet",
       "license": "MIT",
-      "stars": 12823,
+      "stars": 12827,
       "tags": [
         "스킬",
         "생성"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 99,
@@ -2264,17 +2264,17 @@
       "repo_url": "https://github.com/ruvnet/claude-flow",
       "author": "ruvnet",
       "license": "MIT",
-      "stars": 12823,
+      "stars": 12827,
       "tags": [
         "AI",
         "페어프로그래밍"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     },
     {
       "id": 100,
@@ -2287,18 +2287,18 @@
       "repo_url": "https://github.com/supabase/agent-skills",
       "author": "Supabase",
       "license": "MIT",
-      "stars": 545,
+      "stars": 548,
       "tags": [
         "데이터베이스",
         "PostgreSQL",
         "Supabase"
       ],
-      "last_updated_at": "2026-01-24T22:43:45.442Z",
+      "last_updated_at": "2026-01-24T23:32:22.685Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-24T22:43:45.442Z",
-      "updated_at": "2026-01-24T22:43:45.442Z"
+      "created_at": "2026-01-24T23:32:22.685Z",
+      "updated_at": "2026-01-24T23:32:22.685Z"
     }
   ],
   "pagination": {

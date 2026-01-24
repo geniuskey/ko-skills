@@ -15,12 +15,12 @@
       "디자인",
       "UI"
     ],
-    "last_updated_at": "2026-01-24T22:43:45.442Z",
+    "last_updated_at": "2026-01-24T23:32:22.685Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T22:43:45.442Z",
-    "updated_at": "2026-01-24T22:43:45.442Z",
+    "created_at": "2026-01-24T23:32:22.685Z",
+    "updated_at": "2026-01-24T23:32:22.685Z",
     "content": "---\nname: resume-matcher-design-principles\ndescription: Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Swiss International Style Design\n\n> **Invoke when:** Creating new components, modifying styles, or building new pages.\n> **Skip when:** Backend work, API changes, logic-only changes.\n\n## Critical Rules (Always Apply)\n\n### Colors\n| Name | Hex | Usage |\n|------|-----|-------|\n| Canvas | `#F0F0E8` | Background |\n| Ink | `#000000` | Text, borders |\n| Hyper Blue | `#1D4ED8` | Primary actions |\n| Signal Green | `#15803D` | Success |\n| Alert Red | `#DC2626` | Danger |\n\n### Typography\n```\nfont-serif  → Headers\nfont-mono   → Labels, metadata (uppercase, tracking-wider)\nfont-sans   → Body text\n```\n\n### Component Patterns\n```tsx\n// Button: Square corners, hard shadow, press effect\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// Card: Hard shadow, no rounded corners\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// Label: Mono, uppercase\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### Status Indicators\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // Ready\n<div className=\"w-3 h-3 bg-amber-500\" />  // Warning\n<div className=\"w-3 h-3 bg-red-600\" />    // Error\n<div className=\"w-3 h-3 bg-blue-700\" />   // Active\n```\n\n## Anti-Patterns (NEVER)\n\n- `rounded-*` - Always use `rounded-none`\n- Gradients or blur shadows\n- Custom colors outside palette\n- Pastel or soft colors\n- Decorative icons without function\n\n## Quick Checklist\n\n- [ ] Using `rounded-none` on all components\n- [ ] Hard shadows (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] Correct typography (serif headers, mono labels, sans body)\n- [ ] Colors from palette only\n- [ ] No gradients or blur effects\n",
     "content_ko": null,
     "notes": []
