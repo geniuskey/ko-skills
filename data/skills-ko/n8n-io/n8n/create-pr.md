@@ -1,5 +1,5 @@
 ---
-name: create-pr
+name: PR 생성
 description: "check-pr-title CI 검증을 통과하는 올바른 형식의 제목으로 GitHub 풀 리퀘스트를 생성합니다. PR 생성, 변경 사항 리뷰 제출, 또는 사용자가 /pr이라고 하거나 풀 리퀘스트 생성을 요청할 때 사용합니다."
 ---
 

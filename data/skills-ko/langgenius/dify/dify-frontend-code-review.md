@@ -1,5 +1,5 @@
 ---
-name: dify-frontend-code-review
+name: 프론트엔드 코드 리뷰
 description: "Dify 프로젝트의 프론트엔드 파일(.tsx, .ts, .js) 리뷰 가이드입니다. 코드 품질, 성능, 비즈니스 로직 체크리스트를 적용하여 대기 중인 변경사항과 특정 파일 리뷰를 지원합니다."
 ---
 

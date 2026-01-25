@@ -1,5 +1,5 @@
 ---
-name: context7-docs-lookup
+name: 문서 검색
 description: "Context7 MCP를 사용하여 라이브러리, 프레임워크, API의 최신 문서를 가져옵니다. 특정 라이브러리의 설정, 구성, API 질문에 답할 때 훈련 데이터 대신 사용합니다."
 ---
 

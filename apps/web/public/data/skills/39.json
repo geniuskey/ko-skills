@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 39,
-    "slug": "ghost-database-migration",
-    "title": "ghost-database-migration",
-    "title_ko": "ghost-database-migration",
-    "description": "Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.",
-    "description_ko": "Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.",
-    "source_url": "https://github.com/TryGhost/Ghost",
-    "repo_url": "https://github.com/TryGhost/Ghost",
-    "author": "Ghost",
+    "slug": "metabase-clojure-review",
+    "title": "metabase-clojure-review",
+    "title_ko": "Clojure 코드 리뷰",
+    "description": "Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.",
+    "description_ko": "Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
+    "source_url": "https://github.com/metabase/metabase",
+    "repo_url": "https://github.com/metabase/metabase",
+    "author": "Metabase",
     "license": "MIT",
-    "stars": 51676,
+    "stars": 42000,
     "tags": [
-      "데이터베이스",
-      "마이그레이션"
+      "코드리뷰",
+      "Clojure"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: ghost-database-migration\ndescription: \"Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.\"\n---\n\n# Ghost Database Migration Guide\n\nHow to create database migrations in Ghost CMS.\n\n## Migration Structure\n\nGhost uses Knex.js for database migrations. Migrations are located in:\n```\ncore/server/data/migrations/versions/\n```\n\n## Creating a Migration\n\n### 1. Create Migration File\n```javascript\n// Format: {version}.{sequence}-{description}.js\n// Example: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. Common Migration Types\n\n**Add Column:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**Drop Column:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**Add Index:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. Run Migrations\n```bash\n# Development\nyarn knex-migrator migrate\n\n# Check status\nyarn knex-migrator health\n```\n\n## Best Practices\n\n1. **Always make migrations reversible** - Include both up and down functions\n2. **Test on both MySQL and SQLite** - Ghost supports both databases\n3. **Keep migrations small** - One change per migration file\n4. **Use provided utilities** - Prefer Ghost's migration helpers over raw Knex\n",
-    "content_ko": "---\nname: ghost-database-migration\ndescription: \"Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.\"\n---\n\n# Ghost 데이터베이스 마이그레이션 가이드\n\nGhost CMS에서 데이터베이스 마이그레이션 생성 방법입니다.\n\n## 마이그레이션 구조\n\nGhost는 데이터베이스 마이그레이션에 Knex.js를 사용합니다. 마이그레이션 위치:\n```\ncore/server/data/migrations/versions/\n```\n\n## 마이그레이션 생성\n\n### 1. 마이그레이션 파일 생성\n```javascript\n// 형식: {version}.{sequence}-{description}.js\n// 예시: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. 일반적인 마이그레이션 유형\n\n**컬럼 추가:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**컬럼 삭제:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**인덱스 추가:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. 마이그레이션 실행\n```bash\n# 개발 환경\nyarn knex-migrator migrate\n\n# 상태 확인\nyarn knex-migrator health\n```\n\n## 모범 사례\n\n1. **항상 마이그레이션을 되돌릴 수 있게 작성** - up과 down 함수 모두 포함\n2. **MySQL과 SQLite 모두에서 테스트** - Ghost는 두 데이터베이스 모두 지원\n3. **마이그레이션을 작게 유지** - 마이그레이션 파일당 하나의 변경\n4. **제공된 유틸리티 사용** - 순수 Knex보다 Ghost의 마이그레이션 헬퍼 선호\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: metabase-clojure-review\ndescription: \"Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.\"\n---\n\n# Metabase Clojure Code Review\n\nReview Clojure code against Metabase standards.\n\n## What to Flag\n\n- Style guide violations\n- Compliance issues\n- Code quality problems\n\n## What to Avoid\n\n- Congratulatory comments on trivial improvements\n- Praise for correct formatting\n\n## Focus Areas\n\n### Naming\n- Descriptive identifiers in kebab-case\n- Side-effect functions marked with `!`\n\n### Documentation\n- Public vars require docstrings (Markdown)\n- TODO comments need author/date\n\n### Code Organization\n- Functions under 20 lines\n- Private marking unless used elsewhere\n- Lines ≤120 characters\n\n### Testing\n- Separate test forms\n- Parallel marking for pure tests\n- Proper naming conventions\n\n### Modules\n- Correct namespace patterns\n- API endpoints in designated spaces\n\n### REST API\n- Response schemas required\n- Query params in kebab-case\n- Singular route nouns\n\n### MBQL\n- External manipulation prohibited outside core modules\n\n### Database\n- Singular naming\n- Efficient column selection\n\n### Drivers\n- Documented multimethods\n- Passed driver arguments\n\n## Feedback Template\n\n```\n**[Category]** file:line\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n",
+    "content_ko": "---\nname: Clojure 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase Clojure 코드 리뷰\n\nMetabase 표준에 따른 Clojure 코드 리뷰입니다.\n\n## 플래그할 것\n\n- 스타일 가이드 위반\n- 규정 준수 이슈\n- 코드 품질 문제\n\n## 피할 것\n\n- 사소한 개선에 대한 칭찬 코멘트\n- 올바른 포맷팅에 대한 칭찬\n\n## 집중 영역\n\n### 명명\n- kebab-case의 설명적 식별자\n- 부작용 함수는 `!`로 표시\n\n### 문서화\n- public var는 docstring 필수 (Markdown)\n- TODO 코멘트는 작성자/날짜 필요\n\n### 코드 구성\n- 함수는 20줄 이하\n- 다른 곳에서 사용하지 않으면 private 표시\n- 줄 ≤120자\n\n### 테스팅\n- 별도의 테스트 폼\n- 순수 테스트에 병렬 표시\n- 적절한 명명 규칙\n\n### 모듈\n- 올바른 네임스페이스 패턴\n- 지정된 공간에 API 엔드포인트\n\n### REST API\n- 응답 스키마 필수\n- kebab-case 쿼리 파라미터\n- 단수형 라우트 명사\n\n### MBQL\n- 코어 모듈 외부에서 외부 조작 금지\n\n### 데이터베이스\n- 단수형 명명\n- 효율적인 컬럼 선택\n\n## 피드백 템플릿\n\n```\n**[카테고리]** 파일:라인\n이슈: [설명]\n제안: [수정 권장사항]\n```\n",
     "notes": []
   }
 }

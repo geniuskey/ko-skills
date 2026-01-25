@@ -1,5 +1,5 @@
 ---
-name: vercel-react-best-practices
+name: React 모범 사례
 description: "Vercel 엔지니어링의 React 및 Next.js 성능 최적화 가이드라인입니다. 최적의 성능 패턴을 위해 React/Next.js 코드 작성, 리뷰, 리팩토링 시 사용합니다."
 ---
 

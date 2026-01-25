@@ -1,5 +1,5 @@
 ---
-name: sentry-migration
+name: Sentry 마이그레이션
 description: "Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다."
 ---
 

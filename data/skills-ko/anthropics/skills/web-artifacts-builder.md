@@ -1,5 +1,5 @@
 ---
-name: web-artifacts-builder
+name: 웹 아티팩트 빌더
 description: 현대 프론트엔드 웹 기술(React, Tailwind CSS, shadcn/ui)을 사용하여 정교한 다중 컴포넌트 claude.ai HTML 아티팩트를 만들기 위한 도구 모음입니다. 상태 관리, 라우팅 또는 shadcn/ui 컴포넌트가 필요한 복잡한 아티팩트에 사용합니다 - 간단한 단일 파일 HTML/JSX 아티팩트에는 사용하지 마세요.
 license: 전체 약관은 LICENSE.txt 참조
 ---

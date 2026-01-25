@@ -1,5 +1,5 @@
 ---
-name: Next.js 15 성능
+name: Next.js 성능
 description: Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.
 author: srbhr
 repo_url: https://github.com/srbhr/Resume-Matcher

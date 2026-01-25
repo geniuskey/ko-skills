@@ -1,5 +1,5 @@
 ---
-name: Nx 제너레이터 실행
+name: 생성기 실행
 description: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.
 author: nrwl
 repo_url: https://github.com/nrwl/nx

@@ -1,5 +1,5 @@
 ---
-name: web-design-guidelines
+name: 웹 디자인 가이드라인
 description: "Vercel 웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다. 접근성 검사, 디자인 감사, UX 평가 시 사용합니다. Vercel Labs의 최신 표준에 따라 검증합니다."
 ---
 

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 48,
-    "slug": "tldraw-write-docs",
-    "title": "tldraw-write-docs",
-    "title_ko": "tldraw-write-docs",
-    "description": "Write SDK documentation for tldraw following their style guide. Emphasizes code-first approach, confident voice, and avoiding AI-like patterns.",
-    "description_ko": "tldraw 스타일 가이드에 따른 SDK 문서 작성입니다. 코드 우선 접근, 자신감 있는 목소리, AI 스타일 패턴 회피를 강조합니다.",
+    "slug": "tldraw-write-issue",
+    "title": "tldraw-write-issue",
+    "title_ko": "이슈 작성",
+    "description": "Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.",
+    "description_ko": "tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.",
     "source_url": "https://github.com/tldraw/tldraw",
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 44849,
+    "stars": 40000,
     "tags": [
-      "문서",
-      "작성"
+      "Git",
+      "Issue"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: tldraw-write-docs\ndescription: \"Write SDK documentation for tldraw following their style guide. Emphasizes code-first approach, confident voice, and avoiding AI-like patterns.\"\n---\n\n# tldraw Documentation Style Guide\n\nWrite SDK documentation for tldraw with their distinctive voice.\n\n## Core Voice\n\nWrite as a knowledgeable colleague explaining code.\n- Casual language (\"That's pretty much it!\")\n- Direct address (\"let's add...\")\n- Questions as transitions\n\n## Key Principles\n\n### Confidence\nState facts plainly. Replace \"can be used to\" with \"is\".\n\n### Code Density\nPrioritize code over prose. A section might have 20 lines of code with minimal explanation.\n\n### Avoid AI Patterns\n- No hollow claims (\"plays a crucial role\")\n- No trailing gerunds\n- No formulaic transitions (\"Furthermore\")\n- No promotional language (\"seamless\")\n- No passive constructions\n- No conversational asides\n\n## Writing Mechanics\n\n- Sentence case for headings\n- Active voice, present tense\n- Natural contractions\n- Brief sentences between code\n\n## Structure\n\n1. 1-2 overview paragraphs\n2. Simple to complex progression\n3. Edge cases later\n4. Links to examples at section ends\n\n## Technical Elements\n\n| Element | Format |\n|---------|--------|\n| API links | `[Editor#createShapes](?)` |\n| Code highlighting | `<FocusLines>` component |\n| Properties | Tables |\n| Images | `<Image>` with alt text |\n\n## Priorities (ranked)\n\n1. **Accuracy** - Code must work\n2. **Clarity** - Understand on first read\n3. **Brevity** - No repetition\n4. **Scannability** - Short paragraphs, clear headers\n",
-    "content_ko": "---\nname: tldraw-write-docs\ndescription: \"tldraw 스타일 가이드에 따른 SDK 문서 작성입니다. 코드 우선 접근, 자신감 있는 목소리, AI 스타일 패턴 회피를 강조합니다.\"\n---\n\n# tldraw 문서 스타일 가이드\n\ntldraw의 독특한 목소리로 SDK 문서를 작성합니다.\n\n## 핵심 목소리\n\n코드를 설명하는 지식 있는 동료처럼 작성.\n- 캐주얼한 언어 (\"그게 거의 다야!\")\n- 직접 호칭 (\"추가해 봅시다...\")\n- 전환으로서의 질문\n\n## 핵심 원칙\n\n### 자신감\n사실을 명확히 진술. \"사용할 수 있다\"를 \"이다\"로 대체.\n\n### 코드 밀도\n산문보다 코드 우선. 한 섹션에 최소 설명으로 20줄의 코드가 있을 수 있음.\n\n### AI 패턴 회피\n- 공허한 주장 금지 (\"중요한 역할을 한다\")\n- 후행 동명사 금지\n- 정형화된 전환 금지 (\"게다가\")\n- 홍보성 언어 금지 (\"매끄러운\")\n- 수동태 금지\n- 대화형 곁가지 금지\n\n## 작성 기법\n\n- 헤딩에 문장 대문자\n- 능동태, 현재 시제\n- 자연스러운 축약형\n- 코드 사이 짧은 문장\n\n## 구조\n\n1. 1-2개 개요 단락\n2. 단순에서 복잡으로 진행\n3. 엣지 케이스는 나중에\n4. 섹션 끝에 예제 링크\n\n## 기술 요소\n\n| 요소 | 형식 |\n|------|------|\n| API 링크 | `[Editor#createShapes](?)` |\n| 코드 하이라이트 | `<FocusLines>` 컴포넌트 |\n| 속성 | 테이블 |\n| 이미지 | alt 텍스트와 `<Image>` |\n\n## 우선순위 (순위)\n\n1. **정확성** - 코드가 작동해야 함\n2. **명확성** - 첫 번째 읽기에서 이해\n3. **간결성** - 반복 없음\n4. **스캔 가능성** - 짧은 단락, 명확한 헤더\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: tldraw-write-issue\ndescription: \"Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.\"\n---\n\n# tldraw GitHub Issue Management\n\nStandards for managing GitHub issues in tldraw repository.\n\n## Title Guidelines\n\n- Sentence case (no ALL CAPS)\n- No type prefixes like \"Bug:\" or \"[Feature]\"\n- Enhancement: imperative mood (\"Add padding option\")\n- Bug: describe symptoms\n- Specific and understandable without reading body\n\n## Issue Types\n\n| Type | Description |\n|------|-------------|\n| Bug | Non-functional behavior |\n| Feature | New capabilities |\n| Example | SDK demonstrations |\n| Task | Internal work |\n\n## Label Usage\n\nKeep minimal (1-2 per issue).\n\nCommon labels:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## Issue Body Structure\n\n### Bug Reports\n- Reproduction steps\n- Environment details\n- Expected vs actual behavior\n\n### Feature Requests\n- Problem statement\n- Proposed solution\n- Alternatives considered\n\n### Example Requests\n- API patterns to demonstrate\n- Use case description\n\n## Triage Process\n\n1. Verify new issues\n2. Apply appropriate type\n3. Clean up titles\n4. Review stale issues\n5. Apply \"keep\" labels for retention\n\n## Restrictions\n\n- No type prefixes in titles\n- Don't apply automation labels manually\n- No \"Generated with Claude Code\" in unrelated PRs\n",
+    "content_ko": "---\nname: 이슈 작성\ndescription: \"tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.\"\n---\n\n# tldraw GitHub 이슈 관리\n\ntldraw 저장소에서 GitHub 이슈 관리 표준입니다.\n\n## 제목 가이드라인\n\n- 문장 대문자 (모두 대문자 금지)\n- \"Bug:\" 또는 \"[Feature]\" 같은 유형 접두사 금지\n- 개선: 명령형 (\"Add padding option\")\n- 버그: 증상 설명\n- 본문 없이도 이해할 수 있게 구체적으로\n\n## 이슈 유형\n\n| 유형 | 설명 |\n|------|------|\n| Bug | 비정상 동작 |\n| Feature | 새 기능 |\n| Example | SDK 시연 |\n| Task | 내부 작업 |\n\n## 라벨 사용\n\n최소화 유지 (이슈당 1-2개).\n\n일반 라벨:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## 이슈 본문 구조\n\n### 버그 리포트\n- 재현 단계\n- 환경 상세\n- 예상 vs 실제 동작\n\n### 기능 요청\n- 문제 진술\n- 제안 솔루션\n- 고려한 대안\n\n### 예제 요청\n- 시연할 API 패턴\n- 사용 사례 설명\n\n## 트리아지 프로세스\n\n1. 새 이슈 검증\n2. 적절한 유형 적용\n3. 제목 정리\n4. 오래된 이슈 검토\n5. 유지 필요 시 \"keep\" 라벨 적용\n\n## 제한사항\n\n- 제목에 유형 접두사 금지\n- 자동화 라벨 수동 적용 금지\n- 관련 없는 PR에 \"Generated with Claude Code\" 금지\n",
     "notes": []
   }
 }

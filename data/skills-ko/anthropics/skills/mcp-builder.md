@@ -1,5 +1,5 @@
 ---
-name: mcp-builder
+name: MCP 빌더
 description: LLM이 잘 설계된 도구를 통해 외부 서비스와 상호작용할 수 있게 하는 고품질 MCP (Model Context Protocol) 서버를 만들기 위한 가이드입니다. Python (FastMCP) 또는 Node/TypeScript (MCP SDK)로 외부 API나 서비스를 통합하기 위한 MCP 서버를 빌드할 때 사용합니다.
 license: 전체 약관은 LICENSE.txt 참조
 ---

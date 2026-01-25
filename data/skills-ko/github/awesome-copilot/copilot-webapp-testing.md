@@ -1,5 +1,5 @@
 ---
-name: copilot-webapp-testing
+name: 웹앱 테스팅
 description: "Playwright를 사용하여 로컬 웹 애플리케이션과 상호 작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 검증, UI 동작 디버깅, 브라우저 스크린샷 캡처 및 브라우저 로그 보기를 지원합니다."
 ---
 

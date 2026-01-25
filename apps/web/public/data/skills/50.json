@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 50,
-    "slug": "tldraw-write-example",
-    "title": "tldraw-write-example",
-    "title_ko": "tldraw-write-example",
-    "description": "Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.",
-    "description_ko": "특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.",
+    "slug": "tldraw-write-pr",
+    "title": "tldraw-write-pr",
+    "title_ko": "PR 작성",
+    "description": "Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.",
+    "description_ko": "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.",
     "source_url": "https://github.com/tldraw/tldraw",
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 44849,
+    "stars": 40000,
     "tags": [
-      "작성",
-      "예제"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: tldraw-write-example\ndescription: \"Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.\"\n---\n\n# tldraw Example Writing Guide\n\nCreate examples for the tldraw SDK repository.\n\n## Folder Structure\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # Metadata\n    ├── CustomCanvasExample.tsx  # Component\n    └── styles.css          # Optional\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Folders | kebab-case | `custom-canvas` |\n| Components | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS files | kebab-case | `custom-canvas.css` |\n\n## README Frontmatter\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## Valid Categories\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## Component Implementation\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## Best Practices\n\n- Keep demonstrations minimal and focused\n- Use `TldrawUiButton` for control panels\n- Separate styles into CSS files\n- Use footnote-style numbered comments\n- Import `tldraw/tldraw.css` for styles\n- Must have default export\n",
-    "content_ko": "---\nname: tldraw-write-example\ndescription: \"특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.\"\n---\n\n# tldraw 예제 작성 가이드\n\ntldraw SDK 저장소용 예제를 생성합니다.\n\n## 폴더 구조\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # 메타데이터\n    ├── CustomCanvasExample.tsx  # 컴포넌트\n    └── styles.css          # 선택사항\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 폴더 | kebab-case | `custom-canvas` |\n| 컴포넌트 | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS 파일 | kebab-case | `custom-canvas.css` |\n\n## README 프론트매터\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## 유효한 카테고리\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## 컴포넌트 구현\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## 모범 사례\n\n- 시연을 최소화하고 집중\n- 컨트롤 패널에 `TldrawUiButton` 사용\n- 스타일은 별도 CSS 파일로 분리\n- 각주 스타일의 번호 코멘트 사용\n- 스타일을 위해 `tldraw/tldraw.css` 임포트\n- default export 필수\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
+    "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []
   }
 }

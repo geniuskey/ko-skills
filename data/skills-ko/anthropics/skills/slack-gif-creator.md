@@ -1,5 +1,5 @@
 ---
-name: slack-gif-creator
+name: Slack GIF 생성기
 description: Slack에 최적화된 애니메이션 GIF 생성을 위한 지식과 유틸리티입니다. 제약 조건, 검증 도구, 애니메이션 개념을 제공합니다. "Slack용으로 X가 Y하는 GIF 만들어줘" 같은 요청 시 사용합니다.
 license: 전체 약관은 LICENSE.txt 참조
 ---

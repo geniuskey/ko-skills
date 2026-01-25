@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: 스킬 생성기
 description: 효과적인 스킬을 만들기 위한 가이드입니다. 사용자가 특수한 지식, 워크플로우 또는 도구 통합으로 Claude의 기능을 확장하는 새 스킬을 만들거나 기존 스킬을 업데이트하려고 할 때 이 스킬을 사용해야 합니다.
 license: 전체 약관은 LICENSE.txt 참조
 ---

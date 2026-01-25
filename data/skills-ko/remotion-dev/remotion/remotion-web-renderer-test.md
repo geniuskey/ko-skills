@@ -1,5 +1,5 @@
 ---
-name: Remotion 웹 렌더러 테스트
+name: 웹 렌더러 테스트
 description: 비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가
 author: remotion-dev
 repo_url: https://github.com/remotion-dev/remotion

@@ -1,5 +1,5 @@
 ---
-name: Cookbook 감사
+name: 쿡북 감사
 description: 루브릭 기반 Anthropic Cookbook 노트북 감사. 노트북 리뷰나 감사가 요청될 때 사용하세요.
 author: anthropics
 repo_url: https://github.com/anthropics/claude-cookbooks

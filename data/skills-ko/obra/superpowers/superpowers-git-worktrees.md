@@ -1,5 +1,5 @@
 ---
-name: Git Worktrees 사용
+name: Git Worktree 관리
 description: 현재 작업 공간에서 격리가 필요한 기능 작업을 시작하거나 구현 계획 실행 전에 사용 - 스마트 디렉토리 선택과 안전 검증으로 격리된 git worktree 생성
 author: obra
 repo_url: https://github.com/obra/superpowers

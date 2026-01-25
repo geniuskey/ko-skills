@@ -1,5 +1,5 @@
 ---
-name: ghost-database-migration
+name: 데이터베이스 마이그레이션
 description: "Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다."
 ---
 

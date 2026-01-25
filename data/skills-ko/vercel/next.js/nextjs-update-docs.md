@@ -1,5 +1,5 @@
 ---
-name: nextjs-update-docs
+name: Next.js 문서 업데이트
 description: "코드 변경에 따른 Next.js 문서 업데이트 가이드입니다. Next.js 소스 코드 수정 후 문서 업데이트, 새 기능 생성, 또는 문서 이슈 수정 시 사용합니다."
 ---
 

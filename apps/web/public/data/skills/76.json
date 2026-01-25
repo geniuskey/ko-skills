@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 76,
-    "slug": "nx-run-generator",
-    "title": "nx-run-generator",
-    "title_ko": "Nx 제너레이터 실행",
-    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
-    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
-    "source_url": "https://github.com/nrwl/nx",
-    "repo_url": "https://github.com/nrwl/nx",
-    "author": "Nx",
+    "slug": "resume-matcher-navigator",
+    "title": "resume-matcher-navigator",
+    "title_ko": "코드베이스 탐색",
+    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
+    "description_ko": "Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 27974,
+    "stars": 6000,
     "tags": [
-      "빌드",
-      "Nx"
+      "탐색",
+      "구조"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
-    "content_ko": "---\nname: Nx 제너레이터 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
+    "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
     "notes": []
   }
 }

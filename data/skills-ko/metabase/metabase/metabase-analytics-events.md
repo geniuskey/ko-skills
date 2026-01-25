@@ -1,5 +1,5 @@
 ---
-name: metabase-analytics-events
+name: 분석 이벤트
 description: "Metabase 프론트엔드에 제품 분석 이벤트 추가 가이드입니다. 타입이 지정된 이벤트 스키마를 통해 Snowplow 분석으로 사용자 상호작용을 추적할 때 사용합니다."
 ---
 

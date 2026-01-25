@@ -25,11 +25,11 @@
       "count": 7
     },
     {
-      "name": "빌드",
+      "name": "Frontend",
       "count": 6
     },
     {
-      "name": "Frontend",
+      "name": "빌드",
       "count": 6
     },
     {
@@ -57,11 +57,11 @@
       "count": 3
     },
     {
-      "name": "검색",
+      "name": "Next.js",
       "count": 3
     },
     {
-      "name": "Next.js",
+      "name": "검색",
       "count": 3
     },
     {
@@ -97,6 +97,10 @@
       "count": 2
     },
     {
+      "name": "모니터링",
+      "count": 2
+    },
+    {
       "name": "TypeScript",
       "count": 2
     },
@@ -105,11 +109,11 @@
       "count": 2
     },
     {
-      "name": "모니터링",
+      "name": "다국어",
       "count": 2
     },
     {
-      "name": "다국어",
+      "name": "클라우드",
       "count": 2
     },
     {
@@ -129,15 +133,15 @@
       "count": 2
     },
     {
-      "name": "클라우드",
-      "count": 2
+      "name": "React",
+      "count": 1
     },
     {
       "name": "프롬프트",
       "count": 1
     },
     {
-      "name": "React",
+      "name": "Electron",
       "count": 1
     },
     {
@@ -153,15 +157,7 @@
       "count": 1
     },
     {
-      "name": "Electron",
-      "count": 1
-    },
-    {
       "name": "Bun",
-      "count": 1
-    },
-    {
-      "name": "브라우저",
       "count": 1
     },
     {
@@ -173,6 +169,18 @@
       "count": 1
     },
     {
+      "name": "커뮤니케이션",
+      "count": 1
+    },
+    {
+      "name": "협업",
+      "count": 1
+    },
+    {
+      "name": "브랜딩",
+      "count": 1
+    },
+    {
       "name": "아트",
       "count": 1
     },
@@ -181,7 +189,7 @@
       "count": 1
     },
     {
-      "name": "브랜딩",
+      "name": "빌더",
       "count": 1
     },
     {
@@ -189,15 +197,11 @@
       "count": 1
     },
     {
-      "name": "협업",
+      "name": "테마",
       "count": 1
     },
     {
-      "name": "Word",
-      "count": 1
-    },
-    {
-      "name": "커뮤니케이션",
+      "name": "Excel",
       "count": 1
     },
     {
@@ -217,19 +221,7 @@
       "count": 1
     },
     {
-      "name": "테마",
-      "count": 1
-    },
-    {
-      "name": "빌더",
-      "count": 1
-    },
-    {
-      "name": "Excel",
-      "count": 1
-    },
-    {
-      "name": "이벤트",
+      "name": "Word",
       "count": 1
     },
     {
@@ -237,15 +229,11 @@
       "count": 1
     },
     {
+      "name": "이벤트",
+      "count": 1
+    },
+    {
       "name": "스키마",
-      "count": 1
-    },
-    {
-      "name": "E2E",
-      "count": 1
-    },
-    {
-      "name": "예제",
       "count": 1
     },
     {
@@ -253,7 +241,91 @@
       "count": 1
     },
     {
+      "name": "예제",
+      "count": 1
+    },
+    {
+      "name": "E2E",
+      "count": 1
+    },
+    {
       "name": "CMS",
+      "count": 1
+    },
+    {
+      "name": "Backport",
+      "count": 1
+    },
+    {
+      "name": "Commit",
+      "count": 1
+    },
+    {
+      "name": "브라우저",
+      "count": 1
+    },
+    {
+      "name": "Nx",
+      "count": 1
+    },
+    {
+      "name": "비디오",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "확장",
+      "count": 1
+    },
+    {
+      "name": "CLI",
+      "count": 1
+    },
+    {
+      "name": "UI",
+      "count": 1
+    },
+    {
+      "name": "탐색",
+      "count": 1
+    },
+    {
+      "name": "구조",
+      "count": 1
+    },
+    {
+      "name": "FastAPI",
+      "count": 1
+    },
+    {
+      "name": "성능",
+      "count": 1
+    },
+    {
+      "name": "Tailwind",
+      "count": 1
+    },
+    {
+      "name": "CSS",
+      "count": 1
+    },
+    {
+      "name": "감사",
       "count": 1
     },
     {
@@ -301,83 +373,11 @@
       "count": 1
     },
     {
-      "name": "Worktree",
-      "count": 1
-    },
-    {
-      "name": "Backport",
-      "count": 1
-    },
-    {
-      "name": "Commit",
-      "count": 1
-    },
-    {
-      "name": "감사",
-      "count": 1
-    },
-    {
-      "name": "비디오",
-      "count": 1
-    },
-    {
-      "name": "Nx",
-      "count": 1
-    },
-    {
-      "name": "UI",
-      "count": 1
-    },
-    {
-      "name": "탐색",
-      "count": 1
-    },
-    {
-      "name": "구조",
-      "count": 1
-    },
-    {
-      "name": "FastAPI",
-      "count": 1
-    },
-    {
-      "name": "성능",
-      "count": 1
-    },
-    {
-      "name": "Tailwind",
-      "count": 1
-    },
-    {
-      "name": "CSS",
-      "count": 1
-    },
-    {
-      "name": "레퍼런스",
-      "count": 1
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "NuGet",
-      "count": 1
-    },
-    {
-      "name": "Snowflake",
-      "count": 1
-    },
-    {
-      "name": "확장",
-      "count": 1
-    },
-    {
-      "name": "CLI",
-      "count": 1
-    },
-    {
       "name": "페어프로그래밍",
+      "count": 1
+    },
+    {
+      "name": "Worktree",
       "count": 1
     },
     {

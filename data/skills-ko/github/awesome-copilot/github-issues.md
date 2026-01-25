@@ -1,5 +1,5 @@
 ---
-name: github-issues
+name: GitHub 이슈 관리
 description: "Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다."
 ---
 

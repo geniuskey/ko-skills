@@ -4,175 +4,175 @@
       "repo_url": "https://github.com/n8n-io/n8n",
       "repo_name": "n8n-io/n8n",
       "skill_count": 1,
-      "total_stars": 171049
-    },
-    {
-      "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
-      "repo_name": "f/awesome-chatgpt-prompts",
-      "skill_count": 2,
-      "total_stars": 143466
+      "total_stars": 170800
     },
     {
       "repo_url": "https://github.com/vercel/next.js",
       "repo_name": "vercel/next.js",
       "skill_count": 4,
-      "total_stars": 137315
+      "total_stars": 132000
     },
     {
-      "repo_url": "https://github.com/langgenius/dify",
-      "repo_name": "langgenius/dify",
-      "skill_count": 4,
-      "total_stars": 127100
+      "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
+      "repo_name": "f/awesome-chatgpt-prompts",
+      "skill_count": 2,
+      "total_stars": 120000
     },
     {
       "repo_url": "https://github.com/electron/electron",
       "repo_name": "electron/electron",
       "skill_count": 1,
-      "total_stars": 119880
+      "total_stars": 116000
     },
     {
-      "repo_url": "https://github.com/google-gemini/gemini-cli",
-      "repo_name": "google-gemini/gemini-cli",
-      "skill_count": 1,
-      "total_stars": 92378
+      "repo_url": "https://github.com/langgenius/dify",
+      "repo_name": "langgenius/dify",
+      "skill_count": 4,
+      "total_stars": 95000
     },
     {
       "repo_url": "https://github.com/oven-sh/bun",
       "repo_name": "oven-sh/bun",
       "skill_count": 1,
-      "total_stars": 86691
-    },
-    {
-      "repo_url": "https://github.com/browser-use/browser-use",
-      "repo_name": "browser-use/browser-use",
-      "skill_count": 1,
-      "total_stars": 76763
+      "total_stars": 78000
     },
     {
       "repo_url": "https://github.com/leonardomso/33-js-concepts",
       "repo_name": "leonardomso/33-js-concepts",
       "skill_count": 6,
-      "total_stars": 66184
-    },
-    {
-      "repo_url": "https://github.com/anthropics/claude-code",
-      "repo_name": "anthropics/claude-code",
-      "skill_count": 2,
-      "total_stars": 60298
+      "total_stars": 65000
     },
     {
       "repo_url": "https://github.com/anthropics/skills",
       "repo_name": "anthropics/skills",
       "skill_count": 15,
-      "total_stars": 51939
+      "total_stars": 51945
     },
     {
       "repo_url": "https://github.com/TryGhost/Ghost",
       "repo_name": "TryGhost/Ghost",
       "skill_count": 1,
-      "total_stars": 51676
+      "total_stars": 48000
     },
     {
       "repo_url": "https://github.com/metabase/metabase",
       "repo_name": "metabase/metabase",
       "skill_count": 8,
-      "total_stars": 45691
-    },
-    {
-      "repo_url": "https://github.com/tldraw/tldraw",
-      "repo_name": "tldraw/tldraw",
-      "skill_count": 6,
-      "total_stars": 44849
-    },
-    {
-      "repo_url": "https://github.com/upstash/context7",
-      "repo_name": "upstash/context7",
-      "skill_count": 1,
-      "total_stars": 43354
+      "total_stars": 42000
     },
     {
       "repo_url": "https://github.com/getsentry/sentry",
       "repo_name": "getsentry/sentry",
       "skill_count": 1,
-      "total_stars": 42977
+      "total_stars": 42000
+    },
+    {
+      "repo_url": "https://github.com/tldraw/tldraw",
+      "repo_name": "tldraw/tldraw",
+      "skill_count": 6,
+      "total_stars": 40000
+    },
+    {
+      "repo_url": "https://github.com/anthropics/claude-code",
+      "repo_name": "anthropics/claude-code",
+      "skill_count": 2,
+      "total_stars": 35000
     },
     {
       "repo_url": "https://github.com/payloadcms/payload",
       "repo_name": "payloadcms/payload",
       "skill_count": 1,
-      "total_stars": 40143
-    },
-    {
-      "repo_url": "https://github.com/agno-agi/agno",
-      "repo_name": "agno-agi/agno",
-      "skill_count": 2,
-      "total_stars": 37149
-    },
-    {
-      "repo_url": "https://github.com/obra/superpowers",
-      "repo_name": "obra/superpowers",
-      "skill_count": 11,
-      "total_stars": 35265
+      "total_stars": 35000
     },
     {
       "repo_url": "https://github.com/cockroachdb/cockroach",
       "repo_name": "cockroachdb/cockroach",
       "skill_count": 2,
-      "total_stars": 31779
+      "total_stars": 30000
     },
     {
-      "repo_url": "https://github.com/anthropics/claude-cookbooks",
-      "repo_name": "anthropics/claude-cookbooks",
+      "repo_url": "https://github.com/browser-use/browser-use",
+      "repo_name": "browser-use/browser-use",
       "skill_count": 1,
-      "total_stars": 31771
-    },
-    {
-      "repo_url": "https://github.com/remotion-dev/remotion",
-      "repo_name": "remotion-dev/remotion",
-      "skill_count": 3,
-      "total_stars": 29490
+      "total_stars": 25000
     },
     {
       "repo_url": "https://github.com/nrwl/nx",
       "repo_name": "nrwl/nx",
       "skill_count": 1,
-      "total_stars": 27974
+      "total_stars": 25000
     },
     {
-      "repo_url": "https://github.com/srbhr/Resume-Matcher",
-      "repo_name": "srbhr/Resume-Matcher",
-      "skill_count": 5,
-      "total_stars": 25764
-    },
-    {
-      "repo_url": "https://github.com/rustfs/rustfs",
-      "repo_name": "rustfs/rustfs",
-      "skill_count": 2,
-      "total_stars": 20253
+      "repo_url": "https://github.com/remotion-dev/remotion",
+      "repo_name": "remotion-dev/remotion",
+      "skill_count": 3,
+      "total_stars": 22000
     },
     {
       "repo_url": "https://github.com/github/awesome-copilot",
       "repo_name": "github/awesome-copilot",
       "skill_count": 13,
-      "total_stars": 18815
+      "total_stars": 18816
     },
     {
       "repo_url": "https://github.com/teambit/bit",
       "repo_name": "teambit/bit",
       "skill_count": 1,
-      "total_stars": 18339
+      "total_stars": 18000
+    },
+    {
+      "repo_url": "https://github.com/srbhr/Resume-Matcher",
+      "repo_name": "srbhr/Resume-Matcher",
+      "skill_count": 5,
+      "total_stars": 6000
+    },
+    {
+      "repo_url": "https://github.com/google-gemini/gemini-cli",
+      "repo_name": "google-gemini/gemini-cli",
+      "skill_count": 1,
+      "total_stars": 5000
+    },
+    {
+      "repo_url": "https://github.com/agno-agi/agno",
+      "repo_name": "agno-agi/agno",
+      "skill_count": 2,
+      "total_stars": 3000
+    },
+    {
+      "repo_url": "https://github.com/anthropics/claude-cookbooks",
+      "repo_name": "anthropics/claude-cookbooks",
+      "skill_count": 1,
+      "total_stars": 3000
+    },
+    {
+      "repo_url": "https://github.com/upstash/context7",
+      "repo_name": "upstash/context7",
+      "skill_count": 1,
+      "total_stars": 1000
+    },
+    {
+      "repo_url": "https://github.com/obra/superpowers",
+      "repo_name": "obra/superpowers",
+      "skill_count": 11,
+      "total_stars": 500
     },
     {
       "repo_url": "https://github.com/ruvnet/claude-flow",
       "repo_name": "ruvnet/claude-flow",
       "skill_count": 2,
-      "total_stars": 12828
+      "total_stars": 500
     },
     {
       "repo_url": "https://github.com/supabase/agent-skills",
       "repo_name": "supabase/agent-skills",
       "skill_count": 1,
-      "total_stars": 548
+      "total_stars": 500
+    },
+    {
+      "repo_url": "https://github.com/rustfs/rustfs",
+      "repo_name": "rustfs/rustfs",
+      "skill_count": 2,
+      "total_stars": 100
     }
   ]
 }

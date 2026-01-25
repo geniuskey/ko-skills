@@ -1,5 +1,5 @@
 ---
-name: FastAPI 스킬
+name: FastAPI 개발
 description: FastAPI, Pydantic v2, SQLAlchemy 2.0 async로 Python API 구축. 프로젝트 구조, JWT 인증, 유효성 검사, 데이터베이스 통합을 다룹니다.
 author: srbhr
 repo_url: https://github.com/srbhr/Resume-Matcher

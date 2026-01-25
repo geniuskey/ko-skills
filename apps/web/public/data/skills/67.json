@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 67,
-    "slug": "superpowers-code-review",
-    "title": "superpowers-code-review",
-    "title_ko": "코드 리뷰 수신",
-    "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable",
-    "description_ko": "코드 리뷰 피드백을 받을 때, 제안을 구현하기 전에 사용. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때",
-    "source_url": "https://github.com/obra/superpowers",
-    "repo_url": "https://github.com/obra/superpowers",
-    "author": "Jesse Vincent",
+    "slug": "github-issues",
+    "title": "github-issues",
+    "title_ko": "GitHub 이슈 관리",
+    "description": "Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.",
+    "description_ko": "Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 35265,
+    "stars": 18816,
     "tags": [
-      "코드리뷰",
-      "피드백"
+      "Git",
+      "Issue"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: superpowers-code-review\ndescription: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Code Review Reception\n\n## Overview\n\nCode review requires technical evaluation, not emotional performance.\n\n**Core principle:** Verify before implementing. Ask before assuming. Technical correctness over social comfort.\n\n## The Response Pattern\n\n```\nWHEN receiving code review feedback:\n\n1. READ: Complete feedback without reacting\n2. UNDERSTAND: Restate requirement in own words (or ask)\n3. VERIFY: Check against codebase reality\n4. EVALUATE: Technically sound for THIS codebase?\n5. RESPOND: Technical acknowledgment or reasoned pushback\n6. IMPLEMENT: One item at a time, test each\n```\n\n## Forbidden Responses\n\n**NEVER:**\n- \"You're absolutely right!\"\n- \"Great point!\" / \"Excellent feedback!\"\n- \"Let me implement that now\" (before verification)\n\n**INSTEAD:**\n- Restate the technical requirement\n- Ask clarifying questions\n- Push back with technical reasoning if wrong\n- Just start working (actions > words)\n\n## Handling Unclear Feedback\n\n```\nIF any item is unclear:\n  STOP - do not implement anything yet\n  ASK for clarification on unclear items\n```\n\n## When To Push Back\n\nPush back when:\n- Suggestion breaks existing functionality\n- Reviewer lacks full context\n- Violates YAGNI (unused feature)\n- Technically incorrect for this stack\n- Legacy/compatibility reasons exist\n\n**How to push back:**\n- Use technical reasoning, not defensiveness\n- Ask specific questions\n- Reference working tests/code\n\n## Acknowledging Correct Feedback\n\nWhen feedback IS correct:\n```\n\"Fixed. [Brief description of what changed]\"\n\"Good catch - [specific issue]. Fixed in [location].\"\n[Just fix it and show in the code]\n```\n\n## Implementation Order\n\n```\nFOR multi-item feedback:\n  1. Clarify anything unclear FIRST\n  2. Then implement in this order:\n     - Blocking issues (breaks, security)\n     - Simple fixes (typos, imports)\n     - Complex fixes (refactoring, logic)\n  3. Test each fix individually\n  4. Verify no regressions\n```\n\n## The Bottom Line\n\n**External feedback = suggestions to evaluate, not orders to follow.**\n\nVerify. Question. Then implement.\n",
-    "content_ko": "---\nname: 코드 리뷰 수신\ndescription: 코드 리뷰 피드백을 받을 때, 제안을 구현하기 전에 사용. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 코드 리뷰 수신\n\n## 개요\n\n코드 리뷰는 감정적 퍼포먼스가 아닌 기술적 평가가 필요합니다.\n\n**핵심 원칙:** 구현 전에 검증. 가정 전에 질문. 사회적 편안함보다 기술적 정확성.\n\n## 응답 패턴\n\n```\n코드 리뷰 피드백을 받으면:\n\n1. 읽기: 반응 없이 피드백 완독\n2. 이해: 요구사항을 자신의 말로 재진술 (또는 질문)\n3. 검증: 코드베이스 현실과 대조 확인\n4. 평가: 이 코드베이스에 기술적으로 타당한가?\n5. 응답: 기술적 인정 또는 이유 있는 반박\n6. 구현: 한 번에 하나씩, 각각 테스트\n```\n\n## 금지된 응답\n\n**절대로:**\n- \"완전히 맞습니다!\"\n- \"좋은 지적이에요!\" / \"훌륭한 피드백이에요!\"\n- \"지금 바로 구현하겠습니다\" (검증 전에)\n\n**대신:**\n- 기술적 요구사항 재진술\n- 명확한 질문하기\n- 틀리면 기술적 이유로 반박\n- 그냥 작업 시작 (말보다 행동)\n\n## 불명확한 피드백 처리\n\n```\n항목이 불명확하면:\n  멈추기 - 아직 아무것도 구현하지 않기\n  불명확한 항목에 대해 명확히 요청\n```\n\n## 반박해야 할 때\n\n다음 경우 반박:\n- 제안이 기존 기능을 망가뜨림\n- 리뷰어가 전체 컨텍스트가 없음\n- YAGNI 위반 (사용되지 않는 기능)\n- 이 스택에 기술적으로 부정확\n- 레거시/호환성 이유가 있음\n\n**반박 방법:**\n- 방어적이 아닌 기술적 이유 사용\n- 구체적인 질문하기\n- 작동하는 테스트/코드 참조\n\n## 올바른 피드백 인정\n\n피드백이 올바른 경우:\n```\n\"수정했습니다. [변경 내용 간략히]\"\n\"좋은 발견 - [구체적 문제]. [위치]에서 수정됨.\"\n[그냥 수정하고 코드로 보여주기]\n```\n\n## 구현 순서\n\n```\n다중 항목 피드백의 경우:\n  1. 불명확한 것을 먼저 명확히\n  2. 그 다음 이 순서로 구현:\n     - 블로킹 이슈 (망가짐, 보안)\n     - 단순 수정 (오타, import)\n     - 복잡한 수정 (리팩토링, 로직)\n  3. 각 수정을 개별적으로 테스트\n  4. 회귀가 없는지 확인\n```\n\n## 결론\n\n**외부 피드백 = 따라야 할 명령이 아닌 평가할 제안.**\n\n검증. 질문. 그 다음 구현.\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: github-issues\ndescription: \"Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.\"\n---\n\n# GitHub Issues\n\nThis skill enables management of GitHub issues through the Model Context Protocol (MCP).\n\n## Core Capabilities\n\nThe skill provides six MCP tools for issue management:\n- Creating new issues\n- Updating existing ones\n- Fetching details\n- Searching issues\n- Adding comments\n- Listing repository issues\n\n## Key Workflow Steps\n\n1. Identify the action type\n2. Gather repository context\n3. Structure content using appropriate templates\n4. Execute the MCP tool call\n5. Confirm results with the user\n\n## Creating Issues\n\n**Required fields:**\n- Repository owner\n- Repository name\n- Clear title\n- Structured markdown body content\n\n**Optional parameters:**\n- Labels\n- Assignees\n- Milestone tracking\n\n### Title Recommendations\n\n- Start with type prefixes like [Bug] or [Feature]\n- Be specific and actionable\n- Stay under 72 characters\n\n### Body Structure\n\nChoose templates based on issue type:\n- Bug reports\n- Feature requests\n- Tasks\n\n## Updating and Querying\n\nThe update tool modifies specific fields without affecting unchanged data:\n- Title\n- Body\n- State\n- Labels\n- Assignees\n- Milestone\n\nSearch and list functions help locate existing issues.\n\n## Standard Labels\n\nSuggested common labels for consistent issue categorization:\n- `bug`\n- `enhancement`\n- `documentation`\n- `good first issue`\n- `help wanted`\n- `high-priority`\n\n## Best Practices\n\n- Always confirm repository context before creation\n- Request missing information rather than assuming details\n- Link related issues when applicable\n- Fetch current issue state before updating to preserve existing data\n",
+    "content_ko": "---\nname: GitHub 이슈 관리\ndescription: \"Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.\"\n---\n\n# GitHub 이슈\n\n이 스킬은 Model Context Protocol(MCP)을 통해 GitHub 이슈를 관리할 수 있게 합니다.\n\n## 핵심 기능\n\n이 스킬은 이슈 관리를 위한 6가지 MCP 도구를 제공합니다:\n- 새 이슈 생성\n- 기존 이슈 업데이트\n- 세부 정보 조회\n- 이슈 검색\n- 댓글 추가\n- 리포지토리 이슈 목록 조회\n\n## 주요 워크플로우 단계\n\n1. 작업 유형 식별\n2. 리포지토리 컨텍스트 수집\n3. 적절한 템플릿을 사용하여 콘텐츠 구조화\n4. MCP 도구 호출 실행\n5. 사용자에게 결과 확인\n\n## 이슈 생성\n\n**필수 필드:**\n- 리포지토리 소유자\n- 리포지토리 이름\n- 명확한 제목\n- 구조화된 마크다운 본문 콘텐츠\n\n**선택적 매개변수:**\n- 레이블\n- 담당자\n- 마일스톤 추적\n\n### 제목 권장 사항\n\n- [Bug] 또는 [Feature]와 같은 유형 접두사로 시작\n- 구체적이고 실행 가능하게 작성\n- 72자 이하로 유지\n\n### 본문 구조\n\n이슈 유형에 따라 템플릿 선택:\n- 버그 리포트\n- 기능 요청\n- 작업\n\n## 업데이트 및 쿼리\n\n업데이트 도구는 변경되지 않은 데이터에 영향을 주지 않고 특정 필드를 수정합니다:\n- 제목\n- 본문\n- 상태\n- 레이블\n- 담당자\n- 마일스톤\n\n검색 및 목록 기능은 기존 이슈를 찾는 데 도움이 됩니다.\n\n## 표준 레이블\n\n일관된 이슈 분류를 위한 권장 공통 레이블:\n- `bug`\n- `enhancement`\n- `documentation`\n- `good first issue`\n- `help wanted`\n- `high-priority`\n\n## 모범 사례\n\n- 생성 전에 항상 리포지토리 컨텍스트 확인\n- 세부 정보를 가정하지 말고 누락된 정보 요청\n- 해당되는 경우 관련 이슈 연결\n- 기존 데이터를 보존하기 위해 업데이트 전에 현재 이슈 상태 조회\n",
     "notes": []
   }
 }

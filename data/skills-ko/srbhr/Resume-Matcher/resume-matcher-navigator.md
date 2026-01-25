@@ -1,5 +1,5 @@
 ---
-name: 코드베이스 네비게이터
+name: 코드베이스 탐색
 description: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.
 author: srbhr
 repo_url: https://github.com/srbhr/Resume-Matcher

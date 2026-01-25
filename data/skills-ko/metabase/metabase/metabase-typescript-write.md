@@ -1,5 +1,5 @@
 ---
-name: metabase-typescript-write
+name: TypeScript 코드 작성
 description: "Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: gemini-skill-creator
+name: 스킬 생성기
 description: "Gemini CLI를 전문화된 기능으로 확장하는 스킬 빌드 가이드입니다. Gemini를 위한 워크플로우, 도구 통합, 도메인 전문성을 갖춘 새 스킬 생성 시 사용합니다."
 ---
 

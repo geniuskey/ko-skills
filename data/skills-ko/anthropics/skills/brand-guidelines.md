@@ -1,5 +1,5 @@
 ---
-name: brand-guidelines
+name: 브랜드 가이드라인
 description: Anthropic의 공식 브랜드 색상과 타이포그래피를 Anthropic의 룩앤필이 필요한 모든 종류의 아티팩트에 적용합니다. 브랜드 색상이나 스타일 가이드라인, 시각적 서식, 회사 디자인 표준이 적용될 때 사용합니다.
 license: 전체 약관은 LICENSE.txt 참조
 ---

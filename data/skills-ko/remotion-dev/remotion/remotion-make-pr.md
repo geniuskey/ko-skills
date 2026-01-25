@@ -1,5 +1,5 @@
 ---
-name: Remotion PR 생성
+name: PR 생성
 description: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기
 author: remotion-dev
 repo_url: https://github.com/remotion-dev/remotion

@@ -1,5 +1,5 @@
 ---
-name: js-fact-check
+name: JS 팩트 체크
 description: "JavaScript 개념 페이지의 기술적 정확성 검증입니다. 코드 예제, MDN/ECMAScript 준수, 외부 리소스를 확인하여 잘못된 정보를 방지합니다."
 ---
 

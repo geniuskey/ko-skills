@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 46,
-    "slug": "metabase-typescript-review",
-    "title": "metabase-typescript-review",
-    "title_ko": "metabase-typescript-review",
-    "description": "Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.",
-    "description_ko": "Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "tldraw-write-docs",
+    "title": "tldraw-write-docs",
+    "title_ko": "문서 작성",
+    "description": "Write SDK documentation for tldraw following their style guide. Emphasizes code-first approach, confident voice, and avoiding AI-like patterns.",
+    "description_ko": "tldraw 스타일 가이드에 따른 SDK 문서 작성입니다. 코드 우선 접근, 자신감 있는 목소리, AI 스타일 패턴 회피를 강조합니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 45691,
+    "stars": 40000,
     "tags": [
-      "코드리뷰",
-      "TypeScript"
+      "문서",
+      "작성"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: metabase-typescript-review\ndescription: \"Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.\"\n---\n\n# Metabase TypeScript Code Review\n\nReview TypeScript/JavaScript code against Metabase standards.\n\n## Review Focus Areas\n\n### 1. Standards Compliance\n- Project coding conventions\n- Consistent patterns\n- Proper file organization\n\n### 2. Code Quality\n- Clean code principles\n- DRY (Don't Repeat Yourself)\n- SOLID principles\n- Clear naming\n\n### 3. Documentation\n- JSDoc comments present and clear\n- Complex logic explained\n- Public API documented\n\n### 4. Type Safety\n- Proper TypeScript usage\n- No unnecessary `any`\n- Correct generic usage\n- React best practices (if applicable)\n\n## Review Checklist\n\n```markdown\n- [ ] Types properly defined\n- [ ] No implicit any\n- [ ] Null checks present\n- [ ] Error handling complete\n- [ ] Tests cover edge cases\n- [ ] Naming is descriptive\n- [ ] No unused code\n- [ ] Imports organized\n```\n\n## Feedback Format\n\n```\n**[Severity]** file.ts:line\nCategory: [Type Safety | Code Quality | ...]\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n\n## Severity Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Must fix before merge |\n| High | Should fix |\n| Medium | Recommended |\n| Low | Nice to have |\n",
-    "content_ko": "---\nname: metabase-typescript-review\ndescription: \"Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase TypeScript 코드 리뷰\n\nMetabase 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다.\n\n## 리뷰 집중 영역\n\n### 1. 표준 준수\n- 프로젝트 코딩 규칙\n- 일관된 패턴\n- 적절한 파일 구성\n\n### 2. 코드 품질\n- 클린 코드 원칙\n- DRY (반복하지 않기)\n- SOLID 원칙\n- 명확한 명명\n\n### 3. 문서화\n- JSDoc 코멘트 존재 및 명확성\n- 복잡한 로직 설명\n- Public API 문서화\n\n### 4. 타입 안전성\n- 적절한 TypeScript 사용\n- 불필요한 `any` 없음\n- 올바른 제네릭 사용\n- React 모범 사례 (해당 시)\n\n## 리뷰 체크리스트\n\n```markdown\n- [ ] 타입 적절히 정의됨\n- [ ] 암시적 any 없음\n- [ ] null 검사 존재\n- [ ] 오류 처리 완료\n- [ ] 테스트가 엣지 케이스 커버\n- [ ] 명명이 설명적\n- [ ] 사용되지 않는 코드 없음\n- [ ] 임포트 정리됨\n```\n\n## 피드백 형식\n\n```\n**[심각도]** 파일.ts:라인\n카테고리: [타입 안전성 | 코드 품질 | ...]\n이슈: [설명]\n제안: [수정 권장사항]\n```\n\n## 심각도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 머지 전 반드시 수정 |\n| 높음 | 수정해야 함 |\n| 중간 | 권장 |\n| 낮음 | 있으면 좋음 |\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: tldraw-write-docs\ndescription: \"Write SDK documentation for tldraw following their style guide. Emphasizes code-first approach, confident voice, and avoiding AI-like patterns.\"\n---\n\n# tldraw Documentation Style Guide\n\nWrite SDK documentation for tldraw with their distinctive voice.\n\n## Core Voice\n\nWrite as a knowledgeable colleague explaining code.\n- Casual language (\"That's pretty much it!\")\n- Direct address (\"let's add...\")\n- Questions as transitions\n\n## Key Principles\n\n### Confidence\nState facts plainly. Replace \"can be used to\" with \"is\".\n\n### Code Density\nPrioritize code over prose. A section might have 20 lines of code with minimal explanation.\n\n### Avoid AI Patterns\n- No hollow claims (\"plays a crucial role\")\n- No trailing gerunds\n- No formulaic transitions (\"Furthermore\")\n- No promotional language (\"seamless\")\n- No passive constructions\n- No conversational asides\n\n## Writing Mechanics\n\n- Sentence case for headings\n- Active voice, present tense\n- Natural contractions\n- Brief sentences between code\n\n## Structure\n\n1. 1-2 overview paragraphs\n2. Simple to complex progression\n3. Edge cases later\n4. Links to examples at section ends\n\n## Technical Elements\n\n| Element | Format |\n|---------|--------|\n| API links | `[Editor#createShapes](?)` |\n| Code highlighting | `<FocusLines>` component |\n| Properties | Tables |\n| Images | `<Image>` with alt text |\n\n## Priorities (ranked)\n\n1. **Accuracy** - Code must work\n2. **Clarity** - Understand on first read\n3. **Brevity** - No repetition\n4. **Scannability** - Short paragraphs, clear headers\n",
+    "content_ko": "---\nname: 문서 작성\ndescription: \"tldraw 스타일 가이드에 따른 SDK 문서 작성입니다. 코드 우선 접근, 자신감 있는 목소리, AI 스타일 패턴 회피를 강조합니다.\"\n---\n\n# tldraw 문서 스타일 가이드\n\ntldraw의 독특한 목소리로 SDK 문서를 작성합니다.\n\n## 핵심 목소리\n\n코드를 설명하는 지식 있는 동료처럼 작성.\n- 캐주얼한 언어 (\"그게 거의 다야!\")\n- 직접 호칭 (\"추가해 봅시다...\")\n- 전환으로서의 질문\n\n## 핵심 원칙\n\n### 자신감\n사실을 명확히 진술. \"사용할 수 있다\"를 \"이다\"로 대체.\n\n### 코드 밀도\n산문보다 코드 우선. 한 섹션에 최소 설명으로 20줄의 코드가 있을 수 있음.\n\n### AI 패턴 회피\n- 공허한 주장 금지 (\"중요한 역할을 한다\")\n- 후행 동명사 금지\n- 정형화된 전환 금지 (\"게다가\")\n- 홍보성 언어 금지 (\"매끄러운\")\n- 수동태 금지\n- 대화형 곁가지 금지\n\n## 작성 기법\n\n- 헤딩에 문장 대문자\n- 능동태, 현재 시제\n- 자연스러운 축약형\n- 코드 사이 짧은 문장\n\n## 구조\n\n1. 1-2개 개요 단락\n2. 단순에서 복잡으로 진행\n3. 엣지 케이스는 나중에\n4. 섹션 끝에 예제 링크\n\n## 기술 요소\n\n| 요소 | 형식 |\n|------|------|\n| API 링크 | `[Editor#createShapes](?)` |\n| 코드 하이라이트 | `<FocusLines>` 컴포넌트 |\n| 속성 | 테이블 |\n| 이미지 | alt 텍스트와 `<Image>` |\n\n## 우선순위 (순위)\n\n1. **정확성** - 코드가 작동해야 함\n2. **명확성** - 첫 번째 읽기에서 이해\n3. **간결성** - 반복 없음\n4. **스캔 가능성** - 짧은 단락, 명확한 헤더\n",
     "notes": []
   }
 }

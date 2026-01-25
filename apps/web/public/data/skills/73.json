@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 73,
-    "slug": "remotion-writing-docs",
-    "title": "remotion-writing-docs",
-    "title_ko": "Remotion 문서 작성",
-    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
-    "description_ko": "Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "vscode-ext-commands",
+    "title": "vscode-ext-commands",
+    "title_ko": "VSCode 확장 명령어",
+    "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
+    "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 29490,
+    "stars": 18816,
     "tags": [
-      "문서",
-      "작성"
+      "VSCode",
+      "확장"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
-    "content_ko": "---\nname: Remotion 문서 작성\ndescription: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 문서 작성\n\n문서는 `packages/docs/docs`에 `.mdx` 파일로 있습니다.\n\n## 새 페이지 추가\n\n1. `packages/docs/docs`에 새 `.mdx` 파일 생성\n2. `packages/docs/sidebars.ts`에 문서 추가\n3. 아래 가이드라인에 따라 내용 작성\n4. `packages/docs`에서 `bun render-cards.ts` 실행하여 소셜 미리보기 카드 생성\n\n**페이지당 하나의 API**: 각 함수나 API는 전용 문서 페이지가 있어야 합니다.\n\n**공개 API만**: 문서는 공개 API 전용입니다.\n\n**모든 필드에 제목 사용**: 최상위 속성에는 `###`, 중첩 속성에는 `####` 사용.\n\n## 언어 가이드라인\n\n- **간결하게 유지**: 불필요한 단어는 정보 손실을 야기\n- **용어에 링크**: Remotion 특정 용어는 용어 페이지 사용\n- **감정 표현 피하기**: \"좋습니다! 다음으로 넘어가죠...\"와 같은 필러 제거\n- **\"you\"로 지칭**: \"we\" 아님\n- **쉽다고 가정하지 않기**: \"simply\"와 \"just\" 피하기\n\n## 코드 스니펫\n\n### 타입 안전 스니펫 (권장)\n\n`twoslash`를 사용하여 TypeScript에 대해 스니펫 확인:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Import 숨기기\n\n설정 코드를 숨기려면 `// ---cut---` 사용:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## 특수 컴포넌트\n\n### AvailableFrom\n\n기능이 추가된 시점 표시:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### 선택적 매개변수\n\n선택적 매개변수 제목에 `?` 추가:\n\n```md\n### onError?\n\n오류 발생 시 호출됨. 기본값: 오류가 throw됨.\n```\n\n## 문서 검증\n\n```bash\n# 모노레포 루트에서\nbun run build-docs\n```\n\nMDX 구문, twoslash 스니펫, 깨진 링크를 검증합니다.\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: vscode-ext-commands\ndescription: \"Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\"\n---\n\n# VS Code Extension Command Contribution\n\nThis skill provides guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\n\n## Command Types & Attributes\n\nThe skill outlines distinct patterns for different command categories:\n\n### 1. Regular Commands\n\n- Should be accessible through the Command Palette by default\n- Require a `category` definition\n- Don't need icons unless used in the Side Bar\n\n### 2. Side Bar Commands\n\n- Follow a specific naming pattern beginning with underscore and suffixed with `#sideBar`\n  - Example: `_extensionId.someCommand#sideBar`\n- Must include an `icon`\n- May include `enablement` rules\n- Side Bar exclusive commands should not be visible in the Command Palette\n\n## Universal Requirements\n\nAll VS Code commands must define a `title` regardless of category, visibility, or location.\n\nWhen contributing to `view/title` or `view/item/context`:\n- Specify positioning information\n- Use conditional visibility rules (`when` clauses) as best practice\n\n## Best Practices\n\n- Use meaningful command IDs that reflect the action\n- Provide clear, concise titles\n- Include appropriate icons for visual context\n- Define proper `when` clauses for conditional visibility\n- Follow VS Code's naming conventions consistently\n",
+    "content_ko": "---\nname: VSCode 확장 명령어\ndescription: \"VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\"\n---\n\n# VS Code 확장 명령 기여\n\n이 스킬은 VS Code 확장에 명령을 기여하기 위한 가이드라인을 제공하며, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\n\n## 명령 유형 및 속성\n\n이 스킬은 다른 명령 카테고리에 대한 구별되는 패턴을 설명합니다:\n\n### 1. 일반 명령\n\n- 기본적으로 명령 팔레트를 통해 접근 가능해야 함\n- `category` 정의 필요\n- 사이드바에서 사용하지 않는 한 아이콘 필요 없음\n\n### 2. 사이드바 명령\n\n- 밑줄로 시작하고 `#sideBar`로 접미사가 붙는 특정 명명 패턴을 따름\n  - 예: `_extensionId.someCommand#sideBar`\n- `icon`을 반드시 포함해야 함\n- `enablement` 규칙을 포함할 수 있음\n- 사이드바 전용 명령은 명령 팔레트에 표시되지 않아야 함\n\n## 보편적 요구 사항\n\n모든 VS Code 명령은 카테고리, 가시성 또는 위치에 관계없이 `title`을 정의해야 합니다.\n\n`view/title` 또는 `view/item/context`에 기여할 때:\n- 위치 정보 지정\n- 모범 사례로 조건부 가시성 규칙(`when` 절) 사용\n\n## 모범 사례\n\n- 작업을 반영하는 의미 있는 명령 ID 사용\n- 명확하고 간결한 제목 제공\n- 시각적 컨텍스트를 위한 적절한 아이콘 포함\n- 조건부 가시성을 위한 적절한 `when` 절 정의\n- VS Code의 명명 규칙을 일관되게 따름\n",
     "notes": []
   }
 }

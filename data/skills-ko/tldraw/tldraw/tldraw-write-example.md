@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-example
+name: 예제 작성
 description: "특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다."
 ---
 

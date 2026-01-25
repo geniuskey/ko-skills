@@ -1,5 +1,5 @@
 ---
-name: dify-orpc-contract-first
+name: oRPC 컨트랙트 우선
 description: "Dify 프론트엔드에서 계약 우선 API 패턴 구현 가이드입니다. API 계약 정의, 타입 안전 서비스 훅 생성, oRPC로 새 엔드포인트 통합 시 사용합니다."
 ---
 

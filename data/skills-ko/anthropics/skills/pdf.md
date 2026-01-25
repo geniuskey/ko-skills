@@ -1,5 +1,5 @@
 ---
-name: pdf
+name: PDF 문서 처리
 description: 텍스트 및 테이블 추출, 새 PDF 생성, 문서 병합/분할, 양식 처리를 위한 종합 PDF 조작 툴킷입니다. Claude가 PDF 양식을 작성하거나 프로그래밍 방식으로 PDF 문서를 대규모로 처리, 생성, 분석해야 할 때 사용합니다.
 license: Proprietary. 전체 약관은 LICENSE.txt 참조
 ---

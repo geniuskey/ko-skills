@@ -1,5 +1,5 @@
 ---
-name: dify-frontend-testing
+name: 프론트엔드 테스팅
 description: "Dify 프론트엔드용 Vitest + React Testing Library 테스트 생성 가이드입니다. 테스팅, spec 파일, 커버리지, 테스트 작성/리뷰 요청 시 트리거됩니다."
 ---
 

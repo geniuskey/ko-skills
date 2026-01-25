@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 94,
-    "slug": "vscode-ext-commands",
-    "title": "vscode-ext-commands",
-    "title_ko": "vscode-ext-commands",
-    "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
-    "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "superpowers-code-review",
+    "title": "superpowers-code-review",
+    "title_ko": "코드 리뷰",
+    "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable",
+    "description_ko": "코드 리뷰 피드백을 받을 때, 제안을 구현하기 전에 사용. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때",
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 18815,
+    "stars": 500,
     "tags": [
-      "VSCode",
-      "확장"
+      "코드리뷰",
+      "피드백"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: vscode-ext-commands\ndescription: \"Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\"\n---\n\n# VS Code Extension Command Contribution\n\nThis skill provides guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\n\n## Command Types & Attributes\n\nThe skill outlines distinct patterns for different command categories:\n\n### 1. Regular Commands\n\n- Should be accessible through the Command Palette by default\n- Require a `category` definition\n- Don't need icons unless used in the Side Bar\n\n### 2. Side Bar Commands\n\n- Follow a specific naming pattern beginning with underscore and suffixed with `#sideBar`\n  - Example: `_extensionId.someCommand#sideBar`\n- Must include an `icon`\n- May include `enablement` rules\n- Side Bar exclusive commands should not be visible in the Command Palette\n\n## Universal Requirements\n\nAll VS Code commands must define a `title` regardless of category, visibility, or location.\n\nWhen contributing to `view/title` or `view/item/context`:\n- Specify positioning information\n- Use conditional visibility rules (`when` clauses) as best practice\n\n## Best Practices\n\n- Use meaningful command IDs that reflect the action\n- Provide clear, concise titles\n- Include appropriate icons for visual context\n- Define proper `when` clauses for conditional visibility\n- Follow VS Code's naming conventions consistently\n",
-    "content_ko": "---\nname: vscode-ext-commands\ndescription: \"VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\"\n---\n\n# VS Code 확장 명령 기여\n\n이 스킬은 VS Code 확장에 명령을 기여하기 위한 가이드라인을 제공하며, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\n\n## 명령 유형 및 속성\n\n이 스킬은 다른 명령 카테고리에 대한 구별되는 패턴을 설명합니다:\n\n### 1. 일반 명령\n\n- 기본적으로 명령 팔레트를 통해 접근 가능해야 함\n- `category` 정의 필요\n- 사이드바에서 사용하지 않는 한 아이콘 필요 없음\n\n### 2. 사이드바 명령\n\n- 밑줄로 시작하고 `#sideBar`로 접미사가 붙는 특정 명명 패턴을 따름\n  - 예: `_extensionId.someCommand#sideBar`\n- `icon`을 반드시 포함해야 함\n- `enablement` 규칙을 포함할 수 있음\n- 사이드바 전용 명령은 명령 팔레트에 표시되지 않아야 함\n\n## 보편적 요구 사항\n\n모든 VS Code 명령은 카테고리, 가시성 또는 위치에 관계없이 `title`을 정의해야 합니다.\n\n`view/title` 또는 `view/item/context`에 기여할 때:\n- 위치 정보 지정\n- 모범 사례로 조건부 가시성 규칙(`when` 절) 사용\n\n## 모범 사례\n\n- 작업을 반영하는 의미 있는 명령 ID 사용\n- 명확하고 간결한 제목 제공\n- 시각적 컨텍스트를 위한 적절한 아이콘 포함\n- 조건부 가시성을 위한 적절한 `when` 절 정의\n- VS Code의 명명 규칙을 일관되게 따름\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: superpowers-code-review\ndescription: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Code Review Reception\n\n## Overview\n\nCode review requires technical evaluation, not emotional performance.\n\n**Core principle:** Verify before implementing. Ask before assuming. Technical correctness over social comfort.\n\n## The Response Pattern\n\n```\nWHEN receiving code review feedback:\n\n1. READ: Complete feedback without reacting\n2. UNDERSTAND: Restate requirement in own words (or ask)\n3. VERIFY: Check against codebase reality\n4. EVALUATE: Technically sound for THIS codebase?\n5. RESPOND: Technical acknowledgment or reasoned pushback\n6. IMPLEMENT: One item at a time, test each\n```\n\n## Forbidden Responses\n\n**NEVER:**\n- \"You're absolutely right!\"\n- \"Great point!\" / \"Excellent feedback!\"\n- \"Let me implement that now\" (before verification)\n\n**INSTEAD:**\n- Restate the technical requirement\n- Ask clarifying questions\n- Push back with technical reasoning if wrong\n- Just start working (actions > words)\n\n## Handling Unclear Feedback\n\n```\nIF any item is unclear:\n  STOP - do not implement anything yet\n  ASK for clarification on unclear items\n```\n\n## When To Push Back\n\nPush back when:\n- Suggestion breaks existing functionality\n- Reviewer lacks full context\n- Violates YAGNI (unused feature)\n- Technically incorrect for this stack\n- Legacy/compatibility reasons exist\n\n**How to push back:**\n- Use technical reasoning, not defensiveness\n- Ask specific questions\n- Reference working tests/code\n\n## Acknowledging Correct Feedback\n\nWhen feedback IS correct:\n```\n\"Fixed. [Brief description of what changed]\"\n\"Good catch - [specific issue]. Fixed in [location].\"\n[Just fix it and show in the code]\n```\n\n## Implementation Order\n\n```\nFOR multi-item feedback:\n  1. Clarify anything unclear FIRST\n  2. Then implement in this order:\n     - Blocking issues (breaks, security)\n     - Simple fixes (typos, imports)\n     - Complex fixes (refactoring, logic)\n  3. Test each fix individually\n  4. Verify no regressions\n```\n\n## The Bottom Line\n\n**External feedback = suggestions to evaluate, not orders to follow.**\n\nVerify. Question. Then implement.\n",
+    "content_ko": "---\nname: 코드 리뷰\ndescription: 코드 리뷰 피드백을 받을 때, 제안을 구현하기 전에 사용. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 코드 리뷰 수신\n\n## 개요\n\n코드 리뷰는 감정적 퍼포먼스가 아닌 기술적 평가가 필요합니다.\n\n**핵심 원칙:** 구현 전에 검증. 가정 전에 질문. 사회적 편안함보다 기술적 정확성.\n\n## 응답 패턴\n\n```\n코드 리뷰 피드백을 받으면:\n\n1. 읽기: 반응 없이 피드백 완독\n2. 이해: 요구사항을 자신의 말로 재진술 (또는 질문)\n3. 검증: 코드베이스 현실과 대조 확인\n4. 평가: 이 코드베이스에 기술적으로 타당한가?\n5. 응답: 기술적 인정 또는 이유 있는 반박\n6. 구현: 한 번에 하나씩, 각각 테스트\n```\n\n## 금지된 응답\n\n**절대로:**\n- \"완전히 맞습니다!\"\n- \"좋은 지적이에요!\" / \"훌륭한 피드백이에요!\"\n- \"지금 바로 구현하겠습니다\" (검증 전에)\n\n**대신:**\n- 기술적 요구사항 재진술\n- 명확한 질문하기\n- 틀리면 기술적 이유로 반박\n- 그냥 작업 시작 (말보다 행동)\n\n## 불명확한 피드백 처리\n\n```\n항목이 불명확하면:\n  멈추기 - 아직 아무것도 구현하지 않기\n  불명확한 항목에 대해 명확히 요청\n```\n\n## 반박해야 할 때\n\n다음 경우 반박:\n- 제안이 기존 기능을 망가뜨림\n- 리뷰어가 전체 컨텍스트가 없음\n- YAGNI 위반 (사용되지 않는 기능)\n- 이 스택에 기술적으로 부정확\n- 레거시/호환성 이유가 있음\n\n**반박 방법:**\n- 방어적이 아닌 기술적 이유 사용\n- 구체적인 질문하기\n- 작동하는 테스트/코드 참조\n\n## 올바른 피드백 인정\n\n피드백이 올바른 경우:\n```\n\"수정했습니다. [변경 내용 간략히]\"\n\"좋은 발견 - [구체적 문제]. [위치]에서 수정됨.\"\n[그냥 수정하고 코드로 보여주기]\n```\n\n## 구현 순서\n\n```\n다중 항목 피드백의 경우:\n  1. 불명확한 것을 먼저 명확히\n  2. 그 다음 이 순서로 구현:\n     - 블로킹 이슈 (망가짐, 보안)\n     - 단순 수정 (오타, import)\n     - 복잡한 수정 (리팩토링, 로직)\n  3. 각 수정을 개별적으로 테스트\n  4. 회귀가 없는지 확인\n```\n\n## 결론\n\n**외부 피드백 = 따라야 할 명령이 아닌 평가할 제안.**\n\n검증. 질문. 그 다음 구현.\n",
     "notes": []
   }
 }

@@ -1,5 +1,5 @@
 ---
-name: vscode-ext-localization
+name: VSCode 확장 다국어
 description: "VS Code 확장 개발 가이드라인, 라이브러리 및 모범 사례를 따르는 VS Code 확장의 적절한 지역화를 위한 가이드라인"
 ---
 

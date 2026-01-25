@@ -1,5 +1,5 @@
 ---
-name: microsoft-code-reference
+name: Microsoft 코드 레퍼런스
 description: "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다."
 compatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)
 ---

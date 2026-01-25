@@ -1,5 +1,5 @@
 ---
-name: CockroachDB 커밋 헬퍼
+name: 커밋 헬퍼
 description: CockroachDB 컨벤션을 따르는 적절한 형식의 메시지와 릴리스 노트로 git 커밋 및 PR 생성을 도와줍니다. 변경 사항 커밋이나 풀 리퀘스트 생성 시 사용하세요.
 author: cockroachdb
 repo_url: https://github.com/cockroachdb/cockroach

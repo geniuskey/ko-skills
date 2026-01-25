@@ -1,5 +1,5 @@
 ---
-name: microsoft-docs
+name: Microsoft 문서
 description: "공식 Microsoft 문서를 쿼리하여 개념을 이해하고, 튜토리얼을 찾고, 서비스 작동 방식을 배웁니다. Azure, .NET, Microsoft 365, Windows, Power Platform 및 모든 Microsoft 기술에 사용합니다. learn.microsoft.com 및 기타 공식 Microsoft 웹사이트에서 정확하고 최신 정보를 얻습니다—아키텍처 개요, 빠른 시작, 구성 가이드, 제한 및 모범 사례."
 compatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)
 ---

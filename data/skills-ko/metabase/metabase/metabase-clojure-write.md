@@ -1,5 +1,5 @@
 ---
-name: metabase-clojure-write
+name: Clojure 코드 작성
 description: "Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다."
 ---
 

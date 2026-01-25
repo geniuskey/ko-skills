@@ -1,5 +1,5 @@
 ---
-name: appinsights-instrumentation
+name: App Insights 계측
 description: "웹앱에 Azure App Insights로 유용한 텔레메트리 데이터를 전송하도록 계측합니다"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: azure-resource-visualizer
+name: Azure 리소스 시각화
 description: "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다"
 ---
 

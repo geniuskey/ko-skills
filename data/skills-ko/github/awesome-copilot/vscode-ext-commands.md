@@ -1,5 +1,5 @@
 ---
-name: vscode-ext-commands
+name: VSCode 확장 명령어
 description: "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다."
 ---
 

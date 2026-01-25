@@ -1,5 +1,5 @@
 ---
-name: 서브에이전트 기반 개발
+name: 서브에이전트 개발
 description: 현재 세션에서 독립적인 작업이 있는 구현 계획을 실행할 때 사용
 author: obra
 repo_url: https://github.com/obra/superpowers

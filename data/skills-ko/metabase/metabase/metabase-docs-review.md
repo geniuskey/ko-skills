@@ -1,5 +1,5 @@
 ---
-name: metabase-docs-review
+name: 문서 리뷰
 description: "Metabase 작성 스타일 준수를 위한 문서 변경사항 리뷰입니다. 마크다운 문서가 포함된 PR이나 파일 리뷰 시 사용합니다."
 ---
 

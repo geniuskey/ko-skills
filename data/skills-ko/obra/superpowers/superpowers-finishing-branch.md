@@ -1,5 +1,5 @@
 ---
-name: 브랜치 완료
+name: 브랜치 마무리
 description: 구현이 완료되고 모든 테스트가 통과하며 작업을 통합하는 방법을 결정해야 할 때 사용 - 병합, PR 또는 정리를 위한 구조화된 옵션을 제시하여 개발 작업 완료를 안내
 author: obra
 repo_url: https://github.com/obra/superpowers

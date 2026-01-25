@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 17,
-    "slug": "js-fact-check",
-    "title": "js-fact-check",
-    "title_ko": "js-fact-check",
-    "description": "Verify technical accuracy of JavaScript concept pages. Check code examples, MDN/ECMAScript compliance, and external resources to prevent misinformation.",
-    "description_ko": "JavaScript 개념 페이지의 기술적 정확성 검증입니다. 코드 예제, MDN/ECMAScript 준수, 외부 리소스를 확인하여 잘못된 정보를 방지합니다.",
+    "slug": "js-test-writer",
+    "title": "js-test-writer",
+    "title_ko": "JS 테스트 작성",
+    "description": "Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.",
+    "description_ko": "JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.",
     "source_url": "https://github.com/leonardomso/33-js-concepts",
     "repo_url": "https://github.com/leonardomso/33-js-concepts",
     "author": "33 JS Concepts",
     "license": "MIT",
-    "stars": 66184,
+    "stars": 65000,
     "tags": [
-      "JavaScript",
-      "학습"
+      "테스트",
+      "JavaScript"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: js-fact-check\ndescription: \"Verify technical accuracy of JavaScript concept pages. Check code examples, MDN/ECMAScript compliance, and external resources to prevent misinformation.\"\n---\n\n# JavaScript Fact Checker\n\nVerify technical accuracy in JavaScript documentation.\n\n## Five-Phase Methodology\n\n### Phase 1: Code Example Verification\n- Test all code blocks for correct output\n- Validate both \"correct\" (✓) and \"wrong\" (❌) examples\n- Run project test suite\n- Flag untested examples\n\n### Phase 2: MDN Documentation\n- Validate all MDN links (200 status)\n- Cross-reference API descriptions\n- Check for deprecated methods\n- Verify browser compatibility claims\n\n### Phase 3: ECMAScript Spec Compliance\nFor edge cases and behavioral claims:\n- Check against https://tc39.es/ecma262/\n- Focus on type coercion, equality, execution\n\n### Phase 4: External Resources\n- Confirm links load (no 404s)\n- Verify content accuracy\n- Check publication dates (prefer post-2015 for ES6+)\n- Flag paywalls or anti-patterns\n\n### Phase 5: Technical Claims Audit\nReview prose for:\n- Unsupported \"always/never\" claims\n- Unverified performance assertions\n- Vague browser behavior descriptions\n- Oversimplified comparisons\n\n## Common Misconceptions\n\n| Claim | Reality |\n|-------|---------|\n| \"typeof null is 'null'\" | Returns 'object' |\n| \"== only checks value\" | Performs type coercion |\n| \"const prevents mutation\" | Only prevents reassignment |\n| \"arrow functions have no this\" | They inherit from enclosing scope |\n\n## Report Template\n\n```markdown\n## Fact-Check Report\n\n### Code Examples\n- [ ] All examples tested\n- [ ] Output matches documentation\n\n### Links\n- [ ] MDN links valid\n- [ ] External links accessible\n\n### Technical Claims\n- [ ] No unsupported assertions\n- [ ] Spec-compliant descriptions\n```\n",
-    "content_ko": "---\nname: js-fact-check\ndescription: \"JavaScript 개념 페이지의 기술적 정확성 검증입니다. 코드 예제, MDN/ECMAScript 준수, 외부 리소스를 확인하여 잘못된 정보를 방지합니다.\"\n---\n\n# JavaScript 팩트 체커\n\nJavaScript 문서의 기술적 정확성을 검증합니다.\n\n## 5단계 방법론\n\n### 1단계: 코드 예제 검증\n- 모든 코드 블록의 정확한 출력 테스트\n- \"정답\" (✓)과 \"오답\" (❌) 예제 모두 검증\n- 프로젝트 테스트 스위트 실행\n- 테스트되지 않은 예제 플래그\n\n### 2단계: MDN 문서\n- 모든 MDN 링크 검증 (200 상태)\n- API 설명 교차 참조\n- 폐기된 메서드 확인\n- 브라우저 호환성 주장 검증\n\n### 3단계: ECMAScript 스펙 준수\n엣지 케이스와 동작 주장의 경우:\n- https://tc39.es/ecma262/ 확인\n- 타입 강제, 동등성, 실행에 집중\n\n### 4단계: 외부 리소스\n- 링크 로드 확인 (404 없음)\n- 콘텐츠 정확성 검증\n- 발행일 확인 (ES6+ 콘텐츠는 2015년 이후 선호)\n- 페이월이나 안티 패턴 플래그\n\n### 5단계: 기술적 주장 감사\n산문에서 다음 검토:\n- 지원되지 않는 \"항상/절대\" 주장\n- 검증되지 않은 성능 주장\n- 모호한 브라우저 동작 설명\n- 지나치게 단순화된 비교\n\n## 일반적인 오해\n\n| 주장 | 현실 |\n|------|------|\n| \"typeof null은 'null'\" | 'object' 반환 |\n| \"==는 값만 확인\" | 타입 강제 수행 |\n| \"const는 변경 방지\" | 재할당만 방지 |\n| \"화살표 함수는 this 없음\" | 둘러싸는 스코프에서 상속 |\n\n## 리포트 템플릿\n\n```markdown\n## 팩트 체크 리포트\n\n### 코드 예제\n- [ ] 모든 예제 테스트됨\n- [ ] 출력이 문서와 일치\n\n### 링크\n- [ ] MDN 링크 유효\n- [ ] 외부 링크 접근 가능\n\n### 기술적 주장\n- [ ] 지원되지 않는 주장 없음\n- [ ] 스펙 준수 설명\n```\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: js-test-writer\ndescription: \"Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.\"\n---\n\n# JavaScript Concept Test Writer\n\nGenerate comprehensive Vitest tests for documentation code examples.\n\n## When to Use\n\n- After writing a new concept page\n- Adding new code examples\n- Updating existing examples\n- Verifying documentation accuracy\n\n## Code Example Categories\n\n| Category | Action |\n|----------|--------|\n| Testable | Has console.log with output → Write tests |\n| DOM-specific | Uses document/window → Separate DOM test file |\n| Error examples | Intentionally throws → Use `toThrow` |\n| Conceptual | ASCII diagrams, pseudo-code → Skip |\n\n## Test File Structure\n\n```\ntests/\n├── fundamentals/           # Concepts 1-6\n├── functions-execution/    # Concepts 7-8\n├── async-javascript/       # Concepts 20-22\n└── advanced-topics/        # Concepts 23-31\n```\n\n## Test Pattern Examples\n\n### Basic Assertion\n```javascript\n// From lines XX-YY: typeof examples\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### Error Testing\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### Async Testing\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## Conventions\n\n- Explicit imports from vitest\n- Describe/it nesting pattern\n- Test names start with \"should\"\n- File naming: `{concept}.test.js`\n- DOM tests: `{concept}.dom.test.js`\n- Always include source line references\n\n## Quality Checklist\n\n- [ ] All testable examples have tests\n- [ ] Source line references included\n- [ ] Async tests use async/await\n- [ ] Object comparisons use `toEqual`\n- [ ] All tests pass\n",
+    "content_ko": "---\nname: JS 테스트 작성\ndescription: \"JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.\"\n---\n\n# JavaScript 개념 테스트 작성기\n\n문서 코드 예제를 위한 포괄적인 Vitest 테스트를 생성합니다.\n\n## 사용 시점\n\n- 새 개념 페이지 작성 후\n- 새 코드 예제 추가\n- 기존 예제 업데이트\n- 문서 정확성 검증\n\n## 코드 예제 카테고리\n\n| 카테고리 | 조치 |\n|---------|------|\n| 테스트 가능 | console.log와 출력 있음 → 테스트 작성 |\n| DOM 특정 | document/window 사용 → 별도 DOM 테스트 파일 |\n| 오류 예제 | 의도적으로 throw → `toThrow` 사용 |\n| 개념적 | ASCII 다이어그램, 의사코드 → 건너뜀 |\n\n## 테스트 파일 구조\n\n```\ntests/\n├── fundamentals/           # 개념 1-6\n├── functions-execution/    # 개념 7-8\n├── async-javascript/       # 개념 20-22\n└── advanced-topics/        # 개념 23-31\n```\n\n## 테스트 패턴 예제\n\n### 기본 어설션\n```javascript\n// 라인 XX-YY에서: typeof 예제\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### 오류 테스팅\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### 비동기 테스팅\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## 규칙\n\n- vitest에서 명시적 임포트\n- describe/it 중첩 패턴\n- 테스트 이름은 \"should\"로 시작\n- 파일 명명: `{concept}.test.js`\n- DOM 테스트: `{concept}.dom.test.js`\n- 항상 소스 라인 참조 포함\n\n## 품질 체크리스트\n\n- [ ] 모든 테스트 가능한 예제에 테스트 있음\n- [ ] 소스 라인 참조 포함\n- [ ] 비동기 테스트에 async/await 사용\n- [ ] 객체 비교에 `toEqual` 사용\n- [ ] 모든 테스트 통과\n",
     "notes": []
   }
 }

@@ -1,5 +1,5 @@
 ---
-name: js-seo-review
+name: JS SEO 리뷰
 description: "JavaScript 개념 문서의 검색 가시성 감사입니다. 제목 태그, 메타 설명, 키워드 배치, 콘텐츠 구조, 내부 링크를 평가합니다."
 ---
 

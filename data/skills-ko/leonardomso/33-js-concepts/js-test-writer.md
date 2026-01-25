@@ -1,5 +1,5 @@
 ---
-name: js-test-writer
+name: JS 테스트 작성
 description: "JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다."
 ---
 

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 11,
-    "slug": "dify-orpc-contract-first",
-    "title": "dify-orpc-contract-first",
-    "title_ko": "dify-orpc-contract-first",
-    "description": "Implement contract-first API patterns in Dify frontend. Use when defining API contracts, creating typed service hooks, or integrating new endpoints with oRPC.",
-    "description_ko": "Dify 프론트엔드에서 계약 우선 API 패턴 구현 가이드입니다. API 계약 정의, 타입 안전 서비스 훅 생성, oRPC로 새 엔드포인트 통합 시 사용합니다.",
+    "slug": "dify-frontend-testing",
+    "title": "dify-frontend-testing",
+    "title_ko": "프론트엔드 테스팅",
+    "description": "Generate Vitest + React Testing Library tests for Dify frontend. Triggers on testing, spec files, coverage, Vitest, RTL, or test requests. Covers components, hooks, and utilities.",
+    "description_ko": "Dify 프론트엔드용 Vitest + React Testing Library 테스트 생성 가이드입니다. 테스팅, spec 파일, 커버리지, 테스트 작성/리뷰 요청 시 트리거됩니다.",
     "source_url": "https://github.com/langgenius/dify",
     "repo_url": "https://github.com/langgenius/dify",
     "author": "Dify",
     "license": "MIT",
-    "stars": 127100,
+    "stars": 95000,
     "tags": [
-      "API",
-      "Contract"
+      "테스트",
+      "Frontend"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: dify-orpc-contract-first\ndescription: \"Implement contract-first API patterns in Dify frontend. Use when defining API contracts, creating typed service hooks, or integrating new endpoints with oRPC.\"\n---\n\n# oRPC Contract-First Development\n\nContract-first API patterns for Dify's frontend architecture.\n\n## Directory Structure\n\n```\nweb/contract/\n├── base.ts                    # Base configurations\n└── console/\n    ├── system/               # System operations\n    └── billing/              # Billing operations\n```\n\n## Implementation Workflow\n\n### 1. Define Contract\n\n```typescript\n// web/contract/console/domain/operations.ts\nimport { contract } from '../base'\n\nexport const getItem = contract.route({\n  path: '/api/items/{id}',\n  method: 'GET',\n  input: { params: { id: string } },\n  output: ItemSchema\n})\n```\n\n### 2. Register Router\n\n```typescript\n// web/contract/console/router.ts\nimport { getItem } from './domain/operations'\n\nexport const consoleRouter = router({\n  items: {\n    get: getItem\n  }\n})\n```\n\n### 3. Create Service Hook\n\n```typescript\n// web/services/items.ts\nimport { useQuery } from '@tanstack/react-query'\nimport { client } from './client'\n\nexport function useItem(id: string) {\n  return useQuery({\n    queryKey: ['items', id],\n    queryFn: () => client.items.get({ params: { id } })\n  })\n}\n```\n\n## Critical Constraints\n\n| Rule | Example |\n|------|---------|\n| Input structure | `{ params, query?, body? }` |\n| Path parameters | Bracket notation: `{paramName}` |\n| Imports | Direct file imports only |\n| No barrel exports | Import from specific files |\n| Router organization | Mirror API prefixes |\n\n## Type Safety\n\nContracts provide end-to-end type safety:\n- Request parameters validated at compile time\n- Response types inferred automatically\n- IDE autocomplete for all API operations\n",
-    "content_ko": "---\nname: dify-orpc-contract-first\ndescription: \"Dify 프론트엔드에서 계약 우선 API 패턴 구현 가이드입니다. API 계약 정의, 타입 안전 서비스 훅 생성, oRPC로 새 엔드포인트 통합 시 사용합니다.\"\n---\n\n# oRPC 계약 우선 개발\n\nDify 프론트엔드 아키텍처를 위한 계약 우선 API 패턴입니다.\n\n## 디렉토리 구조\n\n```\nweb/contract/\n├── base.ts                    # 기본 설정\n└── console/\n    ├── system/               # 시스템 작업\n    └── billing/              # 빌링 작업\n```\n\n## 구현 워크플로우\n\n### 1. 계약 정의\n\n```typescript\n// web/contract/console/domain/operations.ts\nimport { contract } from '../base'\n\nexport const getItem = contract.route({\n  path: '/api/items/{id}',\n  method: 'GET',\n  input: { params: { id: string } },\n  output: ItemSchema\n})\n```\n\n### 2. 라우터 등록\n\n```typescript\n// web/contract/console/router.ts\nimport { getItem } from './domain/operations'\n\nexport const consoleRouter = router({\n  items: {\n    get: getItem\n  }\n})\n```\n\n### 3. 서비스 훅 생성\n\n```typescript\n// web/services/items.ts\nimport { useQuery } from '@tanstack/react-query'\nimport { client } from './client'\n\nexport function useItem(id: string) {\n  return useQuery({\n    queryKey: ['items', id],\n    queryFn: () => client.items.get({ params: { id } })\n  })\n}\n```\n\n## 핵심 제약사항\n\n| 규칙 | 예시 |\n|------|------|\n| 입력 구조 | `{ params, query?, body? }` |\n| 경로 매개변수 | 대괄호 표기: `{paramName}` |\n| 임포트 | 직접 파일 임포트만 |\n| 배럴 익스포트 금지 | 특정 파일에서 임포트 |\n| 라우터 구성 | API 접두사 미러링 |\n\n## 타입 안전성\n\n계약은 엔드투엔드 타입 안전성을 제공:\n- 요청 매개변수 컴파일 타임 검증\n- 응답 타입 자동 추론\n- 모든 API 작업에 IDE 자동완성\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: dify-frontend-testing\ndescription: \"Generate Vitest + React Testing Library tests for Dify frontend. Triggers on testing, spec files, coverage, Vitest, RTL, or test requests. Covers components, hooks, and utilities.\"\n---\n\n# Dify Frontend Testing\n\nGenerate high-quality frontend tests for Dify using Vitest and React Testing Library.\n\n## Tech Stack\n\n- Vitest 4.0.16 (test runner)\n- React Testing Library 16.0 (component testing)\n- jsdom (test environment)\n- nock 14.0 (HTTP mocking)\n- TypeScript 5.x\n\n## Commands\n\n```bash\npnpm test              # Run all tests\npnpm test:watch        # Watch mode\npnpm test:coverage     # Coverage report\npnpm analyze-component <path>  # Analyze complexity\n```\n\n## Testing Workflow\n\n**Critical: One file at a time for multi-file directories.**\n\nProcess order by complexity:\n1. Utilities\n2. Hooks\n3. Simple components\n4. Complex components\n5. Integration tests\n\n## Core Principles\n\n- **AAA Pattern**: Arrange, Act, Assert\n- **Black-box testing**: Test behavior, not implementation\n- **One behavior per test** with semantic naming\n- **Integration testing preferred**\n- Import real components; mock only external dependencies\n\n## Required Test Scenarios\n\n| Component Feature | Test Required |\n|------------------|---------------|\n| Rendering | Always |\n| Props validation | Always |\n| Edge cases | Always |\n| State management | If present |\n| Effects | If present |\n| Event handlers | If present |\n| API calls | If present |\n\n## Coverage Targets\n\n- Functions: 100%\n- Statements: 100%\n- Branches: >95%\n- Lines: >95%\n\n## Mocking Strategy\n\n```typescript\n// Mock external dependencies only\nvi.mock('external-api', () => ({\n  fetchData: vi.fn()\n}))\n\n// Import real project components\nimport { Button } from '@/components/button'\n```\n",
+    "content_ko": "---\nname: 프론트엔드 테스팅\ndescription: \"Dify 프론트엔드용 Vitest + React Testing Library 테스트 생성 가이드입니다. 테스팅, spec 파일, 커버리지, 테스트 작성/리뷰 요청 시 트리거됩니다.\"\n---\n\n# Dify 프론트엔드 테스팅\n\nVitest와 React Testing Library를 사용한 고품질 프론트엔드 테스트 생성입니다.\n\n## 기술 스택\n\n- Vitest 4.0.16 (테스트 러너)\n- React Testing Library 16.0 (컴포넌트 테스팅)\n- jsdom (테스트 환경)\n- nock 14.0 (HTTP 모킹)\n- TypeScript 5.x\n\n## 명령어\n\n```bash\npnpm test              # 모든 테스트 실행\npnpm test:watch        # 감시 모드\npnpm test:coverage     # 커버리지 리포트\npnpm analyze-component <path>  # 복잡도 분석\n```\n\n## 테스팅 워크플로우\n\n**중요: 다중 파일 디렉토리는 한 번에 하나씩.**\n\n복잡도 순 처리:\n1. 유틸리티\n2. 훅\n3. 단순 컴포넌트\n4. 복잡한 컴포넌트\n5. 통합 테스트\n\n## 핵심 원칙\n\n- **AAA 패턴**: Arrange, Act, Assert\n- **블랙박스 테스팅**: 구현이 아닌 동작 테스트\n- **테스트당 하나의 동작** (의미 있는 명명)\n- **통합 테스팅 선호**\n- 실제 컴포넌트 임포트; 외부 의존성만 모킹\n\n## 필수 테스트 시나리오\n\n| 컴포넌트 기능 | 테스트 필요 |\n|--------------|------------|\n| 렌더링 | 항상 |\n| Props 검증 | 항상 |\n| 엣지 케이스 | 항상 |\n| 상태 관리 | 있는 경우 |\n| 이펙트 | 있는 경우 |\n| 이벤트 핸들러 | 있는 경우 |\n\n## 커버리지 목표\n\n- 함수: 100%\n- 문장: 100%\n- 브랜치: >95%\n- 라인: >95%\n",
     "notes": []
   }
 }

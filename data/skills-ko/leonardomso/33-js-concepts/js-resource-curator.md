@@ -1,5 +1,5 @@
 ---
-name: js-resource-curator
+name: JS 리소스 큐레이터
 description: "JavaScript 개념 문서를 위한 고품질 외부 리소스 찾기, 평가, 유지 관리입니다. 깨진 링크와 오래된 링크 감사를 포함합니다."
 ---
 

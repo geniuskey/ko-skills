@@ -1,5 +1,5 @@
 ---
-name: Tailwind CSS 패턴
+name: Tailwind 패턴
 description: 반응형 레이아웃, 카드, 네비게이션, 폼, 타이포그래피를 포함한 일반적인 웹사이트 컴포넌트를 위한 프로덕션 준비 Tailwind CSS 패턴.
 author: srbhr
 repo_url: https://github.com/srbhr/Resume-Matcher

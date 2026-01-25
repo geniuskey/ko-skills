@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-pr
+name: PR 작성
 description: "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다."
 ---
 

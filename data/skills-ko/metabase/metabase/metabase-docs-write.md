@@ -1,5 +1,5 @@
 ---
-name: metabase-docs-write
+name: 문서 작성
 description: "Metabase의 대화체, 명확하고 사용자 중심 스타일로 문서 작성하기입니다. 마크다운/MDX 문서 파일 생성 또는 편집 시 사용합니다."
 ---
 

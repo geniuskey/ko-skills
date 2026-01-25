@@ -1,5 +1,5 @@
 ---
-name: azure-static-web-apps
+name: Azure 정적 웹앱
 description: "SWA CLI를 사용하여 Azure Static Web Apps를 생성, 구성 및 배포하는 것을 돕습니다. 정적 사이트를 Azure에 배포하거나, SWA 로컬 개발을 설정하거나, staticwebapp.config.json을 구성하거나, SWA에 Azure Functions API를 추가하거나, Static Web Apps용 GitHub Actions CI/CD를 설정할 때 사용합니다."
 ---
 

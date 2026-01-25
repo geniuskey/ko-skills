@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-e2e-tests
+name: E2E 테스트 작성
 description: "tldraw용 Playwright E2E 테스트 작성 가이드입니다. 테스트 설정, 에디터 조작, UI 선택, 플랫폼별 패턴을 다룹니다."
 ---
 

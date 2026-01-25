@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 99,
-    "slug": "claude-flow-pair-programming",
-    "title": "Pair Programming",
-    "title_ko": "페어 프로그래밍",
-    "description": "AI-assisted pair programming with multiple modes (driver/navigator/switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and learning sessions.",
-    "description_ko": "다중 모드(드라이버/네비게이터/스위치), 실시간 검증, 품질 모니터링, 종합 테스팅을 갖춘 AI 지원 페어 프로그래밍. TDD, 디버깅, 리팩토링, 학습 세션을 지원합니다.",
-    "source_url": "https://github.com/ruvnet/claude-flow",
-    "repo_url": "https://github.com/ruvnet/claude-flow",
-    "author": "ruvnet",
+    "slug": "rustfs-rust-daily",
+    "title": "rust-daily",
+    "title_ko": "일일 Rust 작업",
+    "description": "Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog",
+    "description_ko": "Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog",
+    "source_url": "https://github.com/rustfs/rustfs",
+    "repo_url": "https://github.com/rustfs/rustfs",
+    "author": "RustFS",
     "license": "MIT",
-    "stars": 12828,
+    "stars": 100,
     "tags": [
-      "AI",
-      "페어프로그래밍"
+      "작성",
+      "Rust"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: Pair Programming\ndescription: AI-assisted pair programming with multiple modes (driver/navigator/switch), real-time verification, quality monitoring, and comprehensive testing. Supports TDD, debugging, refactoring, and learning sessions.\n---\n\n# Pair Programming\n\nCollaborative AI pair programming with intelligent role management and real-time quality monitoring.\n\n## What This Skill Does\n\nProvides professional pair programming capabilities with AI assistance, supporting multiple collaboration modes, continuous verification, and integrated testing.\n\n**Key Capabilities:**\n- **Multiple Modes**: Driver, Navigator, Switch, TDD, Review, Mentor, Debug\n- **Real-Time Verification**: Automatic quality scoring with rollback on failures\n- **Role Management**: Seamless switching between driver/navigator roles\n- **Testing Integration**: Auto-generate tests, track coverage\n\n## Quick Start\n\n### Basic Session\n```bash\nclaude-flow pair --start\n```\n\n### TDD Session\n```bash\nclaude-flow pair --start --mode tdd --test-first --coverage 90\n```\n\n## Available Modes\n\n### Driver Mode\nYou write code while AI provides guidance.\n```bash\nclaude-flow pair --start --mode driver\n```\n\n**Commands:**\n- `/suggest` - Get implementation suggestions\n- `/review` - Request code review\n- `/explain` - Ask for explanations\n\n### Navigator Mode\nAI writes code while you provide direction.\n```bash\nclaude-flow pair --start --mode navigator\n```\n\n**Commands:**\n- `/implement` - Direct implementation\n- `/refactor` - Request refactoring\n- `/test` - Generate tests\n\n### Switch Mode\nAutomatically alternates roles at intervals.\n```bash\nclaude-flow pair --start --mode switch --interval 10m\n```\n\n### TDD Mode\nTest-Driven Development workflow.\n```bash\nclaude-flow pair --start --mode tdd --test-first\n```\n\n### Debug Mode\nProblem-solving focused.\n```bash\nclaude-flow pair --start --mode debug --verbose\n```\n\n## In-Session Commands\n\n### Code Commands\n- `/explain` - Explain code\n- `/suggest` - Get suggestions\n- `/implement <description>` - Request implementation\n- `/refactor` - Refactor code\n- `/optimize` - Optimize performance\n\n### Testing Commands\n- `/test` - Run tests\n- `/test-gen` - Generate tests\n- `/coverage` - Check coverage\n\n### Review Commands\n- `/review` - Code review\n- `/security` - Security analysis\n- `/perf` - Performance analysis\n\n### Role Commands\n- `/switch` - Switch roles\n- `/mode <type>` - Change mode\n\n## Session Management\n\n```bash\n# Check status\nclaude-flow pair --status\n\n# End session\nclaude-flow pair --end --save --report\n\n# View history\nclaude-flow pair --history\n```\n\n## Quality Metrics\n\n### Truth Score Thresholds\n- Error: < 0.90\n- Warning: 0.90 - 0.95\n- Good: 0.95 - 0.98\n- Excellent: > 0.98\n\n### Coverage Thresholds\n- Error: < 70%\n- Warning: 70% - 80%\n- Good: 80% - 90%\n- Excellent: > 90%\n\n## Best Practices\n\n1. **Clear Goals** - Define session objectives upfront\n2. **Appropriate Mode** - Choose based on task type\n3. **Enable Verification** - For critical code paths\n4. **Regular Testing** - Maintain quality continuously\n5. **Regular Breaks** - Take breaks every 45-60 minutes\n",
-    "content_ko": "---\nname: 페어 프로그래밍\ndescription: 다중 모드(드라이버/네비게이터/스위치), 실시간 검증, 품질 모니터링, 종합 테스팅을 갖춘 AI 지원 페어 프로그래밍. TDD, 디버깅, 리팩토링, 학습 세션을 지원합니다.\n---\n\n# 페어 프로그래밍\n\n지능적인 역할 관리와 실시간 품질 모니터링을 갖춘 협업 AI 페어 프로그래밍.\n\n## 이 스킬이 하는 일\n\n다중 협업 모드, 지속적인 검증, 통합 테스팅을 지원하는 AI 지원 전문 페어 프로그래밍 기능을 제공합니다.\n\n**핵심 기능:**\n- **다중 모드**: 드라이버, 네비게이터, 스위치, TDD, 리뷰, 멘토, 디버그\n- **실시간 검증**: 실패 시 롤백과 함께 자동 품질 점수화\n- **역할 관리**: 드라이버/네비게이터 역할 간 원활한 전환\n- **테스팅 통합**: 테스트 자동 생성, 커버리지 추적\n\n## 빠른 시작\n\n### 기본 세션\n```bash\nclaude-flow pair --start\n```\n\n### TDD 세션\n```bash\nclaude-flow pair --start --mode tdd --test-first --coverage 90\n```\n\n## 사용 가능한 모드\n\n### 드라이버 모드\n당신이 코드를 작성하고 AI가 가이드를 제공합니다.\n```bash\nclaude-flow pair --start --mode driver\n```\n\n**명령어:**\n- `/suggest` - 구현 제안 받기\n- `/review` - 코드 리뷰 요청\n- `/explain` - 설명 요청\n\n### 네비게이터 모드\nAI가 코드를 작성하고 당신이 방향을 제시합니다.\n```bash\nclaude-flow pair --start --mode navigator\n```\n\n**명령어:**\n- `/implement` - 구현 지시\n- `/refactor` - 리팩토링 요청\n- `/test` - 테스트 생성\n\n### 스위치 모드\n일정 간격으로 역할을 자동 전환합니다.\n```bash\nclaude-flow pair --start --mode switch --interval 10m\n```\n\n### TDD 모드\n테스트 주도 개발 워크플로우.\n```bash\nclaude-flow pair --start --mode tdd --test-first\n```\n\n### 디버그 모드\n문제 해결에 집중합니다.\n```bash\nclaude-flow pair --start --mode debug --verbose\n```\n\n## 세션 내 명령어\n\n### 코드 명령어\n- `/explain` - 코드 설명\n- `/suggest` - 제안 받기\n- `/implement <설명>` - 구현 요청\n- `/refactor` - 코드 리팩토링\n- `/optimize` - 성능 최적화\n\n### 테스팅 명령어\n- `/test` - 테스트 실행\n- `/test-gen` - 테스트 생성\n- `/coverage` - 커버리지 확인\n\n### 리뷰 명령어\n- `/review` - 코드 리뷰\n- `/security` - 보안 분석\n- `/perf` - 성능 분석\n\n### 역할 명령어\n- `/switch` - 역할 전환\n- `/mode <타입>` - 모드 변경\n\n## 세션 관리\n\n```bash\n# 상태 확인\nclaude-flow pair --status\n\n# 세션 종료\nclaude-flow pair --end --save --report\n\n# 히스토리 보기\nclaude-flow pair --history\n```\n\n## 품질 메트릭\n\n### 진실 점수 임계값\n- 오류: < 0.90\n- 경고: 0.90 - 0.95\n- 양호: 0.95 - 0.98\n- 우수: > 0.98\n\n### 커버리지 임계값\n- 오류: < 70%\n- 경고: 70% - 80%\n- 양호: 80% - 90%\n- 우수: > 90%\n\n## 모범 사례\n\n1. **명확한 목표** - 세션 목표를 미리 정의\n2. **적절한 모드** - 작업 유형에 따라 선택\n3. **검증 활성화** - 중요한 코드 경로에 대해\n4. **정기적인 테스팅** - 지속적으로 품질 유지\n5. **정기적인 휴식** - 45-60분마다 휴식\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: rust-daily\ndescription: \"Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust Daily Report\n\nFetch Rust community updates, filtered by time range.\n\n## Data Sources\n\n| Category | Sources |\n|----------|---------|\n| Ecosystem | Reddit r/rust, This Week in Rust |\n| Official | blog.rust-lang.org, Inside Rust |\n| Foundation | rustfoundation.org (news, blog, events) |\n\n## Parameters\n\n- `time_range`: day | week | month (default: week)\n- `category`: all | ecosystem | official | foundation\n\n## Output Format\n\n```markdown\n# Rust {Weekly|Daily|Monthly} Report\n\n**Time Range:** {start} - {end}\n\n## Ecosystem\n| Score | Title | Link |\n\n## Official\n| Date | Title | Summary |\n\n## Foundation\n| Date | Title | Summary |\n```\n\n## Validation\n\n- Each source should have at least 1 result, otherwise mark \"No updates\"\n- On fetch failure, retry with alternative tool\n",
+    "content_ko": "---\nname: 일일 Rust 작업\ndescription: \"Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust 일일 리포트\n\n시간 범위별로 필터링된 Rust 커뮤니티 업데이트를 가져옵니다.\n\n## 데이터 소스\n\n| 카테고리 | 소스 |\n|----------|---------|\n| 에코시스템 | Reddit r/rust, This Week in Rust |\n| 공식 | blog.rust-lang.org, Inside Rust |\n| 재단 | rustfoundation.org (뉴스, 블로그, 이벤트) |\n\n## 파라미터\n\n- `time_range`: day | week | month (기본값: week)\n- `category`: all | ecosystem | official | foundation\n\n## 출력 형식\n\n```markdown\n# Rust {주간|일간|월간} 리포트\n\n**기간:** {시작} - {끝}\n\n## 에코시스템\n| 점수 | 제목 | 링크 |\n\n## 공식\n| 날짜 | 제목 | 요약 |\n\n## 재단\n| 날짜 | 제목 | 요약 |\n```\n\n## 검증\n\n- 각 소스에서 최소 1개의 결과가 있어야 하며, 그렇지 않으면 \"업데이트 없음\" 표시\n- 가져오기 실패 시, 대체 도구로 재시도\n",
     "notes": []
   }
 }

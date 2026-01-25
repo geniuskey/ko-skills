@@ -1,5 +1,5 @@
 ---
-name: electron-chromium-upgrade
+name: Chromium 업그레이드
 description: "Electron의 Chromium 버전 업그레이드 가이드입니다. e sync --3 중 패치 충돌 해결을 위해 roller/chromium/main 브랜치에서 작업할 때 사용합니다. 패치 워크플로우, 충돌 해결, 커밋 포맷팅을 다룹니다."
 ---
 

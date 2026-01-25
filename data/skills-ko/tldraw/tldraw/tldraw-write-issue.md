@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-issue
+name: 이슈 작성
 description: "tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다."
 ---
 

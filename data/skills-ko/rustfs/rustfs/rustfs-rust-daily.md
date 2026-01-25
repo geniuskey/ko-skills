@@ -1,5 +1,5 @@
 ---
-name: Rust 일일 리포트
+name: 일일 Rust 작업
 description: "Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog"
 ---
 

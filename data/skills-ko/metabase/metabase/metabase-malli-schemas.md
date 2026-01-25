@@ -1,5 +1,5 @@
 ---
-name: metabase-malli-schemas
+name: Malli 스키마
 description: "Metabase API 엔드포인트에 Malli 스키마 추가 가이드입니다. Clojure API 엔드포인트에 라우트 파라미터, 쿼리 파라미터, 요청 본문, 응답 스키마 추가 시 사용합니다."
 ---
 

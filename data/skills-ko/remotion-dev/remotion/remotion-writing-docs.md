@@ -1,5 +1,5 @@
 ---
-name: Remotion 문서 작성
+name: 문서 작성
 description: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.
 author: remotion-dev
 repo_url: https://github.com/remotion-dev/remotion

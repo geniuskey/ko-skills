@@ -1,5 +1,5 @@
 ---
-name: metabase-clojure-review
+name: Clojure 코드 리뷰
 description: "Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: js-write-concept
+name: JS 개념 작성
 description: "33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다."
 ---
 

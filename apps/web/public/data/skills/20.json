@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 20,
-    "slug": "js-test-writer",
-    "title": "js-test-writer",
-    "title_ko": "js-test-writer",
-    "description": "Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.",
-    "description_ko": "JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.",
-    "source_url": "https://github.com/leonardomso/33-js-concepts",
-    "repo_url": "https://github.com/leonardomso/33-js-concepts",
-    "author": "33 JS Concepts",
+    "slug": "internal-comms",
+    "title": "internal-comms",
+    "title_ko": "내부 커뮤니케이션",
+    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+    "description_ko": "회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "repo_url": "https://github.com/anthropics/skills",
+    "author": "anthropics",
     "license": "MIT",
-    "stars": 66184,
+    "stars": 51945,
     "tags": [
-      "테스트",
-      "JavaScript"
+      "자동화",
+      "커뮤니케이션"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: js-test-writer\ndescription: \"Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.\"\n---\n\n# JavaScript Concept Test Writer\n\nGenerate comprehensive Vitest tests for documentation code examples.\n\n## When to Use\n\n- After writing a new concept page\n- Adding new code examples\n- Updating existing examples\n- Verifying documentation accuracy\n\n## Code Example Categories\n\n| Category | Action |\n|----------|--------|\n| Testable | Has console.log with output → Write tests |\n| DOM-specific | Uses document/window → Separate DOM test file |\n| Error examples | Intentionally throws → Use `toThrow` |\n| Conceptual | ASCII diagrams, pseudo-code → Skip |\n\n## Test File Structure\n\n```\ntests/\n├── fundamentals/           # Concepts 1-6\n├── functions-execution/    # Concepts 7-8\n├── async-javascript/       # Concepts 20-22\n└── advanced-topics/        # Concepts 23-31\n```\n\n## Test Pattern Examples\n\n### Basic Assertion\n```javascript\n// From lines XX-YY: typeof examples\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### Error Testing\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### Async Testing\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## Conventions\n\n- Explicit imports from vitest\n- Describe/it nesting pattern\n- Test names start with \"should\"\n- File naming: `{concept}.test.js`\n- DOM tests: `{concept}.dom.test.js`\n- Always include source line references\n\n## Quality Checklist\n\n- [ ] All testable examples have tests\n- [ ] Source line references included\n- [ ] Async tests use async/await\n- [ ] Object comparisons use `toEqual`\n- [ ] All tests pass\n",
-    "content_ko": "---\nname: js-test-writer\ndescription: \"JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.\"\n---\n\n# JavaScript 개념 테스트 작성기\n\n문서 코드 예제를 위한 포괄적인 Vitest 테스트를 생성합니다.\n\n## 사용 시점\n\n- 새 개념 페이지 작성 후\n- 새 코드 예제 추가\n- 기존 예제 업데이트\n- 문서 정확성 검증\n\n## 코드 예제 카테고리\n\n| 카테고리 | 조치 |\n|---------|------|\n| 테스트 가능 | console.log와 출력 있음 → 테스트 작성 |\n| DOM 특정 | document/window 사용 → 별도 DOM 테스트 파일 |\n| 오류 예제 | 의도적으로 throw → `toThrow` 사용 |\n| 개념적 | ASCII 다이어그램, 의사코드 → 건너뜀 |\n\n## 테스트 파일 구조\n\n```\ntests/\n├── fundamentals/           # 개념 1-6\n├── functions-execution/    # 개념 7-8\n├── async-javascript/       # 개념 20-22\n└── advanced-topics/        # 개념 23-31\n```\n\n## 테스트 패턴 예제\n\n### 기본 어설션\n```javascript\n// 라인 XX-YY에서: typeof 예제\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### 오류 테스팅\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### 비동기 테스팅\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## 규칙\n\n- vitest에서 명시적 임포트\n- describe/it 중첩 패턴\n- 테스트 이름은 \"should\"로 시작\n- 파일 명명: `{concept}.test.js`\n- DOM 테스트: `{concept}.dom.test.js`\n- 항상 소스 라인 참조 포함\n\n## 품질 체크리스트\n\n- [ ] 모든 테스트 가능한 예제에 테스트 있음\n- [ ] 소스 라인 참조 포함\n- [ ] 비동기 테스트에 async/await 사용\n- [ ] 객체 비교에 `toEqual` 사용\n- [ ] 모든 테스트 통과\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: internal-comms\ndescription: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).\nlicense: Complete terms in LICENSE.txt\n---\n\n## When to use this skill\nTo write internal communications, use this skill for:\n- 3P updates (Progress, Plans, Problems)\n- Company newsletters\n- FAQ responses\n- Status reports\n- Leadership updates\n- Project updates\n- Incident reports\n\n## How to use this skill\n\nTo write any internal communication:\n\n1. **Identify the communication type** from the request\n2. **Load the appropriate guideline file** from the `examples/` directory:\n    - `examples/3p-updates.md` - For Progress/Plans/Problems team updates\n    - `examples/company-newsletter.md` - For company-wide newsletters\n    - `examples/faq-answers.md` - For answering frequently asked questions\n    - `examples/general-comms.md` - For anything else that doesn't explicitly match one of the above\n3. **Follow the specific instructions** in that file for formatting, tone, and content gathering\n\nIf the communication type doesn't match any existing guideline, ask for clarification or more context about the desired format.\n\n## Keywords\n3P updates, company newsletter, company comms, weekly update, faqs, common questions, updates, internal comms\n",
+    "content_ko": "---\nname: 내부 커뮤니케이션\ndescription: 회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.\nlicense: 전체 약관은 LICENSE.txt 참조\n---\n\n## 이 스킬을 사용하는 경우\n내부 커뮤니케이션 작성 시 다음 용도로 이 스킬을 사용하세요:\n- 3P 업데이트 (Progress, Plans, Problems - 진행, 계획, 문제)\n- 회사 뉴스레터\n- FAQ 응답\n- 상태 보고서\n- 리더십 업데이트\n- 프로젝트 업데이트\n- 인시던트 보고서\n\n## 스킬 사용 방법\n\n내부 커뮤니케이션 작성 시:\n\n1. **요청에서 커뮤니케이션 유형 파악**\n2. **`examples/` 디렉토리에서 적절한 가이드라인 파일 로드**:\n    - `examples/3p-updates.md` - 진행/계획/문제 팀 업데이트용\n    - `examples/company-newsletter.md` - 전사 뉴스레터용\n    - `examples/faq-answers.md` - 자주 묻는 질문 답변용\n    - `examples/general-comms.md` - 위 유형에 명시적으로 해당하지 않는 기타 용도\n3. **해당 파일의 구체적인 지침을 따라** 형식, 톤, 내용 수집 진행\n\n커뮤니케이션 유형이 기존 가이드라인과 일치하지 않으면 원하는 형식에 대해 명확히 하거나 추가 맥락을 요청하세요.\n\n## 키워드\n3P 업데이트, 회사 뉴스레터, 회사 커뮤니케이션, 주간 업데이트, FAQ, 자주 묻는 질문, 업데이트, 내부 커뮤니케이션\n",
     "notes": []
   }
 }

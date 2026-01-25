@@ -1,5 +1,5 @@
 ---
-name: Supabase Postgres 모범 사례
+name: PostgreSQL 모범 사례
 description: "8개 카테고리 34개 규칙으로 구성된 Postgres 성능 최적화 가이드. 쿼리 최적화, 커넥션 풀링, RLS, 스키마 설계 등을 다룹니다."
 ---
 

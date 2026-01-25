@@ -1,5 +1,5 @@
 ---
-name: snowflake-semanticview
+name: Snowflake 시맨틱 뷰
 description: "Snowflake CLI(snow)를 사용하여 Snowflake 시맨틱 뷰를 생성, 변경 및 검증합니다. CREATE/ALTER SEMANTIC VIEW로 시맨틱 뷰/시맨틱 레이어 정의를 빌드하거나 문제를 해결하거나, CLI를 통해 Snowflake에 대해 시맨틱 뷰 DDL을 검증하거나, Snowflake CLI 설치 및 연결 설정을 안내할 때 사용합니다."
 ---
 

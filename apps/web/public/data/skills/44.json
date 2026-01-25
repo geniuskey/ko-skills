@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 44,
-    "slug": "metabase-docs-write",
-    "title": "metabase-docs-write",
-    "title_ko": "metabase-docs-write",
-    "description": "Write documentation following Metabase's conversational, clear, and user-focused style. Use when creating or editing markdown/MDX documentation files.",
-    "description_ko": "Metabase의 대화체, 명확하고 사용자 중심 스타일로 문서 작성하기입니다. 마크다운/MDX 문서 파일 생성 또는 편집 시 사용합니다.",
+    "slug": "metabase-typescript-write",
+    "title": "metabase-typescript-write",
+    "title_ko": "TypeScript 코드 작성",
+    "description": "Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.",
+    "description_ko": "Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.",
     "source_url": "https://github.com/metabase/metabase",
     "repo_url": "https://github.com/metabase/metabase",
     "author": "Metabase",
     "license": "MIT",
-    "stars": 45691,
+    "stars": 42000,
     "tags": [
-      "문서",
-      "작성"
+      "작성",
+      "TypeScript"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: metabase-docs-write\ndescription: \"Write documentation following Metabase's conversational, clear, and user-focused style. Use when creating or editing markdown/MDX documentation files.\"\n---\n\n# Metabase Documentation Writing\n\nWrite documentation with Metabase's conversational style.\n\n## Before Writing\n\nAsk three questions:\n1. Who is the audience?\n2. What do readers need?\n3. What pain points exist during learning?\n\n## Writing Workflow\n\n### Draft Phase\n- Write steps as you'd tell a colleague\n- Lead with actions before reasoning\n\n### Edit Phase\n- Read aloud for conversational tone\n- Eliminate non-essential content\n- Single purpose per paragraph\n- Verify working examples\n\n### Polish Phase\n- Descriptive hyperlinks\n- Backticks only for code/variables\n- American spelling\n- Minimize imagery\n\n### Format Phase\n- Run prettier for consistency\n\n## Style Guidelines\n\n### Headings\nConvey actionable points, not vague topics.\n\n### Links\nUse clear descriptive text, not generic phrases.\n\n### Avoid\n- Describing tasks as \"easy\"\n- Using \"we\" for Metabase features\n- Formal vocabulary like \"utilize\"\n\n## Terminology\n\n| Preferred | Avoid |\n|-----------|-------|\n| people/companies | users |\n| can't, don't | cannot, do not |\n| **bold** for UI | quotes for UI |\n| use | utilize |\n| then | subsequently |\n",
-    "content_ko": "---\nname: metabase-docs-write\ndescription: \"Metabase의 대화체, 명확하고 사용자 중심 스타일로 문서 작성하기입니다. 마크다운/MDX 문서 파일 생성 또는 편집 시 사용합니다.\"\n---\n\n# Metabase 문서 작성\n\nMetabase의 대화체 스타일로 문서를 작성합니다.\n\n## 작성 전\n\n세 가지 질문:\n1. 독자는 누구인가?\n2. 독자가 필요한 것은 무엇인가?\n3. 학습 중 어떤 어려움이 있는가?\n\n## 작성 워크플로우\n\n### 초안 단계\n- 동료에게 말하듯 단계 작성\n- 이유보다 행동을 먼저\n\n### 편집 단계\n- 대화체 톤을 위해 소리 내어 읽기\n- 필수적이지 않은 내용 제거\n- 단락당 단일 목적\n- 작동하는 예제 검증\n\n### 다듬기 단계\n- 설명적 하이퍼링크\n- 코드/변수에만 백틱\n- 미국식 철자법\n- 이미지 최소화\n\n### 포맷 단계\n- 일관성을 위해 prettier 실행\n\n## 스타일 가이드라인\n\n### 헤딩\n모호한 주제가 아닌 실행 가능한 포인트 전달.\n\n### 링크\n일반적인 문구가 아닌 명확한 설명적 텍스트 사용.\n\n### 피할 것\n- 작업을 \"쉽다\"고 설명\n- Metabase 기능에 \"우리\"를 사용\n- \"활용하다\" 같은 격식체 어휘\n\n## 용어\n\n| 선호 | 피할 것 |\n|------|---------|\n| 사람/회사 | 사용자 |\n| 축약형 사용 | 축약 안 함 |\n| UI에 **굵게** | UI에 인용부호 |\n| 사용하다 | 활용하다 |\n| 그 다음 | 이후에 |\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: metabase-typescript-write\ndescription: \"Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.\"\n---\n\n# Metabase TypeScript Development\n\nWrite TypeScript/JavaScript following Metabase conventions.\n\n## Development Workflow\n\n1. Understand requirements\n2. Review existing patterns in codebase\n3. Write type definitions first\n4. Implement with proper error handling\n5. Add tests\n6. Document public APIs\n\n## TypeScript Best Practices\n\n### Type Definitions\n```typescript\n// Prefer interfaces for object shapes\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// Use type for unions and complex types\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### Avoid `any`\n```typescript\n// Bad\nfunction process(data: any) { ... }\n\n// Good\nfunction process<T>(data: T) { ... }\n```\n\n### Null Safety\n```typescript\n// Use optional chaining\nconst name = user?.profile?.name;\n\n// Use nullish coalescing\nconst value = input ?? defaultValue;\n```\n\n## Code Organization\n\n| Element | Location |\n|---------|----------|\n| Types | `types/` directory |\n| Components | `components/` by feature |\n| Utilities | `lib/` or `utils/` |\n| API calls | `services/` |\n\n## Testing\n\n- Write tests alongside implementation\n- Cover edge cases\n- Mock external dependencies\n- Use descriptive test names\n",
+    "content_ko": "---\nname: TypeScript 코드 작성\ndescription: \"Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.\"\n---\n\n# Metabase TypeScript 개발\n\nMetabase 규칙을 따르는 TypeScript/JavaScript 작성입니다.\n\n## 개발 워크플로우\n\n1. 요구사항 이해\n2. 코드베이스의 기존 패턴 검토\n3. 타입 정의 먼저 작성\n4. 적절한 오류 처리로 구현\n5. 테스트 추가\n6. Public API 문서화\n\n## TypeScript 모범 사례\n\n### 타입 정의\n```typescript\n// 객체 모양에는 인터페이스 선호\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// 유니온과 복잡한 타입에는 type 사용\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### `any` 피하기\n```typescript\n// 나쁨\nfunction process(data: any) { ... }\n\n// 좋음\nfunction process<T>(data: T) { ... }\n```\n\n### Null 안전성\n```typescript\n// 옵셔널 체이닝 사용\nconst name = user?.profile?.name;\n\n// null 병합 연산자 사용\nconst value = input ?? defaultValue;\n```\n\n## 코드 구성\n\n| 요소 | 위치 |\n|------|------|\n| 타입 | `types/` 디렉토리 |\n| 컴포넌트 | 기능별 `components/` |\n| 유틸리티 | `lib/` 또는 `utils/` |\n| API 호출 | `services/` |\n\n## 테스팅\n\n- 구현과 함께 테스트 작성\n- 엣지 케이스 커버\n- 외부 의존성 모킹\n- 설명적인 테스트 이름 사용\n",
     "notes": []
   }
 }

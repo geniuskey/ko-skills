@@ -1,5 +1,5 @@
 ---
-name: 코드 리뷰 수신
+name: 코드 리뷰
 description: 코드 리뷰 피드백을 받을 때, 제안을 구현하기 전에 사용. 특히 피드백이 불명확하거나 기술적으로 의문스러울 때
 author: obra
 repo_url: https://github.com/obra/superpowers

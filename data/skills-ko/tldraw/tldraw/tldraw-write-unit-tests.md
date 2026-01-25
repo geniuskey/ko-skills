@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-unit-tests
+name: 단위 테스트 작성
 description: "Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다."
 ---
 

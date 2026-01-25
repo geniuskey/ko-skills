@@ -1,5 +1,5 @@
 ---
-name: tldraw-write-docs
+name: 문서 작성
 description: "tldraw 스타일 가이드에 따른 SDK 문서 작성입니다. 코드 우선 접근, 자신감 있는 목소리, AI 스타일 패턴 회피를 강조합니다."
 ---
 

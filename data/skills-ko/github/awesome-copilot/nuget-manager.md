@@ -1,5 +1,5 @@
 ---
-name: nuget-manager
+name: NuGet 패키지 관리
 description: ".NET 프로젝트/솔루션에서 NuGet 패키지를 관리합니다. NuGet 패키지 버전을 추가, 제거 또는 업데이트할 때 이 스킬을 사용합니다. 패키지 관리에 `dotnet` CLI 사용을 강제하고 버전 업데이트 시에만 직접 파일 편집을 위한 엄격한 절차를 제공합니다."
 ---
 

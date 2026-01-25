@@ -1,5 +1,5 @@
 ---
-name: js-concept-workflow
+name: JS 개념 워크플로우
 description: "포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다."
 ---
 

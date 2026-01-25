@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 45,
-    "slug": "metabase-malli-schemas",
-    "title": "metabase-malli-schemas",
-    "title_ko": "metabase-malli-schemas",
-    "description": "Add Malli schemas to API endpoints in Metabase. Use when adding route params, query params, request bodies, or response schemas to Clojure API endpoints.",
-    "description_ko": "Metabase API 엔드포인트에 Malli 스키마 추가 가이드입니다. Clojure API 엔드포인트에 라우트 파라미터, 쿼리 파라미터, 요청 본문, 응답 스키마 추가 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "tldraw-write-unit-tests",
+    "title": "tldraw-write-unit-tests",
+    "title_ko": "단위 테스트 작성",
+    "description": "Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.",
+    "description_ko": "Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 45691,
+    "stars": 40000,
     "tags": [
-      "데이터베이스",
-      "스키마"
+      "테스트",
+      "단위테스트"
     ],
-    "last_updated_at": "2026-01-24T23:54:50.286Z",
+    "last_updated_at": "2026-01-25T00:09:12.960Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-24T23:54:50.286Z",
-    "updated_at": "2026-01-24T23:54:50.286Z",
-    "content": "---\nname: metabase-malli-schemas\ndescription: \"Add Malli schemas to API endpoints in Metabase. Use when adding route params, query params, request bodies, or response schemas to Clojure API endpoints.\"\n---\n\n# Metabase Malli Schema Guide\n\nAdd Malli schemas uniformly to Metabase API endpoints.\n\n## Quick Checklist\n\n1. Route params have schemas?\n2. Query params have schemas?\n3. Request body has schema?\n4. Response has schema?\n5. Using correct schema types?\n\n## Basic Structure\n\n```clojure\n(mr/def ::item-id ms/PositiveInt)\n\n(defendpoint GET \"/:id\"\n  \"Get an item by ID\"\n  [{:keys [id]} :- [:map [:id ::item-id]]\n   {:keys [include-details]} :- [:map [:include-details {:optional true} :boolean]]\n   _body :- [:map]\n   :as _request]\n  {:status 200\n   :body (get-item id include-details)})\n```\n\n## Common Schema Types\n\n### From `ms` namespace\n- `ms/PositiveInt`\n- `ms/NonBlankString`\n- `ms/BooleanValue`\n- `ms/KeywordOrString`\n\n### Built-in Malli\n- `:enum` - Fixed values\n- `:maybe` - Nullable\n- `:sequential` - Arrays\n- `:map` - Objects\n\n## Parameter Types\n\n| Type | Schema Location |\n|------|-----------------|\n| Route params | First destructuring |\n| Query params | Second destructuring |\n| Request body | `_body` binding |\n| Response | Return value |\n\n## Common Pitfalls\n\n1. Forgetting `:maybe` for nullable fields\n2. Wrong validation timing (request vs response)\n3. Missing `:optional` for optional params\n4. Using `default` instead of `db_default`\n\n## Validation Timing\n\n- **Request params**: Validate after JSON parsing\n- **Response schemas**: Validate before JSON serialization\n",
-    "content_ko": "---\nname: metabase-malli-schemas\ndescription: \"Metabase API 엔드포인트에 Malli 스키마 추가 가이드입니다. Clojure API 엔드포인트에 라우트 파라미터, 쿼리 파라미터, 요청 본문, 응답 스키마 추가 시 사용합니다.\"\n---\n\n# Metabase Malli 스키마 가이드\n\nMetabase API 엔드포인트에 Malli 스키마를 균일하게 추가합니다.\n\n## 빠른 체크리스트\n\n1. 라우트 파라미터에 스키마가 있는가?\n2. 쿼리 파라미터에 스키마가 있는가?\n3. 요청 본문에 스키마가 있는가?\n4. 응답에 스키마가 있는가?\n5. 올바른 스키마 타입을 사용하는가?\n\n## 기본 구조\n\n```clojure\n(mr/def ::item-id ms/PositiveInt)\n\n(defendpoint GET \"/:id\"\n  \"ID로 항목 가져오기\"\n  [{:keys [id]} :- [:map [:id ::item-id]]\n   {:keys [include-details]} :- [:map [:include-details {:optional true} :boolean]]\n   _body :- [:map]\n   :as _request]\n  {:status 200\n   :body (get-item id include-details)})\n```\n\n## 일반 스키마 타입\n\n### `ms` 네임스페이스에서\n- `ms/PositiveInt`\n- `ms/NonBlankString`\n- `ms/BooleanValue`\n- `ms/KeywordOrString`\n\n### 내장 Malli\n- `:enum` - 고정 값\n- `:maybe` - Nullable\n- `:sequential` - 배열\n- `:map` - 객체\n\n## 파라미터 타입\n\n| 타입 | 스키마 위치 |\n|------|------------|\n| 라우트 파라미터 | 첫 번째 구조분해 |\n| 쿼리 파라미터 | 두 번째 구조분해 |\n| 요청 본문 | `_body` 바인딩 |\n| 응답 | 반환 값 |\n\n## 일반적인 실수\n\n1. nullable 필드에 `:maybe` 누락\n2. 잘못된 검증 타이밍 (요청 vs 응답)\n3. 선택 파라미터에 `:optional` 누락\n4. `default` 대신 `db_default` 사용\n\n## 검증 타이밍\n\n- **요청 파라미터**: JSON 파싱 후 검증\n- **응답 스키마**: JSON 직렬화 전 검증\n",
+    "created_at": "2026-01-25T00:09:12.960Z",
+    "updated_at": "2026-01-25T00:09:12.960Z",
+    "content": "---\nname: tldraw-write-unit-tests\ndescription: \"Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.\"\n---\n\n# tldraw Unit Testing with Vitest\n\nWrite unit and integration tests for tldraw SDK.\n\n## Test Organization\n\n- Unit tests: alongside source with `.test.ts`\n- Integration tests: `src/test/` directories\n\n## Workspace Selection\n\n| Workspace | Use For |\n|-----------|---------|\n| `packages/editor` | Core functionality, geometry, managers |\n| `packages/tldraw` | Tests requiring default shapes/tools |\n\n## TestEditor Usage\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## Common Methods\n\n### Pointer Simulation\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### Keyboard Events\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### State Assertions\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## Assertion Patterns\n\n```typescript\n// Partial matching\nexpect(shape).toMatchObject({ x: 100 })\n\n// Floating-point comparison\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## Mocking\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... test\nspy.mockRestore()\n```\n\n## Execution\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
+    "content_ko": "---\nname: 단위 테스트 작성\ndescription: \"Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.\"\n---\n\n# tldraw 유닛 테스팅 (Vitest)\n\ntldraw SDK용 유닛 및 통합 테스트 작성입니다.\n\n## 테스트 구성\n\n- 유닛 테스트: 소스 옆에 `.test.ts`\n- 통합 테스트: `src/test/` 디렉토리\n\n## 워크스페이스 선택\n\n| 워크스페이스 | 용도 |\n|-------------|------|\n| `packages/editor` | 코어 기능, 지오메트리, 매니저 |\n| `packages/tldraw` | 기본 셰이프/도구가 필요한 테스트 |\n\n## TestEditor 사용법\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## 일반 메서드\n\n### 포인터 시뮬레이션\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### 키보드 이벤트\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### 상태 어설션\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## 어설션 패턴\n\n```typescript\n// 부분 매칭\nexpect(shape).toMatchObject({ x: 100 })\n\n// 부동소수점 비교\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## 모킹\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... 테스트\nspy.mockRestore()\n```\n\n## 실행\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
     "notes": []
   }
 }

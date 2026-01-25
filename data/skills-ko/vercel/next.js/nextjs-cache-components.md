@@ -1,5 +1,5 @@
 ---
-name: nextjs-cache-components
+name: Next.js 캐시 컴포넌트
 description: "Next.js Cache Components 및 Partial Prerendering (PPR) 구현 가이드입니다. 정적 HTML 셸과 동적 스트리밍 콘텐츠를 혼합하여 최적의 성능을 구현합니다. cacheComponents: true가 설정된 경우 사용합니다."
 ---
 

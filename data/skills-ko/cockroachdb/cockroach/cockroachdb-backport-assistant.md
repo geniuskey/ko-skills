@@ -1,5 +1,5 @@
 ---
-name: CockroachDB 백포트 어시스턴트
+name: 백포트 어시스턴트
 description: 백포트 CLI 도구를 사용하여 릴리스 브랜치로 PR 백포트. 수동 해결이 필요한 병합 충돌이 있는 변경 사항 백포트 시 사용하세요.
 author: cockroachdb
 repo_url: https://github.com/cockroachdb/cockroach

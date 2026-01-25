@@ -1,5 +1,5 @@
 ---
-name: dify-component-refactoring
+name: 컴포넌트 리팩토링
 description: "Dify 프론트엔드의 고복잡도 React 컴포넌트 리팩토링 가이드입니다. 복잡도 > 50 또는 라인 수 > 300일 때, 코드 분리, 훅 추출, 복잡도 감소 작업 시 사용합니다."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: payload-translations
+name: Payload 번역
 description: "Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다."
 ---
 
