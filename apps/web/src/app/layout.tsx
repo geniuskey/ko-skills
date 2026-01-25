@@ -14,6 +14,7 @@ import InstallPrompt from '@/components/InstallPrompt';
 import './globals.css';
 
 const GA_TRACKING_ID = 'G-HP75SY6RD2';
+const ADSENSE_CLIENT_ID = 'ca-pub-8875229970706467';
 
 const siteUrl = 'https://ko-skills.pages.dev';
 
@@ -168,6 +169,12 @@ export default function RootLayout({
             gtag('config', '${GA_TRACKING_ID}');
           `}
         </Script>
+        {/* Google AdSense */}
+        <Script
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
         {/* PWA Meta Tags */}
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#3b82f6" />
