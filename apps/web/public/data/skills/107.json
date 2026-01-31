@@ -1,0 +1,30 @@
+{
+  "data": {
+    "id": 107,
+    "slug": "nuxt",
+    "title": "Nuxt Best Practices",
+    "title_ko": "Nuxt 모범 사례",
+    "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.",
+    "description_ko": "SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
+    "license": "MIT",
+    "stars": 2430,
+    "tags": [
+      "Nuxt",
+      "Vue",
+      "SSR",
+      "Full-stack"
+    ],
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Nuxt Best Practices\ndescription: \"Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt Best Practices\n\nNuxt is a full-stack Vue framework that provides server-side rendering, file-based routing, auto-imports, and a powerful module system. It uses Nitro as its server engine.\n\n> Based on Nuxt 3.x\n\n## Core Concepts\n\n| Topic | Description |\n|-------|-------------|\n| Directory Structure | Project folder structure, conventions, file organization |\n| Configuration | nuxt.config.ts, app.config.ts, runtime config, environment variables |\n| Routing | File-based routing, dynamic routes, navigation, middleware, layouts |\n| Data Fetching | useFetch, useAsyncData, $fetch, caching, refresh |\n| Modules | Creating and using Nuxt modules, Nuxt Kit utilities |\n| Deployment | Platform-agnostic deployment with Nitro |\n\n## Features\n\n- **Composables Auto-imports**: Vue APIs, Nuxt composables, custom composables\n- **Components Auto-imports**: Component naming, lazy loading, hydration strategies\n- **Built-in Components**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **State Management**: useState composable, SSR-friendly state, Pinia integration\n- **Server Routes**: API routes, server middleware, Nitro server engine\n\n## Rendering Modes\n\n- Universal (SSR)\n- Client-side (SPA)\n- Hybrid rendering\n- Route rules\n\n## Best Practices\n\n- **Data Fetching Patterns**: Efficient fetching, caching, parallel requests, error handling\n- **SSR & Hydration**: Avoiding context leaks, hydration mismatches, composable patterns\n\n## Advanced\n\n- **Layers**: Extending applications with reusable layers\n- **Lifecycle Hooks**: Build-time, runtime, and server hooks\n- **Module Authoring**: Creating publishable Nuxt modules with Nuxt Kit\n",
+    "content_ko": "---\nname: Nuxt 모범 사례\ndescription: \"SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt 모범 사례\n\nNuxt는 서버 사이드 렌더링, 파일 기반 라우팅, 자동 import, 강력한 모듈 시스템을 제공하는 풀스택 Vue 프레임워크입니다. 서버 엔진으로 Nitro를 사용합니다.\n\n> Nuxt 3.x 기반\n\n## 핵심 개념\n\n| 주제 | 설명 |\n|------|------|\n| 디렉토리 구조 | 프로젝트 폴더 구조, 규칙, 파일 구성 |\n| 설정 | nuxt.config.ts, app.config.ts, 런타임 설정, 환경 변수 |\n| 라우팅 | 파일 기반 라우팅, 동적 라우트, 네비게이션, 미들웨어, 레이아웃 |\n| 데이터 페칭 | useFetch, useAsyncData, $fetch, 캐싱, 새로고침 |\n| 모듈 | Nuxt 모듈 생성 및 사용, Nuxt Kit 유틸리티 |\n| 배포 | Nitro를 통한 플랫폼 독립적 배포 |\n\n## 기능\n\n- **컴포저블 자동 import**: Vue API, Nuxt 컴포저블, 커스텀 컴포저블\n- **컴포넌트 자동 import**: 컴포넌트 네이밍, 지연 로딩, 하이드레이션 전략\n- **내장 컴포넌트**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **상태 관리**: useState 컴포저블, SSR 친화적 상태, Pinia 통합\n- **서버 라우트**: API 라우트, 서버 미들웨어, Nitro 서버 엔진\n\n## 렌더링 모드\n\n- 유니버설 (SSR)\n- 클라이언트 사이드 (SPA)\n- 하이브리드 렌더링\n- 라우트 규칙\n\n## 모범 사례\n\n- **데이터 페칭 패턴**: 효율적인 페칭, 캐싱, 병렬 요청, 에러 처리\n- **SSR & 하이드레이션**: 컨텍스트 누수 방지, 하이드레이션 불일치, 컴포저블 패턴\n\n## 고급\n\n- **레이어**: 재사용 가능한 레이어로 앱 확장\n- **생명주기 훅**: 빌드 타임, 런타임, 서버 훅\n- **모듈 작성**: Nuxt Kit으로 배포 가능한 Nuxt 모듈 생성\n",
+    "notes": []
+  }
+}

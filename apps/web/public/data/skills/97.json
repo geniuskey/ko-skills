@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 97,
-    "slug": "superpowers-git-worktrees",
-    "title": "superpowers-git-worktrees",
-    "title_ko": "Git Worktree 관리",
-    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification",
-    "description_ko": "현재 작업 공간에서 격리가 필요한 기능 작업을 시작하거나 구현 계획 실행 전에 사용 - 스마트 디렉토리 선택과 안전 검증으로 격리된 git worktree 생성",
-    "source_url": "https://github.com/obra/superpowers",
-    "repo_url": "https://github.com/obra/superpowers",
-    "author": "Jesse Vincent",
+    "slug": "web-design-guidelines",
+    "title": "Web Design Guidelines",
+    "title_ko": "웹 디자인 가이드라인",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, or audit design.",
+    "description_ko": "Web Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구. 최신 가이드라인을 가져와 코드를 분석하고 결과를 보고합니다.",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "repo_url": "https://github.com/vercel-labs/agent-skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 500,
+    "stars": 18145,
     "tags": [
-      "Git",
-      "Worktree"
+      "디자인",
+      "UI",
+      "코드리뷰"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: superpowers-git-worktrees\ndescription: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart directory selection and safety verification\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Using Git Worktrees\n\n## Overview\n\nGit worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching.\n\n**Core principle:** Systematic directory selection + safety verification = reliable isolation.\n\n## Directory Selection Process\n\n### 1. Check Existing Directories\n\n```bash\nls -d .worktrees 2>/dev/null     # Preferred (hidden)\nls -d worktrees 2>/dev/null      # Alternative\n```\n\n**If found:** Use that directory.\n\n### 2. Check CLAUDE.md/Project Config\n\nCheck for preference specified in project configuration.\n\n### 3. Ask User\n\nIf no directory exists and no preference specified, ask where to create worktrees.\n\n## Safety Verification\n\n**MUST verify directory is ignored before creating worktree:**\n\n```bash\ngit check-ignore -q .worktrees 2>/dev/null\n```\n\n**If NOT ignored:** Add to .gitignore and commit before proceeding.\n\n## Creation Steps\n\n### 1. Detect Project Name\n\n```bash\nproject=$(basename \"$(git rev-parse --show-toplevel)\")\n```\n\n### 2. Create Worktree\n\n```bash\ngit worktree add \"$path\" -b \"$BRANCH_NAME\"\ncd \"$path\"\n```\n\n### 3. Run Project Setup\n\nAuto-detect and run appropriate setup:\n- Node.js: `npm install`\n- Rust: `cargo build`\n- Python: `pip install -r requirements.txt`\n- Go: `go mod download`\n\n### 4. Verify Clean Baseline\n\nRun tests to ensure worktree starts clean.\n\n**If tests fail:** Report failures, ask whether to proceed or investigate.\n\n### 5. Report Location\n\n```\nWorktree ready at <full-path>\nTests passing (<N> tests, 0 failures)\nReady to implement <feature-name>\n```\n\n## Quick Reference\n\n| Situation | Action |\n|-----------|--------|\n| `.worktrees/` exists | Use it (verify ignored) |\n| `worktrees/` exists | Use it (verify ignored) |\n| Neither exists | Ask user |\n| Directory not ignored | Add to .gitignore + commit |\n| Tests fail during baseline | Report failures + ask |\n\n## Red Flags\n\n**Never:**\n- Create worktree without verifying it's ignored\n- Skip baseline test verification\n- Proceed with failing tests without asking\n- Assume directory location when ambiguous\n",
-    "content_ko": "---\nname: Git Worktree 관리\ndescription: 현재 작업 공간에서 격리가 필요한 기능 작업을 시작하거나 구현 계획 실행 전에 사용 - 스마트 디렉토리 선택과 안전 검증으로 격리된 git worktree 생성\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Git Worktrees 사용\n\n## 개요\n\nGit worktree는 동일한 저장소를 공유하는 격리된 작업 공간을 생성하여 전환 없이 여러 브랜치에서 동시에 작업할 수 있게 합니다.\n\n**핵심 원칙:** 체계적인 디렉토리 선택 + 안전 검증 = 신뢰할 수 있는 격리.\n\n## 디렉토리 선택 프로세스\n\n### 1. 기존 디렉토리 확인\n\n```bash\nls -d .worktrees 2>/dev/null     # 선호 (숨김)\nls -d worktrees 2>/dev/null      # 대안\n```\n\n**발견되면:** 해당 디렉토리 사용.\n\n### 2. CLAUDE.md/프로젝트 설정 확인\n\n프로젝트 설정에 지정된 선호도 확인.\n\n### 3. 사용자에게 질문\n\n디렉토리가 없고 선호도가 지정되지 않았으면 worktree를 어디에 생성할지 질문.\n\n## 안전 검증\n\n**worktree 생성 전에 디렉토리가 무시되는지 반드시 확인:**\n\n```bash\ngit check-ignore -q .worktrees 2>/dev/null\n```\n\n**무시되지 않으면:** 진행 전에 .gitignore에 추가하고 커밋.\n\n## 생성 단계\n\n### 1. 프로젝트 이름 감지\n\n```bash\nproject=$(basename \"$(git rev-parse --show-toplevel)\")\n```\n\n### 2. Worktree 생성\n\n```bash\ngit worktree add \"$path\" -b \"$BRANCH_NAME\"\ncd \"$path\"\n```\n\n### 3. 프로젝트 설정 실행\n\n적절한 설정 자동 감지 및 실행:\n- Node.js: `npm install`\n- Rust: `cargo build`\n- Python: `pip install -r requirements.txt`\n- Go: `go mod download`\n\n### 4. 깨끗한 기준선 확인\n\nworktree가 깨끗하게 시작되는지 확인하기 위해 테스트 실행.\n\n**테스트 실패하면:** 실패 보고, 진행할지 조사할지 질문.\n\n### 5. 위치 보고\n\n```\nWorktree 준비됨: <전체-경로>\n테스트 통과 (<N>개 테스트, 0 실패)\n<기능-이름> 구현 준비됨\n```\n\n## 빠른 참조\n\n| 상황 | 조치 |\n|------|------|\n| `.worktrees/` 존재 | 사용 (무시 확인) |\n| `worktrees/` 존재 | 사용 (무시 확인) |\n| 둘 다 없음 | 사용자에게 질문 |\n| 디렉토리 무시 안 됨 | .gitignore에 추가 + 커밋 |\n| 기준선 중 테스트 실패 | 실패 보고 + 질문 |\n\n## 위험 신호\n\n**절대로:**\n- 무시되는지 확인 없이 worktree 생성\n- 기준선 테스트 검증 건너뛰기\n- 질문 없이 실패하는 테스트로 진행\n- 모호할 때 디렉토리 위치 가정\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Web Design Guidelines\ndescription: \"Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, or audit design.\"\ntags:\n  - Design\n  - UI\n  - Code Review\n---\n\n# Web Design Guidelines\n\nReview files for compliance with Web Interface Guidelines.\n\n## How It Works\n\n1. Fetch the latest guidelines from the source URL below\n2. Read the specified files (or prompt user for files/pattern)\n3. Check against all rules in the fetched guidelines\n4. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\nFetch fresh guidelines before each review:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\nUse WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Fetch guidelines from the source URL above\n2. Read the specified files\n3. Apply all rules from the fetched guidelines\n4. Output findings using the format specified in the guidelines\n\n## Use Cases\n\n- \"Review my UI\"\n- \"Check accessibility\"\n- \"Audit design\"\n- Other compliance-related queries\n\nIf no files specified, ask the user which files to review.\n",
+    "content_ko": "---\nname: 웹 디자인 가이드라인\ndescription: \"Web Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구. 최신 가이드라인을 가져와 코드를 분석하고 결과를 보고합니다.\"\ntags:\n  - 디자인\n  - UI\n  - 코드리뷰\n---\n\n# 웹 디자인 가이드라인 도구\n\nWeb Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구입니다.\n\n## 핵심 기능\n\n3단계 프로세스로 작동:\n\n1. **최신 가이드라인 가져오기** - 감사 전 Vercel Labs 저장소에서 최신 규칙셋 가져옴\n2. **대상 파일 분석** - 지정된 코드 파일 검사 또는 사용자 입력으로 파일 선택\n3. **결과 보고** - `파일:라인` 형식으로 결과 전달\n\n## 가이드라인 소스\n\n가이드라인은 다음에서 동적으로 가져옵니다:\n`https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md`\n\n## 사용 사례\n\n- \"내 UI 리뷰해줘\"\n- \"접근성 확인해줘\"\n- \"디자인 감사해줘\"\n- 기타 규정 준수 관련 쿼리\n",
     "notes": []
   }
 }

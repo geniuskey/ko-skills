@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 49,
-    "slug": "react-native-skills",
-    "title": "React Native 스킬",
-    "title_ko": "React Native 스킬",
-    "description": "React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.",
-    "description_ko": "React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.",
-    "source_url": "https://github.com/vercel-labs/agent-skills",
-    "repo_url": "https://github.com/vercel-labs/agent-skills",
-    "author": "Vercel",
+    "slug": "tldraw-write-example",
+    "title": "tldraw-write-example",
+    "title_ko": "예제 작성",
+    "description": "Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.",
+    "description_ko": "특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 18000,
+    "stars": 44976,
     "tags": [
-      "React Native",
-      "Expo",
-      "모바일"
+      "작성",
+      "예제"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: React Native 스킬\ndescription: \"React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.\"\ntags:\n  - React Native\n  - Expo\n  - 모바일\n---\n\n# React Native 스킬 가이드\n\nReact Native 및 Expo 애플리케이션을 위한 개발 모범 사례입니다.\n\n## 주요 카테고리\n\n영향도별 가이드라인:\n\n1. **리스트 성능** (Critical) - FlashList 가상화, 리스트 아이템 메모이제이션, 콜백 안정화\n2. **애니메이션** (High) - GPU 가속 속성 및 제스처 핸들링\n3. **네비게이션** (High) - JavaScript 대안보다 네이티브 스택 네비게이터 권장\n4. **UI 패턴** (High) - expo-image, 네이티브 모달, Pressable 컴포넌트 활용\n5. **상태 관리** (Medium) - 구독 최적화 및 React Compiler 호환성\n6. **렌더링** (Medium) - 텍스트 래핑 및 조건부 렌더링 패턴\n7. **모노레포** (Medium) - 패키지 간 의존성 구성\n8. **설정** (Low) - 폰트 및 import 구성\n\n## 리소스 구조\n\n각 규칙에는 설명, 잘못된/올바른 코드 예제, 컨텍스트 참조가 포함되어 있습니다.\n",
-    "content_ko": "---\nname: React Native 스킬\ndescription: \"React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.\"\ntags:\n  - React Native\n  - Expo\n  - 모바일\n---\n\n# React Native 스킬 가이드\n\nReact Native 및 Expo 애플리케이션을 위한 개발 모범 사례입니다.\n\n## 주요 카테고리\n\n영향도별 가이드라인:\n\n1. **리스트 성능** (Critical) - FlashList 가상화, 리스트 아이템 메모이제이션, 콜백 안정화\n2. **애니메이션** (High) - GPU 가속 속성 및 제스처 핸들링\n3. **네비게이션** (High) - JavaScript 대안보다 네이티브 스택 네비게이터 권장\n4. **UI 패턴** (High) - expo-image, 네이티브 모달, Pressable 컴포넌트 활용\n5. **상태 관리** (Medium) - 구독 최적화 및 React Compiler 호환성\n6. **렌더링** (Medium) - 텍스트 래핑 및 조건부 렌더링 패턴\n7. **모노레포** (Medium) - 패키지 간 의존성 구성\n8. **설정** (Low) - 폰트 및 import 구성\n\n## 리소스 구조\n\n각 규칙에는 설명, 잘못된/올바른 코드 예제, 컨텍스트 참조가 포함되어 있습니다.\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: tldraw-write-example\ndescription: \"Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.\"\n---\n\n# tldraw Example Writing Guide\n\nCreate examples for the tldraw SDK repository.\n\n## Folder Structure\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # Metadata\n    ├── CustomCanvasExample.tsx  # Component\n    └── styles.css          # Optional\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Folders | kebab-case | `custom-canvas` |\n| Components | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS files | kebab-case | `custom-canvas.css` |\n\n## README Frontmatter\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## Valid Categories\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## Component Implementation\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## Best Practices\n\n- Keep demonstrations minimal and focused\n- Use `TldrawUiButton` for control panels\n- Separate styles into CSS files\n- Use footnote-style numbered comments\n- Import `tldraw/tldraw.css` for styles\n- Must have default export\n",
+    "content_ko": "---\nname: 예제 작성\ndescription: \"특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.\"\n---\n\n# tldraw 예제 작성 가이드\n\ntldraw SDK 저장소용 예제를 생성합니다.\n\n## 폴더 구조\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # 메타데이터\n    ├── CustomCanvasExample.tsx  # 컴포넌트\n    └── styles.css          # 선택사항\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 폴더 | kebab-case | `custom-canvas` |\n| 컴포넌트 | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS 파일 | kebab-case | `custom-canvas.css` |\n\n## README 프론트매터\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## 유효한 카테고리\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## 컴포넌트 구현\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## 모범 사례\n\n- 시연을 최소화하고 집중\n- 컨트롤 패널에 `TldrawUiButton` 사용\n- 스타일은 별도 CSS 파일로 분리\n- 각주 스타일의 번호 코멘트 사용\n- 스타일을 위해 `tldraw/tldraw.css` 임포트\n- default export 필수\n",
     "notes": []
   }
 }

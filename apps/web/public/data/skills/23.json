@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 23,
-    "slug": "metabase-clojure-review",
-    "title": "metabase-clojure-review",
-    "title_ko": "Clojure 코드 리뷰",
-    "description": "Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.",
-    "description_ko": "Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "internal-comms",
+    "title": "internal-comms",
+    "title_ko": "내부 커뮤니케이션",
+    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+    "description_ko": "회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "repo_url": "https://github.com/anthropics/skills",
+    "author": "anthropics",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 59361,
     "tags": [
-      "코드리뷰",
-      "Clojure"
+      "자동화",
+      "커뮤니케이션"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: metabase-clojure-review\ndescription: \"Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.\"\n---\n\n# Metabase Clojure Code Review\n\nReview Clojure code against Metabase standards.\n\n## What to Flag\n\n- Style guide violations\n- Compliance issues\n- Code quality problems\n\n## What to Avoid\n\n- Congratulatory comments on trivial improvements\n- Praise for correct formatting\n\n## Focus Areas\n\n### Naming\n- Descriptive identifiers in kebab-case\n- Side-effect functions marked with `!`\n\n### Documentation\n- Public vars require docstrings (Markdown)\n- TODO comments need author/date\n\n### Code Organization\n- Functions under 20 lines\n- Private marking unless used elsewhere\n- Lines ≤120 characters\n\n### Testing\n- Separate test forms\n- Parallel marking for pure tests\n- Proper naming conventions\n\n### Modules\n- Correct namespace patterns\n- API endpoints in designated spaces\n\n### REST API\n- Response schemas required\n- Query params in kebab-case\n- Singular route nouns\n\n### MBQL\n- External manipulation prohibited outside core modules\n\n### Database\n- Singular naming\n- Efficient column selection\n\n### Drivers\n- Documented multimethods\n- Passed driver arguments\n\n## Feedback Template\n\n```\n**[Category]** file:line\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n",
-    "content_ko": "---\nname: Clojure 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase Clojure 코드 리뷰\n\nMetabase 표준에 따른 Clojure 코드 리뷰입니다.\n\n## 플래그할 것\n\n- 스타일 가이드 위반\n- 규정 준수 이슈\n- 코드 품질 문제\n\n## 피할 것\n\n- 사소한 개선에 대한 칭찬 코멘트\n- 올바른 포맷팅에 대한 칭찬\n\n## 집중 영역\n\n### 명명\n- kebab-case의 설명적 식별자\n- 부작용 함수는 `!`로 표시\n\n### 문서화\n- public var는 docstring 필수 (Markdown)\n- TODO 코멘트는 작성자/날짜 필요\n\n### 코드 구성\n- 함수는 20줄 이하\n- 다른 곳에서 사용하지 않으면 private 표시\n- 줄 ≤120자\n\n### 테스팅\n- 별도의 테스트 폼\n- 순수 테스트에 병렬 표시\n- 적절한 명명 규칙\n\n### 모듈\n- 올바른 네임스페이스 패턴\n- 지정된 공간에 API 엔드포인트\n\n### REST API\n- 응답 스키마 필수\n- kebab-case 쿼리 파라미터\n- 단수형 라우트 명사\n\n### MBQL\n- 코어 모듈 외부에서 외부 조작 금지\n\n### 데이터베이스\n- 단수형 명명\n- 효율적인 컬럼 선택\n\n## 피드백 템플릿\n\n```\n**[카테고리]** 파일:라인\n이슈: [설명]\n제안: [수정 권장사항]\n```\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: internal-comms\ndescription: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).\nlicense: Complete terms in LICENSE.txt\n---\n\n## When to use this skill\nTo write internal communications, use this skill for:\n- 3P updates (Progress, Plans, Problems)\n- Company newsletters\n- FAQ responses\n- Status reports\n- Leadership updates\n- Project updates\n- Incident reports\n\n## How to use this skill\n\nTo write any internal communication:\n\n1. **Identify the communication type** from the request\n2. **Load the appropriate guideline file** from the `examples/` directory:\n    - `examples/3p-updates.md` - For Progress/Plans/Problems team updates\n    - `examples/company-newsletter.md` - For company-wide newsletters\n    - `examples/faq-answers.md` - For answering frequently asked questions\n    - `examples/general-comms.md` - For anything else that doesn't explicitly match one of the above\n3. **Follow the specific instructions** in that file for formatting, tone, and content gathering\n\nIf the communication type doesn't match any existing guideline, ask for clarification or more context about the desired format.\n\n## Keywords\n3P updates, company newsletter, company comms, weekly update, faqs, common questions, updates, internal comms\n",
+    "content_ko": "---\nname: 내부 커뮤니케이션\ndescription: 회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.\nlicense: 전체 약관은 LICENSE.txt 참조\n---\n\n## 이 스킬을 사용하는 경우\n내부 커뮤니케이션 작성 시 다음 용도로 이 스킬을 사용하세요:\n- 3P 업데이트 (Progress, Plans, Problems - 진행, 계획, 문제)\n- 회사 뉴스레터\n- FAQ 응답\n- 상태 보고서\n- 리더십 업데이트\n- 프로젝트 업데이트\n- 인시던트 보고서\n\n## 스킬 사용 방법\n\n내부 커뮤니케이션 작성 시:\n\n1. **요청에서 커뮤니케이션 유형 파악**\n2. **`examples/` 디렉토리에서 적절한 가이드라인 파일 로드**:\n    - `examples/3p-updates.md` - 진행/계획/문제 팀 업데이트용\n    - `examples/company-newsletter.md` - 전사 뉴스레터용\n    - `examples/faq-answers.md` - 자주 묻는 질문 답변용\n    - `examples/general-comms.md` - 위 유형에 명시적으로 해당하지 않는 기타 용도\n3. **해당 파일의 구체적인 지침을 따라** 형식, 톤, 내용 수집 진행\n\n커뮤니케이션 유형이 기존 가이드라인과 일치하지 않으면 원하는 형식에 대해 명확히 하거나 추가 맥락을 요청하세요.\n\n## 키워드\n3P 업데이트, 회사 뉴스레터, 회사 커뮤니케이션, 주간 업데이트, FAQ, 자주 묻는 질문, 업데이트, 내부 커뮤니케이션\n",
     "notes": []
   }
 }

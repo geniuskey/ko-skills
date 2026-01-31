@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 43,
-    "slug": "remotion-web-renderer-test",
-    "title": "remotion-web-renderer-test",
-    "title_ko": "웹 렌더러 테스트",
-    "description": "Add a test case to the Remotion web renderer using visual snapshot testing",
-    "description_ko": "비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "metabase-clojure-write",
+    "title": "metabase-clojure-write",
+    "title_ko": "Clojure 코드 작성",
+    "description": "Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.",
+    "description_ko": "Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.",
+    "source_url": "https://github.com/metabase/metabase",
+    "repo_url": "https://github.com/metabase/metabase",
+    "author": "Metabase",
     "license": "MIT",
-    "stars": 22000,
+    "stars": 45764,
     "tags": [
-      "테스트",
-      "비디오"
+      "작성",
+      "Clojure"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: remotion-web-renderer-test\ndescription: Add a test case to the Remotion web renderer using visual snapshot testing\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Web Renderer Test\n\nThe web renderer is in `packages/web-renderer` and the test suite is in `packages/web-renderer/src/test`.\n\nIt uses visual snapshot testing using vitest. A test file can be executed using:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## Example Fixture\n\nEach test is powered by a fixture in `packages/web-renderer/src/test/fixtures`.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## Corresponding Test\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## Adding a New Test\n\n1. Add a new fixture in `packages/web-renderer/src/test/fixtures`\n2. **Important**: Add the fixture to `packages/web-renderer/src/test/Root.tsx` to add a way to preview it\n3. Add a new test in `packages/web-renderer/src/test`\n4. Run `bunx vitest src/test/video.test.tsx` to execute the test\n",
-    "content_ko": "---\nname: 웹 렌더러 테스트\ndescription: 비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 웹 렌더러 테스트\n\n웹 렌더러는 `packages/web-renderer`에 있고 테스트 스위트는 `packages/web-renderer/src/test`에 있습니다.\n\nvitest를 사용한 비주얼 스냅샷 테스팅을 사용합니다. 테스트 파일은 다음으로 실행:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## 예시 픽스처\n\n각 테스트는 `packages/web-renderer/src/test/fixtures`의 픽스처로 구동됩니다.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## 해당 테스트\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## 새 테스트 추가\n\n1. `packages/web-renderer/src/test/fixtures`에 새 픽스처 추가\n2. **중요**: 미리보기 방법을 추가하려면 `packages/web-renderer/src/test/Root.tsx`에 픽스처 추가\n3. `packages/web-renderer/src/test`에 새 테스트 추가\n4. `bunx vitest src/test/video.test.tsx`로 테스트 실행\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: metabase-clojure-write\ndescription: \"Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.\"\n---\n\n# Metabase Clojure Development\n\nWrite Clojure code using REPL-driven development.\n\n## Tool Priority\n\nWhen available, prefer `clojure-mcp` tools:\n- `clojure_eval` - Direct REPL integration\n- `clojure_edit` - Better error handling\n\nBenefits over shell commands:\n- No shell escaping issues\n- Direct REPL integration\n- Better error messages\n\n## REPL-Driven Development\n\n### Approach\n1. Start with small, fundamental functions\n2. Test thoroughly in REPL with edge cases\n3. Build complexity through composition\n4. Test each layer before building upon it\n\n### Evaluation Loop\n1. Write code into files\n2. Load namespace with proper evaluation\n3. Test functions with sample inputs\n4. Convert REPL trials into `deftest`\n5. Compose tested functions into larger tasks\n\n## Critical Editing Rules\n\n| Rule | Requirement |\n|------|-------------|\n| Parentheses | Maintain accurate counts |\n| Readability | Verify with `-check-readable` after changes |\n| File ending | End all files with newlines |\n| Alignment | Keep tabular code columns aligned |\n| Whitespace | Remove trailing spaces |\n\n## Development Flow\n\n```clojure\n;; 1. Define small function\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. Test in REPL\n(process-item {:id 1 :name \"test\"})\n\n;; 3. Add to test file\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
+    "content_ko": "---\nname: Clojure 코드 작성\ndescription: \"Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.\"\n---\n\n# Metabase Clojure 개발\n\nREPL 기반 개발을 사용한 Clojure 코드 작성입니다.\n\n## 도구 우선순위\n\n가능한 경우 `clojure-mcp` 도구 선호:\n- `clojure_eval` - 직접 REPL 통합\n- `clojure_edit` - 더 나은 오류 처리\n\n쉘 명령어 대비 이점:\n- 쉘 이스케이프 이슈 없음\n- 직접 REPL 통합\n- 더 나은 오류 메시지\n\n## REPL 기반 개발\n\n### 접근법\n1. 작고 기본적인 함수부터 시작\n2. 엣지 케이스로 REPL에서 철저히 테스트\n3. 합성을 통해 복잡도 구축\n4. 구축 전 각 레이어 테스트\n\n### 평가 루프\n1. 파일에 코드 작성\n2. 적절한 평가로 네임스페이스 로드\n3. 샘플 입력으로 함수 테스트\n4. REPL 시도를 `deftest`로 변환\n5. 테스트된 함수를 더 큰 작업으로 합성\n\n## 핵심 편집 규칙\n\n| 규칙 | 요구사항 |\n|------|---------|\n| 괄호 | 정확한 개수 유지 |\n| 가독성 | 변경 후 `-check-readable`로 검증 |\n| 파일 끝 | 모든 파일 개행으로 종료 |\n| 정렬 | 표 형식 코드 열 정렬 유지 |\n| 공백 | 후행 공백 제거 |\n\n## 개발 흐름\n\n```clojure\n;; 1. 작은 함수 정의\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. REPL에서 테스트\n(process-item {:id 1 :name \"test\"})\n\n;; 3. 테스트 파일에 추가\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
     "notes": []
   }
 }

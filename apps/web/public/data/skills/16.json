@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 16,
-    "slug": "js-test-writer",
-    "title": "js-test-writer",
-    "title_ko": "JS 테스트 작성",
-    "description": "Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.",
-    "description_ko": "JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.",
+    "slug": "js-write-concept",
+    "title": "js-write-concept",
+    "title_ko": "JS 개념 작성",
+    "description": "Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.",
+    "description_ko": "33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.",
     "source_url": "https://github.com/leonardomso/33-js-concepts",
     "repo_url": "https://github.com/leonardomso/33-js-concepts",
     "author": "33 JS Concepts",
     "license": "MIT",
-    "stars": 65000,
+    "stars": 66214,
     "tags": [
-      "테스트",
-      "JavaScript"
+      "JavaScript",
+      "작성"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: js-test-writer\ndescription: \"Generate Vitest tests for code examples in JavaScript concept documentation. Follow project conventions and reference source lines for traceability.\"\n---\n\n# JavaScript Concept Test Writer\n\nGenerate comprehensive Vitest tests for documentation code examples.\n\n## When to Use\n\n- After writing a new concept page\n- Adding new code examples\n- Updating existing examples\n- Verifying documentation accuracy\n\n## Code Example Categories\n\n| Category | Action |\n|----------|--------|\n| Testable | Has console.log with output → Write tests |\n| DOM-specific | Uses document/window → Separate DOM test file |\n| Error examples | Intentionally throws → Use `toThrow` |\n| Conceptual | ASCII diagrams, pseudo-code → Skip |\n\n## Test File Structure\n\n```\ntests/\n├── fundamentals/           # Concepts 1-6\n├── functions-execution/    # Concepts 7-8\n├── async-javascript/       # Concepts 20-22\n└── advanced-topics/        # Concepts 23-31\n```\n\n## Test Pattern Examples\n\n### Basic Assertion\n```javascript\n// From lines XX-YY: typeof examples\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### Error Testing\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### Async Testing\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## Conventions\n\n- Explicit imports from vitest\n- Describe/it nesting pattern\n- Test names start with \"should\"\n- File naming: `{concept}.test.js`\n- DOM tests: `{concept}.dom.test.js`\n- Always include source line references\n\n## Quality Checklist\n\n- [ ] All testable examples have tests\n- [ ] Source line references included\n- [ ] Async tests use async/await\n- [ ] Object comparisons use `toEqual`\n- [ ] All tests pass\n",
-    "content_ko": "---\nname: JS 테스트 작성\ndescription: \"JavaScript 개념 문서의 코드 예제를 위한 Vitest 테스트 생성입니다. 프로젝트 규칙을 따르고 추적성을 위해 소스 라인을 참조합니다.\"\n---\n\n# JavaScript 개념 테스트 작성기\n\n문서 코드 예제를 위한 포괄적인 Vitest 테스트를 생성합니다.\n\n## 사용 시점\n\n- 새 개념 페이지 작성 후\n- 새 코드 예제 추가\n- 기존 예제 업데이트\n- 문서 정확성 검증\n\n## 코드 예제 카테고리\n\n| 카테고리 | 조치 |\n|---------|------|\n| 테스트 가능 | console.log와 출력 있음 → 테스트 작성 |\n| DOM 특정 | document/window 사용 → 별도 DOM 테스트 파일 |\n| 오류 예제 | 의도적으로 throw → `toThrow` 사용 |\n| 개념적 | ASCII 다이어그램, 의사코드 → 건너뜀 |\n\n## 테스트 파일 구조\n\n```\ntests/\n├── fundamentals/           # 개념 1-6\n├── functions-execution/    # 개념 7-8\n├── async-javascript/       # 개념 20-22\n└── advanced-topics/        # 개념 23-31\n```\n\n## 테스트 패턴 예제\n\n### 기본 어설션\n```javascript\n// 라인 XX-YY에서: typeof 예제\nit('should return correct type', () => {\n  expect(typeof \"hello\").toBe(\"string\")\n})\n```\n\n### 오류 테스팅\n```javascript\nit('should throw TypeError', () => {\n  expect(() => {\n    null.property\n  }).toThrow(TypeError)\n})\n```\n\n### 비동기 테스팅\n```javascript\nit('should resolve promise', async () => {\n  const promise = Promise.resolve(\"done\")\n  await expect(promise).resolves.toBe(\"done\")\n})\n```\n\n## 규칙\n\n- vitest에서 명시적 임포트\n- describe/it 중첩 패턴\n- 테스트 이름은 \"should\"로 시작\n- 파일 명명: `{concept}.test.js`\n- DOM 테스트: `{concept}.dom.test.js`\n- 항상 소스 라인 참조 포함\n\n## 품질 체크리스트\n\n- [ ] 모든 테스트 가능한 예제에 테스트 있음\n- [ ] 소스 라인 참조 포함\n- [ ] 비동기 테스트에 async/await 사용\n- [ ] 객체 비교에 `toEqual` 사용\n- [ ] 모든 테스트 통과\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: js-write-concept\ndescription: \"Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.\"\n---\n\n# JavaScript Concept Documentation\n\nWrite concept documentation for 33 JavaScript Concepts project.\n\n## Target Audience\n\nBeginners to intermediate developers. Use \"conversational but authoritative\" tone, treating readers as \"smart friends.\"\n\n## Language Patterns to Avoid\n\n| Avoid | Use Instead |\n|-------|-------------|\n| \"Master\" | \"Learn\" |\n| \"Dramatically\" | \"Much\" |\n| \"One of the most important\" | \"This is a big one\" |\n| \"Incredibly/Extremely\" | Remove |\n| \"Essentially/Basically\" | Remove or rephrase |\n| \"one might wonder\" | \"you might wonder\" |\n| \"utilize\" | \"use\" |\n\nLimit em-dashes to 10-15 per 1,500 words.\n\n## Required Page Structure\n\n1. Opening hook with questions\n2. Simple code example\n3. \"What you'll learn\" Info box\n4. Core explanation with diagrams\n5. Common mistakes section\n6. Key Takeaways (8-10 items)\n7. Test Your Knowledge Q&As\n8. Related Concepts, Resources\n\n## SEO Requirements\n\n### Title (50-60 chars)\nPattern: `Concept: Hook in JavaScript`\n\n### Meta Description (150-160 chars)\n- Start with action verb\n- Include primary + secondary keywords\n- Promise specific outcomes\n\n## Code Examples\n\n- Start with simplest example\n- Step-by-step comments\n- Output in comments: `// \"result\"`\n- Use ❌/✓ for wrong/correct\n- Meaningful variable names\n- Progress simple → complex\n\n## Mintlify Components\n\n- `<Info>` - Learning objectives\n- `<Warning>` - Gotchas, prerequisites\n- `<Tip>` - Best practices\n- `<Steps>` - Sequential processes\n- `<CardGroup>` - Resource links\n",
+    "content_ko": "---\nname: JS 개념 작성\ndescription: \"33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.\"\n---\n\n# JavaScript 개념 문서\n\n33 JavaScript Concepts 프로젝트를 위한 개념 문서 작성입니다.\n\n## 대상 독자\n\n초보자부터 중급 개발자. \"대화체이지만 권위 있는\" 톤으로 독자를 \"똑똑한 친구\"처럼 대합니다.\n\n## 피해야 할 언어 패턴\n\n| 피할 것 | 대신 사용 |\n|---------|---------|\n| \"마스터하다\" | \"배우다\" |\n| \"극적으로\" | \"많이\" |\n| \"가장 중요한 것 중 하나\" | \"이건 큰 거예요\" |\n| \"믿을 수 없이/극도로\" | 제거 |\n| \"본질적으로/기본적으로\" | 제거 또는 재구성 |\n| \"생각할 수 있다\" | \"생각해 보세요\" |\n| \"활용하다\" | \"사용하다\" |\n\nem-dash는 1,500단어당 10-15개로 제한.\n\n## 필수 페이지 구조\n\n1. 질문이 있는 오프닝 훅\n2. 간단한 코드 예제\n3. \"배울 내용\" Info 박스\n4. 다이어그램이 있는 핵심 설명\n5. 일반적인 실수 섹션\n6. 핵심 요점 (8-10개 항목)\n7. 지식 테스트 Q&A\n8. 관련 개념, 리소스\n\n## SEO 요구사항\n\n### 제목 (50-60자)\n패턴: `개념: JavaScript에서의 훅`\n\n### 메타 설명 (150-160자)\n- 행동 동사로 시작\n- 주요 + 보조 키워드 포함\n- 구체적인 결과 약속\n\n## 코드 예제\n\n- 가장 간단한 예제로 시작\n- 단계별 코멘트\n- 코멘트에 출력: `// \"result\"`\n- 오답/정답에 ❌/✓ 사용\n- 의미 있는 변수명\n- 단순 → 복잡으로 진행\n\n## Mintlify 컴포넌트\n\n- `<Info>` - 학습 목표\n- `<Warning>` - 주의사항, 선행요구\n- `<Tip>` - 모범 사례\n- `<Steps>` - 순차 프로세스\n- `<CardGroup>` - 리소스 링크\n",
     "notes": []
   }
 }

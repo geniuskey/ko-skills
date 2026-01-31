@@ -1,0 +1,29 @@
+{
+  "data": {
+    "id": 112,
+    "slug": "vue",
+    "title": "Vue 3 Best Practices",
+    "title_ko": "Vue 3 모범 사례",
+    "description": "Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs.",
+    "description_ko": "Vue 3 Composition API, script setup 매크로, 반응성 시스템 및 내장 컴포넌트. Vue SFC 작성 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
+    "license": "MIT",
+    "stars": 2430,
+    "tags": [
+      "Vue",
+      "Frontend",
+      "Composition API"
+    ],
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Vue 3 Best Practices\ndescription: \"Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs.\"\ntags:\n  - Vue\n  - Frontend\n  - Composition API\n---\n\n# Vue 3 Best Practices\n\n> Based on Vue 3.5. Always use Composition API with `<script setup lang=\"ts\">`.\n\n## Preferences\n\n- Prefer TypeScript over JavaScript\n- Prefer `<script setup lang=\"ts\">` over `<script>`\n- For performance, prefer `shallowRef` over `ref` if deep reactivity is not needed\n- Always use Composition API over Options API\n\n## Quick Reference\n\n### Component Template\n\n```vue\n<script setup lang=\"ts\">\nimport { ref, computed, watch, onMounted } from 'vue'\n\nconst props = defineProps<{\n  title: string\n  count?: number\n}>()\n\nconst emit = defineEmits<{\n  update: [value: string]\n}>()\n\nconst model = defineModel<string>()\n\nconst doubled = computed(() => (props.count ?? 0) * 2)\n\nwatch(() => props.title, (newVal) => {\n  console.log('Title changed:', newVal)\n})\n\nonMounted(() => {\n  console.log('Component mounted')\n})\n</script>\n\n<template>\n  <div>{{ title }} - {{ doubled }}</div>\n</template>\n```\n\n### Key Imports\n\n```ts\n// Reactivity\nimport { ref, shallowRef, computed, reactive, readonly, toRef, toRefs, toValue } from 'vue'\n\n// Watchers\nimport { watch, watchEffect, watchPostEffect, onWatcherCleanup } from 'vue'\n\n// Lifecycle\nimport { onMounted, onUpdated, onUnmounted, onBeforeMount, onBeforeUpdate, onBeforeUnmount } from 'vue'\n\n// Utilities\nimport { nextTick, defineComponent, defineAsyncComponent } from 'vue'\n```\n\n## Core Topics\n\n- **Script Setup & Macros**: `<script setup>`, defineProps, defineEmits, defineModel, defineExpose, defineOptions, defineSlots\n- **Reactivity & Lifecycle**: ref, shallowRef, computed, watch, watchEffect, effectScope, lifecycle hooks\n- **Built-in Components**: Transition, Teleport, Suspense, KeepAlive, v-memo\n",
+    "content_ko": "---\nname: Vue 3 모범 사례\ndescription: \"Vue 3 Composition API, script setup 매크로, 반응성 시스템 및 내장 컴포넌트. Vue SFC 작성 시 사용.\"\ntags:\n  - Vue\n  - Frontend\n  - Composition API\n---\n\n# Vue 3 모범 사례\n\n> Vue 3.5 기반. 항상 `<script setup lang=\"ts\">`와 함께 Composition API를 사용하세요.\n\n## 권장 사항\n\n- JavaScript보다 TypeScript 선호\n- `<script>`보다 `<script setup lang=\"ts\">` 선호\n- 깊은 반응성이 필요 없다면 성능을 위해 `ref`보다 `shallowRef` 선호\n- Options API보다 항상 Composition API 사용\n\n## 빠른 참조\n\n### 컴포넌트 템플릿\n\n```vue\n<script setup lang=\"ts\">\nimport { ref, computed, watch, onMounted } from 'vue'\n\nconst props = defineProps<{\n  title: string\n  count?: number\n}>()\n\nconst emit = defineEmits<{\n  update: [value: string]\n}>()\n\nconst model = defineModel<string>()\n\nconst doubled = computed(() => (props.count ?? 0) * 2)\n\nwatch(() => props.title, (newVal) => {\n  console.log('Title changed:', newVal)\n})\n\nonMounted(() => {\n  console.log('Component mounted')\n})\n</script>\n\n<template>\n  <div>{{ title }} - {{ doubled }}</div>\n</template>\n```\n\n### 주요 Import\n\n```ts\n// 반응성\nimport { ref, shallowRef, computed, reactive, readonly, toRef, toRefs, toValue } from 'vue'\n\n// 감시자\nimport { watch, watchEffect, watchPostEffect, onWatcherCleanup } from 'vue'\n\n// 생명주기\nimport { onMounted, onUpdated, onUnmounted, onBeforeMount, onBeforeUpdate, onBeforeUnmount } from 'vue'\n\n// 유틸리티\nimport { nextTick, defineComponent, defineAsyncComponent } from 'vue'\n```\n\n## 핵심 주제\n\n- **Script Setup & 매크로**: `<script setup>`, defineProps, defineEmits, defineModel, defineExpose, defineOptions, defineSlots\n- **반응성 & 생명주기**: ref, shallowRef, computed, watch, watchEffect, effectScope, 생명주기 훅\n- **내장 컴포넌트**: Transition, Teleport, Suspense, KeepAlive, v-memo\n",
+    "notes": []
+  }
+}

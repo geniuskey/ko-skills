@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 42,
-    "slug": "remotion-writing-docs",
-    "title": "remotion-writing-docs",
-    "title_ko": "문서 작성",
-    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
-    "description_ko": "Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "metabase-clojure-review",
+    "title": "metabase-clojure-review",
+    "title_ko": "Clojure 코드 리뷰",
+    "description": "Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.",
+    "description_ko": "Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
+    "source_url": "https://github.com/metabase/metabase",
+    "repo_url": "https://github.com/metabase/metabase",
+    "author": "Metabase",
     "license": "MIT",
-    "stars": 22000,
+    "stars": 45764,
     "tags": [
-      "문서",
-      "작성"
+      "코드리뷰",
+      "Clojure"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
-    "content_ko": "---\nname: 문서 작성\ndescription: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 문서 작성\n\n문서는 `packages/docs/docs`에 `.mdx` 파일로 있습니다.\n\n## 새 페이지 추가\n\n1. `packages/docs/docs`에 새 `.mdx` 파일 생성\n2. `packages/docs/sidebars.ts`에 문서 추가\n3. 아래 가이드라인에 따라 내용 작성\n4. `packages/docs`에서 `bun render-cards.ts` 실행하여 소셜 미리보기 카드 생성\n\n**페이지당 하나의 API**: 각 함수나 API는 전용 문서 페이지가 있어야 합니다.\n\n**공개 API만**: 문서는 공개 API 전용입니다.\n\n**모든 필드에 제목 사용**: 최상위 속성에는 `###`, 중첩 속성에는 `####` 사용.\n\n## 언어 가이드라인\n\n- **간결하게 유지**: 불필요한 단어는 정보 손실을 야기\n- **용어에 링크**: Remotion 특정 용어는 용어 페이지 사용\n- **감정 표현 피하기**: \"좋습니다! 다음으로 넘어가죠...\"와 같은 필러 제거\n- **\"you\"로 지칭**: \"we\" 아님\n- **쉽다고 가정하지 않기**: \"simply\"와 \"just\" 피하기\n\n## 코드 스니펫\n\n### 타입 안전 스니펫 (권장)\n\n`twoslash`를 사용하여 TypeScript에 대해 스니펫 확인:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Import 숨기기\n\n설정 코드를 숨기려면 `// ---cut---` 사용:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## 특수 컴포넌트\n\n### AvailableFrom\n\n기능이 추가된 시점 표시:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### 선택적 매개변수\n\n선택적 매개변수 제목에 `?` 추가:\n\n```md\n### onError?\n\n오류 발생 시 호출됨. 기본값: 오류가 throw됨.\n```\n\n## 문서 검증\n\n```bash\n# 모노레포 루트에서\nbun run build-docs\n```\n\nMDX 구문, twoslash 스니펫, 깨진 링크를 검증합니다.\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: metabase-clojure-review\ndescription: \"Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.\"\n---\n\n# Metabase Clojure Code Review\n\nReview Clojure code against Metabase standards.\n\n## What to Flag\n\n- Style guide violations\n- Compliance issues\n- Code quality problems\n\n## What to Avoid\n\n- Congratulatory comments on trivial improvements\n- Praise for correct formatting\n\n## Focus Areas\n\n### Naming\n- Descriptive identifiers in kebab-case\n- Side-effect functions marked with `!`\n\n### Documentation\n- Public vars require docstrings (Markdown)\n- TODO comments need author/date\n\n### Code Organization\n- Functions under 20 lines\n- Private marking unless used elsewhere\n- Lines ≤120 characters\n\n### Testing\n- Separate test forms\n- Parallel marking for pure tests\n- Proper naming conventions\n\n### Modules\n- Correct namespace patterns\n- API endpoints in designated spaces\n\n### REST API\n- Response schemas required\n- Query params in kebab-case\n- Singular route nouns\n\n### MBQL\n- External manipulation prohibited outside core modules\n\n### Database\n- Singular naming\n- Efficient column selection\n\n### Drivers\n- Documented multimethods\n- Passed driver arguments\n\n## Feedback Template\n\n```\n**[Category]** file:line\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n",
+    "content_ko": "---\nname: Clojure 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase Clojure 코드 리뷰\n\nMetabase 표준에 따른 Clojure 코드 리뷰입니다.\n\n## 플래그할 것\n\n- 스타일 가이드 위반\n- 규정 준수 이슈\n- 코드 품질 문제\n\n## 피할 것\n\n- 사소한 개선에 대한 칭찬 코멘트\n- 올바른 포맷팅에 대한 칭찬\n\n## 집중 영역\n\n### 명명\n- kebab-case의 설명적 식별자\n- 부작용 함수는 `!`로 표시\n\n### 문서화\n- public var는 docstring 필수 (Markdown)\n- TODO 코멘트는 작성자/날짜 필요\n\n### 코드 구성\n- 함수는 20줄 이하\n- 다른 곳에서 사용하지 않으면 private 표시\n- 줄 ≤120자\n\n### 테스팅\n- 별도의 테스트 폼\n- 순수 테스트에 병렬 표시\n- 적절한 명명 규칙\n\n### 모듈\n- 올바른 네임스페이스 패턴\n- 지정된 공간에 API 엔드포인트\n\n### REST API\n- 응답 스키마 필수\n- kebab-case 쿼리 파라미터\n- 단수형 라우트 명사\n\n### MBQL\n- 코어 모듈 외부에서 외부 조작 금지\n\n### 데이터베이스\n- 단수형 명명\n- 효율적인 컬럼 선택\n\n## 피드백 템플릿\n\n```\n**[카테고리]** 파일:라인\n이슈: [설명]\n제안: [수정 권장사항]\n```\n",
     "notes": []
   }
 }

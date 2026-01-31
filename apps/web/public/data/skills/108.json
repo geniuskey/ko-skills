@@ -1,0 +1,29 @@
+{
+  "data": {
+    "id": 108,
+    "slug": "pinia",
+    "title": "Pinia Best Practices",
+    "title_ko": "Pinia 모범 사례",
+    "description": "Pinia official Vue state management library, type-safe and extensible. Use when defining stores in Vue apps.",
+    "description_ko": "Pinia 공식 Vue 상태관리 라이브러리, 타입 안전하고 확장 가능. Vue 앱에서 스토어 정의 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
+    "license": "MIT",
+    "stars": 2430,
+    "tags": [
+      "Pinia",
+      "Vue",
+      "상태관리"
+    ],
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Pinia Best Practices\ndescription: \"Pinia official Vue state management library, type-safe and extensible. Use when defining stores in Vue apps.\"\ntags:\n  - Pinia\n  - Vue\n  - State Management\n---\n\n# Pinia Best Practices\n\nPinia is the official state management library for Vue, designed to be intuitive and type-safe. It supports both Options API and Composition API styles.\n\n> Based on Pinia v3.x\n\n## Key Recommendations\n\n- **Prefer Setup Stores** for complex logic, composables, and watchers\n- **Use `storeToRefs()`** when destructuring state/getters to preserve reactivity\n- **Actions can be destructured directly** - they're bound to the store\n- **Call stores inside functions** not at module scope, especially for SSR\n- **Add HMR support** to each store for better development experience\n- **Use `@pinia/testing`** for component tests with mocked stores\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Stores | Defining stores, state, getters, actions, storeToRefs, subscriptions |\n| Plugins | Extend stores with custom properties, state, and behavior |\n| Composables | Using Vue composables within stores (VueUse, etc.) |\n| Composing Stores | Store-to-store communication, avoiding circular dependencies |\n\n## Best Practices\n\n| Topic | Description |\n|-------|-------------|\n| Testing | Unit testing with @pinia/testing, mocking, stubbing |\n| Outside Components | Using stores in navigation guards, plugins, middlewares |\n\n## Advanced\n\n- **SSR**: Server-side rendering, state hydration\n- **Nuxt**: Nuxt integration, auto-imports, SSR best practices\n- **HMR**: Hot module replacement for development\n\n## Example Store\n\n```ts\nimport { defineStore } from 'pinia'\nimport { ref, computed } from 'vue'\n\nexport const useCounterStore = defineStore('counter', () => {\n  const count = ref(0)\n  const doubleCount = computed(() => count.value * 2)\n\n  function increment() {\n    count.value++\n  }\n\n  return { count, doubleCount, increment }\n})\n```\n",
+    "content_ko": "---\nname: Pinia 모범 사례\ndescription: \"Pinia 공식 Vue 상태관리 라이브러리, 타입 안전하고 확장 가능. Vue 앱에서 스토어 정의 시 사용.\"\ntags:\n  - Pinia\n  - Vue\n  - 상태관리\n---\n\n# Pinia 모범 사례\n\nPinia는 Vue의 공식 상태관리 라이브러리로, 직관적이고 타입 안전하게 설계되었습니다. Options API와 Composition API 스타일 모두 지원합니다.\n\n> Pinia v3.x 기반\n\n## 핵심 권장사항\n\n- 복잡한 로직, 컴포저블, 워처에는 **Setup 스토어 선호**\n- 반응성 유지를 위해 state/getters 구조분해 시 **`storeToRefs()` 사용**\n- **액션은 직접 구조분해 가능** - 스토어에 바인딩됨\n- 특히 SSR에서 모듈 스코프가 아닌 **함수 내부에서 스토어 호출**\n- 더 나은 개발 경험을 위해 각 스토어에 **HMR 지원 추가**\n- 컴포넌트 테스트에서 모킹된 스토어를 위해 **`@pinia/testing` 사용**\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 스토어 | 스토어 정의, state, getters, actions, storeToRefs, 구독 |\n| 플러그인 | 커스텀 속성, state, 동작으로 스토어 확장 |\n| 컴포저블 | 스토어 내에서 Vue 컴포저블 사용 (VueUse 등) |\n| 스토어 조합 | 스토어 간 통신, 순환 의존성 피하기 |\n\n## 모범 사례\n\n| 주제 | 설명 |\n|------|------|\n| 테스팅 | @pinia/testing으로 단위 테스트, 모킹, 스터빙 |\n| 컴포넌트 외부 | 네비게이션 가드, 플러그인, 미들웨어에서 스토어 사용 |\n\n## 고급\n\n- **SSR**: 서버 사이드 렌더링, 상태 하이드레이션\n- **Nuxt**: Nuxt 통합, 자동 import, SSR 모범 사례\n- **HMR**: 개발을 위한 핫 모듈 교체\n\n## 스토어 예제\n\n```ts\nimport { defineStore } from 'pinia'\nimport { ref, computed } from 'vue'\n\nexport const useCounterStore = defineStore('counter', () => {\n  const count = ref(0)\n  const doubleCount = computed(() => count.value * 2)\n\n  function increment() {\n    count.value++\n  }\n\n  return { count, doubleCount, increment }\n})\n```\n",
+    "notes": []
+  }
+}

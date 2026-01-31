@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 83,
-    "slug": "superpowers-subagent-development",
-    "title": "superpowers-subagent-development",
-    "title_ko": "서브에이전트 개발",
-    "description": "Use when executing implementation plans with independent tasks in the current session",
-    "description_ko": "현재 세션에서 독립적인 작업이 있는 구현 계획을 실행할 때 사용",
-    "source_url": "https://github.com/obra/superpowers",
-    "repo_url": "https://github.com/obra/superpowers",
-    "author": "Jesse Vincent",
+    "slug": "web-design-reviewer",
+    "title": "web-design-reviewer",
+    "title_ko": "웹 디자인 리뷰어",
+    "description": "Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.",
+    "description_ko": "시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 500,
+    "stars": 19670,
     "tags": [
-      "에이전트",
-      "개발"
+      "코드리뷰",
+      "디자인"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: superpowers-subagent-development\ndescription: Use when executing implementation plans with independent tasks in the current session\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Subagent-Driven Development\n\nExecute plan by dispatching fresh subagent per task, with two-stage review after each: spec compliance review first, then code quality review.\n\n**Core principle:** Fresh subagent per task + two-stage review (spec then quality) = high quality, fast iteration\n\n## When to Use\n\n- Have implementation plan with mostly independent tasks\n- Want to stay in this session (no context switch)\n- Need fresh context per task (no confusion)\n\n**vs. Executing Plans (parallel session):**\n- Same session (no context switch)\n- Fresh subagent per task (no context pollution)\n- Two-stage review after each task\n- Faster iteration (no human-in-loop between tasks)\n\n## The Process\n\n1. **Read plan, extract all tasks with full text, create TodoWrite**\n\n2. **Per Task:**\n   - Dispatch implementer subagent with full task text + context\n   - Implementer implements, tests, commits, self-reviews\n   - Dispatch spec reviewer subagent\n   - If spec issues found → Implementer fixes → Re-review\n   - Dispatch code quality reviewer subagent\n   - If quality issues found → Implementer fixes → Re-review\n   - Mark task complete\n\n3. **After all tasks:**\n   - Dispatch final code reviewer for entire implementation\n   - Use finishing-a-development-branch skill\n\n## Advantages\n\n**vs. Manual execution:**\n- Subagents follow TDD naturally\n- Fresh context per task (no confusion)\n- Parallel-safe (subagents don't interfere)\n\n**Quality gates:**\n- Self-review catches issues before handoff\n- Two-stage review: spec compliance, then code quality\n- Review loops ensure fixes actually work\n\n## Red Flags\n\n**Never:**\n- Skip reviews (spec compliance OR code quality)\n- Proceed with unfixed issues\n- Dispatch multiple implementation subagents in parallel\n- Make subagent read plan file (provide full text instead)\n- **Start code quality review before spec compliance is approved**\n- Move to next task while either review has open issues\n\n**If subagent asks questions:**\n- Answer clearly and completely\n- Provide additional context if needed\n- Don't rush them into implementation\n\n**If reviewer finds issues:**\n- Implementer (same subagent) fixes them\n- Reviewer reviews again\n- Repeat until approved\n",
-    "content_ko": "---\nname: 서브에이전트 개발\ndescription: 현재 세션에서 독립적인 작업이 있는 구현 계획을 실행할 때 사용\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 서브에이전트 기반 개발\n\n작업당 신선한 서브에이전트를 디스패치하여 계획을 실행하고, 각 작업 후 두 단계 검토: 먼저 스펙 준수 검토, 그 다음 코드 품질 검토.\n\n**핵심 원칙:** 작업당 신선한 서브에이전트 + 두 단계 검토 (스펙 후 품질) = 고품질, 빠른 반복\n\n## 사용 시점\n\n- 대부분 독립적인 작업이 있는 구현 계획이 있음\n- 이 세션에 머물고 싶음 (컨텍스트 전환 없음)\n- 작업당 신선한 컨텍스트 필요 (혼란 없음)\n\n**vs. 계획 실행 (병렬 세션):**\n- 같은 세션 (컨텍스트 전환 없음)\n- 작업당 신선한 서브에이전트 (컨텍스트 오염 없음)\n- 각 작업 후 두 단계 검토\n- 더 빠른 반복 (작업 간 인간 개입 없음)\n\n## 프로세스\n\n1. **계획 읽기, 전체 텍스트로 모든 작업 추출, TodoWrite 생성**\n\n2. **작업당:**\n   - 전체 작업 텍스트 + 컨텍스트와 함께 구현자 서브에이전트 디스패치\n   - 구현자가 구현, 테스트, 커밋, 자체 검토\n   - 스펙 검토자 서브에이전트 디스패치\n   - 스펙 문제 발견되면 → 구현자 수정 → 재검토\n   - 코드 품질 검토자 서브에이전트 디스패치\n   - 품질 문제 발견되면 → 구현자 수정 → 재검토\n   - 작업 완료 표시\n\n3. **모든 작업 후:**\n   - 전체 구현에 대해 최종 코드 검토자 디스패치\n   - finishing-a-development-branch 스킬 사용\n\n## 장점\n\n**vs. 수동 실행:**\n- 서브에이전트가 자연스럽게 TDD 따름\n- 작업당 신선한 컨텍스트 (혼란 없음)\n- 병렬 안전 (서브에이전트가 서로 간섭하지 않음)\n\n**품질 게이트:**\n- 자체 검토가 핸드오프 전에 문제 포착\n- 두 단계 검토: 스펙 준수, 그 다음 코드 품질\n- 검토 루프가 수정이 실제로 작동하는지 보장\n\n## 위험 신호\n\n**절대로:**\n- 검토 건너뛰기 (스펙 준수 또는 코드 품질)\n- 수정되지 않은 문제로 진행\n- 여러 구현 서브에이전트를 병렬로 디스패치\n- 서브에이전트가 계획 파일을 읽게 하기 (대신 전체 텍스트 제공)\n- **스펙 준수 승인 전에 코드 품질 검토 시작**\n- 어느 검토든 열린 문제가 있는 동안 다음 작업으로 이동\n\n**서브에이전트가 질문하면:**\n- 명확하고 완전하게 답변\n- 필요하면 추가 컨텍스트 제공\n- 구현으로 서두르지 않기\n\n**검토자가 문제를 찾으면:**\n- 구현자 (같은 서브에이전트)가 수정\n- 검토자가 다시 검토\n- 승인될 때까지 반복\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: web-design-reviewer\ndescription: \"Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\"\n---\n\n# Web Design Reviewer\n\nThis skill enables professionals to identify and fix design issues through systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\n\n## Key Workflow Phases\n\nThe process follows four sequential stages:\n\n1. **Information Gathering** - Understand the target website and its technology stack\n2. **Visual Inspection** - Systematically inspect the website for design issues\n3. **Issue Fixing** - Apply fixes programmatically\n4. **Re-verification** - Confirm fixes and check for regressions\n\nThe workflow includes an iteration loop that returns to inspection if issues remain after fixes.\n\n## Assessment Framework\n\nIssues are categorized across multiple dimensions:\n\n- **Layout problems** - overflow, overlap, alignment\n- **Responsive design concerns** - mobile friendliness, breakpoint handling\n- **Accessibility gaps** - contrast, focus states, alt text\n- **Visual consistency** - typography, color schemes, spacing\n\n## Testing Viewports\n\nTesting occurs across viewport sizes:\n- 375px (mobile)\n- 768px (tablet)\n- 1280px (desktop)\n- 1920px (wide displays)\n\n## Implementation Approach\n\nThe specification prioritizes:\n- Minimal changes\n- Respecting existing code patterns\n\nFixes target framework-specific solutions (React, Vue, Angular, etc.) with HTML/CSS/JS modifications directly at the source level.\n\n## Required Tools\n\nBrowser automation capabilities are essential, with Playwright MCP cited as the reference implementation. The skill requires:\n- Navigation\n- Screenshot capture\n- DOM retrieval\n- File editing access\n\n## Quality Controls\n\n- Three-attempt limit exists before consulting users on persistent issues\n- Before/after screenshots document all changes\n- Regression testing confirms fixes haven't broken adjacent functionality\n",
+    "content_ko": "---\nname: 웹 디자인 리뷰어\ndescription: \"시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\"\n---\n\n# 웹 디자인 리뷰어\n\n이 스킬은 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 통해 전문가가 디자인 문제를 식별하고 수정할 수 있게 합니다. 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\n\n## 주요 워크플로우 단계\n\n프로세스는 네 가지 순차적 단계를 따릅니다:\n\n1. **정보 수집** - 대상 웹사이트와 기술 스택 이해\n2. **시각적 검사** - 디자인 문제에 대해 웹사이트를 체계적으로 검사\n3. **문제 수정** - 프로그래밍 방식으로 수정 적용\n4. **재검증** - 수정 확인 및 회귀 확인\n\n워크플로우에는 수정 후에도 문제가 남아 있으면 검사로 돌아가는 반복 루프가 포함됩니다.\n\n## 평가 프레임워크\n\n문제는 여러 차원에 걸쳐 분류됩니다:\n\n- **레이아웃 문제** - 오버플로우, 중첩, 정렬\n- **반응형 디자인 문제** - 모바일 친화성, 브레이크포인트 처리\n- **접근성 격차** - 대비, 포커스 상태, 대체 텍스트\n- **시각적 일관성** - 타이포그래피, 색상 구성표, 간격\n\n## 테스트 뷰포트\n\n다음 뷰포트 크기에서 테스트 수행:\n- 375px (모바일)\n- 768px (태블릿)\n- 1280px (데스크톱)\n- 1920px (와이드 디스플레이)\n\n## 구현 접근 방식\n\n사양은 다음을 우선시합니다:\n- 최소한의 변경\n- 기존 코드 패턴 존중\n\n수정은 소스 수준에서 HTML/CSS/JS 수정을 통해 프레임워크별 솔루션(React, Vue, Angular 등)을 대상으로 합니다.\n\n## 필요한 도구\n\n브라우저 자동화 기능이 필수이며, Playwright MCP가 참조 구현으로 인용됩니다. 이 스킬에는 다음이 필요합니다:\n- 탐색\n- 스크린샷 캡처\n- DOM 검색\n- 파일 편집 접근\n\n## 품질 관리\n\n- 지속적인 문제에 대해 사용자에게 상담하기 전 세 번 시도 제한\n- 전후 스크린샷으로 모든 변경 사항 문서화\n- 회귀 테스트로 수정이 인접 기능을 손상시키지 않았는지 확인\n",
     "notes": []
   }
 }

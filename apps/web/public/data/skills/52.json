@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 52,
-    "slug": "resume-matcher-navigator",
-    "title": "resume-matcher-navigator",
-    "title_ko": "코드베이스 탐색",
-    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
-    "description_ko": "Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "tldraw-write-pr",
+    "title": "tldraw-write-pr",
+    "title_ko": "PR 작성",
+    "description": "Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.",
+    "description_ko": "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 44976,
     "tags": [
-      "탐색",
-      "구조"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
-    "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
+    "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []
   }
 }

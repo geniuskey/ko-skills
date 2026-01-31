@@ -182,6 +182,16 @@ const repoMappings = {
   'vercel-deploy': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
   // remotion-dev/skills
   'remotion': { repo: 'remotion-dev/skills', author: 'Remotion' },
+  // antfu/skills
+  'vue': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'nuxt': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'vite': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'vitest': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'pinia': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'unocss': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  // coreyhaines31/marketingskills
+  'seo-audit': { repo: 'coreyhaines31/marketingskills', author: 'Corey Haines' },
+  'copywriting': { repo: 'coreyhaines31/marketingskills', author: 'Corey Haines' },
 };
 
 // Default repo for skills without explicit mapping
@@ -246,6 +256,16 @@ const skillTags = {
   'web-design-guidelines': ['디자인', 'UI', '코드리뷰'],
   'vercel-deploy': ['Vercel', '배포', '클라우드'],
   'remotion': ['Remotion', '비디오', 'React', '애니메이션'],
+  // antfu/skills - Vue ecosystem
+  'vue': ['Vue', 'Frontend', 'Composition API'],
+  'nuxt': ['Nuxt', 'Vue', 'SSR', 'Full-stack'],
+  'vite': ['Vite', '빌드', 'Frontend'],
+  'vitest': ['Vitest', '테스트', 'Vite'],
+  'pinia': ['Pinia', 'Vue', '상태관리'],
+  'unocss': ['UnoCSS', 'CSS', 'Tailwind'],
+  // coreyhaines31/marketingskills
+  'seo-audit': ['SEO', '마케팅', '감사'],
+  'copywriting': ['카피라이팅', '마케팅', '콘텐츠'],
   'skill-creator': ['스킬', '생성'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
@@ -394,6 +414,8 @@ const FALLBACK_STARS = {
   'vercel-labs/skills': 3700,
   'vercel-labs/agent-skills': 18000,
   'remotion-dev/skills': 500,
+  'antfu/skills': 2430,
+  'coreyhaines31/marketingskills': 5443,
 };
 
 /**

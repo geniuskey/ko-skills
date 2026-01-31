@@ -1,0 +1,29 @@
+{
+  "data": {
+    "id": 110,
+    "slug": "vite",
+    "title": "Vite Best Practices",
+    "title_ko": "Vite 모범 사례",
+    "description": "Vite build tool configuration, plugin API, SSR, and modern frontend development. Use when working with Vite projects.",
+    "description_ko": "Vite 빌드 도구 설정, 플러그인 API, SSR 및 모던 프론트엔드 개발. Vite 프로젝트 작업 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
+    "license": "MIT",
+    "stars": 2430,
+    "tags": [
+      "Vite",
+      "빌드",
+      "Frontend"
+    ],
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Vite Best Practices\ndescription: \"Vite build tool configuration, plugin API, SSR, and modern frontend development. Use when working with Vite projects.\"\ntags:\n  - Vite\n  - Build\n  - Frontend\n---\n\n# Vite Best Practices\n\n> Based on Vite 8 (Rolldown-powered). Uses Rolldown bundler and Oxc transformer.\n\nVite is a next-generation frontend build tool with fast dev server (native ESM + HMR) and optimized production builds.\n\n## Preferences\n\n- Use TypeScript: prefer `vite.config.ts`\n- Always use ESM, avoid CommonJS\n\n## CLI Commands\n\n```bash\nvite              # Start dev server\nvite build        # Production build\nvite preview      # Preview production build\nvite build --ssr  # SSR build\n```\n\n## Common Config\n\n```ts\nimport { defineConfig } from 'vite'\n\nexport default defineConfig({\n  plugins: [],\n  resolve: { alias: { '@': '/src' } },\n  server: { port: 3000, proxy: { '/api': 'http://localhost:8080' } },\n  build: { target: 'esnext', outDir: 'dist' },\n})\n```\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Configuration | `vite.config.ts`, `defineConfig`, conditional configs, `loadEnv` |\n| Features | `import.meta.glob`, asset queries (`?raw`, `?url`), `import.meta.env`, HMR API |\n| Plugin API | Vite-specific hooks, virtual modules, plugin ordering |\n| Build & SSR | Library mode, SSR middleware mode, `ssrLoadModule`, JavaScript API |\n\n## Official Plugins\n\n- `@vitejs/plugin-vue` - Vue 3 SFC support\n- `@vitejs/plugin-vue-jsx` - Vue 3 JSX\n- `@vitejs/plugin-react` - React with Oxc/Babel\n- `@vitejs/plugin-react-swc` - React with SWC\n- `@vitejs/plugin-legacy` - Legacy browser support\n",
+    "content_ko": "---\nname: Vite 모범 사례\ndescription: \"Vite 빌드 도구 설정, 플러그인 API, SSR 및 모던 프론트엔드 개발. Vite 프로젝트 작업 시 사용.\"\ntags:\n  - Vite\n  - 빌드\n  - Frontend\n---\n\n# Vite 모범 사례\n\n> Vite 8 기반 (Rolldown 기반). Rolldown 번들러와 Oxc 트랜스포머 사용.\n\nVite는 빠른 개발 서버(네이티브 ESM + HMR)와 최적화된 프로덕션 빌드를 제공하는 차세대 프론트엔드 빌드 도구입니다.\n\n## 권장 사항\n\n- TypeScript 사용: `vite.config.ts` 선호\n- 항상 ESM 사용, CommonJS 피하기\n\n## CLI 명령어\n\n```bash\nvite              # 개발 서버 시작\nvite build        # 프로덕션 빌드\nvite preview      # 프로덕션 빌드 미리보기\nvite build --ssr  # SSR 빌드\n```\n\n## 일반적인 설정\n\n```ts\nimport { defineConfig } from 'vite'\n\nexport default defineConfig({\n  plugins: [],\n  resolve: { alias: { '@': '/src' } },\n  server: { port: 3000, proxy: { '/api': 'http://localhost:8080' } },\n  build: { target: 'esnext', outDir: 'dist' },\n})\n```\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 설정 | `vite.config.ts`, `defineConfig`, 조건부 설정, `loadEnv` |\n| 기능 | `import.meta.glob`, 에셋 쿼리 (`?raw`, `?url`), `import.meta.env`, HMR API |\n| 플러그인 API | Vite 전용 훅, 가상 모듈, 플러그인 순서 |\n| 빌드 & SSR | 라이브러리 모드, SSR 미들웨어 모드, `ssrLoadModule`, JavaScript API |\n\n## 공식 플러그인\n\n- `@vitejs/plugin-vue` - Vue 3 SFC 지원\n- `@vitejs/plugin-vue-jsx` - Vue 3 JSX\n- `@vitejs/plugin-react` - Oxc/Babel을 사용한 React\n- `@vitejs/plugin-react-swc` - SWC를 사용한 React\n- `@vitejs/plugin-legacy` - 레거시 브라우저 지원\n",
+    "notes": []
+  }
+}

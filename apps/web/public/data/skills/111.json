@@ -1,0 +1,29 @@
+{
+  "data": {
+    "id": 111,
+    "slug": "vitest",
+    "title": "Vitest Best Practices",
+    "title_ko": "Vitest 모범 사례",
+    "description": "Vitest fast unit testing framework powered by Vite with Jest-compatible API. Use when writing tests, mocking, or configuring coverage.",
+    "description_ko": "Vite 기반의 빠른 단위 테스트 프레임워크. Jest 호환 API 제공. 테스트 작성, 모킹, 커버리지 설정 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
+    "license": "MIT",
+    "stars": 2430,
+    "tags": [
+      "Vitest",
+      "테스트",
+      "Vite"
+    ],
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "language_declared": "ko",
+    "is_korean": true,
+    "content_hash": null,
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: Vitest Best Practices\ndescription: \"Vitest fast unit testing framework powered by Vite with Jest-compatible API. Use when writing tests, mocking, or configuring coverage.\"\ntags:\n  - Vitest\n  - Testing\n  - Vite\n---\n\n# Vitest Best Practices\n\nVitest is a next-generation testing framework powered by Vite. It provides a Jest-compatible API with native ESM, TypeScript, and JSX support out of the box.\n\n> Based on Vitest 3.x\n\n## Key Features\n\n- **Vite-native**: Uses Vite's transformation pipeline for fast HMR-like test updates\n- **Jest-compatible**: Drop-in replacement for most Jest test suites\n- **Smart watch mode**: Only reruns affected tests based on module graph\n- **Native ESM, TypeScript, JSX** support without configuration\n- **Multi-threaded workers** for parallel test execution\n- **Built-in coverage** via V8 or Istanbul\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Configuration | Vitest and Vite config integration, defineConfig usage |\n| Test API | test/it function, modifiers like skip, only, concurrent |\n| Describe API | describe/suite for grouping tests and nested suites |\n| Expect API | Assertions with toBe, toEqual, matchers |\n| Hooks | beforeEach, afterEach, beforeAll, afterAll |\n\n## Features\n\n| Topic | Description |\n|-------|-------------|\n| Mocking | Mock functions, modules, timers, dates with vi utilities |\n| Snapshots | Snapshot testing with toMatchSnapshot and inline snapshots |\n| Coverage | Code coverage with V8 or Istanbul providers |\n| Test Context | Test fixtures, context.expect, test.extend |\n| Concurrency | Concurrent tests, parallel execution, sharding |\n\n## Advanced\n\n- **Vi Utilities**: vi helper for mock, spyOn, fake timers, hoisted, waitFor\n- **Environments**: Test environments - node, jsdom, happy-dom, custom\n- **Type Testing**: Type-level testing with expectTypeOf and assertType\n- **Projects**: Multi-project workspaces, different configs per project\n",
+    "content_ko": "---\nname: Vitest 모범 사례\ndescription: \"Vite 기반의 빠른 단위 테스트 프레임워크. Jest 호환 API 제공. 테스트 작성, 모킹, 커버리지 설정 시 사용.\"\ntags:\n  - Vitest\n  - 테스트\n  - Vite\n---\n\n# Vitest 모범 사례\n\nVitest는 Vite 기반의 차세대 테스팅 프레임워크입니다. 설정 없이 네이티브 ESM, TypeScript, JSX를 지원하는 Jest 호환 API를 제공합니다.\n\n> Vitest 3.x 기반\n\n## 주요 특징\n\n- **Vite 네이티브**: HMR과 같은 빠른 테스트 업데이트를 위해 Vite의 변환 파이프라인 사용\n- **Jest 호환**: 대부분의 Jest 테스트 스위트를 그대로 대체 가능\n- **스마트 워치 모드**: 모듈 그래프 기반으로 영향받은 테스트만 재실행\n- **네이티브 ESM, TypeScript, JSX** 설정 없이 지원\n- **멀티스레드 워커**로 병렬 테스트 실행\n- **V8 또는 Istanbul**을 통한 내장 커버리지\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 설정 | Vitest와 Vite 설정 통합, defineConfig 사용법 |\n| Test API | test/it 함수, skip, only, concurrent 같은 수정자 |\n| Describe API | 테스트 그룹화를 위한 describe/suite |\n| Expect API | toBe, toEqual 등의 단언문과 매처 |\n| 훅 | beforeEach, afterEach, beforeAll, afterAll |\n\n## 기능\n\n| 주제 | 설명 |\n|------|------|\n| 모킹 | vi 유틸리티로 함수, 모듈, 타이머, 날짜 모킹 |\n| 스냅샷 | toMatchSnapshot과 인라인 스냅샷으로 스냅샷 테스팅 |\n| 커버리지 | V8 또는 Istanbul 프로바이더로 코드 커버리지 |\n| 테스트 컨텍스트 | 테스트 픽스처, context.expect, test.extend |\n| 동시성 | 동시 테스트, 병렬 실행, 샤딩 |\n\n## 고급\n\n- **Vi 유틸리티**: mock, spyOn, 가짜 타이머, hoisted, waitFor를 위한 vi 헬퍼\n- **환경**: 테스트 환경 - node, jsdom, happy-dom, 커스텀\n- **타입 테스팅**: expectTypeOf와 assertType으로 타입 레벨 테스팅\n- **프로젝트**: 멀티 프로젝트 워크스페이스, 프로젝트별 다른 설정\n",
+    "notes": []
+  }
+}

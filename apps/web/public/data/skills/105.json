@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 105,
-    "slug": "rustfs-rust-daily",
-    "title": "rust-daily",
-    "title_ko": "일일 Rust 작업",
-    "description": "Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog",
-    "description_ko": "Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog",
-    "source_url": "https://github.com/rustfs/rustfs",
-    "repo_url": "https://github.com/rustfs/rustfs",
-    "author": "RustFS",
+    "slug": "seo-audit",
+    "title": "SEO Audit",
+    "title_ko": "SEO 감사",
+    "description": "Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.",
+    "description_ko": "웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "repo_url": "https://github.com/coreyhaines31/marketingskills",
+    "author": "Corey Haines",
     "license": "MIT",
-    "stars": 100,
+    "stars": 5444,
     "tags": [
-      "작성",
-      "Rust"
+      "SEO",
+      "마케팅",
+      "감사"
     ],
-    "last_updated_at": "2026-01-31T06:45:08.992Z",
+    "last_updated_at": "2026-01-31T12:31:05.456Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:45:08.992Z",
-    "updated_at": "2026-01-31T06:45:08.992Z",
-    "content": "---\nname: rust-daily\ndescription: \"Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust Daily Report\n\nFetch Rust community updates, filtered by time range.\n\n## Data Sources\n\n| Category | Sources |\n|----------|---------|\n| Ecosystem | Reddit r/rust, This Week in Rust |\n| Official | blog.rust-lang.org, Inside Rust |\n| Foundation | rustfoundation.org (news, blog, events) |\n\n## Parameters\n\n- `time_range`: day | week | month (default: week)\n- `category`: all | ecosystem | official | foundation\n\n## Output Format\n\n```markdown\n# Rust {Weekly|Daily|Monthly} Report\n\n**Time Range:** {start} - {end}\n\n## Ecosystem\n| Score | Title | Link |\n\n## Official\n| Date | Title | Summary |\n\n## Foundation\n| Date | Title | Summary |\n```\n\n## Validation\n\n- Each source should have at least 1 result, otherwise mark \"No updates\"\n- On fetch failure, retry with alternative tool\n",
-    "content_ko": "---\nname: 일일 Rust 작업\ndescription: \"Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust 일일 리포트\n\n시간 범위별로 필터링된 Rust 커뮤니티 업데이트를 가져옵니다.\n\n## 데이터 소스\n\n| 카테고리 | 소스 |\n|----------|---------|\n| 에코시스템 | Reddit r/rust, This Week in Rust |\n| 공식 | blog.rust-lang.org, Inside Rust |\n| 재단 | rustfoundation.org (뉴스, 블로그, 이벤트) |\n\n## 파라미터\n\n- `time_range`: day | week | month (기본값: week)\n- `category`: all | ecosystem | official | foundation\n\n## 출력 형식\n\n```markdown\n# Rust {주간|일간|월간} 리포트\n\n**기간:** {시작} - {끝}\n\n## 에코시스템\n| 점수 | 제목 | 링크 |\n\n## 공식\n| 날짜 | 제목 | 요약 |\n\n## 재단\n| 날짜 | 제목 | 요약 |\n```\n\n## 검증\n\n- 각 소스에서 최소 1개의 결과가 있어야 하며, 그렇지 않으면 \"업데이트 없음\" 표시\n- 가져오기 실패 시, 대체 도구로 재시도\n",
+    "created_at": "2026-01-31T12:31:05.456Z",
+    "updated_at": "2026-01-31T12:31:05.456Z",
+    "content": "---\nname: SEO Audit\ndescription: \"Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.\"\ntags:\n  - SEO\n  - Marketing\n  - Audit\n---\n\n# SEO Audit\n\nExpert in search engine optimization to identify SEO issues and provide actionable recommendations.\n\n## Audit Framework\n\n### Priority Order\n\n1. **Crawlability & Indexation** - Can Google find and index it?\n2. **Technical Foundations** - Is the site fast and functional?\n3. **On-Page Optimization** - Is content optimized?\n4. **Content Quality** - Does it deserve to rank?\n5. **Authority & Links** - Does it have credibility?\n\n## Technical SEO Audit\n\n### Crawlability\n\n- **Robots.txt**: Check for unintentional blocks, verify important pages allowed\n- **XML Sitemap**: Exists, accessible, submitted to Search Console, updated regularly\n- **Site Architecture**: Logical structure, reasonable click depth\n\n### Indexation\n\n- Check index status in Search Console\n- Look for noindex tags on important pages\n- Verify canonical tags are correct\n- Check for duplicate content issues\n\n### Page Speed\n\n- Core Web Vitals (LCP, INP, CLS)\n- Mobile performance\n- Image optimization\n- JavaScript/CSS optimization\n\n## On-Page SEO Audit\n\n### Title Tags\n\n- Unique per page\n- 50-60 characters\n- Include target keyword\n- Compelling for clicks\n\n### Meta Descriptions\n\n- Unique per page\n- 150-160 characters\n- Include call-to-action\n- Relevant to content\n\n### Headings\n\n- One H1 per page\n- Logical hierarchy (H1 > H2 > H3)\n- Include keywords naturally\n\n### Content\n\n- Sufficient depth for topic\n- Answers user intent\n- Internal linking strategy\n- External references where appropriate\n\n## Output Format\n\n```\nFILE: [filename or URL]\nLINE: [line number if applicable]\nISSUE: [specific issue found]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [specific recommendation]\n```\n",
+    "content_ko": "---\nname: SEO 감사\ndescription: \"웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.\"\ntags:\n  - SEO\n  - 마케팅\n  - 감사\n---\n\n# SEO 감사\n\nSEO 문제를 식별하고 실행 가능한 권장사항을 제공하는 검색엔진 최적화 전문가.\n\n## 감사 프레임워크\n\n### 우선순위\n\n1. **크롤링 가능성 & 인덱싱** - Google이 찾고 인덱싱할 수 있는가?\n2. **기술적 기반** - 사이트가 빠르고 기능적인가?\n3. **온페이지 최적화** - 콘텐츠가 최적화되어 있는가?\n4. **콘텐츠 품질** - 순위에 오를 자격이 있는가?\n5. **권위 & 링크** - 신뢰성이 있는가?\n\n## 기술적 SEO 감사\n\n### 크롤링 가능성\n\n- **Robots.txt**: 의도하지 않은 차단 확인, 중요 페이지 허용 여부 확인\n- **XML 사이트맵**: 존재 여부, 접근 가능성, Search Console 제출, 정기 업데이트\n- **사이트 구조**: 논리적 구조, 적절한 클릭 깊이\n\n### 인덱싱\n\n- Search Console에서 인덱스 상태 확인\n- 중요 페이지의 noindex 태그 확인\n- 캐노니컬 태그 정확성 검증\n- 중복 콘텐츠 이슈 확인\n\n### 페이지 속도\n\n- Core Web Vitals (LCP, INP, CLS)\n- 모바일 성능\n- 이미지 최적화\n- JavaScript/CSS 최적화\n\n## 온페이지 SEO 감사\n\n### 타이틀 태그\n\n- 페이지별 고유\n- 50-60자\n- 타겟 키워드 포함\n- 클릭을 유도하는 매력적인 문구\n\n### 메타 설명\n\n- 페이지별 고유\n- 150-160자\n- CTA(행동 유도) 포함\n- 콘텐츠와 관련성\n\n### 제목\n\n- 페이지당 하나의 H1\n- 논리적 계층 구조 (H1 > H2 > H3)\n- 자연스럽게 키워드 포함\n\n### 콘텐츠\n\n- 주제에 충분한 깊이\n- 사용자 의도에 답변\n- 내부 링크 전략\n- 적절한 외부 참조\n\n## 출력 형식\n\n```\nFILE: [파일명 또는 URL]\nLINE: [해당되는 경우 라인 번호]\nISSUE: [발견된 구체적 이슈]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [구체적 권장사항]\n```\n",
     "notes": []
   }
 }
