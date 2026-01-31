@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 94,
-    "slug": "react-native-skills",
-    "title": "React Native Skills",
-    "title_ko": "React Native 스킬",
-    "description": "React Native and Expo best practices for building performant mobile apps. Covers list performance, animations, navigation, and UI patterns.",
-    "description_ko": "React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.",
-    "source_url": "https://github.com/vercel-labs/agent-skills",
-    "repo_url": "https://github.com/vercel-labs/agent-skills",
-    "author": "Vercel",
+    "slug": "azure-role-selector",
+    "title": "azure-role-selector",
+    "title_ko": "Azure 역할 선택기",
+    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
+    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 18147,
+    "stars": 2000,
     "tags": [
-      "React Native",
-      "Expo",
-      "모바일"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: React Native Skills\ndescription: \"React Native and Expo best practices for building performant mobile apps. Covers list performance, animations, navigation, and UI patterns.\"\ntags:\n  - React Native\n  - Expo\n  - Mobile\n---\n\n# React Native Skills\n\nComprehensive best practices for React Native and Expo applications.\n\n## When to Apply\n\n- Building React Native or Expo apps\n- Optimizing list and scroll performance\n- Implementing animations with Reanimated\n- Working with images and media\n- Configuring native modules or fonts\n- Structuring monorepo projects with native dependencies\n\n## Rule Categories by Priority\n\n| Priority | Category         | Impact   | Prefix               |\n| -------- | ---------------- | -------- | -------------------- |\n| 1        | List Performance | CRITICAL | `list-performance-`  |\n| 2        | Animation        | HIGH     | `animation-`         |\n| 3        | Navigation       | HIGH     | `navigation-`        |\n| 4        | UI Patterns      | HIGH     | `ui-`                |\n| 5        | State Management | MEDIUM   | `react-state-`       |\n| 6        | Rendering        | MEDIUM   | `rendering-`         |\n| 7        | Monorepo         | MEDIUM   | `monorepo-`          |\n| 8        | Configuration    | LOW      | `fonts-`, `imports-` |\n\n## Quick Reference\n\n### 1. List Performance (CRITICAL)\n\n- `list-performance-virtualize` - Use FlashList for large lists\n- `list-performance-item-memo` - Memoize list item components\n- `list-performance-callbacks` - Stabilize callback references\n- `list-performance-inline-objects` - Avoid inline style objects\n\n### 2. Animation (HIGH)\n\n- `animation-gpu-properties` - Animate only transform and opacity\n- `animation-derived-value` - Use useDerivedValue for computed animations\n- `animation-gesture-detector-press` - Use Gesture.Tap instead of Pressable\n\n### 3. Navigation (HIGH)\n\n- `navigation-native-navigators` - Use native stack and native tabs over JS navigators\n\n### 4. UI Patterns (HIGH)\n\n- `ui-expo-image` - Use expo-image for all images\n- `ui-pressable` - Use Pressable over TouchableOpacity\n- `ui-native-modals` - Use native modals when possible\n- `ui-styling` - Use StyleSheet.create or Nativewind\n\n### 5. State Management (MEDIUM)\n\n- `react-state-minimize` - Minimize state subscriptions\n- `react-state-dispatcher` - Use dispatcher pattern for callbacks\n- `react-compiler-destructure-functions` - Destructure for React Compiler\n\n### 6. Rendering (MEDIUM)\n\n- `rendering-text-in-text-component` - Wrap text in Text components\n- `rendering-no-falsy-and` - Avoid falsy && for conditional rendering\n\n### 7. Monorepo (MEDIUM)\n\n- `monorepo-native-deps-in-app` - Keep native dependencies in app package\n- `monorepo-single-dependency-versions` - Use single versions across packages\n\n### 8. Configuration (LOW)\n\n- `fonts-config-plugin` - Use config plugins for custom fonts\n- `imports-design-system-folder` - Organize design system imports\n\nEach rule file contains incorrect/correct code examples with explanations.\n",
-    "content_ko": "---\nname: React Native 스킬\ndescription: \"React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인.\"\ntags:\n  - React Native\n  - Expo\n  - 모바일\n---\n\n# React Native 스킬 가이드\n\nReact Native 및 Expo 애플리케이션을 위한 개발 모범 사례입니다.\n\n## 주요 카테고리\n\n영향도별 가이드라인:\n\n1. **리스트 성능** (Critical) - FlashList 가상화, 리스트 아이템 메모이제이션, 콜백 안정화\n2. **애니메이션** (High) - GPU 가속 속성 및 제스처 핸들링\n3. **네비게이션** (High) - JavaScript 대안보다 네이티브 스택 네비게이터 권장\n4. **UI 패턴** (High) - expo-image, 네이티브 모달, Pressable 컴포넌트 활용\n5. **상태 관리** (Medium) - 구독 최적화 및 React Compiler 호환성\n6. **렌더링** (Medium) - 텍스트 래핑 및 조건부 렌더링 패턴\n7. **모노레포** (Medium) - 패키지 간 의존성 구성\n8. **설정** (Low) - 폰트 및 import 구성\n\n## 리소스 구조\n\n각 규칙에는 설명, 잘못된/올바른 코드 예제, 컨텍스트 참조가 포함되어 있습니다.\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
+    "content_ko": "---\nname: Azure 역할 선택기\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
     "notes": []
   }
 }

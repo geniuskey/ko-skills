@@ -2,7 +2,7 @@
   "data": [
     {
       "name": "문서",
-      "count": 13
+      "count": 11
     },
     {
       "name": "Git",
@@ -21,16 +21,16 @@
       "count": 8
     },
     {
-      "name": "Frontend",
-      "count": 8
-    },
-    {
       "name": "코드리뷰",
       "count": 8
     },
     {
       "name": "디자인",
       "count": 8
+    },
+    {
+      "name": "Frontend",
+      "count": 7
     },
     {
       "name": "JavaScript",
@@ -41,10 +41,6 @@
       "count": 5
     },
     {
-      "name": "검색",
-      "count": 4
-    },
-    {
       "name": "Next.js",
       "count": 4
     },
@@ -53,7 +49,11 @@
       "count": 4
     },
     {
-      "name": "Web",
+      "name": "검색",
+      "count": 4
+    },
+    {
+      "name": "자동화",
       "count": 4
     },
     {
@@ -61,11 +61,11 @@
       "count": 4
     },
     {
-      "name": "Azure",
+      "name": "Vue",
       "count": 4
     },
     {
-      "name": "Vue",
+      "name": "Azure",
       "count": 4
     },
     {
@@ -73,15 +73,19 @@
       "count": 3
     },
     {
-      "name": "자동화",
-      "count": 3
-    },
-    {
       "name": "생성",
       "count": 3
     },
     {
-      "name": "계획",
+      "name": "Web",
+      "count": 3
+    },
+    {
+      "name": "CSS",
+      "count": 3
+    },
+    {
+      "name": "Python",
       "count": 3
     },
     {
@@ -89,11 +93,15 @@
       "count": 3
     },
     {
-      "name": "VSCode",
+      "name": "계획",
       "count": 3
     },
     {
       "name": "Vite",
+      "count": 3
+    },
+    {
+      "name": "VSCode",
       "count": 3
     },
     {
@@ -105,7 +113,19 @@
       "count": 2
     },
     {
+      "name": "아트",
+      "count": 2
+    },
+    {
+      "name": "Office",
+      "count": 2
+    },
+    {
       "name": "AI",
+      "count": 2
+    },
+    {
+      "name": "프레젠테이션",
       "count": 2
     },
     {
@@ -121,6 +141,10 @@
       "count": 2
     },
     {
+      "name": "모니터링",
+      "count": 2
+    },
+    {
       "name": "TypeScript",
       "count": 2
     },
@@ -129,23 +153,7 @@
       "count": 2
     },
     {
-      "name": "모니터링",
-      "count": 2
-    },
-    {
-      "name": "에이전트",
-      "count": 2
-    },
-    {
       "name": "다국어",
-      "count": 2
-    },
-    {
-      "name": "Python",
-      "count": 2
-    },
-    {
-      "name": "워크플로우",
       "count": 2
     },
     {
@@ -153,7 +161,7 @@
       "count": 2
     },
     {
-      "name": "Rust",
+      "name": "UI",
       "count": 2
     },
     {
@@ -161,19 +169,15 @@
       "count": 2
     },
     {
-      "name": "UI",
-      "count": 2
-    },
-    {
       "name": "성능",
       "count": 2
     },
     {
-      "name": "Tailwind",
+      "name": "워크플로우",
       "count": 2
     },
     {
-      "name": "CSS",
+      "name": "Tailwind",
       "count": 2
     },
     {
@@ -185,7 +189,19 @@
       "count": 2
     },
     {
+      "name": "에이전트",
+      "count": 2
+    },
+    {
+      "name": "Rust",
+      "count": 2
+    },
+    {
       "name": "프롬프트",
+      "count": 1
+    },
+    {
+      "name": "Electron",
       "count": 1
     },
     {
@@ -201,15 +217,7 @@
       "count": 1
     },
     {
-      "name": "Electron",
-      "count": 1
-    },
-    {
       "name": "Bun",
-      "count": 1
-    },
-    {
-      "name": "브라우저",
       "count": 1
     },
     {
@@ -229,7 +237,7 @@
       "count": 1
     },
     {
-      "name": "아트",
+      "name": "Claude",
       "count": 1
     },
     {
@@ -241,7 +249,15 @@
       "count": 1
     },
     {
-      "name": "Canvas",
+      "name": "Playwright",
+      "count": 1
+    },
+    {
+      "name": "QA",
+      "count": 1
+    },
+    {
+      "name": "비주얼",
       "count": 1
     },
     {
@@ -249,7 +265,27 @@
       "count": 1
     },
     {
+      "name": "프론트엔드",
+      "count": 1
+    },
+    {
+      "name": "UI/UX",
+      "count": 1
+    },
+    {
+      "name": "Word",
+      "count": 1
+    },
+    {
       "name": "Excel",
+      "count": 1
+    },
+    {
+      "name": "스프레드시트",
+      "count": 1
+    },
+    {
+      "name": "데이터",
       "count": 1
     },
     {
@@ -266,10 +302,6 @@
     },
     {
       "name": "Slack",
-      "count": 1
-    },
-    {
-      "name": "Word",
       "count": 1
     },
     {
@@ -297,50 +329,6 @@
       "count": 1
     },
     {
-      "name": "실행",
-      "count": 1
-    },
-    {
-      "name": "병렬처리",
-      "count": 1
-    },
-    {
-      "name": "브랜치",
-      "count": 1
-    },
-    {
-      "name": "브레인스토밍",
-      "count": 1
-    },
-    {
-      "name": "개발",
-      "count": 1
-    },
-    {
-      "name": "검증",
-      "count": 1
-    },
-    {
-      "name": "완료",
-      "count": 1
-    },
-    {
-      "name": "디버깅",
-      "count": 1
-    },
-    {
-      "name": "피드백",
-      "count": 1
-    },
-    {
-      "name": "TDD",
-      "count": 1
-    },
-    {
-      "name": "Worktree",
-      "count": 1
-    },
-    {
       "name": "CMS",
       "count": 1
     },
@@ -353,27 +341,11 @@
       "count": 1
     },
     {
+      "name": "브라우저",
+      "count": 1
+    },
+    {
       "name": "Nx",
-      "count": 1
-    },
-    {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "레퍼런스",
-      "count": 1
-    },
-    {
-      "name": "NuGet",
-      "count": 1
-    },
-    {
-      "name": "Snowflake",
-      "count": 1
-    },
-    {
-      "name": "확장",
       "count": 1
     },
     {
@@ -398,10 +370,6 @@
     },
     {
       "name": "배포",
-      "count": 1
-    },
-    {
-      "name": "페어프로그래밍",
       "count": 1
     },
     {
@@ -477,10 +445,6 @@
       "count": 1
     },
     {
-      "name": "프레젠테이션",
-      "count": 1
-    },
-    {
       "name": "Turborepo",
       "count": 1
     },
@@ -506,6 +470,74 @@
     },
     {
       "name": "Composition API",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "확장",
+      "count": 1
+    },
+    {
+      "name": "실행",
+      "count": 1
+    },
+    {
+      "name": "병렬처리",
+      "count": 1
+    },
+    {
+      "name": "브랜치",
+      "count": 1
+    },
+    {
+      "name": "브레인스토밍",
+      "count": 1
+    },
+    {
+      "name": "개발",
+      "count": 1
+    },
+    {
+      "name": "검증",
+      "count": 1
+    },
+    {
+      "name": "완료",
+      "count": 1
+    },
+    {
+      "name": "디버깅",
+      "count": 1
+    },
+    {
+      "name": "피드백",
+      "count": 1
+    },
+    {
+      "name": "TDD",
+      "count": 1
+    },
+    {
+      "name": "페어프로그래밍",
+      "count": 1
+    },
+    {
+      "name": "Worktree",
       "count": 1
     },
     {

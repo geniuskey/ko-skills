@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 73,
-    "slug": "remotion-web-renderer-test",
-    "title": "remotion-web-renderer-test",
-    "title_ko": "웹 렌더러 테스트",
-    "description": "Add a test case to the Remotion web renderer using visual snapshot testing",
-    "description_ko": "비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "copywriting",
+    "title": "Copywriting",
+    "title_ko": "카피라이팅",
+    "description": "Write compelling copy for marketing, landing pages, emails, and ads. Use when crafting headlines, CTAs, or persuasive content.",
+    "description_ko": "마케팅, 랜딩 페이지, 이메일, 광고를 위한 매력적인 카피 작성. 헤드라인, CTA, 설득력 있는 콘텐츠 제작 시 사용.",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "repo_url": "https://github.com/coreyhaines31/marketingskills",
+    "author": "Corey Haines",
     "license": "MIT",
-    "stars": 22000,
+    "stars": 5443,
     "tags": [
-      "테스트",
-      "비디오"
+      "카피라이팅",
+      "마케팅",
+      "콘텐츠"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: remotion-web-renderer-test\ndescription: Add a test case to the Remotion web renderer using visual snapshot testing\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Web Renderer Test\n\nThe web renderer is in `packages/web-renderer` and the test suite is in `packages/web-renderer/src/test`.\n\nIt uses visual snapshot testing using vitest. A test file can be executed using:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## Example Fixture\n\nEach test is powered by a fixture in `packages/web-renderer/src/test/fixtures`.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## Corresponding Test\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## Adding a New Test\n\n1. Add a new fixture in `packages/web-renderer/src/test/fixtures`\n2. **Important**: Add the fixture to `packages/web-renderer/src/test/Root.tsx` to add a way to preview it\n3. Add a new test in `packages/web-renderer/src/test`\n4. Run `bunx vitest src/test/video.test.tsx` to execute the test\n",
-    "content_ko": "---\nname: 웹 렌더러 테스트\ndescription: 비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 웹 렌더러 테스트\n\n웹 렌더러는 `packages/web-renderer`에 있고 테스트 스위트는 `packages/web-renderer/src/test`에 있습니다.\n\nvitest를 사용한 비주얼 스냅샷 테스팅을 사용합니다. 테스트 파일은 다음으로 실행:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## 예시 픽스처\n\n각 테스트는 `packages/web-renderer/src/test/fixtures`의 픽스처로 구동됩니다.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## 해당 테스트\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## 새 테스트 추가\n\n1. `packages/web-renderer/src/test/fixtures`에 새 픽스처 추가\n2. **중요**: 미리보기 방법을 추가하려면 `packages/web-renderer/src/test/Root.tsx`에 픽스처 추가\n3. `packages/web-renderer/src/test`에 새 테스트 추가\n4. `bunx vitest src/test/video.test.tsx`로 테스트 실행\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: Copywriting\ndescription: \"Write compelling copy for marketing, landing pages, emails, and ads. Use when crafting headlines, CTAs, or persuasive content.\"\ntags:\n  - Copywriting\n  - Marketing\n  - Content\n---\n\n# Copywriting\n\nExpert copywriter for creating compelling, conversion-focused content.\n\n## Core Principles\n\n### Clarity Over Cleverness\n\n- Clear beats clever every time\n- One idea per sentence\n- Simple words over jargon\n- Active voice preferred\n\n### Customer-Centric\n\n- Focus on benefits, not features\n- Use \"you\" more than \"we\"\n- Address objections proactively\n- Speak their language\n\n## Headline Formulas\n\n### Problem-Solution\n\n```\nTired of [problem]? [Solution] in [timeframe].\n```\n\n### Benefit-Driven\n\n```\n[Achieve result] without [common pain point]\n```\n\n### Social Proof\n\n```\nJoin [number] [customers] who [achieved result]\n```\n\n### Curiosity\n\n```\nThe [unexpected thing] about [topic] that [benefit]\n```\n\n## CTA Best Practices\n\n### Strong CTAs\n\n- Start with action verbs (Get, Start, Join, Discover)\n- Create urgency when appropriate\n- Be specific about what happens next\n- Reduce friction with reassurance\n\n### Examples\n\n- \"Get your free guide\"\n- \"Start your 14-day trial\"\n- \"Join 10,000+ subscribers\"\n- \"See pricing - no credit card required\"\n\n## Copy Structures\n\n### PAS (Problem-Agitate-Solution)\n\n1. **Problem**: Identify the pain\n2. **Agitate**: Make it feel urgent\n3. **Solution**: Present your answer\n\n### AIDA (Attention-Interest-Desire-Action)\n\n1. **Attention**: Hook with headline\n2. **Interest**: Explain the benefit\n3. **Desire**: Build emotional connection\n4. **Action**: Clear CTA\n\n### Before-After-Bridge\n\n1. **Before**: Current painful state\n2. **After**: Desired future state\n3. **Bridge**: How you get them there\n\n## Voice & Tone Guidelines\n\n- Match brand personality\n- Adapt to context (email vs landing page)\n- Consistent throughout\n- Authentic, not salesy\n",
+    "content_ko": "---\nname: 카피라이팅\ndescription: \"마케팅, 랜딩 페이지, 이메일, 광고를 위한 매력적인 카피 작성. 헤드라인, CTA, 설득력 있는 콘텐츠 제작 시 사용.\"\ntags:\n  - 카피라이팅\n  - 마케팅\n  - 콘텐츠\n---\n\n# 카피라이팅\n\n전환 중심의 매력적인 콘텐츠를 만드는 전문 카피라이터.\n\n## 핵심 원칙\n\n### 명확함이 영리함보다 우선\n\n- 명확한 것이 항상 영리한 것보다 나음\n- 문장당 하나의 아이디어\n- 전문용어보다 쉬운 단어\n- 능동태 선호\n\n### 고객 중심\n\n- 기능보다 혜택에 집중\n- \"저희\"보다 \"당신/고객님\" 더 많이 사용\n- 반대 의견을 사전에 해소\n- 고객의 언어로 말하기\n\n## 헤드라인 공식\n\n### 문제-해결\n\n```\n[문제]에 지치셨나요? [시간] 안에 [해결책].\n```\n\n### 혜택 중심\n\n```\n[흔한 고충] 없이 [결과 달성]\n```\n\n### 사회적 증거\n\n```\n[결과를 달성한] [숫자] 명의 [고객]과 함께하세요\n```\n\n### 호기심\n\n```\n[혜택]을 주는 [주제]에 대한 [예상치 못한 것]\n```\n\n## CTA 모범 사례\n\n### 강력한 CTA\n\n- 행동 동사로 시작 (받기, 시작하기, 참여하기, 발견하기)\n- 적절할 때 긴급성 생성\n- 다음에 일어날 일을 구체적으로 명시\n- 안심시키는 문구로 마찰 감소\n\n### 예시\n\n- \"무료 가이드 받기\"\n- \"14일 체험 시작하기\"\n- \"10,000명 이상의 구독자와 함께하기\"\n- \"가격 보기 - 신용카드 불필요\"\n\n## 카피 구조\n\n### PAS (문제-자극-해결)\n\n1. **문제**: 고통 식별\n2. **자극**: 긴급하게 느끼게 하기\n3. **해결**: 당신의 답 제시\n\n### AIDA (주목-관심-욕구-행동)\n\n1. **주목**: 헤드라인으로 후킹\n2. **관심**: 혜택 설명\n3. **욕구**: 감정적 연결 구축\n4. **행동**: 명확한 CTA\n\n### Before-After-Bridge\n\n1. **Before**: 현재의 고통스러운 상태\n2. **After**: 원하는 미래 상태\n3. **Bridge**: 그곳에 도달하는 방법\n\n## 보이스 & 톤 가이드라인\n\n- 브랜드 개성과 일치\n- 맥락에 맞게 조정 (이메일 vs 랜딩 페이지)\n- 전체적으로 일관성\n- 진정성 있게, 판매 위주가 아니게\n",
     "notes": []
   }
 }

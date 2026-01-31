@@ -1,96 +1,153 @@
 ---
-name: webapp-testing
-description: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.
-license: Complete terms in LICENSE.txt
+name: Web Application Testing
+description: "Toolkit for interacting with and testing local web applications using Playwright."
+tags:
+  - Testing
+  - Playwright
+  - Automation
+  - QA
+  - Python
 ---
 
 # Web Application Testing
 
-To test local web applications, write native Python Playwright scripts.
+Toolkit for testing local web applications through native Python Playwright scripts with server lifecycle management.
 
-**Helper Scripts Available**:
-- `scripts/with_server.py` - Manages server lifecycle (supports multiple servers)
+## Key Components
 
-**Always run scripts with `--help` first** to see usage. DO NOT read the source until you try running the script first and find that a customized solution is abslutely necessary. These scripts can be very large and thus pollute your context window. They exist to be called directly as black-box scripts rather than ingested into your context window.
+### Server Management
 
-## Decision Tree: Choosing Your Approach
+The `with_server.py` utility manages server startup and lifecycle:
 
-```
-User task → Is it static HTML?
-    ├─ Yes → Read HTML file directly to identify selectors
-    │         ├─ Success → Write Playwright script using selectors
-    │         └─ Fails/Incomplete → Treat as dynamic (below)
-    │
-    └─ No (dynamic webapp) → Is the server already running?
-        ├─ No → Run: python scripts/with_server.py --help
-        │        Then use the helper + write simplified Playwright script
-        │
-        └─ Yes → Reconnaissance-then-action:
-            1. Navigate and wait for networkidle
-            2. Take screenshot or inspect DOM
-            3. Identify selectors from rendered state
-            4. Execute actions with discovered selectors
-```
-
-## Example: Using with_server.py
-
-To start a server, run `--help` first, then use the helper:
-
-**Single server:**
 ```bash
-python scripts/with_server.py --server "npm run dev" --port 5173 -- python your_automation.py
-```
+# Single server
+python scripts/with_server.py \
+  --server "npm run dev" --port 3000 \
+  -- python your_test.py
 
-**Multiple servers (e.g., backend + frontend):**
-```bash
+# Multiple servers
 python scripts/with_server.py \
   --server "cd backend && python server.py" --port 3000 \
   --server "cd frontend && npm run dev" --port 5173 \
   -- python your_automation.py
 ```
 
-To create an automation script, include only Playwright logic (servers are managed automatically):
+## Core Workflow
+
+### Decision Tree Approach
+
+1. **Static HTML?** → Inspect directly
+2. **Dynamic App?** → Verify server status, then reconnaissance-then-action
+
+### For Dynamic Applications
+
+**CRITICAL: Wait for JS to execute**
+
 ```python
 from playwright.sync_api import sync_playwright
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(headless=True) # Always launch chromium in headless mode
+    browser = p.chromium.launch()
     page = browser.new_page()
-    page.goto('http://localhost:5173') # Server already running and ready
-    page.wait_for_load_state('networkidle') # CRITICAL: Wait for JS to execute
-    # ... your automation logic
+    page.goto("http://localhost:3000")
+    
+    # Wait for JavaScript to fully execute
+    page.wait_for_load_state('networkidle')
+    
+    # Now safe to inspect DOM
+    content = page.content()
     browser.close()
 ```
 
-## Reconnaissance-Then-Action Pattern
+## Test Patterns
 
-1. **Inspect rendered DOM**:
-   ```python
-   page.screenshot(path='/tmp/inspect.png', full_page=True)
-   content = page.content()
-   page.locator('button').all()
-   ```
+### Basic Page Testing
 
-2. **Identify selectors** from inspection results
+```python
+def test_homepage():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        page.goto("http://localhost:3000")
+        
+        # Check title
+        assert "My App" in page.title()
+        
+        # Check element exists
+        assert page.locator("h1").is_visible()
+        
+        browser.close()
+```
 
-3. **Execute actions** using discovered selectors
+### Form Interaction
 
-## Common Pitfall
+```python
+def test_login_form():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        page.goto("http://localhost:3000/login")
+        
+        # Fill form
+        page.fill('input[name="email"]', 'test@example.com')
+        page.fill('input[name="password"]', 'password123')
+        
+        # Submit
+        page.click('button[type="submit"]')
+        
+        # Wait for navigation
+        page.wait_for_url("**/dashboard")
+        
+        browser.close()
+```
 
-❌ **Don't** inspect the DOM before waiting for `networkidle` on dynamic apps
-✅ **Do** wait for `page.wait_for_load_state('networkidle')` before inspection
+### API Testing
+
+```python
+def test_api_endpoint():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        context = browser.new_context()
+        page = context.new_page()
+        
+        # Intercept API response
+        with page.expect_response("**/api/users") as response_info:
+            page.goto("http://localhost:3000/users")
+        
+        response = response_info.value
+        assert response.status == 200
+        
+        browser.close()
+```
+
+## Selector Best Practices
+
+**Prefer descriptive selectors:**
+
+```python
+# Good - semantic selectors
+page.click('text=Submit')
+page.click('role=button[name="Login"]')
+page.fill('#email-input', 'test@example.com')
+
+# Avoid - brittle selectors
+page.click('.btn-primary')  # Class might change
+page.click('div > div > button')  # Structure might change
+```
 
 ## Best Practices
 
-- **Use bundled scripts as black boxes** - To accomplish a task, consider whether one of the scripts available in `scripts/` can help. These scripts handle common, complex workflows reliably without cluttering the context window. Use `--help` to see usage, then invoke directly. 
-- Use `sync_playwright()` for synchronous scripts
-- Always close the browser when done
-- Use descriptive selectors: `text=`, `role=`, CSS selectors, or IDs
-- Add appropriate waits: `page.wait_for_selector()` or `page.wait_for_timeout()`
+1. **Always close browsers** after execution
+2. **Use `sync_playwright()`** for synchronous operations
+3. **Wait for network idle** before DOM inspection
+4. **Use descriptive selectors** (text=, role=, CSS, IDs)
+5. **Handle timeouts gracefully** with try/except
+6. **Capture screenshots** on failure for debugging
 
-## Reference Files
-
-- **examples/** - Examples showing common patterns:
-  - `element_discovery.py` - Discovering buttons, links, and inputs on a page
-  - `static_html_automation.py` - Using file:// URLs for local HTML
-  - `console_logging.py` - Capturing console logs during automation
+```python
+try:
+    page.click('button#submit', timeout=5000)
+except TimeoutError:
+    page.screenshot(path='error_screenshot.png')
+    raise
+```

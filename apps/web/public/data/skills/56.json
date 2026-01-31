@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 56,
-    "slug": "superpowers-writing-plans",
-    "title": "superpowers-writing-plans",
-    "title_ko": "계획 작성",
-    "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
-    "description_ko": "다단계 작업에 대한 스펙이나 요구사항이 있을 때, 코드 작업 전에 사용",
-    "source_url": "https://github.com/obra/superpowers",
-    "repo_url": "https://github.com/obra/superpowers",
-    "author": "Jesse Vincent",
+    "slug": "nx-run-generator",
+    "title": "nx-run-generator",
+    "title_ko": "생성기 실행",
+    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
+    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
+    "source_url": "https://github.com/nrwl/nx",
+    "repo_url": "https://github.com/nrwl/nx",
+    "author": "Nx",
     "license": "MIT",
-    "stars": 40864,
+    "stars": 25000,
     "tags": [
-      "계획",
-      "작성"
+      "빌드",
+      "Nx"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: superpowers-writing-plans\ndescription: Use when you have a spec or requirements for a multi-step task, before touching code\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Writing Plans\n\n## Overview\n\nWrite comprehensive implementation plans assuming the engineer has zero context for our codebase. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.\n\n**Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`\n\n## Bite-Sized Task Granularity\n\n**Each step is one action (2-5 minutes):**\n- \"Write the failing test\" - step\n- \"Run it to make sure it fails\" - step\n- \"Implement the minimal code to make the test pass\" - step\n- \"Run the tests and make sure they pass\" - step\n- \"Commit\" - step\n\n## Plan Document Header\n\n```markdown\n# [Feature Name] Implementation Plan\n\n**Goal:** [One sentence describing what this builds]\n\n**Architecture:** [2-3 sentences about approach]\n\n**Tech Stack:** [Key technologies/libraries]\n\n---\n```\n\n## Task Structure\n\n```markdown\n### Task N: [Component Name]\n\n**Files:**\n- Create: `exact/path/to/file.py`\n- Modify: `exact/path/to/existing.py:123-145`\n- Test: `tests/exact/path/to/test.py`\n\n**Step 1: Write the failing test**\n\n[Code block with test]\n\n**Step 2: Run test to verify it fails**\n\nRun: `pytest tests/path/test.py::test_name -v`\nExpected: FAIL with \"function not defined\"\n\n**Step 3: Write minimal implementation**\n\n[Code block with implementation]\n\n**Step 4: Run test to verify it passes**\n\n**Step 5: Commit**\n```\n\n## Remember\n- Exact file paths always\n- Complete code in plan (not \"add validation\")\n- Exact commands with expected output\n- DRY, YAGNI, TDD, frequent commits\n\n## Execution Handoff\n\nAfter saving the plan, offer execution choice:\n\n**1. Subagent-Driven (this session)** - Dispatch fresh subagent per task, review between tasks\n\n**2. Parallel Session (separate)** - Open new session with executing-plans, batch execution with checkpoints\n",
-    "content_ko": "---\nname: 계획 작성\ndescription: 다단계 작업에 대한 스펙이나 요구사항이 있을 때, 코드 작업 전에 사용\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 계획 작성\n\n## 개요\n\n엔지니어가 코드베이스에 대한 컨텍스트가 없다고 가정하고 포괄적인 구현 계획을 작성합니다. 알아야 할 모든 것을 문서화: 각 작업에서 건드릴 파일, 코드, 테스팅, 확인해야 할 문서, 테스트 방법. 전체 계획을 작은 작업으로 제공. DRY. YAGNI. TDD. 자주 커밋.\n\n**계획 저장:** `docs/plans/YYYY-MM-DD-<feature-name>.md`\n\n## 작은 작업 세분화\n\n**각 단계는 하나의 액션 (2-5분):**\n- \"실패하는 테스트 작성\" - 단계\n- \"실패하는지 확인하기 위해 실행\" - 단계\n- \"테스트를 통과시키는 최소 코드 구현\" - 단계\n- \"테스트를 실행하고 통과하는지 확인\" - 단계\n- \"커밋\" - 단계\n\n## 계획 문서 헤더\n\n```markdown\n# [기능 이름] 구현 계획\n\n**목표:** [이것이 무엇을 빌드하는지 한 문장으로 설명]\n\n**아키텍처:** [접근 방식에 대해 2-3문장]\n\n**기술 스택:** [주요 기술/라이브러리]\n\n---\n```\n\n## 작업 구조\n\n```markdown\n### 작업 N: [컴포넌트 이름]\n\n**파일:**\n- 생성: `정확한/경로/파일.py`\n- 수정: `정확한/경로/기존.py:123-145`\n- 테스트: `tests/정확한/경로/test.py`\n\n**단계 1: 실패하는 테스트 작성**\n\n[테스트가 있는 코드 블록]\n\n**단계 2: 실패하는지 확인하기 위해 테스트 실행**\n\n실행: `pytest tests/path/test.py::test_name -v`\n예상: \"function not defined\"으로 FAIL\n\n**단계 3: 최소 구현 작성**\n\n[구현이 있는 코드 블록]\n\n**단계 4: 통과하는지 확인하기 위해 테스트 실행**\n\n**단계 5: 커밋**\n```\n\n## 기억하세요\n- 항상 정확한 파일 경로\n- 계획에 완전한 코드 (\"유효성 검사 추가\" 아님)\n- 예상 출력과 함께 정확한 명령\n- DRY, YAGNI, TDD, 자주 커밋\n\n## 실행 핸드오프\n\n계획 저장 후 실행 선택 제공:\n\n**1. 서브에이전트 기반 (이 세션)** - 작업당 신선한 서브에이전트 디스패치, 작업 간 검토\n\n**2. 병렬 세션 (별도)** - executing-plans로 새 세션 열기, 체크포인트와 함께 배치 실행\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
+    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
     "notes": []
   }
 }

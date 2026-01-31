@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 98,
-    "slug": "planning-with-files",
-    "title": "Planning with Files",
-    "title_ko": "파일 기반 계획",
-    "description": "Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.",
-    "description_ko": "복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.",
-    "source_url": "https://github.com/OthmanAdi/planning-with-files",
-    "repo_url": "https://github.com/OthmanAdi/planning-with-files",
-    "author": "Othman Adi",
+    "slug": "microsoft-code-reference",
+    "title": "microsoft-code-reference",
+    "title_ko": "Microsoft 코드 레퍼런스",
+    "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
+    "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 11910,
+    "stars": 2000,
     "tags": [
-      "계획",
-      "워크플로우",
-      "프로젝트관리"
+      "VSCode",
+      "레퍼런스"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: Planning with Files\ndescription: \"Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.\"\ntags:\n  - Planning\n  - Workflow\n  - Project Management\n---\n\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## When to Use\n\n- Complex multi-step tasks\n- Research projects\n- Any task requiring >5 tool calls\n- Projects needing session recovery\n\n## Core Files\n\n### task_plan.md\n\nThe master plan with phases and tasks:\n\n```md\n# Task Plan\n\n## Objective\n[Clear statement of what we're building]\n\n## Phases\n\n### Phase 1: Setup\n- [ ] Task 1.1\n- [ ] Task 1.2\n\n### Phase 2: Implementation\n- [ ] Task 2.1\n- [ ] Task 2.2\n\n## Current Status\nPhase 1 in progress\n\n## Blockers\nNone\n```\n\n### findings.md\n\nResearch and discoveries:\n\n```md\n# Findings\n\n## Key Discoveries\n\n### [Topic 1]\n- Finding 1\n- Finding 2\n\n### [Topic 2]\n- Finding A\n- Finding B\n\n## Questions to Resolve\n- Question 1?\n- Question 2?\n```\n\n### progress.md\n\nSession log and progress:\n\n```md\n# Progress Log\n\n## Session [Date]\n\n### Completed\n- Task 1.1 ✓\n- Task 1.2 ✓\n\n### In Progress\n- Task 2.1\n\n### Notes\n- Important observation\n```\n\n## Workflow\n\n1. **Start**: Create task_plan.md with phases\n2. **Research**: Log discoveries in findings.md\n3. **Execute**: Update progress.md as you work\n4. **Complete**: Check off tasks in task_plan.md\n\n## Session Recovery\n\nAfter `/clear` or new session:\n1. Read existing planning files\n2. Check git diff for unsynced changes\n3. Update planning files\n4. Continue from last state\n\n## Best Practices\n\n- Update task_plan.md status after each phase\n- Log all important findings immediately\n- Keep progress.md current for recovery\n- Use clear task descriptions\n",
-    "content_ko": "---\nname: 파일 기반 계획\ndescription: \"복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.\"\ntags:\n  - 계획\n  - 워크플로우\n  - 프로젝트관리\n---\n\n# 파일 기반 계획\n\nManus처럼 작업하기: 영구적인 마크다운 파일을 \"디스크 위의 작업 메모리\"로 사용합니다.\n\n## 사용 시점\n\n- 복잡한 멀티 스텝 작업\n- 리서치 프로젝트\n- 5회 이상의 도구 호출이 필요한 작업\n- 세션 복구가 필요한 프로젝트\n\n## 핵심 파일\n\n### task_plan.md\n\n단계와 작업이 포함된 마스터 계획:\n\n```md\n# 작업 계획\n\n## 목표\n[무엇을 만들지 명확한 설명]\n\n## 단계\n\n### 1단계: 설정\n- [ ] 작업 1.1\n- [ ] 작업 1.2\n\n### 2단계: 구현\n- [ ] 작업 2.1\n- [ ] 작업 2.2\n\n## 현재 상태\n1단계 진행 중\n\n## 차단 요소\n없음\n```\n\n### findings.md\n\n리서치와 발견:\n\n```md\n# 발견 사항\n\n## 주요 발견\n\n### [주제 1]\n- 발견 1\n- 발견 2\n\n### [주제 2]\n- 발견 A\n- 발견 B\n\n## 해결할 질문\n- 질문 1?\n- 질문 2?\n```\n\n### progress.md\n\n세션 로그와 진행 상황:\n\n```md\n# 진행 로그\n\n## 세션 [날짜]\n\n### 완료됨\n- 작업 1.1 ✓\n- 작업 1.2 ✓\n\n### 진행 중\n- 작업 2.1\n\n### 메모\n- 중요한 관찰\n```\n\n## 워크플로우\n\n1. **시작**: 단계가 포함된 task_plan.md 생성\n2. **리서치**: findings.md에 발견 사항 기록\n3. **실행**: 작업하면서 progress.md 업데이트\n4. **완료**: task_plan.md에서 작업 체크\n\n## 세션 복구\n\n`/clear` 또는 새 세션 후:\n1. 기존 계획 파일 읽기\n2. git diff로 동기화되지 않은 변경 확인\n3. 계획 파일 업데이트\n4. 마지막 상태에서 계속\n\n## 모범 사례\n\n- 각 단계 후 task_plan.md 상태 업데이트\n- 중요한 발견 사항 즉시 기록\n- 복구를 위해 progress.md 최신 유지\n- 명확한 작업 설명 사용\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: microsoft-code-reference\ndescription: \"Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\"\ncompatibility: Requires Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft Code Reference\n\nThis MCP skill enables developers to access official Microsoft API documentation, code samples, and SDK references. It's designed to prevent hallucinated methods and verify correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\n\n## Key Capabilities\n\nThe skill provides three main tools:\n\n- **`microsoft_docs_search`**: Locate API methods, classes, and packages with namespace precision\n- **`microsoft_code_sample_search`**: Retrieve official working code examples across multiple languages (C#, Python, JavaScript)\n- **`microsoft_docs_fetch`**: Access complete API reference pages for detailed signatures and overloads\n\n## Primary Use Cases\n\nVerify Microsoft SDK code when:\n- Method name seems \"too convenient\"\n- You're mixing SDK versions\n- The skill catches common issues like deprecated patterns and incorrect method signatures\n\n## Validation Approach\n\nThe recommended workflow involves three steps:\n1. Confirm the method exists\n2. Fetch full details if needed\n3. Find a working sample\n\nThis prevents errors from outdated patterns and ensures code matches current SDK specifications.\n\n## Requirements\n\n- Microsoft Learn MCP Server\n- Operates across Azure services, .NET frameworks, and Microsoft Graph APIs\n",
+    "content_ko": "---\nname: Microsoft 코드 레퍼런스\ndescription: \"공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.\"\ncompatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft 코드 참조\n\n이 MCP 스킬은 개발자가 공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근할 수 있게 합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증하도록 설계되었습니다.\n\n## 주요 기능\n\n이 스킬은 세 가지 주요 도구를 제공합니다:\n\n- **`microsoft_docs_search`**: 네임스페이스 정밀도로 API 메서드, 클래스 및 패키지 찾기\n- **`microsoft_code_sample_search`**: 여러 언어(C#, Python, JavaScript)에서 공식 작동 코드 예제 검색\n- **`microsoft_docs_fetch`**: 자세한 시그니처 및 오버로드를 위한 전체 API 참조 페이지 접근\n\n## 주요 사용 사례\n\n다음과 같은 경우 Microsoft SDK 코드를 검증합니다:\n- 메서드 이름이 \"너무 편리해\" 보일 때\n- SDK 버전을 혼합하고 있을 때\n- 이 스킬은 더 이상 사용되지 않는 패턴 및 잘못된 메서드 시그니처와 같은 일반적인 문제를 포착합니다\n\n## 검증 접근 방식\n\n권장 워크플로우는 세 단계로 구성됩니다:\n1. 메서드가 존재하는지 확인\n2. 필요한 경우 전체 세부 정보 가져오기\n3. 작동하는 샘플 찾기\n\n이는 오래된 패턴으로 인한 오류를 방지하고 코드가 현재 SDK 사양과 일치하도록 보장합니다.\n\n## 요구 사항\n\n- Microsoft Learn MCP Server\n- Azure 서비스, .NET 프레임워크 및 Microsoft Graph API에서 작동\n",
     "notes": []
   }
 }

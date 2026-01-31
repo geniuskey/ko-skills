@@ -1,484 +1,167 @@
 ---
-name: PowerPoint 처리
-description: "프레젠테이션 생성, 편집 및 분석. Claude가 프레젠테이션(.pptx 파일)으로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 프레젠테이션 생성, (2) 콘텐츠 수정 또는 편집, (3) 레이아웃 작업, (4) 주석 또는 발표자 노트 추가, 또는 기타 프레젠테이션 작업"
-license: 전체 약관은 LICENSE.txt 참조
+name: PowerPoint 프레젠테이션 처리
+description: "전문적인 디자인과 서식으로 PowerPoint 프레젠테이션 생성, 편집, 분석."
+tags:
+  - PowerPoint
+  - 프레젠테이션
+  - Office
+  - 디자인
+  - Python
 ---
 
-# PPTX 생성, 편집 및 분석
+# PowerPoint 프레젠테이션 처리
 
-## 개요
+PowerPoint 프레젠테이션(.pptx) 파일 생성, 편집, 분석.
 
-사용자가 .pptx 파일을 생성, 편집 또는 분석해 달라고 요청할 수 있습니다. .pptx 파일은 본질적으로 읽거나 편집할 수 있는 XML 파일과 기타 리소스를 포함하는 ZIP 아카이브입니다. 각 작업에 따라 사용할 수 있는 도구와 워크플로우가 다릅니다.
+## 기능
 
-## 콘텐츠 읽기 및 분석
+| 작업 | 접근법 |
+|-----------|----------|
+| 텍스트 읽기 | 마크다운 변환 |
+| 구조 읽기 | 원시 OOXML |
+| 처음부터 생성 | HTML-to-PowerPoint |
+| 템플릿 사용 | 슬라이드 조작 |
+| 기존 편집 | OOXML 편집 |
 
-### 텍스트 추출
-프레젠테이션의 텍스트 내용만 읽으면 되는 경우 문서를 마크다운으로 변환해야 합니다:
+## 프레젠테이션 생성
 
-```bash
-# 문서를 마크다운으로 변환
-python -m markitdown path-to-file.pptx
+### 처음부터 (HTML-to-PowerPoint)
+
+1. 적절한 크기로 HTML 슬라이드 생성
+2. JavaScript로 PowerPoint 변환
+3. 썸네일 그리드로 레이아웃 검증
+
+```html
+<div class="slide" style="width: 1280px; height: 720px;">
+  <h1>제목 슬라이드</h1>
+  <p>부제목</p>
+</div>
 ```
 
-### Raw XML 접근
-다음 기능에는 raw XML 접근이 필요합니다: 주석, 발표자 노트, 슬라이드 레이아웃, 애니메이션, 디자인 요소, 복잡한 서식. 이러한 기능에 대해서는 프레젠테이션의 압축을 풀고 raw XML 내용을 읽어야 합니다.
+### python-pptx 사용
 
-#### 파일 압축 풀기
-`python ooxml/scripts/unpack.py <office_file> <output_dir>`
+```python
+from pptx import Presentation
+from pptx.util import Inches, Pt
+from pptx.enum.text import PP_ALIGN
 
-**참고**: unpack.py 스크립트는 프로젝트 루트 기준 `skills/pptx/ooxml/scripts/unpack.py`에 있습니다. 이 경로에 스크립트가 없으면 `find . -name "unpack.py"`를 사용하여 찾으세요.
+prs = Presentation()
 
-#### 주요 파일 구조
-* `ppt/presentation.xml` - 주요 프레젠테이션 메타데이터 및 슬라이드 참조
-* `ppt/slides/slide{N}.xml` - 개별 슬라이드 내용 (slide1.xml, slide2.xml 등)
-* `ppt/notesSlides/notesSlide{N}.xml` - 각 슬라이드의 발표자 노트
-* `ppt/comments/modernComment_*.xml` - 특정 슬라이드의 주석
-* `ppt/slideLayouts/` - 슬라이드용 레이아웃 템플릿
-* `ppt/slideMasters/` - 마스터 슬라이드 템플릿
-* `ppt/theme/` - 테마 및 스타일링 정보
-* `ppt/media/` - 이미지 및 기타 미디어 파일
+# 제목 슬라이드
+slide_layout = prs.slide_layouts[0]
+slide = prs.slides.add_slide(slide_layout)
+title = slide.shapes.title
+subtitle = slide.placeholders[1]
 
-#### 타이포그래피 및 색상 추출
-**모방할 예시 디자인이 주어진 경우**: 항상 아래 방법을 사용하여 프레젠테이션의 타이포그래피와 색상을 먼저 분석하세요:
-1. **테마 파일 읽기**: 색상(`<a:clrScheme>`) 및 폰트(`<a:fontScheme>`)를 위해 `ppt/theme/theme1.xml` 확인
-2. **슬라이드 콘텐츠 샘플링**: 실제 폰트 사용(`<a:rPr>`) 및 색상을 위해 `ppt/slides/slide1.xml` 검토
-3. **패턴 검색**: 모든 XML 파일에서 색상(`<a:solidFill>`, `<a:srgbClr>`) 및 폰트 참조를 찾기 위해 grep 사용
+title.text = "프레젠테이션 제목"
+subtitle.text = "발표자 이름"
 
-## **템플릿 없이** 새 PowerPoint 프레젠테이션 만들기
+# 내용 슬라이드
+slide_layout = prs.slide_layouts[1]
+slide = prs.slides.add_slide(slide_layout)
+title = slide.shapes.title
+body = slide.placeholders[1]
 
-처음부터 새 PowerPoint 프레젠테이션을 만들 때는 **html2pptx** 워크플로우를 사용하여 정확한 위치 지정으로 HTML 슬라이드를 PowerPoint로 변환하세요.
+title.text = "핵심 포인트"
+tf = body.text_frame
+tf.text = "첫 번째 포인트"
+p = tf.add_paragraph()
+p.text = "두 번째 포인트"
+p.level = 1
 
-### 디자인 원칙
-
-**중요**: 프레젠테이션을 만들기 전에 콘텐츠를 분석하고 적절한 디자인 요소를 선택하세요:
-1. **주제 고려**: 이 프레젠테이션은 무엇에 관한 것인가요? 어떤 톤, 산업 또는 분위기를 암시하나요?
-2. **브랜딩 확인**: 사용자가 회사/조직을 언급하면 그들의 브랜드 색상과 아이덴티티 고려
-3. **콘텐츠에 팔레트 맞추기**: 주제를 반영하는 색상 선택
-4. **접근 방식 명시**: 코드 작성 전에 디자인 선택 설명
-
-**요구사항**:
-- ✅ 코드 작성 전에 콘텐츠 기반 디자인 접근 방식 명시
-- ✅ 웹 안전 폰트만 사용: Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Impact
-- ✅ 크기, 굵기, 색상을 통해 명확한 시각적 계층 생성
-- ✅ 가독성 보장: 강한 대비, 적절한 크기의 텍스트, 깔끔한 정렬
-- ✅ 일관성 유지: 슬라이드 전체에 패턴, 간격, 시각적 언어 반복
-
-#### 색상 팔레트 선택
-
-**창의적으로 색상 선택**:
-- **기본값을 넘어 생각**: 이 특정 주제에 진정으로 맞는 색상은 무엇인가요? 자동 조종 선택을 피하세요.
-- **여러 각도 고려**: 주제, 산업, 분위기, 에너지 수준, 대상 청중, 브랜드 아이덴티티(언급된 경우)
-- **모험적으로**: 예상치 못한 조합 시도 - 헬스케어 프레젠테이션이 녹색일 필요 없고, 금융이 네이비일 필요 없음
-- **팔레트 구축**: 함께 작동하는 3-5개 색상 선택 (지배적 색상 + 보조 톤 + 악센트)
-- **대비 보장**: 텍스트는 배경에서 명확하게 읽을 수 있어야 함
-
-**예시 색상 팔레트** (창의성을 자극하는 데 사용 - 하나 선택하거나 적응하거나 직접 만들기):
-
-1. **클래식 블루**: 딥 네이비(#1C2833), 슬레이트 그레이(#2E4053), 실버(#AAB7B8), 오프화이트(#F4F6F6)
-2. **틸 & 코랄**: 틸(#5EA8A7), 딥 틸(#277884), 코랄(#FE4447), 화이트(#FFFFFF)
-3. **볼드 레드**: 레드(#C0392B), 브라이트 레드(#E74C3C), 오렌지(#F39C12), 옐로우(#F1C40F), 그린(#2ECC71)
-4. **웜 블러시**: 모브(#A49393), 블러시(#EED6D3), 로즈(#E8B4B8), 크림(#FAF7F2)
-5. **버건디 럭셔리**: 버건디(#5D1D2E), 크림슨(#951233), 러스트(#C15937), 골드(#997929)
-6. **딥 퍼플 & 에메랄드**: 퍼플(#B165FB), 다크 블루(#181B24), 에메랄드(#40695B), 화이트(#FFFFFF)
-7. **크림 & 포레스트 그린**: 크림(#FFE1C7), 포레스트 그린(#40695B), 화이트(#FCFCFC)
-8. **핑크 & 퍼플**: 핑크(#F8275B), 코랄(#FF574A), 로즈(#FF737D), 퍼플(#3D2F68)
-9. **라임 & 플럼**: 라임(#C5DE82), 플럼(#7C3A5F), 코랄(#FD8C6E), 블루그레이(#98ACB5)
-10. **블랙 & 골드**: 골드(#BF9A4A), 블랙(#000000), 크림(#F4F6F6)
-11. **세이지 & 테라코타**: 세이지(#87A96B), 테라코타(#E07A5F), 크림(#F4F1DE), 차콜(#2C2C2C)
-12. **차콜 & 레드**: 차콜(#292929), 레드(#E33737), 라이트 그레이(#CCCBCB)
-13. **비비드 오렌지**: 오렌지(#F96D00), 라이트 그레이(#F2F2F2), 차콜(#222831)
-14. **포레스트 그린**: 블랙(#191A19), 그린(#4E9F3D), 다크 그린(#1E5128), 화이트(#FFFFFF)
-15. **레트로 레인보우**: 퍼플(#722880), 핑크(#D72D51), 오렌지(#EB5C18), 앰버(#F08800), 골드(#DEB600)
-16. **빈티지 어시**: 머스타드(#E3B448), 세이지(#CBD18F), 포레스트 그린(#3A6B35), 크림(#F4F1DE)
-17. **코스탈 로즈**: 올드 로즈(#AD7670), 비버(#B49886), 에그셸(#F3ECDC), 애쉬 그레이(#BFD5BE)
-18. **오렌지 & 터쿼이즈**: 라이트 오렌지(#FC993E), 그레이시 터쿼이즈(#667C6F), 화이트(#FCFCFC)
-
-#### 시각적 디테일 옵션
-
-**기하학적 패턴**:
-- 수평 대신 대각선 섹션 구분선
-- 비대칭 열 너비 (30/70, 40/60, 25/75)
-- 90° 또는 270°로 회전된 텍스트 헤더
-- 이미지를 위한 원형/육각형 프레임
-- 모서리의 삼각형 악센트 도형
-- 깊이를 위한 겹치는 도형
-
-**테두리 및 프레임 처리**:
-- 한쪽에만 두꺼운 단색 테두리(10-20pt)
-- 대비 색상의 이중선 테두리
-- 전체 프레임 대신 코너 브래킷
-- L자형 테두리(상단+왼쪽 또는 하단+오른쪽)
-- 헤더 아래 밑줄 악센트(3-5pt 두께)
-
-**타이포그래피 처리**:
-- 극단적인 크기 대비(72pt 헤드라인 vs 11pt 본문)
-- 넓은 자간의 전체 대문자 헤더
-- 대형 디스플레이 타입의 번호가 매겨진 섹션
-- 데이터/통계/기술 콘텐츠용 고정폭(Courier New)
-- 밀집된 정보용 압축 폰트(Arial Narrow)
-- 강조를 위한 아웃라인 텍스트
-
-**차트 및 데이터 스타일링**:
-- 핵심 데이터에 단일 악센트 색상이 있는 모노크롬 차트
-- 세로 대신 가로 막대 차트
-- 막대 차트 대신 점 플롯
-- 최소한의 격자선 또는 없음
-- 요소에 직접 데이터 레이블(범례 없음)
-- 핵심 지표를 위한 대형 숫자
-
-**레이아웃 혁신**:
-- 텍스트 오버레이가 있는 풀 블리드 이미지
-- 탐색/맥락용 사이드바 열(20-30% 너비)
-- 모듈러 그리드 시스템(3×3, 4×4 블록)
-- Z패턴 또는 F패턴 콘텐츠 흐름
-- 색상 도형 위에 떠 있는 텍스트 박스
-- 매거진 스타일 다중 열 레이아웃
-
-**배경 처리**:
-- 슬라이드의 40-60%를 차지하는 단색 블록
-- 그라디언트 채우기(수직 또는 대각선만)
-- 분할 배경(두 색상, 대각선 또는 수직)
-- 가장자리에서 가장자리까지 색상 띠
-- 디자인 요소로서의 네거티브 스페이스
-
-### 레이아웃 팁
-**차트나 테이블이 있는 슬라이드를 만들 때:**
-- **2열 레이아웃(선호)**: 전체 너비에 걸쳐 헤더를 사용하고, 그 아래 두 열 - 텍스트/불릿이 한 열에, 피처 콘텐츠가 다른 열에. 이것은 더 나은 균형을 제공하고 차트/테이블을 더 읽기 쉽게 만듭니다. 각 콘텐츠 유형에 맞게 공간을 최적화하기 위해 불균등한 열 너비(예: 40%/60% 분할)로 flexbox 사용.
-- **풀 슬라이드 레이아웃**: 최대 임팩트와 가독성을 위해 피처 콘텐츠(차트/테이블)가 전체 슬라이드를 차지하도록 함
-- **절대 세로로 쌓지 않기**: 차트/테이블을 단일 열에서 텍스트 아래에 배치하지 마세요 - 이것은 가독성 및 레이아웃 문제를 야기합니다
-
-### 워크플로우
-1. **필수 - 전체 파일 읽기**: [`html2pptx.md`](html2pptx.md)를 처음부터 끝까지 완전히 읽으세요. **이 파일을 읽을 때 절대 범위 제한을 설정하지 마세요.** 프레젠테이션 생성을 진행하기 전에 상세한 구문, 중요한 서식 규칙, 모범 사례에 대해 전체 파일 내용을 읽으세요.
-2. 각 슬라이드에 대해 적절한 치수의 HTML 파일 생성 (예: 16:9의 경우 720pt × 405pt)
-   - 모든 텍스트 콘텐츠에 `<p>`, `<h1>`-`<h6>`, `<ul>`, `<ol>` 사용
-   - 차트/테이블이 추가될 영역에 `class="placeholder"` 사용 (가시성을 위해 회색 배경으로 렌더링)
-   - **중요**: 그라디언트와 아이콘을 Sharp를 사용하여 PNG 이미지로 먼저 래스터화한 다음 HTML에서 참조
-   - **레이아웃**: 차트/테이블/이미지가 있는 슬라이드의 경우 더 나은 가독성을 위해 풀 슬라이드 레이아웃 또는 2열 레이아웃 사용
-3. [`html2pptx.js`](scripts/html2pptx.js) 라이브러리를 사용하여 HTML 슬라이드를 PowerPoint로 변환하고 프레젠테이션을 저장하는 JavaScript 파일 생성 및 실행
-   - 각 HTML 파일을 처리하기 위해 `html2pptx()` 함수 사용
-   - PptxGenJS API를 사용하여 플레이스홀더 영역에 차트와 테이블 추가
-   - `pptx.writeFile()`을 사용하여 프레젠테이션 저장
-4. **시각적 검증**: 썸네일 생성 및 레이아웃 문제 검사
-   - 썸네일 그리드 생성: `python scripts/thumbnail.py output.pptx workspace/thumbnails --cols 4`
-   - 썸네일 이미지를 읽고 다음 사항을 주의 깊게 검토:
-     - **텍스트 잘림**: 헤더 바, 도형 또는 슬라이드 가장자리에 의해 잘리는 텍스트
-     - **텍스트 겹침**: 다른 텍스트나 도형과 겹치는 텍스트
-     - **위치 문제**: 슬라이드 경계나 다른 요소에 너무 가까운 콘텐츠
-     - **대비 문제**: 텍스트와 배경 간 불충분한 대비
-   - 문제가 발견되면 HTML 마진/간격/색상을 조정하고 프레젠테이션을 다시 생성
-   - 모든 슬라이드가 시각적으로 올바를 때까지 반복
-
-## 기존 PowerPoint 프레젠테이션 편집
-
-기존 PowerPoint 프레젠테이션에서 슬라이드를 편집할 때는 raw Office Open XML (OOXML) 형식으로 작업해야 합니다. 이것은 .pptx 파일의 압축을 풀고, XML 콘텐츠를 편집하고, 다시 압축하는 것을 포함합니다.
-
-### 워크플로우
-1. **필수 - 전체 파일 읽기**: [`ooxml.md`](ooxml.md) (~500줄)을 처음부터 끝까지 완전히 읽으세요. **이 파일을 읽을 때 절대 범위 제한을 설정하지 마세요.** 프레젠테이션 편집 전에 OOXML 구조와 편집 워크플로우에 대한 상세한 안내를 위해 전체 파일 내용을 읽으세요.
-2. 프레젠테이션 압축 풀기: `python ooxml/scripts/unpack.py <office_file> <output_dir>`
-3. XML 파일 편집 (주로 `ppt/slides/slide{N}.xml` 및 관련 파일)
-4. **중요**: 각 편집 직후 검증하고 진행하기 전에 검증 오류 수정: `python ooxml/scripts/validate.py <dir> --original <file>`
-5. 최종 프레젠테이션 압축: `python ooxml/scripts/pack.py <input_directory> <office_file>`
-
-## **템플릿을 사용하여** 새 PowerPoint 프레젠테이션 만들기
-
-기존 템플릿의 디자인을 따르는 프레젠테이션을 만들어야 할 때는 플레이스홀더 컨텍스트를 교체하기 전에 템플릿 슬라이드를 복제하고 재배열해야 합니다.
-
-### 워크플로우
-1. **템플릿 텍스트 추출 및 시각적 썸네일 그리드 생성**:
-   * 텍스트 추출: `python -m markitdown template.pptx > template-content.md`
-   * `template-content.md` 읽기: 템플릿 프레젠테이션의 내용을 이해하기 위해 전체 파일을 읽으세요. **이 파일을 읽을 때 절대 범위 제한을 설정하지 마세요.**
-   * 썸네일 그리드 생성: `python scripts/thumbnail.py template.pptx`
-   * 자세한 내용은 [썸네일 그리드 생성](#썸네일-그리드-생성) 섹션 참조
-
-2. **템플릿 분석 및 인벤토리를 파일에 저장**:
-   * **시각적 분석**: 슬라이드 레이아웃, 디자인 패턴, 시각적 구조를 이해하기 위해 썸네일 그리드 검토
-   * 다음을 포함하는 템플릿 인벤토리 파일을 `template-inventory.md`에 생성 및 저장:
-     ```markdown
-     # 템플릿 인벤토리 분석
-     **총 슬라이드: [개수]**
-     **중요: 슬라이드는 0부터 인덱싱됨 (첫 슬라이드 = 0, 마지막 슬라이드 = 개수-1)**
-
-     ## [카테고리 이름]
-     - 슬라이드 0: [레이아웃 코드(있는 경우)] - 설명/목적
-     - 슬라이드 1: [레이아웃 코드] - 설명/목적
-     - 슬라이드 2: [레이아웃 코드] - 설명/목적
-     [... 모든 슬라이드가 인덱스와 함께 개별적으로 나열되어야 함 ...]
-     ```
-   * **썸네일 그리드 사용**: 시각적 썸네일을 참조하여 식별:
-     - 레이아웃 패턴 (타이틀 슬라이드, 콘텐츠 레이아웃, 섹션 구분선)
-     - 이미지 플레이스홀더 위치 및 개수
-     - 슬라이드 그룹 간 디자인 일관성
-     - 시각적 계층 및 구조
-   * 이 인벤토리 파일은 다음 단계에서 적절한 템플릿을 선택하는 데 필수
-
-3. **템플릿 인벤토리를 기반으로 프레젠테이션 개요 생성**:
-   * 2단계의 사용 가능한 템플릿 검토
-   * 첫 슬라이드에 인트로 또는 타이틀 템플릿 선택. 이것은 첫 번째 템플릿 중 하나여야 함
-   * 다른 슬라이드에 안전한 텍스트 기반 레이아웃 선택
-   * **중요: 레이아웃 구조를 실제 콘텐츠에 맞추기**:
-     - 단일 열 레이아웃: 통합된 서술 또는 단일 주제에 사용
-     - 2열 레이아웃: 정확히 2개의 구별되는 항목/개념이 있을 때만 사용
-     - 3열 레이아웃: 정확히 3개의 구별되는 항목/개념이 있을 때만 사용
-     - 이미지 + 텍스트 레이아웃: 삽입할 실제 이미지가 있을 때만 사용
-     - 인용 레이아웃: 사람의 실제 인용(귀속 포함)에만 사용, 강조에 절대 사용하지 않음
-     - 콘텐츠보다 더 많은 플레이스홀더가 있는 레이아웃 사용 금지
-     - 2개 항목이 있으면 3열 레이아웃에 억지로 맞추지 않기
-     - 4개 이상 항목이 있으면 여러 슬라이드로 나누거나 목록 형식 사용 고려
-   * 레이아웃 선택 전에 실제 콘텐츠 조각 수 세기
-   * 선택한 레이아웃의 각 플레이스홀더가 의미 있는 콘텐츠로 채워질지 확인
-   * 각 콘텐츠 섹션에 대한 **최상의** 레이아웃을 나타내는 하나의 옵션 선택
-   * 사용 가능한 디자인을 활용하는 콘텐츠 및 템플릿 매핑이 있는 `outline.md` 저장
-   * 예시 템플릿 매핑:
-      ```
-      # 사용할 템플릿 슬라이드 (0 기반 인덱싱)
-      # 경고: 인덱스가 범위 내인지 확인! 73개 슬라이드가 있는 템플릿은 인덱스 0-72를 가짐
-      # 매핑: 개요의 슬라이드 번호 -> 템플릿 슬라이드 인덱스
-      template_mapping = [
-          0,   # 슬라이드 0 사용 (타이틀/커버)
-          34,  # 슬라이드 34 사용 (B1: 타이틀과 본문)
-          34,  # 슬라이드 34 다시 사용 (두 번째 B1을 위해 복제)
-          50,  # 슬라이드 50 사용 (E1: 인용)
-          54,  # 슬라이드 54 사용 (F2: 클로징 + 텍스트)
-      ]
-      ```
-
-4. **`rearrange.py`를 사용하여 슬라이드 복제, 재정렬 및 삭제**:
-   * `scripts/rearrange.py` 스크립트를 사용하여 원하는 순서로 슬라이드가 있는 새 프레젠테이션 생성:
-     ```bash
-     python scripts/rearrange.py template.pptx working.pptx 0,34,34,50,52
-     ```
-   * 스크립트가 반복되는 슬라이드 복제, 사용하지 않는 슬라이드 삭제, 재정렬을 자동으로 처리
-   * 슬라이드 인덱스는 0 기반 (첫 슬라이드는 0, 두 번째는 1 등)
-   * 같은 슬라이드 인덱스가 여러 번 나타나 해당 슬라이드를 복제할 수 있음
-
-5. **`inventory.py` 스크립트를 사용하여 모든 텍스트 추출**:
-   * **인벤토리 추출 실행**:
-     ```bash
-     python scripts/inventory.py working.pptx text-inventory.json
-     ```
-   * **text-inventory.json 읽기**: 모든 도형과 속성을 이해하기 위해 전체 text-inventory.json 파일을 읽으세요. **이 파일을 읽을 때 절대 범위 제한을 설정하지 마세요.**
-
-   * 인벤토리 JSON 구조:
-      ```json
-        {
-          "slide-0": {
-            "shape-0": {
-              "placeholder_type": "TITLE",  // 또는 비플레이스홀더의 경우 null
-              "left": 1.5,                  // 인치 단위 위치
-              "top": 2.0,
-              "width": 7.5,
-              "height": 1.2,
-              "paragraphs": [
-                {
-                  "text": "단락 텍스트",
-                  // 선택적 속성 (기본값이 아닐 때만 포함):
-                  "bullet": true,           // 명시적 불릿 감지됨
-                  "level": 0,               // bullet이 true일 때만 포함
-                  "alignment": "CENTER",    // CENTER, RIGHT (LEFT 아님)
-                  "space_before": 10.0,     // 단락 전 간격(포인트)
-                  "space_after": 6.0,       // 단락 후 간격(포인트)
-                  "line_spacing": 22.4,     // 줄 간격(포인트)
-                  "font_name": "Arial",     // 첫 런에서
-                  "font_size": 14.0,        // 포인트 단위
-                  "bold": true,
-                  "italic": false,
-                  "underline": false,
-                  "color": "FF0000"         // RGB 색상
-                }
-              ]
-            }
-          }
-        }
-      ```
-
-   * 주요 기능:
-     - **슬라이드**: "slide-0", "slide-1" 등으로 이름 지정
-     - **도형**: 시각적 위치(위에서 아래로, 왼쪽에서 오른쪽으로) 순으로 "shape-0", "shape-1" 등으로 정렬
-     - **플레이스홀더 유형**: TITLE, CENTER_TITLE, SUBTITLE, BODY, OBJECT 또는 null
-     - **기본 폰트 크기**: 레이아웃 플레이스홀더에서 추출한 `default_font_size`(포인트 단위, 사용 가능한 경우)
-     - **슬라이드 번호 필터됨**: SLIDE_NUMBER 플레이스홀더 유형의 도형은 인벤토리에서 자동으로 제외
-     - **불릿**: `bullet: true`일 때 `level`이 항상 포함(0이어도)
-     - **간격**: 포인트 단위의 `space_before`, `space_after`, `line_spacing`(설정된 경우에만 포함)
-     - **색상**: RGB용 `color`(예: "FF0000"), 테마 색상용 `theme_color`(예: "DARK_1")
-     - **속성**: 기본값이 아닌 값만 출력에 포함
-
-6. **교체 텍스트 생성 및 JSON 파일에 데이터 저장**
-   이전 단계의 텍스트 인벤토리를 기반으로:
-   - **중요**: 먼저 인벤토리에 어떤 도형이 존재하는지 확인 - 실제로 존재하는 도형만 참조
-   - **검증**: replace.py 스크립트가 교체 JSON의 모든 도형이 인벤토리에 존재하는지 검증
-     - 존재하지 않는 도형을 참조하면 사용 가능한 도형을 보여주는 오류 발생
-     - 존재하지 않는 슬라이드를 참조하면 슬라이드가 존재하지 않는다는 오류 발생
-     - 모든 검증 오류가 스크립트 종료 전에 한 번에 표시
-   - **중요**: replace.py 스크립트는 모든 텍스트 도형을 식별하기 위해 내부적으로 inventory.py 사용
-   - **자동 지우기**: 인벤토리의 모든 텍스트 도형은 "paragraphs"를 제공하지 않으면 지워짐
-   - 콘텐츠가 필요한 도형에 "paragraphs" 필드 추가("replacement_paragraphs" 아님)
-   - 교체 JSON에 "paragraphs"가 없는 도형은 자동으로 텍스트가 지워짐
-   - 불릿이 있는 단락은 자동으로 왼쪽 정렬. `"bullet": true`일 때 `alignment` 속성을 설정하지 않음
-   - 플레이스홀더 텍스트에 적절한 교체 콘텐츠 생성
-   - 도형 크기를 사용하여 적절한 콘텐츠 길이 결정
-   - **중요**: 원본 인벤토리의 단락 속성 포함 - 텍스트만 제공하지 않음
-   - **중요**: bullet: true일 때 텍스트에 불릿 기호(•, -, *)를 포함하지 않음 - 자동으로 추가됨
-   - **필수 서식 규칙**:
-     - 헤더/타이틀은 일반적으로 `"bold": true`여야 함
-     - 목록 항목은 `"bullet": true, "level": 0`이어야 함(bullet이 true일 때 level 필수)
-     - 정렬 속성 유지(예: 중앙 정렬 텍스트의 경우 `"alignment": "CENTER"`)
-     - 기본값과 다를 때 폰트 속성 포함(예: `"font_size": 14.0`, `"font_name": "Lora"`)
-     - 색상: RGB용 `"color": "FF0000"` 또는 테마 색상용 `"theme_color": "DARK_1"` 사용
-     - 교체 스크립트는 텍스트 문자열만이 아닌 **적절하게 서식이 지정된 단락**을 기대
-     - **겹치는 도형**: 더 큰 default_font_size 또는 더 적절한 placeholder_type의 도형 선호
-   - 업데이트된 인벤토리와 교체 내용을 `replacement-text.json`에 저장
-   - **경고**: 다른 템플릿 레이아웃은 다른 도형 수를 가짐 - 교체 내용을 만들기 전에 항상 실제 인벤토리 확인
-
-   적절한 서식을 보여주는 예시 paragraphs 필드:
-   ```json
-   "paragraphs": [
-     {
-       "text": "새 프레젠테이션 타이틀 텍스트",
-       "alignment": "CENTER",
-       "bold": true
-     },
-     {
-       "text": "섹션 헤더",
-       "bold": true
-     },
-     {
-       "text": "불릿 기호 없는 첫 번째 불릿 포인트",
-       "bullet": true,
-       "level": 0
-     },
-     {
-       "text": "빨간색 텍스트",
-       "color": "FF0000"
-     },
-     {
-       "text": "테마 색상 텍스트",
-       "theme_color": "DARK_1"
-     },
-     {
-       "text": "특별한 서식 없는 일반 단락 텍스트"
-     }
-   ]
-   ```
-
-   **교체 JSON에 나열되지 않은 도형은 자동으로 지워짐**:
-   ```json
-   {
-     "slide-0": {
-       "shape-0": {
-         "paragraphs": [...] // 이 도형은 새 텍스트를 받음
-       }
-       // 인벤토리의 shape-1과 shape-2는 자동으로 지워짐
-     }
-   }
-   ```
-
-   **프레젠테이션의 일반적인 서식 패턴**:
-   - 타이틀 슬라이드: 굵은 텍스트, 때때로 중앙 정렬
-   - 슬라이드 내 섹션 헤더: 굵은 텍스트
-   - 불릿 목록: 각 항목에 `"bullet": true, "level": 0` 필요
-   - 본문 텍스트: 일반적으로 특별한 속성 불필요
-   - 인용: 특별한 정렬이나 폰트 속성이 있을 수 있음
-
-7. **`replace.py` 스크립트를 사용하여 교체 적용**
-   ```bash
-   python scripts/replace.py working.pptx replacement-text.json output.pptx
-   ```
-
-   스크립트가 수행하는 작업:
-   - 먼저 inventory.py의 함수를 사용하여 모든 텍스트 도형의 인벤토리 추출
-   - 교체 JSON의 모든 도형이 인벤토리에 존재하는지 검증
-   - 인벤토리에서 식별된 모든 도형의 텍스트 지우기
-   - 교체 JSON에 "paragraphs"가 정의된 도형에만 새 텍스트 적용
-   - JSON의 단락 속성을 적용하여 서식 유지
-   - 불릿, 정렬, 폰트 속성, 색상을 자동으로 처리
-   - 업데이트된 프레젠테이션 저장
-
-   예시 검증 오류:
-   ```
-   ERROR: 교체 JSON의 잘못된 도형:
-     - 'slide-0'에서 도형 'shape-99'를 찾을 수 없음. 사용 가능한 도형: shape-0, shape-1, shape-4
-     - 인벤토리에서 슬라이드 'slide-999'를 찾을 수 없음
-   ```
-
-   ```
-   ERROR: 교체 텍스트로 인해 이 도형들에서 오버플로우가 악화됨:
-     - slide-0/shape-2: 오버플로우가 1.25" 악화됨 (0.00"에서 1.25"로)
-   ```
-
-## 썸네일 그리드 생성
-
-빠른 분석 및 참조를 위해 PowerPoint 슬라이드의 시각적 썸네일 그리드를 생성하려면:
-
-```bash
-python scripts/thumbnail.py template.pptx [output_prefix]
+prs.save("presentation.pptx")
 ```
 
-**기능**:
-- 생성: `thumbnails.jpg` (또는 대형 덱의 경우 `thumbnails-1.jpg`, `thumbnails-2.jpg` 등)
-- 기본: 5열, 그리드당 최대 30개 슬라이드(5×6)
-- 사용자 지정 접두사: `python scripts/thumbnail.py template.pptx my-grid`
-  - 참고: 출력 접두사에 특정 디렉토리에 출력하려면 경로를 포함해야 함(예: `workspace/my-grid`)
-- 열 조정: `--cols 4` (범위: 3-6, 그리드당 슬라이드 수에 영향)
-- 그리드 제한: 3열 = 12개 슬라이드/그리드, 4열 = 20개, 5열 = 30개, 6열 = 42개
-- 슬라이드는 0부터 인덱싱(슬라이드 0, 슬라이드 1 등)
+## 템플릿 기반 워크플로우
 
-**사용 사례**:
-- 템플릿 분석: 슬라이드 레이아웃과 디자인 패턴 빠르게 이해
-- 콘텐츠 검토: 전체 프레젠테이션의 시각적 개요
-- 탐색 참조: 시각적 외관으로 특정 슬라이드 찾기
-- 품질 확인: 모든 슬라이드가 적절하게 서식이 지정되었는지 확인
+### 1. 템플릿 분석
+```python
+prs = Presentation("template.pptx")
 
-**예시**:
-```bash
-# 기본 사용
-python scripts/thumbnail.py presentation.pptx
-
-# 옵션 결합: 사용자 지정 이름, 열
-python scripts/thumbnail.py template.pptx analysis --cols 4
+# 사용 가능한 레이아웃 목록
+for i, layout in enumerate(prs.slide_layouts):
+    print(f"{i}: {layout.name}")
 ```
 
-## 슬라이드를 이미지로 변환
+### 2. 인벤토리 생성
+사용 가능한 레이아웃을 콘텐츠 요구에 매핑.
 
-PowerPoint 슬라이드를 시각적으로 분석하려면 두 단계 프로세스를 사용하여 이미지로 변환:
-
-1. **PPTX를 PDF로 변환**:
-   ```bash
-   soffice --headless --convert-to pdf template.pptx
-   ```
-
-2. **PDF 페이지를 JPEG 이미지로 변환**:
-   ```bash
-   pdftoppm -jpeg -r 150 template.pdf slide
-   ```
-   이렇게 하면 `slide-1.jpg`, `slide-2.jpg` 등의 파일이 생성됩니다.
-
-옵션:
-- `-r 150`: 해상도를 150 DPI로 설정 (품질/크기 균형 조정)
-- `-jpeg`: JPEG 형식 출력 (원하면 PNG는 `-png` 사용)
-- `-f N`: 변환할 첫 페이지 (예: `-f 2`는 2페이지부터 시작)
-- `-l N`: 변환할 마지막 페이지 (예: `-l 5`는 5페이지에서 중지)
-- `slide`: 출력 파일 접두사
-
-특정 범위 예시:
-```bash
-pdftoppm -jpeg -r 150 -f 2 -l 5 template.pdf slide  # 2-5페이지만 변환
+### 3. 복제 및 배열
+```python
+# 슬라이드 복제
+slide_to_copy = prs.slides[0]
+# 슬라이드 조작 유틸리티 사용
 ```
 
-## 코드 스타일 가이드라인
-**중요**: PPTX 작업을 위한 코드 생성 시:
-- 간결한 코드 작성
-- 장황한 변수 이름과 중복 작업 피하기
-- 불필요한 print 문 피하기
+### 4. 콘텐츠 교체
+```python
+for shape in slide.shapes:
+    if shape.has_text_frame:
+        for paragraph in shape.text_frame.paragraphs:
+            for run in paragraph.runs:
+                if "{{title}}" in run.text:
+                    run.text = run.text.replace("{{title}}", "실제 제목")
+```
 
-## 종속성
+## 디자인 요구사항
 
-필요한 종속성 (이미 설치되어 있어야 함):
+### 코딩 전
+1. 콘텐츠 구조 분석
+2. 디자인 접근법 선택
+3. 근거 설명
 
-- **markitdown**: `pip install "markitdown[pptx]"` (프레젠테이션에서 텍스트 추출용)
-- **pptxgenjs**: `npm install -g pptxgenjs` (html2pptx를 통한 프레젠테이션 생성용)
-- **playwright**: `npm install -g playwright` (html2pptx에서 HTML 렌더링용)
-- **react-icons**: `npm install -g react-icons react react-dom` (아이콘용)
-- **sharp**: `npm install -g sharp` (SVG 래스터화 및 이미지 처리용)
-- **LibreOffice**: `sudo apt-get install libreoffice` (PDF 변환용)
-- **Poppler**: `sudo apt-get install poppler-utils` (PDF를 이미지로 변환하는 pdftoppm용)
-- **defusedxml**: `pip install defusedxml` (안전한 XML 파싱용)
+### 시각적 표준
+- **폰트**: 웹 안전 폰트 (Arial, Calibri, 맑은 고딕)
+- **대비**: 가독성을 위한 강한 대비
+- **계층**: 명확한 시각적 계층
+- **일관성**: 모든 슬라이드에서 동일한 스타일
+
+### 레이아웃 가이드라인
+```python
+# 표준 크기
+SLIDE_WIDTH = Inches(13.333)  # 16:9
+SLIDE_HEIGHT = Inches(7.5)
+
+# 안전 여백
+MARGIN = Inches(0.5)
+
+# 폰트 크기
+TITLE_SIZE = Pt(44)
+BODY_SIZE = Pt(24)
+CAPTION_SIZE = Pt(14)
+```
+
+## 차트 추가
+
+```python
+from pptx.chart.data import CategoryChartData
+from pptx.enum.chart import XL_CHART_TYPE
+
+chart_data = CategoryChartData()
+chart_data.categories = ['1분기', '2분기', '3분기', '4분기']
+chart_data.add_series('매출', (19.2, 21.4, 16.7, 28.0))
+
+x, y, cx, cy = Inches(2), Inches(2), Inches(6), Inches(4.5)
+chart = slide.shapes.add_chart(
+    XL_CHART_TYPE.COLUMN_CLUSTERED, x, y, cx, cy, chart_data
+).chart
+```
+
+## 이미지 추가
+
+```python
+# 이미지 추가
+img_path = 'image.png'
+left = Inches(1)
+top = Inches(2)
+slide.shapes.add_picture(img_path, left, top, width=Inches(4))
+```
+
+## 모범 사례
+
+- [ ] 일관된 디자인 언어
+- [ ] 명확한 시각적 계층
+- [ ] 읽기 쉬운 폰트 크기
+- [ ] 고품질 이미지
+- [ ] 적절한 종횡비
+- [ ] PowerPoint에서 테스트

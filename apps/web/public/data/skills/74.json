@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 74,
-    "slug": "remotion-make-pr",
-    "title": "remotion-make-pr",
-    "title_ko": "PR 생성",
-    "description": "Open a pull request for the current feature in Remotion project",
-    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "seo-audit",
+    "title": "SEO Audit",
+    "title_ko": "SEO 감사",
+    "description": "Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.",
+    "description_ko": "웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "repo_url": "https://github.com/coreyhaines31/marketingskills",
+    "author": "Corey Haines",
     "license": "MIT",
-    "stars": 22000,
+    "stars": 5443,
     "tags": [
-      "Git",
-      "PR"
+      "SEO",
+      "마케팅",
+      "감사"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
-    "content_ko": "---\nname: PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: SEO Audit\ndescription: \"Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.\"\ntags:\n  - SEO\n  - Marketing\n  - Audit\n---\n\n# SEO Audit\n\nExpert in search engine optimization to identify SEO issues and provide actionable recommendations.\n\n## Audit Framework\n\n### Priority Order\n\n1. **Crawlability & Indexation** - Can Google find and index it?\n2. **Technical Foundations** - Is the site fast and functional?\n3. **On-Page Optimization** - Is content optimized?\n4. **Content Quality** - Does it deserve to rank?\n5. **Authority & Links** - Does it have credibility?\n\n## Technical SEO Audit\n\n### Crawlability\n\n- **Robots.txt**: Check for unintentional blocks, verify important pages allowed\n- **XML Sitemap**: Exists, accessible, submitted to Search Console, updated regularly\n- **Site Architecture**: Logical structure, reasonable click depth\n\n### Indexation\n\n- Check index status in Search Console\n- Look for noindex tags on important pages\n- Verify canonical tags are correct\n- Check for duplicate content issues\n\n### Page Speed\n\n- Core Web Vitals (LCP, INP, CLS)\n- Mobile performance\n- Image optimization\n- JavaScript/CSS optimization\n\n## On-Page SEO Audit\n\n### Title Tags\n\n- Unique per page\n- 50-60 characters\n- Include target keyword\n- Compelling for clicks\n\n### Meta Descriptions\n\n- Unique per page\n- 150-160 characters\n- Include call-to-action\n- Relevant to content\n\n### Headings\n\n- One H1 per page\n- Logical hierarchy (H1 > H2 > H3)\n- Include keywords naturally\n\n### Content\n\n- Sufficient depth for topic\n- Answers user intent\n- Internal linking strategy\n- External references where appropriate\n\n## Output Format\n\n```\nFILE: [filename or URL]\nLINE: [line number if applicable]\nISSUE: [specific issue found]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [specific recommendation]\n```\n",
+    "content_ko": "---\nname: SEO 감사\ndescription: \"웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.\"\ntags:\n  - SEO\n  - 마케팅\n  - 감사\n---\n\n# SEO 감사\n\nSEO 문제를 식별하고 실행 가능한 권장사항을 제공하는 검색엔진 최적화 전문가.\n\n## 감사 프레임워크\n\n### 우선순위\n\n1. **크롤링 가능성 & 인덱싱** - Google이 찾고 인덱싱할 수 있는가?\n2. **기술적 기반** - 사이트가 빠르고 기능적인가?\n3. **온페이지 최적화** - 콘텐츠가 최적화되어 있는가?\n4. **콘텐츠 품질** - 순위에 오를 자격이 있는가?\n5. **권위 & 링크** - 신뢰성이 있는가?\n\n## 기술적 SEO 감사\n\n### 크롤링 가능성\n\n- **Robots.txt**: 의도하지 않은 차단 확인, 중요 페이지 허용 여부 확인\n- **XML 사이트맵**: 존재 여부, 접근 가능성, Search Console 제출, 정기 업데이트\n- **사이트 구조**: 논리적 구조, 적절한 클릭 깊이\n\n### 인덱싱\n\n- Search Console에서 인덱스 상태 확인\n- 중요 페이지의 noindex 태그 확인\n- 캐노니컬 태그 정확성 검증\n- 중복 콘텐츠 이슈 확인\n\n### 페이지 속도\n\n- Core Web Vitals (LCP, INP, CLS)\n- 모바일 성능\n- 이미지 최적화\n- JavaScript/CSS 최적화\n\n## 온페이지 SEO 감사\n\n### 타이틀 태그\n\n- 페이지별 고유\n- 50-60자\n- 타겟 키워드 포함\n- 클릭을 유도하는 매력적인 문구\n\n### 메타 설명\n\n- 페이지별 고유\n- 150-160자\n- CTA(행동 유도) 포함\n- 콘텐츠와 관련성\n\n### 제목\n\n- 페이지당 하나의 H1\n- 논리적 계층 구조 (H1 > H2 > H3)\n- 자연스럽게 키워드 포함\n\n### 콘텐츠\n\n- 주제에 충분한 깊이\n- 사용자 의도에 답변\n- 내부 링크 전략\n- 적절한 외부 참조\n\n## 출력 형식\n\n```\nFILE: [파일명 또는 URL]\nLINE: [해당되는 경우 라인 번호]\nISSUE: [발견된 구체적 이슈]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [구체적 권장사항]\n```\n",
     "notes": []
   }
 }

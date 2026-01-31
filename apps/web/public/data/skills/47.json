@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 47,
-    "slug": "tldraw-write-unit-tests",
-    "title": "tldraw-write-unit-tests",
-    "title_ko": "단위 테스트 작성",
-    "description": "Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.",
-    "description_ko": "Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.",
+    "slug": "tldraw-write-example",
+    "title": "tldraw-write-example",
+    "title_ko": "예제 작성",
+    "description": "Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.",
+    "description_ko": "특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.",
     "source_url": "https://github.com/tldraw/tldraw",
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 44976,
+    "stars": 40000,
     "tags": [
-      "테스트",
-      "단위테스트"
+      "작성",
+      "예제"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: tldraw-write-unit-tests\ndescription: \"Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.\"\n---\n\n# tldraw Unit Testing with Vitest\n\nWrite unit and integration tests for tldraw SDK.\n\n## Test Organization\n\n- Unit tests: alongside source with `.test.ts`\n- Integration tests: `src/test/` directories\n\n## Workspace Selection\n\n| Workspace | Use For |\n|-----------|---------|\n| `packages/editor` | Core functionality, geometry, managers |\n| `packages/tldraw` | Tests requiring default shapes/tools |\n\n## TestEditor Usage\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## Common Methods\n\n### Pointer Simulation\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### Keyboard Events\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### State Assertions\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## Assertion Patterns\n\n```typescript\n// Partial matching\nexpect(shape).toMatchObject({ x: 100 })\n\n// Floating-point comparison\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## Mocking\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... test\nspy.mockRestore()\n```\n\n## Execution\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
-    "content_ko": "---\nname: 단위 테스트 작성\ndescription: \"Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.\"\n---\n\n# tldraw 유닛 테스팅 (Vitest)\n\ntldraw SDK용 유닛 및 통합 테스트 작성입니다.\n\n## 테스트 구성\n\n- 유닛 테스트: 소스 옆에 `.test.ts`\n- 통합 테스트: `src/test/` 디렉토리\n\n## 워크스페이스 선택\n\n| 워크스페이스 | 용도 |\n|-------------|------|\n| `packages/editor` | 코어 기능, 지오메트리, 매니저 |\n| `packages/tldraw` | 기본 셰이프/도구가 필요한 테스트 |\n\n## TestEditor 사용법\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## 일반 메서드\n\n### 포인터 시뮬레이션\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### 키보드 이벤트\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### 상태 어설션\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## 어설션 패턴\n\n```typescript\n// 부분 매칭\nexpect(shape).toMatchObject({ x: 100 })\n\n// 부동소수점 비교\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## 모킹\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... 테스트\nspy.mockRestore()\n```\n\n## 실행\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: tldraw-write-example\ndescription: \"Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.\"\n---\n\n# tldraw Example Writing Guide\n\nCreate examples for the tldraw SDK repository.\n\n## Folder Structure\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # Metadata\n    ├── CustomCanvasExample.tsx  # Component\n    └── styles.css          # Optional\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Folders | kebab-case | `custom-canvas` |\n| Components | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS files | kebab-case | `custom-canvas.css` |\n\n## README Frontmatter\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## Valid Categories\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## Component Implementation\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## Best Practices\n\n- Keep demonstrations minimal and focused\n- Use `TldrawUiButton` for control panels\n- Separate styles into CSS files\n- Use footnote-style numbered comments\n- Import `tldraw/tldraw.css` for styles\n- Must have default export\n",
+    "content_ko": "---\nname: 예제 작성\ndescription: \"특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.\"\n---\n\n# tldraw 예제 작성 가이드\n\ntldraw SDK 저장소용 예제를 생성합니다.\n\n## 폴더 구조\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # 메타데이터\n    ├── CustomCanvasExample.tsx  # 컴포넌트\n    └── styles.css          # 선택사항\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 폴더 | kebab-case | `custom-canvas` |\n| 컴포넌트 | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS 파일 | kebab-case | `custom-canvas.css` |\n\n## README 프론트매터\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## 유효한 카테고리\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## 컴포넌트 구현\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## 모범 사례\n\n- 시연을 최소화하고 집중\n- 컨트롤 패널에 `TldrawUiButton` 사용\n- 스타일은 별도 CSS 파일로 분리\n- 각주 스타일의 번호 코멘트 사용\n- 스타일을 위해 `tldraw/tldraw.css` 임포트\n- default export 필수\n",
     "notes": []
   }
 }

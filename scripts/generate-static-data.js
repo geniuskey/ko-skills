@@ -201,6 +201,17 @@ const repoMappings = {
   'planning-with-files': { repo: 'OthmanAdi/planning-with-files', author: 'Othman Adi' },
   // kepano/obsidian-skills
   'obsidian-markdown': { repo: 'kepano/obsidian-skills', author: 'Steph Ango' },
+  // anthropics/skills
+  'frontend-design': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'mcp-builder': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'webapp-testing': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'pdf': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'skill-creator': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'docx': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'xlsx': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'pptx': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'canvas-design': { repo: 'anthropics/skills', author: 'Anthropic' },
+  'algorithmic-art': { repo: 'anthropics/skills', author: 'Anthropic' },
 };
 
 // Default repo for skills without explicit mapping
@@ -284,7 +295,17 @@ const skillTags = {
   'planning-with-files': ['계획', '워크플로우', '프로젝트관리'],
   // kepano/obsidian-skills
   'obsidian-markdown': ['Obsidian', 'Markdown', '노트테이킹'],
-  'skill-creator': ['스킬', '생성'],
+  // anthropics/skills
+  'frontend-design': ['프론트엔드', '디자인', 'UI/UX', 'CSS'],
+  'mcp-builder': ['MCP', 'API', 'TypeScript', '통합'],
+  'webapp-testing': ['테스트', 'Playwright', '자동화', 'QA'],
+  'pdf': ['PDF', '문서', 'Python'],
+  'skill-creator': ['스킬', '생성', 'Claude'],
+  'docx': ['Word', '문서', 'Office'],
+  'xlsx': ['Excel', '스프레드시트', '데이터'],
+  'pptx': ['PowerPoint', '프레젠테이션', 'Office'],
+  'canvas-design': ['디자인', '아트', '비주얼'],
+  'algorithmic-art': ['아트', '제너레이티브', 'p5.js', 'JavaScript'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
 
@@ -416,7 +437,7 @@ const FALLBACK_STARS = {
   'google-gemini/gemini-cli': 5000,
   'agno-agi/agno': 3000,
   'teambit/bit': 18000,
-  'anthropics/skills': 500,
+  'anthropics/skills': 59400,
   'anthropics/claude-code': 35000,
   'github/awesome-copilot': 2000,
   'upstash/context7': 1000,

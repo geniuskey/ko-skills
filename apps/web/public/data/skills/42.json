@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 42,
-    "slug": "metabase-clojure-review",
-    "title": "metabase-clojure-review",
-    "title_ko": "Clojure 코드 리뷰",
-    "description": "Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.",
-    "description_ko": "Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "sentry-migration",
+    "title": "sentry-migration",
+    "title_ko": "Sentry 마이그레이션",
+    "description": "Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.",
+    "description_ko": "Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.",
+    "source_url": "https://github.com/getsentry/sentry",
+    "repo_url": "https://github.com/getsentry/sentry",
+    "author": "Sentry",
     "license": "MIT",
-    "stars": 45764,
+    "stars": 42000,
     "tags": [
-      "코드리뷰",
-      "Clojure"
+      "마이그레이션",
+      "모니터링"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: metabase-clojure-review\ndescription: \"Review Clojure/ClojureScript code for Metabase coding standards. Use when reviewing PRs or diffs containing Clojure code for style violations and code quality issues.\"\n---\n\n# Metabase Clojure Code Review\n\nReview Clojure code against Metabase standards.\n\n## What to Flag\n\n- Style guide violations\n- Compliance issues\n- Code quality problems\n\n## What to Avoid\n\n- Congratulatory comments on trivial improvements\n- Praise for correct formatting\n\n## Focus Areas\n\n### Naming\n- Descriptive identifiers in kebab-case\n- Side-effect functions marked with `!`\n\n### Documentation\n- Public vars require docstrings (Markdown)\n- TODO comments need author/date\n\n### Code Organization\n- Functions under 20 lines\n- Private marking unless used elsewhere\n- Lines ≤120 characters\n\n### Testing\n- Separate test forms\n- Parallel marking for pure tests\n- Proper naming conventions\n\n### Modules\n- Correct namespace patterns\n- API endpoints in designated spaces\n\n### REST API\n- Response schemas required\n- Query params in kebab-case\n- Singular route nouns\n\n### MBQL\n- External manipulation prohibited outside core modules\n\n### Database\n- Singular naming\n- Efficient column selection\n\n### Drivers\n- Documented multimethods\n- Passed driver arguments\n\n## Feedback Template\n\n```\n**[Category]** file:line\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n",
-    "content_ko": "---\nname: Clojure 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 Clojure/ClojureScript 코드 리뷰입니다. 스타일 위반과 코드 품질 이슈를 위해 Clojure 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase Clojure 코드 리뷰\n\nMetabase 표준에 따른 Clojure 코드 리뷰입니다.\n\n## 플래그할 것\n\n- 스타일 가이드 위반\n- 규정 준수 이슈\n- 코드 품질 문제\n\n## 피할 것\n\n- 사소한 개선에 대한 칭찬 코멘트\n- 올바른 포맷팅에 대한 칭찬\n\n## 집중 영역\n\n### 명명\n- kebab-case의 설명적 식별자\n- 부작용 함수는 `!`로 표시\n\n### 문서화\n- public var는 docstring 필수 (Markdown)\n- TODO 코멘트는 작성자/날짜 필요\n\n### 코드 구성\n- 함수는 20줄 이하\n- 다른 곳에서 사용하지 않으면 private 표시\n- 줄 ≤120자\n\n### 테스팅\n- 별도의 테스트 폼\n- 순수 테스트에 병렬 표시\n- 적절한 명명 규칙\n\n### 모듈\n- 올바른 네임스페이스 패턴\n- 지정된 공간에 API 엔드포인트\n\n### REST API\n- 응답 스키마 필수\n- kebab-case 쿼리 파라미터\n- 단수형 라우트 명사\n\n### MBQL\n- 코어 모듈 외부에서 외부 조작 금지\n\n### 데이터베이스\n- 단수형 명명\n- 효율적인 컬럼 선택\n\n## 피드백 템플릿\n\n```\n**[카테고리]** 파일:라인\n이슈: [설명]\n제안: [수정 권장사항]\n```\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: sentry-migration\ndescription: \"Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.\"\n---\n\n# Sentry Django Migration Guide\n\nHow to generate and manage Django database migrations in Sentry.\n\n## Creating Migrations\n\n### Basic Command\n```bash\nsentry django makemigrations\n```\n\n### Target Specific App\n```bash\nsentry django makemigrations app_name\n```\n\n### Empty Migration (for custom work)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## Important Guidelines\n\n### New Columns\nUse `db_default=<value>` rather than `default=<value>`:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# For nullable columns\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### Index Creation\nFor larger tables, set post-deployment flag to avoid timeout:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # Index creation may exceed 5s timeout\n```\n\n### Safe Field Deletion (Two-Step Process)\n\n**Step 1: Move to pending**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**Step 2: Delete (in next deployment)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### Safe Table Deletion\nUse `SafeDeleteModel` with same two-step approach.\n\n### Renaming\nAvoid direct renaming in PostgreSQL. Instead use:\n- `db_column` for field names\n- `Meta.db_table` for table names\n\n## Conflict Resolution\n\nWhen migration lockfile conflicts occur:\n```bash\nbin/update-migration <migration_name>\n```\n\nThis automatically:\n- Renames migrations\n- Updates dependencies\n- Resolves lockfile issues\n",
+    "content_ko": "---\nname: Sentry 마이그레이션\ndescription: \"Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.\"\n---\n\n# Sentry Django 마이그레이션 가이드\n\nSentry에서 Django 데이터베이스 마이그레이션 생성 및 관리 방법입니다.\n\n## 마이그레이션 생성\n\n### 기본 명령\n```bash\nsentry django makemigrations\n```\n\n### 특정 앱 대상\n```bash\nsentry django makemigrations app_name\n```\n\n### 빈 마이그레이션 (커스텀 작업용)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## 중요 가이드라인\n\n### 새 컬럼\n`default=<value>` 대신 `db_default=<value>` 사용:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# nullable 컬럼의 경우\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### 인덱스 생성\n대형 테이블의 경우, 타임아웃 방지를 위해 배포 후 플래그 설정:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # 인덱스 생성이 5초 타임아웃 초과 가능\n```\n\n### 안전한 필드 삭제 (2단계 프로세스)\n\n**1단계: 대기 상태로 이동**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**2단계: 삭제 (다음 배포에서)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### 안전한 테이블 삭제\n동일한 2단계 접근방식으로 `SafeDeleteModel` 사용.\n\n### 이름 변경\nPostgreSQL에서 직접 이름 변경 피하기. 대신 사용:\n- 필드 이름은 `db_column`\n- 테이블 이름은 `Meta.db_table`\n\n## 충돌 해결\n\n마이그레이션 락파일 충돌 발생 시:\n```bash\nbin/update-migration <migration_name>\n```\n\n자동으로 수행되는 작업:\n- 마이그레이션 이름 변경\n- 의존성 업데이트\n- 락파일 이슈 해결\n",
     "notes": []
   }
 }

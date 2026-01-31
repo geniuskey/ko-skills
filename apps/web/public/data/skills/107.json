@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 107,
-    "slug": "find-skills",
-    "title": "Find Skills",
-    "title_ko": "스킬 검색",
-    "description": "Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.",
-    "description_ko": "사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.",
-    "source_url": "https://github.com/vercel-labs/skills",
-    "repo_url": "https://github.com/vercel-labs/skills",
-    "author": "Vercel",
+    "slug": "superpowers-finishing-branch",
+    "title": "superpowers-finishing-branch",
+    "title_ko": "브랜치 마무리",
+    "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+    "description_ko": "구현이 완료되고 모든 테스트가 통과하며 작업을 통합하는 방법을 결정해야 할 때 사용 - 병합, PR 또는 정리를 위한 구조화된 옵션을 제시하여 개발 작업 완료를 안내",
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 3700,
+    "stars": 500,
     "tags": [
-      "스킬",
-      "검색",
-      "CLI"
+      "Git",
+      "브랜치"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: Find Skills\ndescription: \"Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.\"\ntags:\n  - Skills\n  - Search\n  - CLI\n---\n\n# Find Skills\n\nThis skill guides users through discovering and installing packages from the open agent skills ecosystem using the Skills CLI (`npx skills`).\n\n## When to Use\n\nActivate when users:\n- Ask \"how do I do X\" where X might have an existing skill\n- Say \"find a skill for X\" or \"is there a skill for X\"\n- Ask \"can you do X\" where X is a specialized capability\n- Express interest in extending agent capabilities\n- Want to search for tools, templates, or workflows\n\n## Core Commands\n\n- `npx skills find [query]` - Interactive or keyword-based searches\n- `npx skills add <package>` - Install skills from GitHub\n- `npx skills check` - Check for updates\n- `npx skills update` - Update installed skills\n\nBrowse skills at: https://skills.sh/\n\n## Discovery Process\n\n1. Identify the domain and specific task\n2. Run search queries with relevant keywords\n3. Present options with installation commands and skills.sh links\n4. Offer to install globally with `-g -y` flags\n\n## Common Categories\n\n| Category        | Example Queries                          |\n| --------------- | ---------------------------------------- |\n| Web Development | react, nextjs, typescript, css, tailwind |\n| Testing         | testing, jest, playwright, e2e           |\n| DevOps          | deploy, docker, kubernetes, ci-cd        |\n| Documentation   | docs, readme, changelog, api-docs        |\n| Code Quality    | review, lint, refactor, best-practices   |\n| Design          | ui, ux, design-system, accessibility     |\n| Productivity    | workflow, automation, git                |\n\n## Search Tips\n\n- Use specific keyword combinations\n- Try alternative terminology\n- Check popular sources like vercel-labs and ComposioHQ\n\n## Fallback Approach\n\nWhen no skills match:\n- Offer direct assistance using general capabilities\n- Suggest creating custom skills via `npx skills init`\n",
-    "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.\"\ntags:\n  - 스킬\n  - 검색\n  - CLI\n---\n\n# 스킬 검색\n\n이 스킬은 Skills CLI(`npx skills`)를 사용하여 오픈 에이전트 스킬 생태계에서 패키지를 검색하고 설치하는 과정을 안내합니다.\n\n## 주요 사용 사례\n\n다음과 같은 경우에 활성화됩니다:\n- \"X를 어떻게 하나요\"라고 질문할 때\n- 스킬 검색을 요청할 때\n- 특정 기능에 대해 질문할 때\n- 기능 확장에 관심을 표현할 때\n\n## 핵심 명령어\n\n- `npx skills find [검색어]` - 대화형 또는 키워드 기반 검색\n- `npx skills add <패키지>` - GitHub에서 스킬 설치\n- `npx skills check` - 업데이트 확인\n- `npx skills update` - 설치된 스킬 업데이트\n\n## 검색 프로세스\n\n1. 도메인과 특정 작업 식별\n2. 관련 키워드로 검색 쿼리 실행\n3. 설치 명령어와 skill.sh 링크와 함께 옵션 제시\n4. `-g -y` 플래그로 전역 설치 제안\n\n## 주요 카테고리\n\n- 웹 개발\n- 테스팅\n- DevOps\n- 문서화\n- 코드 품질\n- 디자인\n- 생산성 도구\n\n## 검색 팁\n\n- 구체적인 키워드 조합 사용\n- 대체 용어 시도\n- vercel-labs, ComposioHQ 같은 인기 소스 확인\n\n## 대안 접근법\n\n일치하는 스킬이 없을 때:\n- 직접 지원 제공\n- `npx skills init`을 통한 커스텀 스킬 생성 제안\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: superpowers-finishing-branch\ndescription: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Finishing a Development Branch\n\n## Overview\n\nGuide completion of development work by presenting clear options and handling chosen workflow.\n\n**Core principle:** Verify tests → Present options → Execute choice → Clean up.\n\n## The Process\n\n### Step 1: Verify Tests\n\n**Before presenting options, verify tests pass:**\n\n```bash\nnpm test / cargo test / pytest / go test ./...\n```\n\n**If tests fail:** Stop. Don't proceed to Step 2.\n\n**If tests pass:** Continue to Step 2.\n\n### Step 2: Determine Base Branch\n\n```bash\ngit merge-base HEAD main 2>/dev/null || git merge-base HEAD master 2>/dev/null\n```\n\n### Step 3: Present Options\n\nPresent exactly these 4 options:\n\n```\nImplementation complete. What would you like to do?\n\n1. Merge back to <base-branch> locally\n2. Push and create a Pull Request\n3. Keep the branch as-is (I'll handle it later)\n4. Discard this work\n\nWhich option?\n```\n\n### Step 4: Execute Choice\n\n#### Option 1: Merge Locally\n- Switch to base branch\n- Pull latest\n- Merge feature branch\n- Verify tests on merged result\n- Delete feature branch\n\n#### Option 2: Push and Create PR\n- Push branch\n- Create PR with summary and test plan\n\n#### Option 3: Keep As-Is\n- Report: \"Keeping branch <name>. Worktree preserved at <path>.\"\n\n#### Option 4: Discard\n- Confirm first with typed confirmation\n- Delete branch if confirmed\n\n### Step 5: Cleanup Worktree\n\nFor Options 1, 2, 4: Remove worktree if applicable.\n\n## Quick Reference\n\n| Option | Merge | Push | Keep Worktree | Cleanup Branch |\n|--------|-------|------|---------------|----------------|\n| 1. Merge locally | ✓ | - | - | ✓ |\n| 2. Create PR | - | ✓ | ✓ | - |\n| 3. Keep as-is | - | - | ✓ | - |\n| 4. Discard | - | - | - | ✓ (force) |\n\n## Red Flags\n\n**Never:**\n- Proceed with failing tests\n- Merge without verifying tests on result\n- Delete work without confirmation\n- Force-push without explicit request\n",
+    "content_ko": "---\nname: 브랜치 마무리\ndescription: 구현이 완료되고 모든 테스트가 통과하며 작업을 통합하는 방법을 결정해야 할 때 사용 - 병합, PR 또는 정리를 위한 구조화된 옵션을 제시하여 개발 작업 완료를 안내\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 개발 브랜치 완료\n\n## 개요\n\n명확한 옵션을 제시하고 선택된 워크플로우를 처리하여 개발 작업 완료를 안내합니다.\n\n**핵심 원칙:** 테스트 검증 → 옵션 제시 → 선택 실행 → 정리.\n\n## 프로세스\n\n### 1단계: 테스트 검증\n\n**옵션 제시 전에 테스트 통과 확인:**\n\n```bash\nnpm test / cargo test / pytest / go test ./...\n```\n\n**테스트 실패하면:** 중지. 2단계로 진행하지 않기.\n\n**테스트 통과하면:** 2단계로 계속.\n\n### 2단계: 베이스 브랜치 결정\n\n```bash\ngit merge-base HEAD main 2>/dev/null || git merge-base HEAD master 2>/dev/null\n```\n\n### 3단계: 옵션 제시\n\n정확히 이 4가지 옵션 제시:\n\n```\n구현 완료. 무엇을 하시겠습니까?\n\n1. 로컬에서 <베이스-브랜치>로 병합\n2. 푸시하고 Pull Request 생성\n3. 브랜치 그대로 유지 (나중에 처리할게요)\n4. 이 작업 폐기\n\n어떤 옵션?\n```\n\n### 4단계: 선택 실행\n\n#### 옵션 1: 로컬 병합\n- 베이스 브랜치로 전환\n- 최신 pull\n- 기능 브랜치 병합\n- 병합된 결과에서 테스트 확인\n- 기능 브랜치 삭제\n\n#### 옵션 2: 푸시하고 PR 생성\n- 브랜치 푸시\n- 요약과 테스트 계획으로 PR 생성\n\n#### 옵션 3: 그대로 유지\n- 보고: \"브랜치 <이름> 유지. Worktree는 <경로>에 보존됨.\"\n\n#### 옵션 4: 폐기\n- 먼저 입력된 확인으로 확인\n- 확인되면 브랜치 삭제\n\n### 5단계: Worktree 정리\n\n옵션 1, 2, 4의 경우: 해당하면 worktree 제거.\n\n## 빠른 참조\n\n| 옵션 | 병합 | 푸시 | Worktree 유지 | 브랜치 정리 |\n|------|------|------|---------------|-------------|\n| 1. 로컬 병합 | ✓ | - | - | ✓ |\n| 2. PR 생성 | - | ✓ | ✓ | - |\n| 3. 그대로 유지 | - | - | ✓ | - |\n| 4. 폐기 | - | - | - | ✓ (강제) |\n\n## 위험 신호\n\n**절대로:**\n- 실패하는 테스트로 진행\n- 결과에서 테스트 확인 없이 병합\n- 확인 없이 작업 삭제\n- 명시적 요청 없이 force-push\n",
     "notes": []
   }
 }

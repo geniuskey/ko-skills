@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 50,
-    "slug": "tldraw-write-issue",
-    "title": "tldraw-write-issue",
-    "title_ko": "이슈 작성",
-    "description": "Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.",
-    "description_ko": "tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.",
+    "slug": "tldraw-write-pr",
+    "title": "tldraw-write-pr",
+    "title_ko": "PR 작성",
+    "description": "Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.",
+    "description_ko": "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.",
     "source_url": "https://github.com/tldraw/tldraw",
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 44976,
+    "stars": 40000,
     "tags": [
       "Git",
-      "Issue"
+      "PR"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: tldraw-write-issue\ndescription: \"Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.\"\n---\n\n# tldraw GitHub Issue Management\n\nStandards for managing GitHub issues in tldraw repository.\n\n## Title Guidelines\n\n- Sentence case (no ALL CAPS)\n- No type prefixes like \"Bug:\" or \"[Feature]\"\n- Enhancement: imperative mood (\"Add padding option\")\n- Bug: describe symptoms\n- Specific and understandable without reading body\n\n## Issue Types\n\n| Type | Description |\n|------|-------------|\n| Bug | Non-functional behavior |\n| Feature | New capabilities |\n| Example | SDK demonstrations |\n| Task | Internal work |\n\n## Label Usage\n\nKeep minimal (1-2 per issue).\n\nCommon labels:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## Issue Body Structure\n\n### Bug Reports\n- Reproduction steps\n- Environment details\n- Expected vs actual behavior\n\n### Feature Requests\n- Problem statement\n- Proposed solution\n- Alternatives considered\n\n### Example Requests\n- API patterns to demonstrate\n- Use case description\n\n## Triage Process\n\n1. Verify new issues\n2. Apply appropriate type\n3. Clean up titles\n4. Review stale issues\n5. Apply \"keep\" labels for retention\n\n## Restrictions\n\n- No type prefixes in titles\n- Don't apply automation labels manually\n- No \"Generated with Claude Code\" in unrelated PRs\n",
-    "content_ko": "---\nname: 이슈 작성\ndescription: \"tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.\"\n---\n\n# tldraw GitHub 이슈 관리\n\ntldraw 저장소에서 GitHub 이슈 관리 표준입니다.\n\n## 제목 가이드라인\n\n- 문장 대문자 (모두 대문자 금지)\n- \"Bug:\" 또는 \"[Feature]\" 같은 유형 접두사 금지\n- 개선: 명령형 (\"Add padding option\")\n- 버그: 증상 설명\n- 본문 없이도 이해할 수 있게 구체적으로\n\n## 이슈 유형\n\n| 유형 | 설명 |\n|------|------|\n| Bug | 비정상 동작 |\n| Feature | 새 기능 |\n| Example | SDK 시연 |\n| Task | 내부 작업 |\n\n## 라벨 사용\n\n최소화 유지 (이슈당 1-2개).\n\n일반 라벨:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## 이슈 본문 구조\n\n### 버그 리포트\n- 재현 단계\n- 환경 상세\n- 예상 vs 실제 동작\n\n### 기능 요청\n- 문제 진술\n- 제안 솔루션\n- 고려한 대안\n\n### 예제 요청\n- 시연할 API 패턴\n- 사용 사례 설명\n\n## 트리아지 프로세스\n\n1. 새 이슈 검증\n2. 적절한 유형 적용\n3. 제목 정리\n4. 오래된 이슈 검토\n5. 유지 필요 시 \"keep\" 라벨 적용\n\n## 제한사항\n\n- 제목에 유형 접두사 금지\n- 자동화 라벨 수동 적용 금지\n- 관련 없는 PR에 \"Generated with Claude Code\" 금지\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
+    "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []
   }
 }

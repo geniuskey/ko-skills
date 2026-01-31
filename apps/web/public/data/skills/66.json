@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 66,
-    "slug": "payload-translations",
-    "title": "payload-translations",
-    "title_ko": "Payload 번역",
-    "description": "Guide for generating translations in Payload CMS. Use when adding new translation strings to core packages or plugins. Covers the translation workflow and scaffolding new plugin translations.",
-    "description_ko": "Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다.",
-    "source_url": "https://github.com/payloadcms/payload",
-    "repo_url": "https://github.com/payloadcms/payload",
-    "author": "Payload",
+    "slug": "planning-with-files",
+    "title": "Planning with Files",
+    "title_ko": "파일 기반 계획",
+    "description": "Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.",
+    "description_ko": "복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.",
+    "source_url": "https://github.com/OthmanAdi/planning-with-files",
+    "repo_url": "https://github.com/OthmanAdi/planning-with-files",
+    "author": "Othman Adi",
     "license": "MIT",
-    "stars": 40276,
+    "stars": 11910,
     "tags": [
-      "다국어",
-      "CMS"
+      "계획",
+      "워크플로우",
+      "프로젝트관리"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: payload-translations\ndescription: \"Guide for generating translations in Payload CMS. Use when adding new translation strings to core packages or plugins. Covers the translation workflow and scaffolding new plugin translations.\"\n---\n\n# Payload CMS Translation Generation\n\nPayload maintains separate translation systems for core packages and plugins.\n\n## Core Translations\n\nFor core Payload packages (ui, payload, next):\n\n1. **Add English translations**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **Add client key path** (if browser-accessible)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // Use colon notation\n   'namespace:newKey'\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## Plugin Translations\n\nFor plugin packages:\n\n1. **Verify translations folder exists**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **Add English translations** (namespaced under plugin name)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## Scaffolding New Plugin Translations\n\nIf a plugin lacks translation infrastructure, create:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # Translation type definitions\n├── index.ts          # Export translations and types\n└── languages/\n    └── en.ts         # English source strings\n```\n\nAlso create:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- Add npm script to `tools/scripts/package.json`\n\n## Requirements\n\n**Environment variable required:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\nThe system uses OpenAI to translate English source strings into other languages automatically.\n",
-    "content_ko": "---\nname: Payload 번역\ndescription: \"Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다.\"\n---\n\n# Payload CMS 번역 생성\n\nPayload는 코어 패키지와 플러그인을 위한 별도의 번역 시스템을 유지합니다.\n\n## 코어 번역\n\n코어 Payload 패키지(ui, payload, next)용:\n\n1. **영어 번역 추가**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **클라이언트 키 경로 추가** (브라우저 접근 가능한 경우)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // 콜론 표기법 사용\n   'namespace:newKey'\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## 플러그인 번역\n\n플러그인 패키지용:\n\n1. **번역 폴더 존재 확인**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **영어 번역 추가** (플러그인 이름으로 네임스페이스 지정)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## 새 플러그인 번역 스캐폴딩\n\n플러그인에 번역 인프라가 없는 경우 생성:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # 번역 타입 정의\n├── index.ts          # 번역 및 타입 내보내기\n└── languages/\n    └── en.ts         # 영어 원본 문자열\n```\n\n추가로 생성:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- `tools/scripts/package.json`에 npm 스크립트 추가\n\n## 요구 사항\n\n**환경 변수 필수:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\n시스템은 OpenAI를 사용하여 영어 원본 문자열을 다른 언어로 자동 번역합니다.\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: Planning with Files\ndescription: \"Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.\"\ntags:\n  - Planning\n  - Workflow\n  - Project Management\n---\n\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## When to Use\n\n- Complex multi-step tasks\n- Research projects\n- Any task requiring >5 tool calls\n- Projects needing session recovery\n\n## Core Files\n\n### task_plan.md\n\nThe master plan with phases and tasks:\n\n```md\n# Task Plan\n\n## Objective\n[Clear statement of what we're building]\n\n## Phases\n\n### Phase 1: Setup\n- [ ] Task 1.1\n- [ ] Task 1.2\n\n### Phase 2: Implementation\n- [ ] Task 2.1\n- [ ] Task 2.2\n\n## Current Status\nPhase 1 in progress\n\n## Blockers\nNone\n```\n\n### findings.md\n\nResearch and discoveries:\n\n```md\n# Findings\n\n## Key Discoveries\n\n### [Topic 1]\n- Finding 1\n- Finding 2\n\n### [Topic 2]\n- Finding A\n- Finding B\n\n## Questions to Resolve\n- Question 1?\n- Question 2?\n```\n\n### progress.md\n\nSession log and progress:\n\n```md\n# Progress Log\n\n## Session [Date]\n\n### Completed\n- Task 1.1 ✓\n- Task 1.2 ✓\n\n### In Progress\n- Task 2.1\n\n### Notes\n- Important observation\n```\n\n## Workflow\n\n1. **Start**: Create task_plan.md with phases\n2. **Research**: Log discoveries in findings.md\n3. **Execute**: Update progress.md as you work\n4. **Complete**: Check off tasks in task_plan.md\n\n## Session Recovery\n\nAfter `/clear` or new session:\n1. Read existing planning files\n2. Check git diff for unsynced changes\n3. Update planning files\n4. Continue from last state\n\n## Best Practices\n\n- Update task_plan.md status after each phase\n- Log all important findings immediately\n- Keep progress.md current for recovery\n- Use clear task descriptions\n",
+    "content_ko": "---\nname: 파일 기반 계획\ndescription: \"복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.\"\ntags:\n  - 계획\n  - 워크플로우\n  - 프로젝트관리\n---\n\n# 파일 기반 계획\n\nManus처럼 작업하기: 영구적인 마크다운 파일을 \"디스크 위의 작업 메모리\"로 사용합니다.\n\n## 사용 시점\n\n- 복잡한 멀티 스텝 작업\n- 리서치 프로젝트\n- 5회 이상의 도구 호출이 필요한 작업\n- 세션 복구가 필요한 프로젝트\n\n## 핵심 파일\n\n### task_plan.md\n\n단계와 작업이 포함된 마스터 계획:\n\n```md\n# 작업 계획\n\n## 목표\n[무엇을 만들지 명확한 설명]\n\n## 단계\n\n### 1단계: 설정\n- [ ] 작업 1.1\n- [ ] 작업 1.2\n\n### 2단계: 구현\n- [ ] 작업 2.1\n- [ ] 작업 2.2\n\n## 현재 상태\n1단계 진행 중\n\n## 차단 요소\n없음\n```\n\n### findings.md\n\n리서치와 발견:\n\n```md\n# 발견 사항\n\n## 주요 발견\n\n### [주제 1]\n- 발견 1\n- 발견 2\n\n### [주제 2]\n- 발견 A\n- 발견 B\n\n## 해결할 질문\n- 질문 1?\n- 질문 2?\n```\n\n### progress.md\n\n세션 로그와 진행 상황:\n\n```md\n# 진행 로그\n\n## 세션 [날짜]\n\n### 완료됨\n- 작업 1.1 ✓\n- 작업 1.2 ✓\n\n### 진행 중\n- 작업 2.1\n\n### 메모\n- 중요한 관찰\n```\n\n## 워크플로우\n\n1. **시작**: 단계가 포함된 task_plan.md 생성\n2. **리서치**: findings.md에 발견 사항 기록\n3. **실행**: 작업하면서 progress.md 업데이트\n4. **완료**: task_plan.md에서 작업 체크\n\n## 세션 복구\n\n`/clear` 또는 새 세션 후:\n1. 기존 계획 파일 읽기\n2. git diff로 동기화되지 않은 변경 확인\n3. 계획 파일 업데이트\n4. 마지막 상태에서 계속\n\n## 모범 사례\n\n- 각 단계 후 task_plan.md 상태 업데이트\n- 중요한 발견 사항 즉시 기록\n- 복구를 위해 progress.md 최신 유지\n- 명확한 작업 설명 사용\n",
     "notes": []
   }
 }

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 40,
-    "slug": "metabase-docs-write",
-    "title": "metabase-docs-write",
-    "title_ko": "문서 작성",
-    "description": "Write documentation following Metabase's conversational, clear, and user-focused style. Use when creating or editing markdown/MDX documentation files.",
-    "description_ko": "Metabase의 대화체, 명확하고 사용자 중심 스타일로 문서 작성하기입니다. 마크다운/MDX 문서 파일 생성 또는 편집 시 사용합니다.",
+    "slug": "metabase-clojure-write",
+    "title": "metabase-clojure-write",
+    "title_ko": "Clojure 코드 작성",
+    "description": "Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.",
+    "description_ko": "Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.",
     "source_url": "https://github.com/metabase/metabase",
     "repo_url": "https://github.com/metabase/metabase",
     "author": "Metabase",
     "license": "MIT",
-    "stars": 45764,
+    "stars": 42000,
     "tags": [
-      "문서",
-      "작성"
+      "작성",
+      "Clojure"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: metabase-docs-write\ndescription: \"Write documentation following Metabase's conversational, clear, and user-focused style. Use when creating or editing markdown/MDX documentation files.\"\n---\n\n# Metabase Documentation Writing\n\nWrite documentation with Metabase's conversational style.\n\n## Before Writing\n\nAsk three questions:\n1. Who is the audience?\n2. What do readers need?\n3. What pain points exist during learning?\n\n## Writing Workflow\n\n### Draft Phase\n- Write steps as you'd tell a colleague\n- Lead with actions before reasoning\n\n### Edit Phase\n- Read aloud for conversational tone\n- Eliminate non-essential content\n- Single purpose per paragraph\n- Verify working examples\n\n### Polish Phase\n- Descriptive hyperlinks\n- Backticks only for code/variables\n- American spelling\n- Minimize imagery\n\n### Format Phase\n- Run prettier for consistency\n\n## Style Guidelines\n\n### Headings\nConvey actionable points, not vague topics.\n\n### Links\nUse clear descriptive text, not generic phrases.\n\n### Avoid\n- Describing tasks as \"easy\"\n- Using \"we\" for Metabase features\n- Formal vocabulary like \"utilize\"\n\n## Terminology\n\n| Preferred | Avoid |\n|-----------|-------|\n| people/companies | users |\n| can't, don't | cannot, do not |\n| **bold** for UI | quotes for UI |\n| use | utilize |\n| then | subsequently |\n",
-    "content_ko": "---\nname: 문서 작성\ndescription: \"Metabase의 대화체, 명확하고 사용자 중심 스타일로 문서 작성하기입니다. 마크다운/MDX 문서 파일 생성 또는 편집 시 사용합니다.\"\n---\n\n# Metabase 문서 작성\n\nMetabase의 대화체 스타일로 문서를 작성합니다.\n\n## 작성 전\n\n세 가지 질문:\n1. 독자는 누구인가?\n2. 독자가 필요한 것은 무엇인가?\n3. 학습 중 어떤 어려움이 있는가?\n\n## 작성 워크플로우\n\n### 초안 단계\n- 동료에게 말하듯 단계 작성\n- 이유보다 행동을 먼저\n\n### 편집 단계\n- 대화체 톤을 위해 소리 내어 읽기\n- 필수적이지 않은 내용 제거\n- 단락당 단일 목적\n- 작동하는 예제 검증\n\n### 다듬기 단계\n- 설명적 하이퍼링크\n- 코드/변수에만 백틱\n- 미국식 철자법\n- 이미지 최소화\n\n### 포맷 단계\n- 일관성을 위해 prettier 실행\n\n## 스타일 가이드라인\n\n### 헤딩\n모호한 주제가 아닌 실행 가능한 포인트 전달.\n\n### 링크\n일반적인 문구가 아닌 명확한 설명적 텍스트 사용.\n\n### 피할 것\n- 작업을 \"쉽다\"고 설명\n- Metabase 기능에 \"우리\"를 사용\n- \"활용하다\" 같은 격식체 어휘\n\n## 용어\n\n| 선호 | 피할 것 |\n|------|---------|\n| 사람/회사 | 사용자 |\n| 축약형 사용 | 축약 안 함 |\n| UI에 **굵게** | UI에 인용부호 |\n| 사용하다 | 활용하다 |\n| 그 다음 | 이후에 |\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: metabase-clojure-write\ndescription: \"Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.\"\n---\n\n# Metabase Clojure Development\n\nWrite Clojure code using REPL-driven development.\n\n## Tool Priority\n\nWhen available, prefer `clojure-mcp` tools:\n- `clojure_eval` - Direct REPL integration\n- `clojure_edit` - Better error handling\n\nBenefits over shell commands:\n- No shell escaping issues\n- Direct REPL integration\n- Better error messages\n\n## REPL-Driven Development\n\n### Approach\n1. Start with small, fundamental functions\n2. Test thoroughly in REPL with edge cases\n3. Build complexity through composition\n4. Test each layer before building upon it\n\n### Evaluation Loop\n1. Write code into files\n2. Load namespace with proper evaluation\n3. Test functions with sample inputs\n4. Convert REPL trials into `deftest`\n5. Compose tested functions into larger tasks\n\n## Critical Editing Rules\n\n| Rule | Requirement |\n|------|-------------|\n| Parentheses | Maintain accurate counts |\n| Readability | Verify with `-check-readable` after changes |\n| File ending | End all files with newlines |\n| Alignment | Keep tabular code columns aligned |\n| Whitespace | Remove trailing spaces |\n\n## Development Flow\n\n```clojure\n;; 1. Define small function\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. Test in REPL\n(process-item {:id 1 :name \"test\"})\n\n;; 3. Add to test file\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
+    "content_ko": "---\nname: Clojure 코드 작성\ndescription: \"Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.\"\n---\n\n# Metabase Clojure 개발\n\nREPL 기반 개발을 사용한 Clojure 코드 작성입니다.\n\n## 도구 우선순위\n\n가능한 경우 `clojure-mcp` 도구 선호:\n- `clojure_eval` - 직접 REPL 통합\n- `clojure_edit` - 더 나은 오류 처리\n\n쉘 명령어 대비 이점:\n- 쉘 이스케이프 이슈 없음\n- 직접 REPL 통합\n- 더 나은 오류 메시지\n\n## REPL 기반 개발\n\n### 접근법\n1. 작고 기본적인 함수부터 시작\n2. 엣지 케이스로 REPL에서 철저히 테스트\n3. 합성을 통해 복잡도 구축\n4. 구축 전 각 레이어 테스트\n\n### 평가 루프\n1. 파일에 코드 작성\n2. 적절한 평가로 네임스페이스 로드\n3. 샘플 입력으로 함수 테스트\n4. REPL 시도를 `deftest`로 변환\n5. 테스트된 함수를 더 큰 작업으로 합성\n\n## 핵심 편집 규칙\n\n| 규칙 | 요구사항 |\n|------|---------|\n| 괄호 | 정확한 개수 유지 |\n| 가독성 | 변경 후 `-check-readable`로 검증 |\n| 파일 끝 | 모든 파일 개행으로 종료 |\n| 정렬 | 표 형식 코드 열 정렬 유지 |\n| 공백 | 후행 공백 제거 |\n\n## 개발 흐름\n\n```clojure\n;; 1. 작은 함수 정의\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. REPL에서 테스트\n(process-item {:id 1 :name \"test\"})\n\n;; 3. 테스트 파일에 추가\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
     "notes": []
   }
 }

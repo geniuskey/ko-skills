@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 7,
-    "slug": "dify-component-refactoring",
-    "title": "dify-component-refactoring",
-    "title_ko": "컴포넌트 리팩토링",
-    "description": "Refactor high-complexity React components in Dify frontend. Use when complexity > 50 or lineCount > 300, for code splitting, hook extraction, or complexity reduction. Avoid for simple components or third-party wrappers.",
-    "description_ko": "Dify 프론트엔드의 고복잡도 React 컴포넌트 리팩토링 가이드입니다. 복잡도 > 50 또는 라인 수 > 300일 때, 코드 분리, 훅 추출, 복잡도 감소 작업 시 사용합니다.",
-    "source_url": "https://github.com/langgenius/dify",
-    "repo_url": "https://github.com/langgenius/dify",
-    "author": "Dify",
+    "slug": "electron-chromium-upgrade",
+    "title": "electron-chromium-upgrade",
+    "title_ko": "Chromium 업그레이드",
+    "description": "Guide for performing Chromium version upgrades in Electron. Use when working on roller/chromium/main branch to fix patch conflicts during e sync --3. Covers patch workflow, conflict resolution, and commit formatting.",
+    "description_ko": "Electron의 Chromium 버전 업그레이드 가이드입니다. e sync --3 중 패치 충돌 해결을 위해 roller/chromium/main 브랜치에서 작업할 때 사용합니다. 패치 워크플로우, 충돌 해결, 커밋 포맷팅을 다룹니다.",
+    "source_url": "https://github.com/electron/electron",
+    "repo_url": "https://github.com/electron/electron",
+    "author": "Electron",
     "license": "MIT",
-    "stars": 128238,
+    "stars": 116000,
     "tags": [
-      "Frontend",
-      "리팩토링"
+      "빌드",
+      "Electron"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: dify-component-refactoring\ndescription: \"Refactor high-complexity React components in Dify frontend. Use when complexity > 50 or lineCount > 300, for code splitting, hook extraction, or complexity reduction. Avoid for simple components or third-party wrappers.\"\n---\n\n# Dify Component Refactoring\n\nSystematic guidance for refactoring complex React components in Dify's frontend codebase.\n\n## When to Use\n\n- `pnpm analyze-component --json` shows complexity > 50\n- Component lineCount > 300\n- User requests code splitting or hook extraction\n- `pnpm analyze-component` recommends refactoring before testing\n\n## Complexity Score Ranges\n\n| Score | Action |\n|-------|--------|\n| 0-25 | Ready for testing |\n| 26-50 | Consider refactoring |\n| 51-75 | Refactor before testing |\n| 76-100 | Must refactor |\n\n## Key Refactoring Patterns\n\n### 1. Custom Hook Extraction\nMove state management and business logic into dedicated hooks.\n- Naming: `use-<feature>.ts`\n- Location: Component's subdirectory\n\n### 2. Sub-Component Division\nBreak monolithic components into focused pieces.\n- Organize in subdirectories\n- Each component has single responsibility\n\n### 3. Conditional Logic Simplification\n- Replace nested conditionals with lookup tables\n- Use early returns\n\n### 4. API/Data Logic Extraction\n- Use React Query hooks for data fetching\n- Separate transformation logic\n\n### 5. Modal/Dialog Management\n- Consolidate modal states into management hooks\n- Single hook controls multiple modals\n\n### 6. Form Logic Abstraction\n- Use `@tanstack/react-form` patterns\n- Follow existing infrastructure\n\n## Workflow\n\n1. Run `pnpm analyze-component <path>` for metrics\n2. Identify extraction candidates\n3. Extract incrementally (one change at a time)\n4. Verify between each extraction:\n   - `pnpm lint`\n   - `pnpm typecheck`\n   - Run relevant tests\n5. Re-analyze for updated complexity score\n",
-    "content_ko": "---\nname: 컴포넌트 리팩토링\ndescription: \"Dify 프론트엔드의 고복잡도 React 컴포넌트 리팩토링 가이드입니다. 복잡도 > 50 또는 라인 수 > 300일 때, 코드 분리, 훅 추출, 복잡도 감소 작업 시 사용합니다.\"\n---\n\n# Dify 컴포넌트 리팩토링\n\nDify 프론트엔드 코드베이스에서 복잡한 React 컴포넌트를 리팩토링하기 위한 체계적인 가이드입니다.\n\n## 사용 시점\n\n- `pnpm analyze-component --json`이 복잡도 > 50 표시\n- 컴포넌트 라인 수 > 300\n- 사용자가 코드 분리 또는 훅 추출 요청\n- `pnpm analyze-component`가 테스트 전 리팩토링 권장\n\n## 복잡도 점수 범위\n\n| 점수 | 조치 |\n|------|------|\n| 0-25 | 테스트 준비 완료 |\n| 26-50 | 리팩토링 고려 |\n| 51-75 | 테스트 전 리팩토링 필요 |\n| 76-100 | 반드시 리팩토링 |\n\n## 주요 리팩토링 패턴\n\n### 1. 커스텀 훅 추출\n상태 관리와 비즈니스 로직을 전용 훅으로 이동.\n- 명명: `use-<기능>.ts`\n- 위치: 컴포넌트의 하위 디렉토리\n\n### 2. 하위 컴포넌트 분리\n단일 컴포넌트를 집중된 조각으로 분리.\n- 하위 디렉토리로 구성\n- 각 컴포넌트는 단일 책임\n\n### 3. 조건부 로직 단순화\n- 중첩 조건문을 룩업 테이블로 대체\n- 조기 반환 사용\n\n### 4. API/데이터 로직 추출\n- 데이터 페칭에 React Query 훅 사용\n- 변환 로직 분리\n\n### 5. 모달/다이얼로그 관리\n- 모달 상태를 관리 훅으로 통합\n- 단일 훅이 여러 모달 제어\n\n## 워크플로우\n\n1. `pnpm analyze-component <path>` 실행하여 지표 확인\n2. 추출 후보 식별\n3. 점진적으로 추출 (한 번에 하나씩)\n4. 각 추출 후 검증:\n   - `pnpm lint`\n   - `pnpm typecheck`\n   - 관련 테스트 실행\n5. 업데이트된 복잡도 점수 재분석\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: electron-chromium-upgrade\ndescription: \"Guide for performing Chromium version upgrades in Electron. Use when working on roller/chromium/main branch to fix patch conflicts during e sync --3. Covers patch workflow, conflict resolution, and commit formatting.\"\n---\n\n# Electron Chromium Upgrade Guide\n\nGuide for performing Chromium version upgrades in the Electron project.\n\n## Phase One: Patch Sync\n\nRepeatedly execute `e sync --3` while resolving patch conflicts until success.\n\n### Workflow\n1. Clean `.git/rr-cache` in both Electron and Chromium repos before starting\n2. Run `e sync --3`\n3. Resolve conflicts using `git am --continue` in target repositories\n4. Export patches immediately after resolution using `e patches {target}`\n5. Run `e patches all` after all conflicts resolved\n6. Commit atomically\n\n### Critical Rule\n**Do not delete or skip patches unless 100% certain the patch is no longer needed.** Present difficult conflicts to users rather than deleting patches.\n\n## Phase Two: Build Fix\n\nRun `e build -k 999` repeatedly to fix build failures until successful.\n\n### Workflow\n1. Run `e build -k 999`\n2. Fix build errors\n3. Repeat until build succeeds\n4. Validate with `e start --version`\n5. Commit changes\n\n### Critical Rule\n**Do not delete code or features. Never comment out code as a shortcut.** All existing code must function properly.\n\n## Error Detection\n\nFilter build output using error detection patterns to identify issues quickly.\n\n## Reference Files\n\nConsult files in `references/` directory:\n- Patch analysis guidelines\n- Phase One commit formatting\n- Phase Two commit procedures\n",
+    "content_ko": "---\nname: Chromium 업그레이드\ndescription: \"Electron의 Chromium 버전 업그레이드 가이드입니다. e sync --3 중 패치 충돌 해결을 위해 roller/chromium/main 브랜치에서 작업할 때 사용합니다. 패치 워크플로우, 충돌 해결, 커밋 포맷팅을 다룹니다.\"\n---\n\n# Electron Chromium 업그레이드 가이드\n\nElectron 프로젝트에서 Chromium 버전 업그레이드를 수행하는 가이드입니다.\n\n## 1단계: 패치 동기화\n\n패치 충돌을 해결하면서 `e sync --3`를 성공할 때까지 반복 실행합니다.\n\n### 워크플로우\n1. 시작 전 Electron과 Chromium 저장소 모두에서 `.git/rr-cache` 정리\n2. `e sync --3` 실행\n3. 대상 저장소에서 `git am --continue`로 충돌 해결\n4. 해결 직후 `e patches {target}`로 패치 내보내기\n5. 모든 충돌 해결 후 `e patches all` 실행\n6. 원자적으로 커밋\n\n### 중요 규칙\n**패치가 더 이상 필요하지 않다고 100% 확신하지 않는 한 패치를 삭제하거나 건너뛰지 마세요.** 어려운 충돌은 삭제하지 말고 사용자에게 문제를 제시하세요.\n\n## 2단계: 빌드 수정\n\n빌드가 성공할 때까지 `e build -k 999`를 반복 실행하여 빌드 오류를 수정합니다.\n\n### 워크플로우\n1. `e build -k 999` 실행\n2. 빌드 오류 수정\n3. 빌드 성공까지 반복\n4. `e start --version`으로 검증\n5. 변경 사항 커밋\n\n### 중요 규칙\n**코드나 기능을 삭제하지 마세요. 지름길로 코드를 주석 처리하지 마세요.** 모든 기존 코드가 제대로 작동해야 합니다.\n\n## 오류 감지\n\n오류 감지 패턴을 사용하여 빌드 출력을 필터링하고 문제를 빠르게 식별합니다.\n\n## 참조 파일\n\n`references/` 디렉토리의 파일 참조:\n- 패치 분석 가이드라인\n- 1단계 커밋 포맷팅\n- 2단계 커밋 절차\n",
     "notes": []
   }
 }

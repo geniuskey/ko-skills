@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 85,
-    "slug": "microsoft-code-reference",
-    "title": "microsoft-code-reference",
-    "title_ko": "Microsoft 코드 레퍼런스",
-    "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
-    "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "unocss",
+    "title": "UnoCSS Best Practices",
+    "title_ko": "UnoCSS 모범 사례",
+    "description": "UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, or shortcuts.",
+    "description_ko": "UnoCSS 즉각적인 아토믹 CSS 엔진, Tailwind CSS의 상위 집합. UnoCSS 설정, 유틸리티 규칙, 단축키 작성 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
     "license": "MIT",
-    "stars": 19671,
+    "stars": 2430,
     "tags": [
-      "VSCode",
-      "레퍼런스"
+      "UnoCSS",
+      "CSS",
+      "Tailwind"
     ],
-    "last_updated_at": "2026-01-31T12:46:42.589Z",
+    "last_updated_at": "2026-01-31T13:00:11.329Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:46:42.589Z",
-    "updated_at": "2026-01-31T12:46:42.589Z",
-    "content": "---\nname: microsoft-code-reference\ndescription: \"Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\"\ncompatibility: Requires Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft Code Reference\n\nThis MCP skill enables developers to access official Microsoft API documentation, code samples, and SDK references. It's designed to prevent hallucinated methods and verify correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\n\n## Key Capabilities\n\nThe skill provides three main tools:\n\n- **`microsoft_docs_search`**: Locate API methods, classes, and packages with namespace precision\n- **`microsoft_code_sample_search`**: Retrieve official working code examples across multiple languages (C#, Python, JavaScript)\n- **`microsoft_docs_fetch`**: Access complete API reference pages for detailed signatures and overloads\n\n## Primary Use Cases\n\nVerify Microsoft SDK code when:\n- Method name seems \"too convenient\"\n- You're mixing SDK versions\n- The skill catches common issues like deprecated patterns and incorrect method signatures\n\n## Validation Approach\n\nThe recommended workflow involves three steps:\n1. Confirm the method exists\n2. Fetch full details if needed\n3. Find a working sample\n\nThis prevents errors from outdated patterns and ensures code matches current SDK specifications.\n\n## Requirements\n\n- Microsoft Learn MCP Server\n- Operates across Azure services, .NET frameworks, and Microsoft Graph APIs\n",
-    "content_ko": "---\nname: Microsoft 코드 레퍼런스\ndescription: \"공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.\"\ncompatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft 코드 참조\n\n이 MCP 스킬은 개발자가 공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근할 수 있게 합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증하도록 설계되었습니다.\n\n## 주요 기능\n\n이 스킬은 세 가지 주요 도구를 제공합니다:\n\n- **`microsoft_docs_search`**: 네임스페이스 정밀도로 API 메서드, 클래스 및 패키지 찾기\n- **`microsoft_code_sample_search`**: 여러 언어(C#, Python, JavaScript)에서 공식 작동 코드 예제 검색\n- **`microsoft_docs_fetch`**: 자세한 시그니처 및 오버로드를 위한 전체 API 참조 페이지 접근\n\n## 주요 사용 사례\n\n다음과 같은 경우 Microsoft SDK 코드를 검증합니다:\n- 메서드 이름이 \"너무 편리해\" 보일 때\n- SDK 버전을 혼합하고 있을 때\n- 이 스킬은 더 이상 사용되지 않는 패턴 및 잘못된 메서드 시그니처와 같은 일반적인 문제를 포착합니다\n\n## 검증 접근 방식\n\n권장 워크플로우는 세 단계로 구성됩니다:\n1. 메서드가 존재하는지 확인\n2. 필요한 경우 전체 세부 정보 가져오기\n3. 작동하는 샘플 찾기\n\n이는 오래된 패턴으로 인한 오류를 방지하고 코드가 현재 SDK 사양과 일치하도록 보장합니다.\n\n## 요구 사항\n\n- Microsoft Learn MCP Server\n- Azure 서비스, .NET 프레임워크 및 Microsoft Graph API에서 작동\n",
+    "created_at": "2026-01-31T13:00:11.329Z",
+    "updated_at": "2026-01-31T13:00:11.329Z",
+    "content": "---\nname: UnoCSS Best Practices\ndescription: \"UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, or shortcuts.\"\ntags:\n  - UnoCSS\n  - CSS\n  - Tailwind\n  - Atomic CSS\n---\n\n# UnoCSS Best Practices\n\nUnoCSS is an instant atomic CSS engine designed to be flexible and extensible. The core is un-opinionated - all CSS utilities are provided via presets. It's a superset of Tailwind CSS.\n\n> Based on UnoCSS 66.x\n\n**Important:** Before writing UnoCSS code, check for `uno.config.*` or `unocss.config.*` files to understand available presets, rules, and shortcuts.\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Configuration | Config file setup and all configuration options |\n| Rules | Static and dynamic rules for generating CSS utilities |\n| Shortcuts | Combine multiple rules into single shorthands |\n| Theme | Theming system for colors, breakpoints, and design tokens |\n| Variants | Apply variations like hover:, dark:, responsive to rules |\n| Extracting | How UnoCSS extracts utilities from source code |\n\n## Main Presets\n\n| Preset | Description |\n|--------|-------------|\n| Preset Wind3 | Tailwind CSS v3 / Windi CSS compatible (most common) |\n| Preset Wind4 | Tailwind CSS v4 compatible with modern CSS features |\n| Preset Mini | Minimal preset with essential utilities |\n\n## Feature Presets\n\n| Preset | Description |\n|--------|-------------|\n| Preset Icons | Pure CSS icons using Iconify with any icon set |\n| Preset Attributify | Group utilities in HTML attributes instead of class |\n| Preset Typography | Prose classes for typographic defaults |\n| Preset Web Fonts | Easy Google Fonts integration |\n\n## Transformers\n\n- **Variant Group**: Shorthand for grouping utilities with common prefixes\n- **Directives**: CSS directives: @apply, @screen, theme(), icon()\n- **Compile Class**: Compile multiple classes into one hashed class\n\n## Integrations\n\n- **Vite Integration**: Setting up UnoCSS with Vite\n- **Nuxt Integration**: UnoCSS module for Nuxt applications\n",
+    "content_ko": "---\nname: UnoCSS 모범 사례\ndescription: \"UnoCSS 즉각적인 아토믹 CSS 엔진, Tailwind CSS의 상위 집합. UnoCSS 설정, 유틸리티 규칙, 단축키 작성 시 사용.\"\ntags:\n  - UnoCSS\n  - CSS\n  - Tailwind\n  - Atomic CSS\n---\n\n# UnoCSS 모범 사례\n\nUnoCSS는 유연하고 확장 가능하게 설계된 즉각적인 아토믹 CSS 엔진입니다. 코어는 비의견적(un-opinionated)이며 모든 CSS 유틸리티는 프리셋을 통해 제공됩니다. Tailwind CSS의 상위 집합입니다.\n\n> UnoCSS 66.x 기반\n\n**중요:** UnoCSS 코드를 작성하기 전에 `uno.config.*` 또는 `unocss.config.*` 파일을 확인하여 사용 가능한 프리셋, 규칙, 단축키를 파악하세요.\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 설정 | 설정 파일 구성 및 모든 설정 옵션 |\n| 규칙 | CSS 유틸리티 생성을 위한 정적 및 동적 규칙 |\n| 단축키 | 여러 규칙을 하나의 단축키로 결합 |\n| 테마 | 색상, 브레이크포인트, 디자인 토큰을 위한 테마 시스템 |\n| 변형 | hover:, dark:, 반응형 같은 변형 적용 |\n| 추출 | UnoCSS가 소스 코드에서 유틸리티를 추출하는 방법 |\n\n## 주요 프리셋\n\n| 프리셋 | 설명 |\n|--------|------|\n| Preset Wind3 | Tailwind CSS v3 / Windi CSS 호환 (가장 일반적) |\n| Preset Wind4 | 모던 CSS 기능이 있는 Tailwind CSS v4 호환 |\n| Preset Mini | 필수 유틸리티만 있는 미니멀 프리셋 |\n\n## 기능 프리셋\n\n| 프리셋 | 설명 |\n|--------|------|\n| Preset Icons | Iconify를 사용한 순수 CSS 아이콘 |\n| Preset Attributify | class 대신 HTML 속성에 유틸리티 그룹화 |\n| Preset Typography | 타이포그래피 기본값을 위한 prose 클래스 |\n| Preset Web Fonts | 쉬운 Google Fonts 통합 |\n\n## 트랜스포머\n\n- **Variant Group**: 공통 접두사를 가진 유틸리티 그룹화 단축키\n- **Directives**: CSS 지시자: @apply, @screen, theme(), icon()\n- **Compile Class**: 여러 클래스를 하나의 해시된 클래스로 컴파일\n\n## 통합\n\n- **Vite 통합**: Vite와 UnoCSS 설정\n- **Nuxt 통합**: Nuxt 애플리케이션용 UnoCSS 모듈\n",
     "notes": []
   }
 }
