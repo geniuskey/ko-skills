@@ -15,12 +15,12 @@
       "자동화",
       "커뮤니케이션"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: internal-comms\ndescription: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).\nlicense: Complete terms in LICENSE.txt\n---\n\n## When to use this skill\nTo write internal communications, use this skill for:\n- 3P updates (Progress, Plans, Problems)\n- Company newsletters\n- FAQ responses\n- Status reports\n- Leadership updates\n- Project updates\n- Incident reports\n\n## How to use this skill\n\nTo write any internal communication:\n\n1. **Identify the communication type** from the request\n2. **Load the appropriate guideline file** from the `examples/` directory:\n    - `examples/3p-updates.md` - For Progress/Plans/Problems team updates\n    - `examples/company-newsletter.md` - For company-wide newsletters\n    - `examples/faq-answers.md` - For answering frequently asked questions\n    - `examples/general-comms.md` - For anything else that doesn't explicitly match one of the above\n3. **Follow the specific instructions** in that file for formatting, tone, and content gathering\n\nIf the communication type doesn't match any existing guideline, ask for clarification or more context about the desired format.\n\n## Keywords\n3P updates, company newsletter, company comms, weekly update, faqs, common questions, updates, internal comms\n",
     "content_ko": "---\nname: 내부 커뮤니케이션\ndescription: 회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.\nlicense: 전체 약관은 LICENSE.txt 참조\n---\n\n## 이 스킬을 사용하는 경우\n내부 커뮤니케이션 작성 시 다음 용도로 이 스킬을 사용하세요:\n- 3P 업데이트 (Progress, Plans, Problems - 진행, 계획, 문제)\n- 회사 뉴스레터\n- FAQ 응답\n- 상태 보고서\n- 리더십 업데이트\n- 프로젝트 업데이트\n- 인시던트 보고서\n\n## 스킬 사용 방법\n\n내부 커뮤니케이션 작성 시:\n\n1. **요청에서 커뮤니케이션 유형 파악**\n2. **`examples/` 디렉토리에서 적절한 가이드라인 파일 로드**:\n    - `examples/3p-updates.md` - 진행/계획/문제 팀 업데이트용\n    - `examples/company-newsletter.md` - 전사 뉴스레터용\n    - `examples/faq-answers.md` - 자주 묻는 질문 답변용\n    - `examples/general-comms.md` - 위 유형에 명시적으로 해당하지 않는 기타 용도\n3. **해당 파일의 구체적인 지침을 따라** 형식, 톤, 내용 수집 진행\n\n커뮤니케이션 유형이 기존 가이드라인과 일치하지 않으면 원하는 형식에 대해 명확히 하거나 추가 맥락을 요청하세요.\n\n## 키워드\n3P 업데이트, 회사 뉴스레터, 회사 커뮤니케이션, 주간 업데이트, FAQ, 자주 묻는 질문, 업데이트, 내부 커뮤니케이션\n",
     "notes": []

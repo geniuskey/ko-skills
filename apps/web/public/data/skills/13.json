@@ -15,12 +15,12 @@
       "JavaScript",
       "학습"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: js-concept-workflow\ndescription: \"Orchestrate five specialized skills to create comprehensive JavaScript concept documentation. Use for creating new concept pages or complete rewrites from research to publication.\"\n---\n\n# JavaScript Concept Workflow\n\nOrchestrate five phases to create comprehensive JavaScript concept documentation.\n\n## When to Use\n\n- Creating entirely new concept pages\n- Complete rewrites of existing pages\n- NOT for partial updates (use individual skills)\n\n## Five-Phase Process\n\n### Phase 1: Resource Curation\nIdentify quality learning resources:\n- 2-4 MDN references\n- 4-6 articles\n- 3-4 videos\n- Verify all links\n- Write specific descriptions\n\n### Phase 2: Concept Writing\nProduce full documentation:\n- Frontmatter\n- Opening hook\n- Code examples\n- Learning objectives\n- Main content sections\n- Key takeaways\n- Knowledge checks\n- Related concepts\n\n### Phase 3: Test Writing\nGenerate comprehensive tests:\n- Cover all testable code examples\n- Organize by category\n- Include source line references\n- Follow Vitest patterns\n\n### Phase 4: Fact Checking\nVerify accuracy:\n- Execute code tests\n- Validate external links\n- Audit technical claims\n- Identify misconceptions\n\n### Phase 5: SEO Review\nOptimize for search:\n- Title (50-60 chars)\n- Meta description (150-160 chars)\n- Keyword placement\n- Content structure\n- Target score: 24+/27\n\n## Execution Flow\n\n```\nPhase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5\n(Research)  (Write)   (Test)   (Verify)  (Optimize)\n```\n\nEach phase depends on the previous one.\n\n## Time Investment\n\nTotal: 2-5 hours depending on concept complexity.\n",
     "content_ko": "---\nname: JS 개념 워크플로우\ndescription: \"포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다.\"\n---\n\n# JavaScript 개념 워크플로우\n\n포괄적인 JavaScript 개념 문서를 생성하기 위해 5단계를 조율합니다.\n\n## 사용 시점\n\n- 완전히 새로운 개념 페이지 생성\n- 기존 페이지의 완전 재작성\n- 부분 업데이트에는 사용하지 않음 (개별 스킬 사용)\n\n## 5단계 프로세스\n\n### 1단계: 리소스 큐레이션\n품질 높은 학습 자료 식별:\n- 2-4개 MDN 참조\n- 4-6개 아티클\n- 3-4개 비디오\n- 모든 링크 검증\n- 구체적인 설명 작성\n\n### 2단계: 개념 작성\n전체 문서 생성:\n- 프론트매터\n- 오프닝 훅\n- 코드 예제\n- 학습 목표\n- 주요 콘텐츠 섹션\n- 핵심 요점\n- 지식 확인\n- 관련 개념\n\n### 3단계: 테스트 작성\n포괄적인 테스트 생성:\n- 모든 테스트 가능한 코드 예제 커버\n- 카테고리별 구성\n- 소스 라인 참조 포함\n- Vitest 패턴 따르기\n\n### 4단계: 팩트 체크\n정확성 검증:\n- 코드 테스트 실행\n- 외부 링크 검증\n- 기술적 주장 감사\n- 오해 식별\n\n### 5단계: SEO 리뷰\n검색 최적화:\n- 제목 (50-60자)\n- 메타 설명 (150-160자)\n- 키워드 배치\n- 콘텐츠 구조\n- 목표 점수: 24+/27\n\n## 실행 흐름\n\n```\n1단계 → 2단계 → 3단계 → 4단계 → 5단계\n(리서치)  (작성)   (테스트)  (검증)  (최적화)\n```\n\n각 단계는 이전 단계에 의존합니다.\n\n## 소요 시간\n\n총: 개념 복잡도에 따라 2-5시간.\n",
     "notes": []

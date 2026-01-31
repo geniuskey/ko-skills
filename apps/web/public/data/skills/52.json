@@ -15,12 +15,12 @@
       "탐색",
       "구조"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
     "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
     "notes": []

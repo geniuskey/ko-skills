@@ -180,6 +180,8 @@ const repoMappings = {
   'react-native-skills': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
   'web-design-guidelines': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
   'vercel-deploy': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
+  // remotion-dev/skills
+  'remotion': { repo: 'remotion-dev/skills', author: 'Remotion' },
 };
 
 // Default repo for skills without explicit mapping
@@ -243,6 +245,7 @@ const skillTags = {
   'react-native-skills': ['React Native', 'Expo', '모바일'],
   'web-design-guidelines': ['디자인', 'UI', '코드리뷰'],
   'vercel-deploy': ['Vercel', '배포', '클라우드'],
+  'remotion': ['Remotion', '비디오', 'React', '애니메이션'],
   'skill-creator': ['스킬', '생성'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
@@ -390,6 +393,7 @@ const FALLBACK_STARS = {
   'supabase/agent-skills': 500,
   'vercel-labs/skills': 3700,
   'vercel-labs/agent-skills': 18000,
+  'remotion-dev/skills': 500,
 };
 
 /**

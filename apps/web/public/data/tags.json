@@ -45,6 +45,10 @@
       "count": 4
     },
     {
+      "name": "React",
+      "count": 4
+    },
+    {
       "name": "검색",
       "count": 4
     },
@@ -62,10 +66,6 @@
     },
     {
       "name": "PR",
-      "count": 3
-    },
-    {
-      "name": "React",
       "count": 3
     },
     {
@@ -114,6 +114,10 @@
     },
     {
       "name": "다국어",
+      "count": 2
+    },
+    {
+      "name": "비디오",
       "count": 2
     },
     {
@@ -222,10 +226,6 @@
     },
     {
       "name": "Nx",
-      "count": 1
-    },
-    {
-      "name": "비디오",
       "count": 1
     },
     {
@@ -402,6 +402,14 @@
     },
     {
       "name": "PowerPoint",
+      "count": 1
+    },
+    {
+      "name": "Remotion",
+      "count": 1
+    },
+    {
+      "name": "애니메이션",
       "count": 1
     },
     {

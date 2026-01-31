@@ -16,12 +16,12 @@
       "Next.js",
       "성능"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.\"\ntags:\n  - React\n  - Next.js\n  - 성능\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 성능 최적화 가이드라인입니다.\n\n## 주요 구조\n\n영향도별로 최적화 전략을 구성:\n\n1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결\n2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소\n3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화\n4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선\n5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화\n6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상\n7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법\n8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식\n\n## 주요 사용 사례\n\n- 새 React 컴포넌트 또는 Next.js 페이지 생성 시\n- 데이터 페칭 전략 구현 시\n- 성능 코드 리뷰 수행 시\n- 기존 애플리케이션 리팩토링 시\n- 번들 크기 축소 또는 로드 시간 개선 시\n\n각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.\n",
     "content_ko": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.\"\ntags:\n  - React\n  - Next.js\n  - 성능\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 성능 최적화 가이드라인입니다.\n\n## 주요 구조\n\n영향도별로 최적화 전략을 구성:\n\n1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결\n2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소\n3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화\n4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선\n5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화\n6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상\n7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법\n8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식\n\n## 주요 사용 사례\n\n- 새 React 컴포넌트 또는 Next.js 페이지 생성 시\n- 데이터 페칭 전략 구현 시\n- 성능 코드 리뷰 수행 시\n- 기존 애플리케이션 리팩토링 시\n- 번들 크기 축소 또는 로드 시간 개선 시\n\n각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.\n",
     "notes": []

@@ -16,12 +16,12 @@
       "배포",
       "클라우드"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
     "content_ko": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
     "notes": []

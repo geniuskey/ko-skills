@@ -181,6 +181,12 @@
       "total_stars": 500
     },
     {
+      "repo_url": "https://github.com/remotion-dev/skills",
+      "repo_name": "remotion-dev/skills",
+      "skill_count": 1,
+      "total_stars": 500
+    },
+    {
       "repo_url": "https://github.com/rustfs/rustfs",
       "repo_name": "rustfs/rustfs",
       "skill_count": 2,

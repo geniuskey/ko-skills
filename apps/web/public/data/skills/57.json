@@ -16,12 +16,12 @@
       "검색",
       "CLI"
     ],
-    "last_updated_at": "2026-01-31T06:27:16.470Z",
+    "last_updated_at": "2026-01-31T06:45:08.992Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:27:16.470Z",
-    "updated_at": "2026-01-31T06:27:16.470Z",
+    "created_at": "2026-01-31T06:45:08.992Z",
+    "updated_at": "2026-01-31T06:45:08.992Z",
     "content": "---\nname: find-skills\ndescription: \"Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.\"\n---\n\n# Find Skills\n\nThis skill guides users through discovering and installing packages from the open agent skills ecosystem using the Skills CLI (`npx skills`).\n\n## Key Use Cases\n\nActivate when users:\n- Ask \"how do I do X\"\n- Request skill searches\n- Ask about specialized capabilities\n- Express interest in extending functionality\n\n## Core Commands\n\n- `npx skills find [query]` - Interactive or keyword-based searches\n- `npx skills add <package>` - Install skills from GitHub\n- `npx skills check` - Check for updates\n- `npx skills update` - Update installed skills\n\n## Discovery Process\n\n1. Identify the domain and specific task\n2. Run search queries with relevant keywords\n3. Present options with installation commands and skill.sh links\n4. Offer to install globally with `-g -y` flags\n\n## Common Categories\n\n- Web development\n- Testing\n- DevOps\n- Documentation\n- Code quality\n- Design\n- Productivity tools\n\n## Search Tips\n\n- Use specific keyword combinations\n- Try alternative terminology\n- Check popular sources like vercel-labs and ComposioHQ\n\n## Fallback Approach\n\nWhen no skills match:\n- Offer direct assistance\n- Suggest creating custom skills via `npx skills init`\n",
     "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.\"\ntags:\n  - 스킬\n  - 검색\n  - CLI\n---\n\n# 스킬 검색\n\n이 스킬은 Skills CLI(`npx skills`)를 사용하여 오픈 에이전트 스킬 생태계에서 패키지를 검색하고 설치하는 과정을 안내합니다.\n\n## 주요 사용 사례\n\n다음과 같은 경우에 활성화됩니다:\n- \"X를 어떻게 하나요\"라고 질문할 때\n- 스킬 검색을 요청할 때\n- 특정 기능에 대해 질문할 때\n- 기능 확장에 관심을 표현할 때\n\n## 핵심 명령어\n\n- `npx skills find [검색어]` - 대화형 또는 키워드 기반 검색\n- `npx skills add <패키지>` - GitHub에서 스킬 설치\n- `npx skills check` - 업데이트 확인\n- `npx skills update` - 설치된 스킬 업데이트\n\n## 검색 프로세스\n\n1. 도메인과 특정 작업 식별\n2. 관련 키워드로 검색 쿼리 실행\n3. 설치 명령어와 skill.sh 링크와 함께 옵션 제시\n4. `-g -y` 플래그로 전역 설치 제안\n\n## 주요 카테고리\n\n- 웹 개발\n- 테스팅\n- DevOps\n- 문서화\n- 코드 품질\n- 디자인\n- 생산성 도구\n\n## 검색 팁\n\n- 구체적인 키워드 조합 사용\n- 대체 용어 시도\n- vercel-labs, ComposioHQ 같은 인기 소스 확인\n\n## 대안 접근법\n\n일치하는 스킬이 없을 때:\n- 직접 지원 제공\n- `npx skills init`을 통한 커스텀 스킬 생성 제안\n",
     "notes": []
