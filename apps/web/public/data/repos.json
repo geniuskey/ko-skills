@@ -9,7 +9,7 @@
     {
       "repo_url": "https://github.com/vercel/next.js",
       "repo_name": "vercel/next.js",
-      "skill_count": 4,
+      "skill_count": 3,
       "total_stars": 132000
     },
     {
@@ -101,6 +101,12 @@
       "repo_name": "remotion-dev/remotion",
       "skill_count": 3,
       "total_stars": 22000
+    },
+    {
+      "repo_url": "https://github.com/vercel-labs/agent-skills",
+      "repo_name": "vercel-labs/agent-skills",
+      "skill_count": 5,
+      "total_stars": 18000
     },
     {
       "repo_url": "https://github.com/teambit/bit",

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 29,
-    "slug": "metabase-typescript-write",
-    "title": "metabase-typescript-write",
-    "title_ko": "TypeScript 코드 작성",
-    "description": "Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.",
-    "description_ko": "Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "tldraw-write-unit-tests",
+    "title": "tldraw-write-unit-tests",
+    "title_ko": "단위 테스트 작성",
+    "description": "Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.",
+    "description_ko": "Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 40000,
     "tags": [
-      "작성",
-      "TypeScript"
+      "테스트",
+      "단위테스트"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: metabase-typescript-write\ndescription: \"Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.\"\n---\n\n# Metabase TypeScript Development\n\nWrite TypeScript/JavaScript following Metabase conventions.\n\n## Development Workflow\n\n1. Understand requirements\n2. Review existing patterns in codebase\n3. Write type definitions first\n4. Implement with proper error handling\n5. Add tests\n6. Document public APIs\n\n## TypeScript Best Practices\n\n### Type Definitions\n```typescript\n// Prefer interfaces for object shapes\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// Use type for unions and complex types\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### Avoid `any`\n```typescript\n// Bad\nfunction process(data: any) { ... }\n\n// Good\nfunction process<T>(data: T) { ... }\n```\n\n### Null Safety\n```typescript\n// Use optional chaining\nconst name = user?.profile?.name;\n\n// Use nullish coalescing\nconst value = input ?? defaultValue;\n```\n\n## Code Organization\n\n| Element | Location |\n|---------|----------|\n| Types | `types/` directory |\n| Components | `components/` by feature |\n| Utilities | `lib/` or `utils/` |\n| API calls | `services/` |\n\n## Testing\n\n- Write tests alongside implementation\n- Cover edge cases\n- Mock external dependencies\n- Use descriptive test names\n",
-    "content_ko": "---\nname: TypeScript 코드 작성\ndescription: \"Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.\"\n---\n\n# Metabase TypeScript 개발\n\nMetabase 규칙을 따르는 TypeScript/JavaScript 작성입니다.\n\n## 개발 워크플로우\n\n1. 요구사항 이해\n2. 코드베이스의 기존 패턴 검토\n3. 타입 정의 먼저 작성\n4. 적절한 오류 처리로 구현\n5. 테스트 추가\n6. Public API 문서화\n\n## TypeScript 모범 사례\n\n### 타입 정의\n```typescript\n// 객체 모양에는 인터페이스 선호\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// 유니온과 복잡한 타입에는 type 사용\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### `any` 피하기\n```typescript\n// 나쁨\nfunction process(data: any) { ... }\n\n// 좋음\nfunction process<T>(data: T) { ... }\n```\n\n### Null 안전성\n```typescript\n// 옵셔널 체이닝 사용\nconst name = user?.profile?.name;\n\n// null 병합 연산자 사용\nconst value = input ?? defaultValue;\n```\n\n## 코드 구성\n\n| 요소 | 위치 |\n|------|------|\n| 타입 | `types/` 디렉토리 |\n| 컴포넌트 | 기능별 `components/` |\n| 유틸리티 | `lib/` 또는 `utils/` |\n| API 호출 | `services/` |\n\n## 테스팅\n\n- 구현과 함께 테스트 작성\n- 엣지 케이스 커버\n- 외부 의존성 모킹\n- 설명적인 테스트 이름 사용\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: tldraw-write-unit-tests\ndescription: \"Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.\"\n---\n\n# tldraw Unit Testing with Vitest\n\nWrite unit and integration tests for tldraw SDK.\n\n## Test Organization\n\n- Unit tests: alongside source with `.test.ts`\n- Integration tests: `src/test/` directories\n\n## Workspace Selection\n\n| Workspace | Use For |\n|-----------|---------|\n| `packages/editor` | Core functionality, geometry, managers |\n| `packages/tldraw` | Tests requiring default shapes/tools |\n\n## TestEditor Usage\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## Common Methods\n\n### Pointer Simulation\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### Keyboard Events\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### State Assertions\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## Assertion Patterns\n\n```typescript\n// Partial matching\nexpect(shape).toMatchObject({ x: 100 })\n\n// Floating-point comparison\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## Mocking\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... test\nspy.mockRestore()\n```\n\n## Execution\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
+    "content_ko": "---\nname: 단위 테스트 작성\ndescription: \"Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.\"\n---\n\n# tldraw 유닛 테스팅 (Vitest)\n\ntldraw SDK용 유닛 및 통합 테스트 작성입니다.\n\n## 테스트 구성\n\n- 유닛 테스트: 소스 옆에 `.test.ts`\n- 통합 테스트: `src/test/` 디렉토리\n\n## 워크스페이스 선택\n\n| 워크스페이스 | 용도 |\n|-------------|------|\n| `packages/editor` | 코어 기능, 지오메트리, 매니저 |\n| `packages/tldraw` | 기본 셰이프/도구가 필요한 테스트 |\n\n## TestEditor 사용법\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## 일반 메서드\n\n### 포인터 시뮬레이션\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### 키보드 이벤트\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### 상태 어설션\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## 어설션 패턴\n\n```typescript\n// 부분 매칭\nexpect(shape).toMatchObject({ x: 100 })\n\n// 부동소수점 비교\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## 모킹\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... 테스트\nspy.mockRestore()\n```\n\n## 실행\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
     "notes": []
   }
 }

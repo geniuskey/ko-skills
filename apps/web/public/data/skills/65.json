@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 65,
-    "slug": "microsoft-code-reference",
-    "title": "microsoft-code-reference",
-    "title_ko": "Microsoft 코드 레퍼런스",
-    "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
-    "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
+    "slug": "azure-role-selector",
+    "title": "azure-role-selector",
+    "title_ko": "Azure 역할 선택기",
+    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
+    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
     "source_url": "https://github.com/github/awesome-copilot",
     "repo_url": "https://github.com/github/awesome-copilot",
     "author": "GitHub",
     "license": "MIT",
     "stars": 2000,
     "tags": [
-      "VSCode",
-      "레퍼런스"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: microsoft-code-reference\ndescription: \"Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\"\ncompatibility: Requires Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft Code Reference\n\nThis MCP skill enables developers to access official Microsoft API documentation, code samples, and SDK references. It's designed to prevent hallucinated methods and verify correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\n\n## Key Capabilities\n\nThe skill provides three main tools:\n\n- **`microsoft_docs_search`**: Locate API methods, classes, and packages with namespace precision\n- **`microsoft_code_sample_search`**: Retrieve official working code examples across multiple languages (C#, Python, JavaScript)\n- **`microsoft_docs_fetch`**: Access complete API reference pages for detailed signatures and overloads\n\n## Primary Use Cases\n\nVerify Microsoft SDK code when:\n- Method name seems \"too convenient\"\n- You're mixing SDK versions\n- The skill catches common issues like deprecated patterns and incorrect method signatures\n\n## Validation Approach\n\nThe recommended workflow involves three steps:\n1. Confirm the method exists\n2. Fetch full details if needed\n3. Find a working sample\n\nThis prevents errors from outdated patterns and ensures code matches current SDK specifications.\n\n## Requirements\n\n- Microsoft Learn MCP Server\n- Operates across Azure services, .NET frameworks, and Microsoft Graph APIs\n",
-    "content_ko": "---\nname: Microsoft 코드 레퍼런스\ndescription: \"공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.\"\ncompatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft 코드 참조\n\n이 MCP 스킬은 개발자가 공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근할 수 있게 합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증하도록 설계되었습니다.\n\n## 주요 기능\n\n이 스킬은 세 가지 주요 도구를 제공합니다:\n\n- **`microsoft_docs_search`**: 네임스페이스 정밀도로 API 메서드, 클래스 및 패키지 찾기\n- **`microsoft_code_sample_search`**: 여러 언어(C#, Python, JavaScript)에서 공식 작동 코드 예제 검색\n- **`microsoft_docs_fetch`**: 자세한 시그니처 및 오버로드를 위한 전체 API 참조 페이지 접근\n\n## 주요 사용 사례\n\n다음과 같은 경우 Microsoft SDK 코드를 검증합니다:\n- 메서드 이름이 \"너무 편리해\" 보일 때\n- SDK 버전을 혼합하고 있을 때\n- 이 스킬은 더 이상 사용되지 않는 패턴 및 잘못된 메서드 시그니처와 같은 일반적인 문제를 포착합니다\n\n## 검증 접근 방식\n\n권장 워크플로우는 세 단계로 구성됩니다:\n1. 메서드가 존재하는지 확인\n2. 필요한 경우 전체 세부 정보 가져오기\n3. 작동하는 샘플 찾기\n\n이는 오래된 패턴으로 인한 오류를 방지하고 코드가 현재 SDK 사양과 일치하도록 보장합니다.\n\n## 요구 사항\n\n- Microsoft Learn MCP Server\n- Azure 서비스, .NET 프레임워크 및 Microsoft Graph API에서 작동\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
+    "content_ko": "---\nname: Azure 역할 선택기\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
     "notes": []
   }
 }

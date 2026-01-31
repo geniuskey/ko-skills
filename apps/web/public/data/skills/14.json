@@ -1,11 +1,11 @@
 {
   "data": {
     "id": 14,
-    "slug": "js-concept-workflow",
-    "title": "js-concept-workflow",
-    "title_ko": "JS 개념 워크플로우",
-    "description": "Orchestrate five specialized skills to create comprehensive JavaScript concept documentation. Use for creating new concept pages or complete rewrites from research to publication.",
-    "description_ko": "포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다.",
+    "slug": "js-write-concept",
+    "title": "js-write-concept",
+    "title_ko": "JS 개념 작성",
+    "description": "Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.",
+    "description_ko": "33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.",
     "source_url": "https://github.com/leonardomso/33-js-concepts",
     "repo_url": "https://github.com/leonardomso/33-js-concepts",
     "author": "33 JS Concepts",
@@ -13,16 +13,16 @@
     "stars": 65000,
     "tags": [
       "JavaScript",
-      "학습"
+      "작성"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: js-concept-workflow\ndescription: \"Orchestrate five specialized skills to create comprehensive JavaScript concept documentation. Use for creating new concept pages or complete rewrites from research to publication.\"\n---\n\n# JavaScript Concept Workflow\n\nOrchestrate five phases to create comprehensive JavaScript concept documentation.\n\n## When to Use\n\n- Creating entirely new concept pages\n- Complete rewrites of existing pages\n- NOT for partial updates (use individual skills)\n\n## Five-Phase Process\n\n### Phase 1: Resource Curation\nIdentify quality learning resources:\n- 2-4 MDN references\n- 4-6 articles\n- 3-4 videos\n- Verify all links\n- Write specific descriptions\n\n### Phase 2: Concept Writing\nProduce full documentation:\n- Frontmatter\n- Opening hook\n- Code examples\n- Learning objectives\n- Main content sections\n- Key takeaways\n- Knowledge checks\n- Related concepts\n\n### Phase 3: Test Writing\nGenerate comprehensive tests:\n- Cover all testable code examples\n- Organize by category\n- Include source line references\n- Follow Vitest patterns\n\n### Phase 4: Fact Checking\nVerify accuracy:\n- Execute code tests\n- Validate external links\n- Audit technical claims\n- Identify misconceptions\n\n### Phase 5: SEO Review\nOptimize for search:\n- Title (50-60 chars)\n- Meta description (150-160 chars)\n- Keyword placement\n- Content structure\n- Target score: 24+/27\n\n## Execution Flow\n\n```\nPhase 1 → Phase 2 → Phase 3 → Phase 4 → Phase 5\n(Research)  (Write)   (Test)   (Verify)  (Optimize)\n```\n\nEach phase depends on the previous one.\n\n## Time Investment\n\nTotal: 2-5 hours depending on concept complexity.\n",
-    "content_ko": "---\nname: JS 개념 워크플로우\ndescription: \"포괄적인 JavaScript 개념 문서를 생성하기 위해 5개의 전문 스킬을 조율합니다. 리서치부터 발행까지 새 개념 페이지 생성 또는 완전 재작성 시 사용합니다.\"\n---\n\n# JavaScript 개념 워크플로우\n\n포괄적인 JavaScript 개념 문서를 생성하기 위해 5단계를 조율합니다.\n\n## 사용 시점\n\n- 완전히 새로운 개념 페이지 생성\n- 기존 페이지의 완전 재작성\n- 부분 업데이트에는 사용하지 않음 (개별 스킬 사용)\n\n## 5단계 프로세스\n\n### 1단계: 리소스 큐레이션\n품질 높은 학습 자료 식별:\n- 2-4개 MDN 참조\n- 4-6개 아티클\n- 3-4개 비디오\n- 모든 링크 검증\n- 구체적인 설명 작성\n\n### 2단계: 개념 작성\n전체 문서 생성:\n- 프론트매터\n- 오프닝 훅\n- 코드 예제\n- 학습 목표\n- 주요 콘텐츠 섹션\n- 핵심 요점\n- 지식 확인\n- 관련 개념\n\n### 3단계: 테스트 작성\n포괄적인 테스트 생성:\n- 모든 테스트 가능한 코드 예제 커버\n- 카테고리별 구성\n- 소스 라인 참조 포함\n- Vitest 패턴 따르기\n\n### 4단계: 팩트 체크\n정확성 검증:\n- 코드 테스트 실행\n- 외부 링크 검증\n- 기술적 주장 감사\n- 오해 식별\n\n### 5단계: SEO 리뷰\n검색 최적화:\n- 제목 (50-60자)\n- 메타 설명 (150-160자)\n- 키워드 배치\n- 콘텐츠 구조\n- 목표 점수: 24+/27\n\n## 실행 흐름\n\n```\n1단계 → 2단계 → 3단계 → 4단계 → 5단계\n(리서치)  (작성)   (테스트)  (검증)  (최적화)\n```\n\n각 단계는 이전 단계에 의존합니다.\n\n## 소요 시간\n\n총: 개념 복잡도에 따라 2-5시간.\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: js-write-concept\ndescription: \"Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.\"\n---\n\n# JavaScript Concept Documentation\n\nWrite concept documentation for 33 JavaScript Concepts project.\n\n## Target Audience\n\nBeginners to intermediate developers. Use \"conversational but authoritative\" tone, treating readers as \"smart friends.\"\n\n## Language Patterns to Avoid\n\n| Avoid | Use Instead |\n|-------|-------------|\n| \"Master\" | \"Learn\" |\n| \"Dramatically\" | \"Much\" |\n| \"One of the most important\" | \"This is a big one\" |\n| \"Incredibly/Extremely\" | Remove |\n| \"Essentially/Basically\" | Remove or rephrase |\n| \"one might wonder\" | \"you might wonder\" |\n| \"utilize\" | \"use\" |\n\nLimit em-dashes to 10-15 per 1,500 words.\n\n## Required Page Structure\n\n1. Opening hook with questions\n2. Simple code example\n3. \"What you'll learn\" Info box\n4. Core explanation with diagrams\n5. Common mistakes section\n6. Key Takeaways (8-10 items)\n7. Test Your Knowledge Q&As\n8. Related Concepts, Resources\n\n## SEO Requirements\n\n### Title (50-60 chars)\nPattern: `Concept: Hook in JavaScript`\n\n### Meta Description (150-160 chars)\n- Start with action verb\n- Include primary + secondary keywords\n- Promise specific outcomes\n\n## Code Examples\n\n- Start with simplest example\n- Step-by-step comments\n- Output in comments: `// \"result\"`\n- Use ❌/✓ for wrong/correct\n- Meaningful variable names\n- Progress simple → complex\n\n## Mintlify Components\n\n- `<Info>` - Learning objectives\n- `<Warning>` - Gotchas, prerequisites\n- `<Tip>` - Best practices\n- `<Steps>` - Sequential processes\n- `<CardGroup>` - Resource links\n",
+    "content_ko": "---\nname: JS 개념 작성\ndescription: \"33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.\"\n---\n\n# JavaScript 개념 문서\n\n33 JavaScript Concepts 프로젝트를 위한 개념 문서 작성입니다.\n\n## 대상 독자\n\n초보자부터 중급 개발자. \"대화체이지만 권위 있는\" 톤으로 독자를 \"똑똑한 친구\"처럼 대합니다.\n\n## 피해야 할 언어 패턴\n\n| 피할 것 | 대신 사용 |\n|---------|---------|\n| \"마스터하다\" | \"배우다\" |\n| \"극적으로\" | \"많이\" |\n| \"가장 중요한 것 중 하나\" | \"이건 큰 거예요\" |\n| \"믿을 수 없이/극도로\" | 제거 |\n| \"본질적으로/기본적으로\" | 제거 또는 재구성 |\n| \"생각할 수 있다\" | \"생각해 보세요\" |\n| \"활용하다\" | \"사용하다\" |\n\nem-dash는 1,500단어당 10-15개로 제한.\n\n## 필수 페이지 구조\n\n1. 질문이 있는 오프닝 훅\n2. 간단한 코드 예제\n3. \"배울 내용\" Info 박스\n4. 다이어그램이 있는 핵심 설명\n5. 일반적인 실수 섹션\n6. 핵심 요점 (8-10개 항목)\n7. 지식 테스트 Q&A\n8. 관련 개념, 리소스\n\n## SEO 요구사항\n\n### 제목 (50-60자)\n패턴: `개념: JavaScript에서의 훅`\n\n### 메타 설명 (150-160자)\n- 행동 동사로 시작\n- 주요 + 보조 키워드 포함\n- 구체적인 결과 약속\n\n## 코드 예제\n\n- 가장 간단한 예제로 시작\n- 단계별 코멘트\n- 코멘트에 출력: `// \"result\"`\n- 오답/정답에 ❌/✓ 사용\n- 의미 있는 변수명\n- 단순 → 복잡으로 진행\n\n## Mintlify 컴포넌트\n\n- `<Info>` - 학습 목표\n- `<Warning>` - 주의사항, 선행요구\n- `<Tip>` - 모범 사례\n- `<Steps>` - 순차 프로세스\n- `<CardGroup>` - 리소스 링크\n",
     "notes": []
   }
 }

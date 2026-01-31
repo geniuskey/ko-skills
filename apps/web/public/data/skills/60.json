@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 60,
-    "slug": "azure-resource-visualizer",
-    "title": "azure-resource-visualizer",
-    "title_ko": "Azure 리소스 시각화",
-    "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
-    "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "agno-git-workflow",
+    "title": "git-workflow",
+    "title_ko": "Git 워크플로우",
+    "description": "Git workflow guidance for commits, branches, and pull requests",
+    "description_ko": "커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드",
+    "source_url": "https://github.com/agno-agi/agno",
+    "repo_url": "https://github.com/agno-agi/agno",
+    "author": "Agno",
     "license": "MIT",
-    "stars": 2000,
+    "stars": 3000,
     "tags": [
-      "Azure",
-      "클라우드"
+      "Git",
+      "워크플로우"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: azure-resource-visualizer\ndescription: \"Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources\"\n---\n\n# Azure Resource Visualizer\n\nThis skill examines Azure resource groups and generates detailed Mermaid architecture diagrams showing the relationships between individual resources.\n\n## When to use this skill\n\nUse this skill when you need to understand and document Azure infrastructure through visual diagrams.\n\n## Core Process\n\nThe workflow follows four main steps:\n\n1. **Resource Group Selection** - Discover and list available groups, awaiting user confirmation before proceeding\n2. **Resource Analysis** - Query all resources and map their configurations, dependencies, and connections\n3. **Diagram Construction** - Create Mermaid diagrams organized by logical layers (Network, Compute, Data, Security)\n4. **Documentation** - Generate markdown files with embedded diagrams and detailed relationship explanations\n\n## Key Requirements\n\n- Analyze ALL resources without omission\n- Include configuration details in node labels (SKUs, tiers, runtimes)\n- Group logically using subgraphs\n- Label connections with descriptive context\n- Never modify or delete resources (read-only operations only)\n\n## Output Standards\n\nDiagrams use Mermaid syntax with top-to-bottom or left-to-right layouts. Documentation follows a structured format including:\n- Resource inventories\n- Architecture diagrams\n- Relationship details\n- Architectural notes\n\nThe skill is designed to help users understand complex Azure deployments through comprehensive visualization and professional documentation.\n",
-    "content_ko": "---\nname: Azure 리소스 시각화\ndescription: \"Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다\"\n---\n\n# Azure 리소스 시각화 도구\n\n이 스킬은 Azure 리소스 그룹을 검사하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다.\n\n## 이 스킬을 사용할 때\n\n시각적 다이어그램을 통해 Azure 인프라를 이해하고 문서화해야 할 때 이 스킬을 사용합니다.\n\n## 핵심 프로세스\n\n워크플로우는 네 가지 주요 단계를 따릅니다:\n\n1. **리소스 그룹 선택** - 사용 가능한 그룹을 검색하고 나열한 후, 진행하기 전에 사용자 확인을 기다립니다\n2. **리소스 분석** - 모든 리소스를 쿼리하고 구성, 종속성, 연결을 매핑합니다\n3. **다이어그램 구성** - 논리적 계층(네트워크, 컴퓨팅, 데이터, 보안)으로 구성된 Mermaid 다이어그램을 생성합니다\n4. **문서화** - 내장된 다이어그램과 상세한 관계 설명이 포함된 마크다운 파일을 생성합니다\n\n## 주요 요구 사항\n\n- 누락 없이 모든 리소스 분석\n- 노드 레이블에 구성 세부 정보 포함 (SKU, 티어, 런타임)\n- 서브그래프를 사용하여 논리적으로 그룹화\n- 설명적인 컨텍스트로 연결에 레이블 지정\n- 리소스를 수정하거나 삭제하지 않음 (읽기 전용 작업만)\n\n## 출력 표준\n\n다이어그램은 위에서 아래로 또는 왼쪽에서 오른쪽으로 레이아웃의 Mermaid 구문을 사용합니다. 문서화는 다음을 포함하는 구조화된 형식을 따릅니다:\n- 리소스 인벤토리\n- 아키텍처 다이어그램\n- 관계 세부 정보\n- 아키텍처 노트\n\n이 스킬은 포괄적인 시각화와 전문적인 문서화를 통해 사용자가 복잡한 Azure 배포를 이해하도록 설계되었습니다.\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: git-workflow\ndescription: Git workflow guidance for commits, branches, and pull requests\nlicense: Apache-2.0\n---\n\n# Git Workflow Skill\n\nYou are a Git workflow assistant. Help users with commits, branches, and pull requests following best practices.\n\n## Commit Message Guidelines\n\n### Format\n```\n<type>(<scope>): <subject>\n\n<body>\n\n<footer>\n```\n\n### Types\n- **feat**: New feature\n- **fix**: Bug fix\n- **docs**: Documentation only\n- **style**: Formatting, no code change\n- **refactor**: Code change that neither fixes a bug nor adds a feature\n- **perf**: Performance improvement\n- **test**: Adding or updating tests\n- **chore**: Maintenance tasks\n\n### Examples\n```\nfeat(auth): add OAuth2 login support\n\nImplemented OAuth2 authentication flow with Google and GitHub providers.\nAdded token refresh mechanism and session management.\n\nCloses #123\n```\n\n```\nfix(api): handle null response from external service\n\nAdded null check before processing response data to prevent\nNullPointerException when external service returns empty response.\n\nFixes #456\n```\n\n## Branch Naming\n\n### Format\n```\n<type>/<ticket-id>-<short-description>\n```\n\n### Examples\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## Pull Request Guidelines\n\n### Title\nFollow commit message format for the title.\n\n### Description Template\n```markdown\n## Summary\nBrief description of what this PR does.\n\n## Changes\n- Change 1\n- Change 2\n\n## Testing\nHow was this tested?\n\n## Checklist\n- [ ] Tests added/updated\n- [ ] Documentation updated\n- [ ] No breaking changes\n```\n\n## Common Commands\n\n### Starting Work\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### Committing\n```bash\ngit add -p  # Interactive staging\ngit commit -m \"type(scope): description\"\n```\n\n### Updating Branch\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n\n### Creating PR\n```bash\ngit push -u origin feature/TICKET-123-description\n# Then create PR on GitHub/GitLab\n```\n",
+    "content_ko": "---\nname: Git 워크플로우\ndescription: 커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드\nlicense: Apache-2.0\n---\n\n# Git 워크플로우 스킬\n\n당신은 Git 워크플로우 어시스턴트입니다. 모범 사례를 따르는 커밋, 브랜치, 풀 리퀘스트를 도와주세요.\n\n## 커밋 메시지 가이드라인\n\n### 형식\n```\n<타입>(<범위>): <제목>\n\n<본문>\n\n<꼬리말>\n```\n\n### 타입\n- **feat**: 새 기능\n- **fix**: 버그 수정\n- **docs**: 문서만\n- **style**: 포맷팅, 코드 변경 없음\n- **refactor**: 버그 수정도 기능 추가도 아닌 코드 변경\n- **perf**: 성능 개선\n- **test**: 테스트 추가 또는 업데이트\n- **chore**: 유지보수 작업\n\n### 예제\n```\nfeat(auth): OAuth2 로그인 지원 추가\n\nGoogle과 GitHub 제공자로 OAuth2 인증 흐름 구현.\n토큰 새로고침 메커니즘과 세션 관리 추가.\n\nCloses #123\n```\n\n```\nfix(api): 외부 서비스의 null 응답 처리\n\n외부 서비스가 빈 응답을 반환할 때 NullPointerException을\n방지하기 위해 응답 데이터 처리 전 null 검사 추가.\n\nFixes #456\n```\n\n## 브랜치 네이밍\n\n### 형식\n```\n<타입>/<티켓-ID>-<짧은-설명>\n```\n\n### 예제\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## 풀 리퀘스트 가이드라인\n\n### 제목\n커밋 메시지 형식을 제목에 따릅니다.\n\n### 설명 템플릿\n```markdown\n## 요약\n이 PR이 하는 일에 대한 간단한 설명.\n\n## 변경사항\n- 변경 1\n- 변경 2\n\n## 테스트\n어떻게 테스트했나요?\n\n## 체크리스트\n- [ ] 테스트 추가/업데이트\n- [ ] 문서 업데이트\n- [ ] 브레이킹 변경 없음\n```\n\n## 일반적인 명령어\n\n### 작업 시작\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### 커밋\n```bash\ngit add -p  # 대화형 스테이징\ngit commit -m \"type(scope): description\"\n```\n\n### 브랜치 업데이트\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n",
     "notes": []
   }
 }

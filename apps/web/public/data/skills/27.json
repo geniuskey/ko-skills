@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 27,
-    "slug": "sentry-migration",
-    "title": "sentry-migration",
-    "title_ko": "Sentry 마이그레이션",
-    "description": "Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.",
-    "description_ko": "Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.",
-    "source_url": "https://github.com/getsentry/sentry",
-    "repo_url": "https://github.com/getsentry/sentry",
-    "author": "Sentry",
+    "slug": "metabase-typescript-review",
+    "title": "metabase-typescript-review",
+    "title_ko": "TypeScript 코드 리뷰",
+    "description": "Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.",
+    "description_ko": "Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
+    "source_url": "https://github.com/metabase/metabase",
+    "repo_url": "https://github.com/metabase/metabase",
+    "author": "Metabase",
     "license": "MIT",
     "stars": 42000,
     "tags": [
-      "마이그레이션",
-      "모니터링"
+      "코드리뷰",
+      "TypeScript"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: sentry-migration\ndescription: \"Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.\"\n---\n\n# Sentry Django Migration Guide\n\nHow to generate and manage Django database migrations in Sentry.\n\n## Creating Migrations\n\n### Basic Command\n```bash\nsentry django makemigrations\n```\n\n### Target Specific App\n```bash\nsentry django makemigrations app_name\n```\n\n### Empty Migration (for custom work)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## Important Guidelines\n\n### New Columns\nUse `db_default=<value>` rather than `default=<value>`:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# For nullable columns\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### Index Creation\nFor larger tables, set post-deployment flag to avoid timeout:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # Index creation may exceed 5s timeout\n```\n\n### Safe Field Deletion (Two-Step Process)\n\n**Step 1: Move to pending**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**Step 2: Delete (in next deployment)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### Safe Table Deletion\nUse `SafeDeleteModel` with same two-step approach.\n\n### Renaming\nAvoid direct renaming in PostgreSQL. Instead use:\n- `db_column` for field names\n- `Meta.db_table` for table names\n\n## Conflict Resolution\n\nWhen migration lockfile conflicts occur:\n```bash\nbin/update-migration <migration_name>\n```\n\nThis automatically:\n- Renames migrations\n- Updates dependencies\n- Resolves lockfile issues\n",
-    "content_ko": "---\nname: Sentry 마이그레이션\ndescription: \"Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.\"\n---\n\n# Sentry Django 마이그레이션 가이드\n\nSentry에서 Django 데이터베이스 마이그레이션 생성 및 관리 방법입니다.\n\n## 마이그레이션 생성\n\n### 기본 명령\n```bash\nsentry django makemigrations\n```\n\n### 특정 앱 대상\n```bash\nsentry django makemigrations app_name\n```\n\n### 빈 마이그레이션 (커스텀 작업용)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## 중요 가이드라인\n\n### 새 컬럼\n`default=<value>` 대신 `db_default=<value>` 사용:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# nullable 컬럼의 경우\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### 인덱스 생성\n대형 테이블의 경우, 타임아웃 방지를 위해 배포 후 플래그 설정:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # 인덱스 생성이 5초 타임아웃 초과 가능\n```\n\n### 안전한 필드 삭제 (2단계 프로세스)\n\n**1단계: 대기 상태로 이동**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**2단계: 삭제 (다음 배포에서)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### 안전한 테이블 삭제\n동일한 2단계 접근방식으로 `SafeDeleteModel` 사용.\n\n### 이름 변경\nPostgreSQL에서 직접 이름 변경 피하기. 대신 사용:\n- 필드 이름은 `db_column`\n- 테이블 이름은 `Meta.db_table`\n\n## 충돌 해결\n\n마이그레이션 락파일 충돌 발생 시:\n```bash\nbin/update-migration <migration_name>\n```\n\n자동으로 수행되는 작업:\n- 마이그레이션 이름 변경\n- 의존성 업데이트\n- 락파일 이슈 해결\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: metabase-typescript-review\ndescription: \"Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.\"\n---\n\n# Metabase TypeScript Code Review\n\nReview TypeScript/JavaScript code against Metabase standards.\n\n## Review Focus Areas\n\n### 1. Standards Compliance\n- Project coding conventions\n- Consistent patterns\n- Proper file organization\n\n### 2. Code Quality\n- Clean code principles\n- DRY (Don't Repeat Yourself)\n- SOLID principles\n- Clear naming\n\n### 3. Documentation\n- JSDoc comments present and clear\n- Complex logic explained\n- Public API documented\n\n### 4. Type Safety\n- Proper TypeScript usage\n- No unnecessary `any`\n- Correct generic usage\n- React best practices (if applicable)\n\n## Review Checklist\n\n```markdown\n- [ ] Types properly defined\n- [ ] No implicit any\n- [ ] Null checks present\n- [ ] Error handling complete\n- [ ] Tests cover edge cases\n- [ ] Naming is descriptive\n- [ ] No unused code\n- [ ] Imports organized\n```\n\n## Feedback Format\n\n```\n**[Severity]** file.ts:line\nCategory: [Type Safety | Code Quality | ...]\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n\n## Severity Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Must fix before merge |\n| High | Should fix |\n| Medium | Recommended |\n| Low | Nice to have |\n",
+    "content_ko": "---\nname: TypeScript 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase TypeScript 코드 리뷰\n\nMetabase 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다.\n\n## 리뷰 집중 영역\n\n### 1. 표준 준수\n- 프로젝트 코딩 규칙\n- 일관된 패턴\n- 적절한 파일 구성\n\n### 2. 코드 품질\n- 클린 코드 원칙\n- DRY (반복하지 않기)\n- SOLID 원칙\n- 명확한 명명\n\n### 3. 문서화\n- JSDoc 코멘트 존재 및 명확성\n- 복잡한 로직 설명\n- Public API 문서화\n\n### 4. 타입 안전성\n- 적절한 TypeScript 사용\n- 불필요한 `any` 없음\n- 올바른 제네릭 사용\n- React 모범 사례 (해당 시)\n\n## 리뷰 체크리스트\n\n```markdown\n- [ ] 타입 적절히 정의됨\n- [ ] 암시적 any 없음\n- [ ] null 검사 존재\n- [ ] 오류 처리 완료\n- [ ] 테스트가 엣지 케이스 커버\n- [ ] 명명이 설명적\n- [ ] 사용되지 않는 코드 없음\n- [ ] 임포트 정리됨\n```\n\n## 피드백 형식\n\n```\n**[심각도]** 파일.ts:라인\n카테고리: [타입 안전성 | 코드 품질 | ...]\n이슈: [설명]\n제안: [수정 권장사항]\n```\n\n## 심각도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 머지 전 반드시 수정 |\n| 높음 | 수정해야 함 |\n| 중간 | 권장 |\n| 낮음 | 있으면 좋음 |\n",
     "notes": []
   }
 }

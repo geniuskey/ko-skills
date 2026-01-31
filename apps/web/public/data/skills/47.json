@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 47,
-    "slug": "resume-matcher-design-principles",
-    "title": "resume-matcher-design-principles",
-    "title_ko": "디자인 원칙",
-    "description": "Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.",
-    "description_ko": "Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "react-best-practices",
+    "title": "React 모범 사례",
+    "title_ko": "React 모범 사례",
+    "description": "Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.",
+    "description_ko": "Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "repo_url": "https://github.com/vercel-labs/agent-skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 18000,
     "tags": [
-      "디자인",
-      "UI"
+      "React",
+      "Next.js",
+      "성능"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: resume-matcher-design-principles\ndescription: Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Swiss International Style Design\n\n> **Invoke when:** Creating new components, modifying styles, or building new pages.\n> **Skip when:** Backend work, API changes, logic-only changes.\n\n## Critical Rules (Always Apply)\n\n### Colors\n| Name | Hex | Usage |\n|------|-----|-------|\n| Canvas | `#F0F0E8` | Background |\n| Ink | `#000000` | Text, borders |\n| Hyper Blue | `#1D4ED8` | Primary actions |\n| Signal Green | `#15803D` | Success |\n| Alert Red | `#DC2626` | Danger |\n\n### Typography\n```\nfont-serif  → Headers\nfont-mono   → Labels, metadata (uppercase, tracking-wider)\nfont-sans   → Body text\n```\n\n### Component Patterns\n```tsx\n// Button: Square corners, hard shadow, press effect\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// Card: Hard shadow, no rounded corners\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// Label: Mono, uppercase\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### Status Indicators\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // Ready\n<div className=\"w-3 h-3 bg-amber-500\" />  // Warning\n<div className=\"w-3 h-3 bg-red-600\" />    // Error\n<div className=\"w-3 h-3 bg-blue-700\" />   // Active\n```\n\n## Anti-Patterns (NEVER)\n\n- `rounded-*` - Always use `rounded-none`\n- Gradients or blur shadows\n- Custom colors outside palette\n- Pastel or soft colors\n- Decorative icons without function\n\n## Quick Checklist\n\n- [ ] Using `rounded-none` on all components\n- [ ] Hard shadows (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] Correct typography (serif headers, mono labels, sans body)\n- [ ] Colors from palette only\n- [ ] No gradients or blur effects\n",
-    "content_ko": "---\nname: 디자인 원칙\ndescription: Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# 스위스 인터내셔널 스타일 디자인\n\n> **사용 시점:** 새 컴포넌트 생성, 스타일 수정, 새 페이지 구축 시\n> **제외 시점:** 백엔드 작업, API 변경, 로직만 변경하는 경우\n\n## 핵심 규칙 (항상 적용)\n\n### 색상\n| 이름 | Hex | 용도 |\n|------|-----|------|\n| Canvas | `#F0F0E8` | 배경 |\n| Ink | `#000000` | 텍스트, 테두리 |\n| Hyper Blue | `#1D4ED8` | 주요 액션 |\n| Signal Green | `#15803D` | 성공 |\n| Alert Red | `#DC2626` | 위험 |\n\n### 타이포그래피\n```\nfont-serif  → 헤더\nfont-mono   → 라벨, 메타데이터 (대문자, tracking-wider)\nfont-sans   → 본문\n```\n\n### 컴포넌트 패턴\n```tsx\n// 버튼: 각진 모서리, 하드 그림자, 누름 효과\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// 카드: 하드 그림자, 둥근 모서리 없음\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// 라벨: 모노, 대문자\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### 상태 표시기\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // 준비됨\n<div className=\"w-3 h-3 bg-amber-500\" />  // 경고\n<div className=\"w-3 h-3 bg-red-600\" />    // 오류\n<div className=\"w-3 h-3 bg-blue-700\" />   // 활성\n```\n\n## 안티패턴 (절대 금지)\n\n- `rounded-*` - 항상 `rounded-none` 사용\n- 그라데이션이나 블러 그림자\n- 팔레트 외 커스텀 색상\n- 파스텔이나 부드러운 색상\n- 기능 없는 장식용 아이콘\n\n## 빠른 체크리스트\n\n- [ ] 모든 컴포넌트에 `rounded-none` 사용\n- [ ] 하드 그림자 (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] 올바른 타이포그래피 (serif 헤더, mono 라벨, sans 본문)\n- [ ] 팔레트 색상만 사용\n- [ ] 그라데이션이나 블러 효과 없음\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.\"\ntags:\n  - React\n  - Next.js\n  - 성능\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 성능 최적화 가이드라인입니다.\n\n## 주요 구조\n\n영향도별로 최적화 전략을 구성:\n\n1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결\n2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소\n3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화\n4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선\n5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화\n6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상\n7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법\n8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식\n\n## 주요 사용 사례\n\n- 새 React 컴포넌트 또는 Next.js 페이지 생성 시\n- 데이터 페칭 전략 구현 시\n- 성능 코드 리뷰 수행 시\n- 기존 애플리케이션 리팩토링 시\n- 번들 크기 축소 또는 로드 시간 개선 시\n\n각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.\n",
+    "content_ko": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.\"\ntags:\n  - React\n  - Next.js\n  - 성능\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 성능 최적화 가이드라인입니다.\n\n## 주요 구조\n\n영향도별로 최적화 전략을 구성:\n\n1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결\n2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소\n3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화\n4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선\n5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화\n6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상\n7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법\n8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식\n\n## 주요 사용 사례\n\n- 새 React 컴포넌트 또는 Next.js 페이지 생성 시\n- 데이터 페칭 전략 구현 시\n- 성능 코드 리뷰 수행 시\n- 기존 애플리케이션 리팩토링 시\n- 번들 크기 축소 또는 로드 시간 개선 시\n\n각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.\n",
     "notes": []
   }
 }

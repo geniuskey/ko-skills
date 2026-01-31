@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 42,
-    "slug": "nx-run-generator",
-    "title": "nx-run-generator",
-    "title_ko": "생성기 실행",
-    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
-    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
-    "source_url": "https://github.com/nrwl/nx",
-    "repo_url": "https://github.com/nrwl/nx",
-    "author": "Nx",
+    "slug": "remotion-writing-docs",
+    "title": "remotion-writing-docs",
+    "title_ko": "문서 작성",
+    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
+    "description_ko": "Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.",
+    "source_url": "https://github.com/remotion-dev/remotion",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "author": "Remotion",
     "license": "MIT",
-    "stars": 25000,
+    "stars": 22000,
     "tags": [
-      "빌드",
-      "Nx"
+      "문서",
+      "작성"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
-    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
+    "content_ko": "---\nname: 문서 작성\ndescription: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 문서 작성\n\n문서는 `packages/docs/docs`에 `.mdx` 파일로 있습니다.\n\n## 새 페이지 추가\n\n1. `packages/docs/docs`에 새 `.mdx` 파일 생성\n2. `packages/docs/sidebars.ts`에 문서 추가\n3. 아래 가이드라인에 따라 내용 작성\n4. `packages/docs`에서 `bun render-cards.ts` 실행하여 소셜 미리보기 카드 생성\n\n**페이지당 하나의 API**: 각 함수나 API는 전용 문서 페이지가 있어야 합니다.\n\n**공개 API만**: 문서는 공개 API 전용입니다.\n\n**모든 필드에 제목 사용**: 최상위 속성에는 `###`, 중첩 속성에는 `####` 사용.\n\n## 언어 가이드라인\n\n- **간결하게 유지**: 불필요한 단어는 정보 손실을 야기\n- **용어에 링크**: Remotion 특정 용어는 용어 페이지 사용\n- **감정 표현 피하기**: \"좋습니다! 다음으로 넘어가죠...\"와 같은 필러 제거\n- **\"you\"로 지칭**: \"we\" 아님\n- **쉽다고 가정하지 않기**: \"simply\"와 \"just\" 피하기\n\n## 코드 스니펫\n\n### 타입 안전 스니펫 (권장)\n\n`twoslash`를 사용하여 TypeScript에 대해 스니펫 확인:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Import 숨기기\n\n설정 코드를 숨기려면 `// ---cut---` 사용:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## 특수 컴포넌트\n\n### AvailableFrom\n\n기능이 추가된 시점 표시:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### 선택적 매개변수\n\n선택적 매개변수 제목에 `?` 추가:\n\n```md\n### onError?\n\n오류 발생 시 호출됨. 기본값: 오류가 throw됨.\n```\n\n## 문서 검증\n\n```bash\n# 모노레포 루트에서\nbun run build-docs\n```\n\nMDX 구문, twoslash 스니펫, 깨진 링크를 검증합니다.\n",
     "notes": []
   }
 }

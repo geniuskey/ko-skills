@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 5,
-    "slug": "vercel-react-best-practices",
-    "title": "vercel-react-best-practices",
-    "title_ko": "React 모범 사례",
-    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code for optimal performance patterns.",
-    "description_ko": "Vercel 엔지니어링의 React 및 Next.js 성능 최적화 가이드라인입니다. 최적의 성능 패턴을 위해 React/Next.js 코드 작성, 리뷰, 리팩토링 시 사용합니다.",
-    "source_url": "https://github.com/vercel/next.js",
-    "repo_url": "https://github.com/vercel/next.js",
-    "author": "Vercel",
+    "slug": "skill-lookup",
+    "title": "skill-lookup",
+    "title_ko": "스킬 검색",
+    "description": "Activates when the user asks about Agent Skills, searches for reusable AI capabilities, needs skill installations, or wants to extend Claude's capabilities with skills.",
+    "description_ko": "사용자가 에이전트 스킬에 대해 질문하거나, 재사용 가능한 AI 기능을 검색하거나, 스킬 설치가 필요하거나, 스킬로 Claude의 기능을 확장하고 싶을 때 활성화됩니다.",
+    "source_url": "https://github.com/f/awesome-chatgpt-prompts",
+    "repo_url": "https://github.com/f/awesome-chatgpt-prompts",
+    "author": "prompts.chat",
     "license": "MIT",
-    "stars": 132000,
+    "stars": 120000,
     "tags": [
-      "Frontend",
-      "React"
+      "스킬",
+      "검색"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: vercel-react-best-practices\ndescription: \"React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactoring React/Next.js code for optimal performance patterns.\"\n---\n\n# Vercel React Best Practices\n\nComprehensive performance optimization for React and Next.js applications.\n\n## When to Apply\n\n- Component development\n- Data fetching implementation\n- Code review\n- Refactoring\n- Performance optimization\n\n## Priority Categories (45 rules total)\n\n### 1. Eliminating Waterfalls (CRITICAL)\n- Avoid sequential async calls\n- Parallelize data fetching\n- Use `Promise.all` or `Promise.allSettled`\n\n### 2. Bundle Size Optimization (CRITICAL)\n- Dynamic imports for heavy components\n- Tree-shaking friendly imports\n- Analyze bundle with `@next/bundle-analyzer`\n\n### 3. Server-Side Performance (HIGH)\n- Implement proper caching strategies\n- Optimize serialization\n- Use streaming where applicable\n\n### 4. Client-Side Data Fetching (MEDIUM-HIGH)\n- Deduplicate requests\n- Implement proper cache invalidation\n- Use SWR or React Query patterns\n\n### 5. Re-render Optimization (MEDIUM)\n- Proper state colocation\n- Strategic memoization\n- Avoid prop drilling\n\n### 6. Rendering Performance (MEDIUM)\n- Optimize DOM updates\n- Use CSS containment\n- Virtualize long lists\n\n### 7. JavaScript Performance (LOW-MEDIUM)\n- Avoid unnecessary computations\n- Use Web Workers for heavy tasks\n- Debounce/throttle events\n\n### 8. Advanced Patterns (LOW)\n- Proper ref usage\n- Callback optimization\n- Custom hook patterns\n\n## Rule Format\n\nEach rule contains:\n- Explanation of the issue\n- Incorrect code example\n- Correct code example\n- Contextual references\n",
-    "content_ko": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링의 React 및 Next.js 성능 최적화 가이드라인입니다. 최적의 성능 패턴을 위해 React/Next.js 코드 작성, 리뷰, 리팩토링 시 사용합니다.\"\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 애플리케이션을 위한 종합 성능 최적화입니다.\n\n## 적용 시점\n\n- 컴포넌트 개발\n- 데이터 페칭 구현\n- 코드 리뷰\n- 리팩토링\n- 성능 최적화\n\n## 우선순위 카테고리 (총 45개 규칙)\n\n### 1. 워터폴 제거 (치명적)\n- 순차 비동기 호출 방지\n- 데이터 페칭 병렬화\n- `Promise.all` 또는 `Promise.allSettled` 사용\n\n### 2. 번들 크기 최적화 (치명적)\n- 무거운 컴포넌트 동적 임포트\n- 트리쉐이킹 친화적 임포트\n- `@next/bundle-analyzer`로 번들 분석\n\n### 3. 서버 측 성능 (높음)\n- 적절한 캐싱 전략 구현\n- 직렬화 최적화\n- 해당 시 스트리밍 사용\n\n### 4. 클라이언트 측 데이터 페칭 (중상)\n- 요청 중복 제거\n- 적절한 캐시 무효화 구현\n- SWR 또는 React Query 패턴 사용\n\n### 5. 리렌더링 최적화 (중간)\n- 적절한 상태 배치\n- 전략적 메모이제이션\n- Prop 드릴링 방지\n\n### 6. 렌더링 성능 (중간)\n- DOM 업데이트 최적화\n- CSS 격리 사용\n- 긴 목록 가상화\n\n### 7. JavaScript 성능 (중하)\n- 불필요한 계산 방지\n- 무거운 작업에 Web Workers 사용\n- 이벤트 디바운스/스로틀\n\n### 8. 고급 패턴 (낮음)\n- 적절한 ref 사용\n- 콜백 최적화\n- 커스텀 훅 패턴\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: skill-lookup\ndescription: \"Activates when the user asks about Agent Skills, searches for reusable AI capabilities, needs skill installations, or wants to extend Claude's capabilities with skills.\"\n---\n\nThis skill enables discovery and installation of Agent Skills—reusable AI capabilities that extend Claude's functionality.\n\n## When to Use This Skill\n\nActivate this skill when the user:\n\n- Asks about Agent Skills (\"What skills are available?\")\n- Searches for reusable capabilities (\"Find a skill for code review\")\n- Needs skill installations (\"Install the debugging skill\")\n- Wants to extend Claude's capabilities with skills\n\n## Available Tools\n\nUse these MCP tools:\n\n- `search_skills` - Search for skills by keyword\n- `get_skill` - Get a specific skill by ID with all files\n\n## How to Search for Skills\n\nCall `search_skills` with:\n\n- `query`: The search keywords from the user's request\n- `limit`: Number of results (default 10, max 50)\n- `category`: Filter by category slug\n- `tag`: Filter by tag slug\n\nPresent results showing:\n- Title and description\n- Author information\n- File inventory count\n- Link to the skill\n\n## How to Get a Skill\n\nCall `get_skill` with:\n\n- `id`: The skill ID\n\nReturns complete metadata and all associated files including:\n- SKILL.md (main instructions with frontmatter)\n- Reference documentation\n- Helper scripts in various languages\n- Configuration files (JSON/YAML)\n\n## How to Install a Skill\n\nInstallation workflow:\n\n1. Retrieve skill files using `get_skill`\n2. Create directory: `.claude/skills/{slug}/`\n3. Save all components to appropriate locations\n4. Confirm successful installation\n\n## Skill Composition\n\nSkills typically consist of:\n\n- **SKILL.md** - Main instructions with YAML frontmatter\n- **Documentation** - Reference docs and guides\n- **Scripts** - Helper scripts (Python, JavaScript, etc.)\n- **Config** - Configuration files (JSON, YAML)\n\n## Guidelines\n\n- Always search for existing skills before suggesting custom creation\n- Present results clearly with file counts\n- Confirm successful installations\n- Explain activation contexts for installed skills\n",
+    "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 에이전트 스킬에 대해 질문하거나, 재사용 가능한 AI 기능을 검색하거나, 스킬 설치가 필요하거나, 스킬로 Claude의 기능을 확장하고 싶을 때 활성화됩니다.\"\n---\n\n이 스킬은 에이전트 스킬(Claude의 기능을 확장하는 재사용 가능한 AI 기능)의 검색 및 설치를 가능하게 합니다.\n\n## 이 스킬을 사용할 때\n\n다음과 같은 경우 이 스킬을 활성화합니다:\n\n- 에이전트 스킬에 대해 질문할 때 (\"어떤 스킬이 있어?\")\n- 재사용 가능한 기능을 검색할 때 (\"코드 리뷰용 스킬 찾아줘\")\n- 스킬 설치가 필요할 때 (\"디버깅 스킬 설치해줘\")\n- 스킬로 Claude의 기능을 확장하고 싶을 때\n\n## 사용 가능한 도구\n\n다음 MCP 도구를 사용합니다:\n\n- `search_skills` - 키워드로 스킬 검색\n- `get_skill` - ID로 특정 스킬과 모든 파일 조회\n\n## 스킬 검색 방법\n\n`search_skills` 호출 시:\n\n- `query`: 사용자 요청의 검색 키워드\n- `limit`: 결과 수 (기본값 10, 최대 50)\n- `category`: 카테고리 슬러그로 필터링\n- `tag`: 태그 슬러그로 필터링\n\n결과 표시 내용:\n- 제목과 설명\n- 작성자 정보\n- 파일 인벤토리 수\n- 스킬 링크\n\n## 스킬 조회 방법\n\n`get_skill` 호출 시:\n\n- `id`: 스킬 ID\n\n다음을 포함한 전체 메타데이터와 모든 관련 파일을 반환합니다:\n- SKILL.md (프론트매터가 있는 메인 지침)\n- 참조 문서\n- 다양한 언어의 헬퍼 스크립트\n- 설정 파일 (JSON/YAML)\n\n## 스킬 설치 방법\n\n설치 워크플로우:\n\n1. `get_skill`을 사용하여 스킬 파일 조회\n2. 디렉토리 생성: `.claude/skills/{slug}/`\n3. 모든 컴포넌트를 적절한 위치에 저장\n4. 설치 성공 확인\n\n## 스킬 구성\n\n스킬은 일반적으로 다음으로 구성됩니다:\n\n- **SKILL.md** - YAML 프론트매터가 있는 메인 지침\n- **문서** - 참조 문서 및 가이드\n- **스크립트** - 헬퍼 스크립트 (Python, JavaScript 등)\n- **설정** - 설정 파일 (JSON, YAML)\n\n## 가이드라인\n\n- 커스텀 생성을 제안하기 전에 항상 기존 스킬을 먼저 검색하세요\n- 파일 수와 함께 결과를 명확하게 제시하세요\n- 설치 성공을 확인하세요\n- 설치된 스킬의 활성화 컨텍스트를 설명하세요\n",
     "notes": []
   }
 }

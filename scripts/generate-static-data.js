@@ -174,6 +174,12 @@ const repoMappings = {
   'supabase-postgres-best-practices': { repo: 'supabase/agent-skills', author: 'Supabase' },
   // vercel-labs/skills
   'find-skills': { repo: 'vercel-labs/skills', author: 'Vercel' },
+  // vercel-labs/agent-skills
+  'composition-patterns': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
+  'react-best-practices': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
+  'react-native-skills': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
+  'web-design-guidelines': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
+  'vercel-deploy': { repo: 'vercel-labs/agent-skills', author: 'Vercel' },
 };
 
 // Default repo for skills without explicit mapping
@@ -232,6 +238,11 @@ const skillTags = {
   'prompt-lookup': ['프롬프트', '검색'],
   'skill-lookup': ['스킬', '검색'],
   'find-skills': ['스킬', '검색', 'CLI'],
+  'composition-patterns': ['React', '아키텍처', 'Frontend'],
+  'react-best-practices': ['React', 'Next.js', '성능'],
+  'react-native-skills': ['React Native', 'Expo', '모바일'],
+  'web-design-guidelines': ['디자인', 'UI', '코드리뷰'],
+  'vercel-deploy': ['Vercel', '배포', '클라우드'],
   'skill-creator': ['스킬', '생성'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
@@ -378,6 +389,7 @@ const FALLBACK_STARS = {
   'srbhr/Resume-Matcher': 6000,
   'supabase/agent-skills': 500,
   'vercel-labs/skills': 3700,
+  'vercel-labs/agent-skills': 18000,
 };
 
 /**

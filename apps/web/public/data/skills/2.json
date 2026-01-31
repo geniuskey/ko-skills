@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 2,
-    "slug": "web-design-guidelines",
-    "title": "web-design-guidelines",
-    "title_ko": "웹 디자인 가이드라인",
-    "description": "Review UI code against Vercel Web Interface Guidelines. Use for accessibility checks, design audits, or UX evaluations. Validates against latest standards from Vercel Labs.",
-    "description_ko": "Vercel 웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다. 접근성 검사, 디자인 감사, UX 평가 시 사용합니다. Vercel Labs의 최신 표준에 따라 검증합니다.",
+    "slug": "nextjs-update-docs",
+    "title": "nextjs-update-docs",
+    "title_ko": "Next.js 문서 업데이트",
+    "description": "Guide for updating Next.js documentation based on code changes. Use when you need to update docs after modifying Next.js source code, creating new features, or fixing documentation issues.",
+    "description_ko": "코드 변경에 따른 Next.js 문서 업데이트 가이드입니다. Next.js 소스 코드 수정 후 문서 업데이트, 새 기능 생성, 또는 문서 이슈 수정 시 사용합니다.",
     "source_url": "https://github.com/vercel/next.js",
     "repo_url": "https://github.com/vercel/next.js",
     "author": "Vercel",
     "license": "MIT",
     "stars": 132000,
     "tags": [
-      "Frontend",
-      "디자인"
+      "문서",
+      "Next.js"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: web-design-guidelines\ndescription: \"Review UI code against Vercel Web Interface Guidelines. Use for accessibility checks, design audits, or UX evaluations. Validates against latest standards from Vercel Labs.\"\n---\n\n# Web Design Guidelines Review\n\nReview UI code against Web Interface Guidelines.\n\n## When to Use\n\n- UI code review requests\n- Accessibility checks\n- Design audits\n- UX evaluations\n\n## Process\n\n### 1. Fetch Guidelines\nRetrieve current rules from:\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\n### 2. Process Files\nAccept file arguments or request patterns from user.\n\n### 3. Validate Against Rules\nCheck all applicable guidelines.\n\n### 4. Report Findings\nOutput in `file:line` format:\n```\nsrc/components/Button.tsx:42 - Missing accessible label\nsrc/components/Modal.tsx:15 - Focus trap not implemented\n```\n\n## Common Checks\n\n### Accessibility\n- ARIA labels present\n- Keyboard navigation\n- Focus management\n- Color contrast\n\n### Responsive Design\n- Mobile-first approach\n- Breakpoint consistency\n- Touch targets (44x44 minimum)\n\n### Performance\n- Image optimization\n- Lazy loading\n- Animation performance\n\n### UX Patterns\n- Loading states\n- Error handling\n- Empty states\n- Micro-interactions\n\n## Output Format\n\nTerse `file:line` format as specified in guidelines document. Each finding includes:\n- File path\n- Line number\n- Issue description\n- Guideline reference\n",
-    "content_ko": "---\nname: 웹 디자인 가이드라인\ndescription: \"Vercel 웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다. 접근성 검사, 디자인 감사, UX 평가 시 사용합니다. Vercel Labs의 최신 표준에 따라 검증합니다.\"\n---\n\n# 웹 디자인 가이드라인 리뷰\n\n웹 인터페이스 가이드라인에 따른 UI 코드 리뷰입니다.\n\n## 사용 시점\n\n- UI 코드 리뷰 요청\n- 접근성 검사\n- 디자인 감사\n- UX 평가\n\n## 프로세스\n\n### 1. 가이드라인 가져오기\n현재 규칙을 다음에서 검색:\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\n### 2. 파일 처리\n파일 인수를 받거나 사용자에게 패턴 요청.\n\n### 3. 규칙 검증\n모든 해당 가이드라인 확인.\n\n### 4. 발견 사항 보고\n`파일:라인` 형식으로 출력:\n```\nsrc/components/Button.tsx:42 - 접근 가능한 라벨 누락\nsrc/components/Modal.tsx:15 - 포커스 트랩 미구현\n```\n\n## 일반 검사 항목\n\n### 접근성\n- ARIA 라벨 존재\n- 키보드 네비게이션\n- 포커스 관리\n- 색상 대비\n\n### 반응형 디자인\n- 모바일 우선 접근\n- 브레이크포인트 일관성\n- 터치 타겟 (최소 44x44)\n\n### 성능\n- 이미지 최적화\n- 지연 로딩\n- 애니메이션 성능\n\n### UX 패턴\n- 로딩 상태\n- 오류 처리\n- 빈 상태\n- 마이크로 인터랙션\n\n## 출력 형식\n\n가이드라인 문서에 지정된 간결한 `파일:라인` 형식. 각 발견 사항 포함:\n- 파일 경로\n- 라인 번호\n- 이슈 설명\n- 가이드라인 참조\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: nextjs-update-docs\ndescription: \"Guide for updating Next.js documentation based on code changes. Use when you need to update docs after modifying Next.js source code, creating new features, or fixing documentation issues.\"\n---\n\n# Next.js Documentation Updater\n\nHelps update Next.js documentation based on code changes.\n\n## Core Workflows\n\n### Analyze Changes\nReview what files changed on your branch using `git diff` and map them to documentation files.\n\n### Update Existing Docs\nModify documentation with user confirmation at each step:\n- Update props documentation\n- Document behavior changes\n- Update code examples\n\n### Scaffold New Features\nCreate documentation for entirely new features using appropriate templates and conventions.\n\n## Key Resources\n\nReference files to consult:\n- `references/DOC-CONVENTIONS.md` - Complete frontmatter and formatting rules\n- `references/CODE-TO-DOCS-MAPPING.md` - Source code to documentation mapping\n\n## Quick Actions\n\n1. Identify which documentation files correspond to your code changes\n2. Review and update API reference docs with proper formatting\n3. Create new guides or feature documentation\n4. Validate changes with linting and formatting checks\n\n## How to Start\n\n- Share your changes or PR description\n- Ask to analyze specific files on your branch\n- Follow the step-by-step documentation update process\n",
+    "content_ko": "---\nname: Next.js 문서 업데이트\ndescription: \"코드 변경에 따른 Next.js 문서 업데이트 가이드입니다. Next.js 소스 코드 수정 후 문서 업데이트, 새 기능 생성, 또는 문서 이슈 수정 시 사용합니다.\"\n---\n\n# Next.js 문서 업데이터\n\n코드 변경에 따른 Next.js 문서 업데이트를 도와줍니다.\n\n## 핵심 워크플로우\n\n### 변경 사항 분석\n`git diff`를 사용하여 브랜치에서 변경된 파일을 검토하고 문서 파일에 매핑합니다.\n\n### 기존 문서 업데이트\n각 단계에서 사용자 확인을 받으며 문서를 수정합니다:\n- Props 문서 업데이트\n- 동작 변경 사항 문서화\n- 코드 예제 업데이트\n\n### 새 기능 스캐폴딩\n적절한 템플릿과 규칙을 사용하여 완전히 새로운 기능에 대한 문서를 생성합니다.\n\n## 주요 리소스\n\n참조할 파일:\n- `references/DOC-CONVENTIONS.md` - 완전한 프론트매터 및 포맷팅 규칙\n- `references/CODE-TO-DOCS-MAPPING.md` - 소스 코드에서 문서로의 매핑\n\n## 빠른 작업\n\n1. 코드 변경에 해당하는 문서 파일 식별\n2. 적절한 포맷팅으로 API 참조 문서 검토 및 업데이트\n3. 새 가이드 또는 기능 문서 생성\n4. 린팅 및 포맷팅 검사로 변경 사항 검증\n\n## 시작 방법\n\n- 변경 사항 또는 PR 설명 공유\n- 브랜치의 특정 파일 분석 요청\n- 단계별 문서 업데이트 프로세스 따르기\n",
     "notes": []
   }
 }

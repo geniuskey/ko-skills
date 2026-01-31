@@ -1,11 +1,11 @@
 {
   "data": {
     "id": 15,
-    "slug": "js-write-concept",
-    "title": "js-write-concept",
-    "title_ko": "JS 개념 작성",
-    "description": "Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.",
-    "description_ko": "33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.",
+    "slug": "js-resource-curator",
+    "title": "js-resource-curator",
+    "title_ko": "JS 리소스 큐레이터",
+    "description": "Find, evaluate, and maintain high-quality external resources for JavaScript concept documentation. Includes auditing for broken and outdated links.",
+    "description_ko": "JavaScript 개념 문서를 위한 고품질 외부 리소스 찾기, 평가, 유지 관리입니다. 깨진 링크와 오래된 링크 감사를 포함합니다.",
     "source_url": "https://github.com/leonardomso/33-js-concepts",
     "repo_url": "https://github.com/leonardomso/33-js-concepts",
     "author": "33 JS Concepts",
@@ -13,16 +13,16 @@
     "stars": 65000,
     "tags": [
       "JavaScript",
-      "작성"
+      "리소스"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: js-write-concept\ndescription: \"Write JavaScript concept documentation for the 33 JavaScript Concepts project. Follow strict structure, quality guidelines, and SEO requirements.\"\n---\n\n# JavaScript Concept Documentation\n\nWrite concept documentation for 33 JavaScript Concepts project.\n\n## Target Audience\n\nBeginners to intermediate developers. Use \"conversational but authoritative\" tone, treating readers as \"smart friends.\"\n\n## Language Patterns to Avoid\n\n| Avoid | Use Instead |\n|-------|-------------|\n| \"Master\" | \"Learn\" |\n| \"Dramatically\" | \"Much\" |\n| \"One of the most important\" | \"This is a big one\" |\n| \"Incredibly/Extremely\" | Remove |\n| \"Essentially/Basically\" | Remove or rephrase |\n| \"one might wonder\" | \"you might wonder\" |\n| \"utilize\" | \"use\" |\n\nLimit em-dashes to 10-15 per 1,500 words.\n\n## Required Page Structure\n\n1. Opening hook with questions\n2. Simple code example\n3. \"What you'll learn\" Info box\n4. Core explanation with diagrams\n5. Common mistakes section\n6. Key Takeaways (8-10 items)\n7. Test Your Knowledge Q&As\n8. Related Concepts, Resources\n\n## SEO Requirements\n\n### Title (50-60 chars)\nPattern: `Concept: Hook in JavaScript`\n\n### Meta Description (150-160 chars)\n- Start with action verb\n- Include primary + secondary keywords\n- Promise specific outcomes\n\n## Code Examples\n\n- Start with simplest example\n- Step-by-step comments\n- Output in comments: `// \"result\"`\n- Use ❌/✓ for wrong/correct\n- Meaningful variable names\n- Progress simple → complex\n\n## Mintlify Components\n\n- `<Info>` - Learning objectives\n- `<Warning>` - Gotchas, prerequisites\n- `<Tip>` - Best practices\n- `<Steps>` - Sequential processes\n- `<CardGroup>` - Resource links\n",
-    "content_ko": "---\nname: JS 개념 작성\ndescription: \"33 JavaScript Concepts 프로젝트를 위한 JavaScript 개념 문서 작성입니다. 엄격한 구조, 품질 가이드라인, SEO 요구사항을 따릅니다.\"\n---\n\n# JavaScript 개념 문서\n\n33 JavaScript Concepts 프로젝트를 위한 개념 문서 작성입니다.\n\n## 대상 독자\n\n초보자부터 중급 개발자. \"대화체이지만 권위 있는\" 톤으로 독자를 \"똑똑한 친구\"처럼 대합니다.\n\n## 피해야 할 언어 패턴\n\n| 피할 것 | 대신 사용 |\n|---------|---------|\n| \"마스터하다\" | \"배우다\" |\n| \"극적으로\" | \"많이\" |\n| \"가장 중요한 것 중 하나\" | \"이건 큰 거예요\" |\n| \"믿을 수 없이/극도로\" | 제거 |\n| \"본질적으로/기본적으로\" | 제거 또는 재구성 |\n| \"생각할 수 있다\" | \"생각해 보세요\" |\n| \"활용하다\" | \"사용하다\" |\n\nem-dash는 1,500단어당 10-15개로 제한.\n\n## 필수 페이지 구조\n\n1. 질문이 있는 오프닝 훅\n2. 간단한 코드 예제\n3. \"배울 내용\" Info 박스\n4. 다이어그램이 있는 핵심 설명\n5. 일반적인 실수 섹션\n6. 핵심 요점 (8-10개 항목)\n7. 지식 테스트 Q&A\n8. 관련 개념, 리소스\n\n## SEO 요구사항\n\n### 제목 (50-60자)\n패턴: `개념: JavaScript에서의 훅`\n\n### 메타 설명 (150-160자)\n- 행동 동사로 시작\n- 주요 + 보조 키워드 포함\n- 구체적인 결과 약속\n\n## 코드 예제\n\n- 가장 간단한 예제로 시작\n- 단계별 코멘트\n- 코멘트에 출력: `// \"result\"`\n- 오답/정답에 ❌/✓ 사용\n- 의미 있는 변수명\n- 단순 → 복잡으로 진행\n\n## Mintlify 컴포넌트\n\n- `<Info>` - 학습 목표\n- `<Warning>` - 주의사항, 선행요구\n- `<Tip>` - 모범 사례\n- `<Steps>` - 순차 프로세스\n- `<CardGroup>` - 리소스 링크\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: js-resource-curator\ndescription: \"Find, evaluate, and maintain high-quality external resources for JavaScript concept documentation. Includes auditing for broken and outdated links.\"\n---\n\n# JavaScript Resource Curator\n\nCurate external learning materials for JavaScript documentation.\n\n## Five-Phase Process\n\n1. **Audit** existing resources for accessibility\n2. **Identify gaps** against target counts\n3. **Search** trusted sources\n4. **Write** specific two-sentence descriptions\n5. **Format** with proper Card syntax\n\n## Target Distribution\n\n| Type | Count |\n|------|-------|\n| Reference (MDN) | 2-4 |\n| Articles | 4-6 |\n| Videos | 3-4 |\n| Courses/Books | 1-3 (optional) |\n\n## Trusted Sources\n\n### Reference\n- MDN Web Docs\n- ECMAScript Spec\n- Node.js Docs\n- Web.dev\n- Can I Use\n\n### Articles\n- javascript.info\n- MDN Guides\n- freeCodeCamp\n- 2ality\n- CSS-Tricks\n- dev.to\n- LogRocket Blog\n\n### Videos\n- Fireship\n- Web Dev Simplified\n- Fun Fun Function\n- Traversy Media\n- JSConf talks\n\n## Quality Standards\n\n### Must Have\n- Working links (200 status)\n- JavaScript focused\n- Technical accuracy\n- Accessibility\n\n### Red Flags\n- Outdated syntax (excessive `var`)\n- Anti-patterns\n- Non-JavaScript focus\n- Paywalls\n- Pre-2015 for ES6+ content\n\n## Description Formula\n\n**Sentence 1**: Unique aspects or specific coverage\n**Sentence 2**: Reader benefits and target audience\n\n## Audit Checklist\n\n- [ ] HTTP status codes verified\n- [ ] Content is current\n- [ ] JavaScript relevance confirmed\n- [ ] Descriptions are specific\n- [ ] Gap analysis complete\n",
+    "content_ko": "---\nname: JS 리소스 큐레이터\ndescription: \"JavaScript 개념 문서를 위한 고품질 외부 리소스 찾기, 평가, 유지 관리입니다. 깨진 링크와 오래된 링크 감사를 포함합니다.\"\n---\n\n# JavaScript 리소스 큐레이터\n\nJavaScript 문서를 위한 외부 학습 자료를 큐레이션합니다.\n\n## 5단계 프로세스\n\n1. **감사** 기존 리소스의 접근성\n2. **갭 식별** 목표 수량 대비\n3. **검색** 신뢰할 수 있는 소스에서\n4. **작성** 구체적인 두 문장 설명\n5. **포맷** 적절한 Card 구문으로\n\n## 목표 배분\n\n| 유형 | 수량 |\n|------|------|\n| 참조 (MDN) | 2-4 |\n| 아티클 | 4-6 |\n| 비디오 | 3-4 |\n| 코스/책 | 1-3 (선택) |\n\n## 신뢰할 수 있는 소스\n\n### 참조\n- MDN Web Docs\n- ECMAScript Spec\n- Node.js Docs\n- Web.dev\n- Can I Use\n\n### 아티클\n- javascript.info\n- MDN Guides\n- freeCodeCamp\n- 2ality\n- CSS-Tricks\n- dev.to\n- LogRocket Blog\n\n### 비디오\n- Fireship\n- Web Dev Simplified\n- Fun Fun Function\n- Traversy Media\n- JSConf talks\n\n## 품질 기준\n\n### 필수\n- 작동하는 링크 (200 상태)\n- JavaScript 집중\n- 기술적 정확성\n- 접근성\n\n### 위험 신호\n- 오래된 문법 (과도한 `var`)\n- 안티 패턴\n- JavaScript 외 집중\n- 페이월\n- ES6+ 콘텐츠의 2015년 이전\n\n## 설명 공식\n\n**문장 1**: 고유한 측면 또는 특정 커버리지\n**문장 2**: 독자 혜택과 대상 독자\n\n## 감사 체크리스트\n\n- [ ] HTTP 상태 코드 검증됨\n- [ ] 콘텐츠가 최신\n- [ ] JavaScript 관련성 확인\n- [ ] 설명이 구체적\n- [ ] 갭 분석 완료\n",
     "notes": []
   }
 }

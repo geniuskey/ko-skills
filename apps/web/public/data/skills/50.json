@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 50,
-    "slug": "resume-matcher-nextjs-performance",
-    "title": "resume-matcher-nextjs-performance",
-    "title_ko": "Next.js 성능",
-    "description": "Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.",
-    "description_ko": "Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "vercel-deploy",
+    "title": "Vercel 배포",
+    "title_ko": "Vercel 배포",
+    "description": "인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.",
+    "description_ko": "인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "repo_url": "https://github.com/vercel-labs/agent-skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 18000,
     "tags": [
-      "Next.js",
-      "성능"
+      "Vercel",
+      "배포",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: resume-matcher-nextjs-performance\ndescription: Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 Performance\n\n## Critical Rules (always apply)\n\n### Waterfalls\n- Use `Promise.all()` for independent fetches\n- Wrap slow data in `<Suspense>` boundaries\n- Defer `await` into branches where needed\n\n### Bundle Size\n- NO barrel imports: `import X from 'lucide-react'` ❌\n- YES direct imports: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- Use `next/dynamic` for heavy components (editors, charts, PDF viewers)\n- Defer analytics with `ssr: false`\n\n### Server Actions\n- ALWAYS check auth INSIDE the action, not just middleware\n- Verify resource ownership before mutations\n\n### Production Build\n- Users run `npm run build && npm run start`, NOT `npm run dev`\n- Docker must use standalone output, not dev mode\n\n## Quick Check Before PR\n\n```\n[ ] No sequential awaits for independent data\n[ ] Icons imported directly\n[ ] Heavy components use next/dynamic\n[ ] Server Actions have auth inside\n[ ] Suspense around slow fetches\n```\n\n## Common Patterns\n\n### Parallel Data Fetching\n```typescript\n// BAD - Sequential\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// GOOD - Parallel\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### Dynamic Imports\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
-    "content_ko": "---\nname: Next.js 성능\ndescription: Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 성능\n\n## 핵심 규칙 (항상 적용)\n\n### 워터폴\n- 독립적인 fetch에는 `Promise.all()` 사용\n- 느린 데이터는 `<Suspense>` 경계로 감싸기\n- 필요한 분기에서만 `await` 지연\n\n### 번들 크기\n- barrel import 금지: `import X from 'lucide-react'` ❌\n- 직접 import 사용: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- 무거운 컴포넌트(에디터, 차트, PDF 뷰어)에 `next/dynamic` 사용\n- `ssr: false`로 분석 도구 지연 로드\n\n### Server Actions\n- 미들웨어가 아닌 액션 내부에서 항상 인증 확인\n- 변경 전 리소스 소유권 확인\n\n### 프로덕션 빌드\n- 사용자는 `npm run build && npm run start` 실행, `npm run dev` 아님\n- Docker는 dev 모드가 아닌 standalone 출력 사용해야 함\n\n## PR 전 빠른 확인\n\n```\n[ ] 독립 데이터에 대한 순차적 await 없음\n[ ] 아이콘 직접 import\n[ ] 무거운 컴포넌트는 next/dynamic 사용\n[ ] Server Actions 내부에 인증 있음\n[ ] 느린 fetch 주변에 Suspense 있음\n```\n\n## 일반적인 패턴\n\n### 병렬 데이터 페칭\n```typescript\n// 나쁨 - 순차적\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// 좋음 - 병렬\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### 동적 Import\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
+    "content_ko": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
     "notes": []
   }
 }

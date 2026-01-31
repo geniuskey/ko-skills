@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 44,
-    "slug": "remotion-web-renderer-test",
-    "title": "remotion-web-renderer-test",
-    "title_ko": "웹 렌더러 테스트",
-    "description": "Add a test case to the Remotion web renderer using visual snapshot testing",
-    "description_ko": "비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가",
+    "slug": "remotion-make-pr",
+    "title": "remotion-make-pr",
+    "title_ko": "PR 생성",
+    "description": "Open a pull request for the current feature in Remotion project",
+    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
     "source_url": "https://github.com/remotion-dev/remotion",
     "repo_url": "https://github.com/remotion-dev/remotion",
     "author": "Remotion",
     "license": "MIT",
     "stars": 22000,
     "tags": [
-      "테스트",
-      "비디오"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-31T06:03:15.031Z",
+    "last_updated_at": "2026-01-31T06:27:16.470Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T06:03:15.031Z",
-    "updated_at": "2026-01-31T06:03:15.031Z",
-    "content": "---\nname: remotion-web-renderer-test\ndescription: Add a test case to the Remotion web renderer using visual snapshot testing\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Web Renderer Test\n\nThe web renderer is in `packages/web-renderer` and the test suite is in `packages/web-renderer/src/test`.\n\nIt uses visual snapshot testing using vitest. A test file can be executed using:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## Example Fixture\n\nEach test is powered by a fixture in `packages/web-renderer/src/test/fixtures`.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## Corresponding Test\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## Adding a New Test\n\n1. Add a new fixture in `packages/web-renderer/src/test/fixtures`\n2. **Important**: Add the fixture to `packages/web-renderer/src/test/Root.tsx` to add a way to preview it\n3. Add a new test in `packages/web-renderer/src/test`\n4. Run `bunx vitest src/test/video.test.tsx` to execute the test\n",
-    "content_ko": "---\nname: 웹 렌더러 테스트\ndescription: 비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 웹 렌더러 테스트\n\n웹 렌더러는 `packages/web-renderer`에 있고 테스트 스위트는 `packages/web-renderer/src/test`에 있습니다.\n\nvitest를 사용한 비주얼 스냅샷 테스팅을 사용합니다. 테스트 파일은 다음으로 실행:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## 예시 픽스처\n\n각 테스트는 `packages/web-renderer/src/test/fixtures`의 픽스처로 구동됩니다.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## 해당 테스트\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## 새 테스트 추가\n\n1. `packages/web-renderer/src/test/fixtures`에 새 픽스처 추가\n2. **중요**: 미리보기 방법을 추가하려면 `packages/web-renderer/src/test/Root.tsx`에 픽스처 추가\n3. `packages/web-renderer/src/test`에 새 테스트 추가\n4. `bunx vitest src/test/video.test.tsx`로 테스트 실행\n",
+    "created_at": "2026-01-31T06:27:16.470Z",
+    "updated_at": "2026-01-31T06:27:16.470Z",
+    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
+    "content_ko": "---\nname: PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
     "notes": []
   }
 }

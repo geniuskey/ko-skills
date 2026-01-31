@@ -13,7 +13,7 @@
       "count": 10
     },
     {
-      "name": "디자인",
+      "name": "코드리뷰",
       "count": 8
     },
     {
@@ -21,15 +21,15 @@
       "count": 8
     },
     {
-      "name": "코드리뷰",
-      "count": 7
-    },
-    {
-      "name": "Frontend",
-      "count": 6
+      "name": "디자인",
+      "count": 8
     },
     {
       "name": "빌드",
+      "count": 6
+    },
+    {
+      "name": "Frontend",
       "count": 6
     },
     {
@@ -39,6 +39,10 @@
     {
       "name": "스킬",
       "count": 5
+    },
+    {
+      "name": "Next.js",
+      "count": 4
     },
     {
       "name": "검색",
@@ -61,7 +65,7 @@
       "count": 3
     },
     {
-      "name": "Next.js",
+      "name": "React",
       "count": 3
     },
     {
@@ -70,6 +74,10 @@
     },
     {
       "name": "자동화",
+      "count": 3
+    },
+    {
+      "name": "클라우드",
       "count": 3
     },
     {
@@ -109,15 +117,19 @@
       "count": 2
     },
     {
+      "name": "UI",
+      "count": 2
+    },
+    {
       "name": "CLI",
       "count": 2
     },
     {
-      "name": "Python",
+      "name": "성능",
       "count": 2
     },
     {
-      "name": "클라우드",
+      "name": "Python",
       "count": 2
     },
     {
@@ -135,10 +147,6 @@
     {
       "name": "Rust",
       "count": 2
-    },
-    {
-      "name": "React",
-      "count": 1
     },
     {
       "name": "프롬프트",
@@ -221,7 +229,27 @@
       "count": 1
     },
     {
-      "name": "UI",
+      "name": "아키텍처",
+      "count": 1
+    },
+    {
+      "name": "React Native",
+      "count": 1
+    },
+    {
+      "name": "Expo",
+      "count": 1
+    },
+    {
+      "name": "모바일",
+      "count": 1
+    },
+    {
+      "name": "Vercel",
+      "count": 1
+    },
+    {
+      "name": "배포",
       "count": 1
     },
     {
@@ -234,10 +262,6 @@
     },
     {
       "name": "FastAPI",
-      "count": 1
-    },
-    {
-      "name": "성능",
       "count": 1
     },
     {
