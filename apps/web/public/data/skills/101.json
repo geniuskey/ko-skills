@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 101,
-    "slug": "vercel-deploy",
-    "title": "Vercel Deploy",
-    "title_ko": "Vercel 배포",
-    "description": "Deploy applications and websites to Vercel instantly. No authentication required - returns preview URL and claimable deployment link.",
-    "description_ko": "인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.",
-    "source_url": "https://github.com/vercel-labs/agent-skills",
-    "repo_url": "https://github.com/vercel-labs/agent-skills",
-    "author": "Vercel",
+    "slug": "resume-matcher-navigator",
+    "title": "resume-matcher-navigator",
+    "title_ko": "코드베이스 탐색",
+    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
+    "description_ko": "Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 18145,
+    "stars": 6000,
     "tags": [
-      "Vercel",
-      "배포",
-      "클라우드"
+      "탐색",
+      "구조"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: Vercel Deploy\ndescription: \"Deploy applications and websites to Vercel instantly. No authentication required - returns preview URL and claimable deployment link.\"\ntags:\n  - Vercel\n  - Deploy\n  - Cloud\n---\n\n# Vercel Deploy\n\nDeploy any project to Vercel instantly. No authentication required.\n\n## How It Works\n\n1. Packages your project into a tarball (excludes `node_modules` and `.git`)\n2. Auto-detects framework from `package.json`\n3. Uploads to deployment service\n4. Returns **Preview URL** (live site) and **Claim URL** (transfer to your Vercel account)\n\n## Usage\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n\n**Arguments:**\n- `path` - Directory to deploy, or a `.tgz` file (defaults to current directory)\n\n**Examples:**\n\n```bash\n# Deploy current directory\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh\n\n# Deploy specific project\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project\n\n# Deploy existing tarball\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project.tgz\n```\n\n## Output\n\n```\nPreparing deployment...\nDetected framework: nextjs\nCreating deployment package...\nDeploying...\nDeployment successful!\n\nPreview URL: https://skill-deploy-abc123.vercel.app\nClaim URL:   https://vercel.com/claim-deployment?code=...\n```\n\nJSON output for programmatic use:\n\n```json\n{\n  \"previewUrl\": \"https://skill-deploy-abc123.vercel.app\",\n  \"claimUrl\": \"https://vercel.com/claim-deployment?code=...\",\n  \"deploymentId\": \"dpl_...\",\n  \"projectId\": \"prj_...\"\n}\n```\n\n## Framework Detection\n\nAuto-detects frameworks from `package.json`:\n\n- **React**: Next.js, Gatsby, Create React App, Remix\n- **Vue**: Nuxt, Vitepress, Vuepress\n- **Svelte**: SvelteKit, Svelte\n- **Other**: Astro, Solid Start, Angular, Express, Hono, Vite, and more\n\nFor static HTML projects (no `package.json`), framework is set to `null`.\n",
-    "content_ko": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
+    "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
     "notes": []
   }
 }

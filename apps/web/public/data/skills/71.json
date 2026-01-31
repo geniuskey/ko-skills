@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 71,
-    "slug": "remotion-make-pr",
-    "title": "remotion-make-pr",
-    "title_ko": "PR 생성",
-    "description": "Open a pull request for the current feature in Remotion project",
-    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
-    "source_url": "https://github.com/remotion-dev/remotion",
-    "repo_url": "https://github.com/remotion-dev/remotion",
-    "author": "Remotion",
+    "slug": "nx-run-generator",
+    "title": "nx-run-generator",
+    "title_ko": "생성기 실행",
+    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
+    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
+    "source_url": "https://github.com/nrwl/nx",
+    "repo_url": "https://github.com/nrwl/nx",
+    "author": "Nx",
     "license": "MIT",
-    "stars": 33990,
+    "stars": 25000,
     "tags": [
-      "Git",
-      "PR"
+      "빌드",
+      "Nx"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
-    "content_ko": "---\nname: PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
+    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
     "notes": []
   }
 }

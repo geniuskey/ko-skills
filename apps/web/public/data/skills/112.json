@@ -1,29 +1,29 @@
 {
   "data": {
     "id": 112,
-    "slug": "vue",
-    "title": "Vue 3 Best Practices",
-    "title_ko": "Vue 3 모범 사례",
-    "description": "Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs.",
-    "description_ko": "Vue 3 Composition API, script setup 매크로, 반응성 시스템 및 내장 컴포넌트. Vue SFC 작성 시 사용.",
+    "slug": "slidev",
+    "title": "Slidev Best Practices",
+    "title_ko": "Slidev 모범 사례",
+    "description": "Create and present web-based slides for developers using Markdown, Vue components, code highlighting, and animations.",
+    "description_ko": "마크다운, Vue 컴포넌트, 코드 하이라이팅, 애니메이션을 사용하여 개발자를 위한 웹 기반 슬라이드 제작.",
     "source_url": "https://github.com/antfu/skills",
     "repo_url": "https://github.com/antfu/skills",
     "author": "Anthony Fu",
     "license": "MIT",
     "stars": 2430,
     "tags": [
-      "Vue",
-      "Frontend",
-      "Composition API"
+      "Slidev",
+      "프레젠테이션",
+      "Vue"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: Vue 3 Best Practices\ndescription: \"Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs.\"\ntags:\n  - Vue\n  - Frontend\n  - Composition API\n---\n\n# Vue 3 Best Practices\n\n> Based on Vue 3.5. Always use Composition API with `<script setup lang=\"ts\">`.\n\n## Preferences\n\n- Prefer TypeScript over JavaScript\n- Prefer `<script setup lang=\"ts\">` over `<script>`\n- For performance, prefer `shallowRef` over `ref` if deep reactivity is not needed\n- Always use Composition API over Options API\n\n## Quick Reference\n\n### Component Template\n\n```vue\n<script setup lang=\"ts\">\nimport { ref, computed, watch, onMounted } from 'vue'\n\nconst props = defineProps<{\n  title: string\n  count?: number\n}>()\n\nconst emit = defineEmits<{\n  update: [value: string]\n}>()\n\nconst model = defineModel<string>()\n\nconst doubled = computed(() => (props.count ?? 0) * 2)\n\nwatch(() => props.title, (newVal) => {\n  console.log('Title changed:', newVal)\n})\n\nonMounted(() => {\n  console.log('Component mounted')\n})\n</script>\n\n<template>\n  <div>{{ title }} - {{ doubled }}</div>\n</template>\n```\n\n### Key Imports\n\n```ts\n// Reactivity\nimport { ref, shallowRef, computed, reactive, readonly, toRef, toRefs, toValue } from 'vue'\n\n// Watchers\nimport { watch, watchEffect, watchPostEffect, onWatcherCleanup } from 'vue'\n\n// Lifecycle\nimport { onMounted, onUpdated, onUnmounted, onBeforeMount, onBeforeUpdate, onBeforeUnmount } from 'vue'\n\n// Utilities\nimport { nextTick, defineComponent, defineAsyncComponent } from 'vue'\n```\n\n## Core Topics\n\n- **Script Setup & Macros**: `<script setup>`, defineProps, defineEmits, defineModel, defineExpose, defineOptions, defineSlots\n- **Reactivity & Lifecycle**: ref, shallowRef, computed, watch, watchEffect, effectScope, lifecycle hooks\n- **Built-in Components**: Transition, Teleport, Suspense, KeepAlive, v-memo\n",
-    "content_ko": "---\nname: Vue 3 모범 사례\ndescription: \"Vue 3 Composition API, script setup 매크로, 반응성 시스템 및 내장 컴포넌트. Vue SFC 작성 시 사용.\"\ntags:\n  - Vue\n  - Frontend\n  - Composition API\n---\n\n# Vue 3 모범 사례\n\n> Vue 3.5 기반. 항상 `<script setup lang=\"ts\">`와 함께 Composition API를 사용하세요.\n\n## 권장 사항\n\n- JavaScript보다 TypeScript 선호\n- `<script>`보다 `<script setup lang=\"ts\">` 선호\n- 깊은 반응성이 필요 없다면 성능을 위해 `ref`보다 `shallowRef` 선호\n- Options API보다 항상 Composition API 사용\n\n## 빠른 참조\n\n### 컴포넌트 템플릿\n\n```vue\n<script setup lang=\"ts\">\nimport { ref, computed, watch, onMounted } from 'vue'\n\nconst props = defineProps<{\n  title: string\n  count?: number\n}>()\n\nconst emit = defineEmits<{\n  update: [value: string]\n}>()\n\nconst model = defineModel<string>()\n\nconst doubled = computed(() => (props.count ?? 0) * 2)\n\nwatch(() => props.title, (newVal) => {\n  console.log('Title changed:', newVal)\n})\n\nonMounted(() => {\n  console.log('Component mounted')\n})\n</script>\n\n<template>\n  <div>{{ title }} - {{ doubled }}</div>\n</template>\n```\n\n### 주요 Import\n\n```ts\n// 반응성\nimport { ref, shallowRef, computed, reactive, readonly, toRef, toRefs, toValue } from 'vue'\n\n// 감시자\nimport { watch, watchEffect, watchPostEffect, onWatcherCleanup } from 'vue'\n\n// 생명주기\nimport { onMounted, onUpdated, onUnmounted, onBeforeMount, onBeforeUpdate, onBeforeUnmount } from 'vue'\n\n// 유틸리티\nimport { nextTick, defineComponent, defineAsyncComponent } from 'vue'\n```\n\n## 핵심 주제\n\n- **Script Setup & 매크로**: `<script setup>`, defineProps, defineEmits, defineModel, defineExpose, defineOptions, defineSlots\n- **반응성 & 생명주기**: ref, shallowRef, computed, watch, watchEffect, effectScope, 생명주기 훅\n- **내장 컴포넌트**: Transition, Teleport, Suspense, KeepAlive, v-memo\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Slidev Best Practices\ndescription: \"Create and present web-based slides for developers using Markdown, Vue components, code highlighting, and animations.\"\ntags:\n  - Slidev\n  - Presentation\n  - Markdown\n  - Vue\n---\n\n# Slidev - Presentation Slides for Developers\n\nWeb-based slides maker built on Vite, Vue, and Markdown.\n\n## When to Use\n\n- Technical presentations with live code examples\n- Syntax-highlighted code snippets with animations\n- Interactive demos (Monaco editor, runnable code)\n- Mathematical equations (LaTeX) or diagrams (Mermaid, PlantUML)\n- Record presentations with presenter notes\n- Export to PDF, PPTX, or host as SPA\n\n## Quick Start\n\n```bash\npnpm create slidev    # Create project\npnpm run dev          # Start dev server\npnpm run export       # Export to PDF\n```\n\n## Basic Syntax\n\n```md\n---\ntheme: default\ntitle: My Presentation\n---\n\n# First Slide\n\nContent here\n\n---\n\n# Second Slide\n\n- Point 1\n- Point 2\n\n---\nlayout: center\n---\n\n# Centered Content\n```\n\n## Code Blocks\n\n```md\n# Code Example\n\n​```ts {2-3|5}\nfunction hello() {\n  const msg = 'Hello'\n  console.log(msg)\n\n  return msg\n}\n​```\n```\n\n- `{2-3|5}` - Line highlighting with click steps\n- `{monaco}` - Live editor\n- `{monaco-run}` - Runnable code\n\n## Animations\n\n```md\n<v-click>\n\nThis appears on click\n\n</v-click>\n\n<v-clicks>\n\n- Item 1\n- Item 2\n- Item 3\n\n</v-clicks>\n```\n\n## Layouts\n\n- `default` - Standard layout\n- `center` - Centered content\n- `cover` - Title slide\n- `two-cols` - Two columns\n- `image-right` / `image-left` - Image layouts\n\n## Vue Components\n\n```md\n<Counter :count=\"10\" />\n\n<script setup>\nimport Counter from './Counter.vue'\n</script>\n```\n\n## Export\n\n```bash\nslidev export              # PDF\nslidev export --format pptx # PowerPoint\nslidev build               # SPA\n```\n",
+    "content_ko": "---\nname: Slidev 모범 사례\ndescription: \"마크다운, Vue 컴포넌트, 코드 하이라이팅, 애니메이션을 사용하여 개발자를 위한 웹 기반 슬라이드 제작.\"\ntags:\n  - Slidev\n  - 프레젠테이션\n  - Markdown\n  - Vue\n---\n\n# Slidev - 개발자를 위한 프레젠테이션 슬라이드\n\nVite, Vue, Markdown 기반의 웹 슬라이드 제작 도구입니다.\n\n## 사용 시점\n\n- 라이브 코드 예제가 포함된 기술 프레젠테이션\n- 애니메이션이 있는 구문 하이라이팅 코드 스니펫\n- 인터랙티브 데모 (Monaco 에디터, 실행 가능한 코드)\n- 수학 공식 (LaTeX) 또는 다이어그램 (Mermaid, PlantUML)\n- 발표자 노트와 함께 프레젠테이션 녹화\n- PDF, PPTX 내보내기 또는 SPA로 호스팅\n\n## 빠른 시작\n\n```bash\npnpm create slidev    # 프로젝트 생성\npnpm run dev          # 개발 서버 시작\npnpm run export       # PDF로 내보내기\n```\n\n## 기본 문법\n\n```md\n---\ntheme: default\ntitle: 내 프레젠테이션\n---\n\n# 첫 번째 슬라이드\n\n내용\n\n---\n\n# 두 번째 슬라이드\n\n- 항목 1\n- 항목 2\n\n---\nlayout: center\n---\n\n# 중앙 정렬 콘텐츠\n```\n\n## 코드 블록\n\n```md\n# 코드 예제\n\n​```ts {2-3|5}\nfunction hello() {\n  const msg = 'Hello'\n  console.log(msg)\n\n  return msg\n}\n​```\n```\n\n- `{2-3|5}` - 클릭 단계별 라인 하이라이팅\n- `{monaco}` - 라이브 에디터\n- `{monaco-run}` - 실행 가능한 코드\n\n## 애니메이션\n\n```md\n<v-click>\n\n클릭하면 나타남\n\n</v-click>\n\n<v-clicks>\n\n- 항목 1\n- 항목 2\n- 항목 3\n\n</v-clicks>\n```\n\n## 레이아웃\n\n- `default` - 기본 레이아웃\n- `center` - 중앙 정렬\n- `cover` - 타이틀 슬라이드\n- `two-cols` - 2단 컬럼\n- `image-right` / `image-left` - 이미지 레이아웃\n\n## 내보내기\n\n```bash\nslidev export              # PDF\nslidev export --format pptx # PowerPoint\nslidev build               # SPA\n```\n",
     "notes": []
   }
 }

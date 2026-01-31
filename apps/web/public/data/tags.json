@@ -17,6 +17,10 @@
       "count": 9
     },
     {
+      "name": "빌드",
+      "count": 8
+    },
+    {
       "name": "Frontend",
       "count": 8
     },
@@ -27,10 +31,6 @@
     {
       "name": "디자인",
       "count": 8
-    },
-    {
-      "name": "빌드",
-      "count": 7
     },
     {
       "name": "JavaScript",
@@ -65,6 +65,10 @@
       "count": 4
     },
     {
+      "name": "Vue",
+      "count": 4
+    },
+    {
       "name": "PR",
       "count": 3
     },
@@ -77,6 +81,10 @@
       "count": 3
     },
     {
+      "name": "계획",
+      "count": 3
+    },
+    {
       "name": "클라우드",
       "count": 3
     },
@@ -85,7 +93,7 @@
       "count": 3
     },
     {
-      "name": "Vue",
+      "name": "Vite",
       "count": 3
     },
     {
@@ -125,10 +133,6 @@
       "count": 2
     },
     {
-      "name": "계획",
-      "count": 2
-    },
-    {
       "name": "에이전트",
       "count": 2
     },
@@ -141,11 +145,19 @@
       "count": 2
     },
     {
+      "name": "워크플로우",
+      "count": 2
+    },
+    {
       "name": "비디오",
       "count": 2
     },
     {
-      "name": "감사",
+      "name": "Rust",
+      "count": 2
+    },
+    {
+      "name": "CLI",
       "count": 2
     },
     {
@@ -165,19 +177,11 @@
       "count": 2
     },
     {
-      "name": "Rust",
-      "count": 2
-    },
-    {
-      "name": "CLI",
-      "count": 2
-    },
-    {
       "name": "마케팅",
       "count": 2
     },
     {
-      "name": "Vite",
+      "name": "감사",
       "count": 2
     },
     {
@@ -341,10 +345,6 @@
       "count": 1
     },
     {
-      "name": "워크플로우",
-      "count": 1
-    },
-    {
       "name": "Backport",
       "count": 1
     },
@@ -354,18 +354,6 @@
     },
     {
       "name": "Nx",
-      "count": 1
-    },
-    {
-      "name": "탐색",
-      "count": 1
-    },
-    {
-      "name": "구조",
-      "count": 1
-    },
-    {
-      "name": "FastAPI",
       "count": 1
     },
     {
@@ -417,6 +405,34 @@
       "count": 1
     },
     {
+      "name": "프로젝트관리",
+      "count": 1
+    },
+    {
+      "name": "Obsidian",
+      "count": 1
+    },
+    {
+      "name": "Markdown",
+      "count": 1
+    },
+    {
+      "name": "노트테이킹",
+      "count": 1
+    },
+    {
+      "name": "탐색",
+      "count": 1
+    },
+    {
+      "name": "구조",
+      "count": 1
+    },
+    {
+      "name": "FastAPI",
+      "count": 1
+    },
+    {
       "name": "카피라이팅",
       "count": 1
     },
@@ -445,7 +461,43 @@
       "count": 1
     },
     {
+      "name": "pnpm",
+      "count": 1
+    },
+    {
+      "name": "패키지매니저",
+      "count": 1
+    },
+    {
+      "name": "Node.js",
+      "count": 1
+    },
+    {
+      "name": "Slidev",
+      "count": 1
+    },
+    {
+      "name": "프레젠테이션",
+      "count": 1
+    },
+    {
+      "name": "Turborepo",
+      "count": 1
+    },
+    {
+      "name": "모노레포",
+      "count": 1
+    },
+    {
       "name": "UnoCSS",
+      "count": 1
+    },
+    {
+      "name": "VitePress",
+      "count": 1
+    },
+    {
+      "name": "문서화",
       "count": 1
     },
     {
@@ -457,19 +509,19 @@
       "count": 1
     },
     {
-      "name": "Remotion",
-      "count": 1
-    },
-    {
-      "name": "애니메이션",
-      "count": 1
-    },
-    {
       "name": "PostgreSQL",
       "count": 1
     },
     {
       "name": "Supabase",
+      "count": 1
+    },
+    {
+      "name": "Remotion",
+      "count": 1
+    },
+    {
+      "name": "애니메이션",
       "count": 1
     }
   ]

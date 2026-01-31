@@ -1,30 +1,29 @@
 {
   "data": {
     "id": 107,
-    "slug": "nuxt",
-    "title": "Nuxt Best Practices",
-    "title_ko": "Nuxt 모범 사례",
-    "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.",
-    "description_ko": "SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "find-skills",
+    "title": "Find Skills",
+    "title_ko": "스킬 검색",
+    "description": "Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.",
+    "description_ko": "사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.",
+    "source_url": "https://github.com/vercel-labs/skills",
+    "repo_url": "https://github.com/vercel-labs/skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 3700,
     "tags": [
-      "Nuxt",
-      "Vue",
-      "SSR",
-      "Full-stack"
+      "스킬",
+      "검색",
+      "CLI"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: Nuxt Best Practices\ndescription: \"Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt Best Practices\n\nNuxt is a full-stack Vue framework that provides server-side rendering, file-based routing, auto-imports, and a powerful module system. It uses Nitro as its server engine.\n\n> Based on Nuxt 3.x\n\n## Core Concepts\n\n| Topic | Description |\n|-------|-------------|\n| Directory Structure | Project folder structure, conventions, file organization |\n| Configuration | nuxt.config.ts, app.config.ts, runtime config, environment variables |\n| Routing | File-based routing, dynamic routes, navigation, middleware, layouts |\n| Data Fetching | useFetch, useAsyncData, $fetch, caching, refresh |\n| Modules | Creating and using Nuxt modules, Nuxt Kit utilities |\n| Deployment | Platform-agnostic deployment with Nitro |\n\n## Features\n\n- **Composables Auto-imports**: Vue APIs, Nuxt composables, custom composables\n- **Components Auto-imports**: Component naming, lazy loading, hydration strategies\n- **Built-in Components**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **State Management**: useState composable, SSR-friendly state, Pinia integration\n- **Server Routes**: API routes, server middleware, Nitro server engine\n\n## Rendering Modes\n\n- Universal (SSR)\n- Client-side (SPA)\n- Hybrid rendering\n- Route rules\n\n## Best Practices\n\n- **Data Fetching Patterns**: Efficient fetching, caching, parallel requests, error handling\n- **SSR & Hydration**: Avoiding context leaks, hydration mismatches, composable patterns\n\n## Advanced\n\n- **Layers**: Extending applications with reusable layers\n- **Lifecycle Hooks**: Build-time, runtime, and server hooks\n- **Module Authoring**: Creating publishable Nuxt modules with Nuxt Kit\n",
-    "content_ko": "---\nname: Nuxt 모범 사례\ndescription: \"SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt 모범 사례\n\nNuxt는 서버 사이드 렌더링, 파일 기반 라우팅, 자동 import, 강력한 모듈 시스템을 제공하는 풀스택 Vue 프레임워크입니다. 서버 엔진으로 Nitro를 사용합니다.\n\n> Nuxt 3.x 기반\n\n## 핵심 개념\n\n| 주제 | 설명 |\n|------|------|\n| 디렉토리 구조 | 프로젝트 폴더 구조, 규칙, 파일 구성 |\n| 설정 | nuxt.config.ts, app.config.ts, 런타임 설정, 환경 변수 |\n| 라우팅 | 파일 기반 라우팅, 동적 라우트, 네비게이션, 미들웨어, 레이아웃 |\n| 데이터 페칭 | useFetch, useAsyncData, $fetch, 캐싱, 새로고침 |\n| 모듈 | Nuxt 모듈 생성 및 사용, Nuxt Kit 유틸리티 |\n| 배포 | Nitro를 통한 플랫폼 독립적 배포 |\n\n## 기능\n\n- **컴포저블 자동 import**: Vue API, Nuxt 컴포저블, 커스텀 컴포저블\n- **컴포넌트 자동 import**: 컴포넌트 네이밍, 지연 로딩, 하이드레이션 전략\n- **내장 컴포넌트**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **상태 관리**: useState 컴포저블, SSR 친화적 상태, Pinia 통합\n- **서버 라우트**: API 라우트, 서버 미들웨어, Nitro 서버 엔진\n\n## 렌더링 모드\n\n- 유니버설 (SSR)\n- 클라이언트 사이드 (SPA)\n- 하이브리드 렌더링\n- 라우트 규칙\n\n## 모범 사례\n\n- **데이터 페칭 패턴**: 효율적인 페칭, 캐싱, 병렬 요청, 에러 처리\n- **SSR & 하이드레이션**: 컨텍스트 누수 방지, 하이드레이션 불일치, 컴포저블 패턴\n\n## 고급\n\n- **레이어**: 재사용 가능한 레이어로 앱 확장\n- **생명주기 훅**: 빌드 타임, 런타임, 서버 훅\n- **모듈 작성**: Nuxt Kit으로 배포 가능한 Nuxt 모듈 생성\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Find Skills\ndescription: \"Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.\"\ntags:\n  - Skills\n  - Search\n  - CLI\n---\n\n# Find Skills\n\nThis skill guides users through discovering and installing packages from the open agent skills ecosystem using the Skills CLI (`npx skills`).\n\n## When to Use\n\nActivate when users:\n- Ask \"how do I do X\" where X might have an existing skill\n- Say \"find a skill for X\" or \"is there a skill for X\"\n- Ask \"can you do X\" where X is a specialized capability\n- Express interest in extending agent capabilities\n- Want to search for tools, templates, or workflows\n\n## Core Commands\n\n- `npx skills find [query]` - Interactive or keyword-based searches\n- `npx skills add <package>` - Install skills from GitHub\n- `npx skills check` - Check for updates\n- `npx skills update` - Update installed skills\n\nBrowse skills at: https://skills.sh/\n\n## Discovery Process\n\n1. Identify the domain and specific task\n2. Run search queries with relevant keywords\n3. Present options with installation commands and skills.sh links\n4. Offer to install globally with `-g -y` flags\n\n## Common Categories\n\n| Category        | Example Queries                          |\n| --------------- | ---------------------------------------- |\n| Web Development | react, nextjs, typescript, css, tailwind |\n| Testing         | testing, jest, playwright, e2e           |\n| DevOps          | deploy, docker, kubernetes, ci-cd        |\n| Documentation   | docs, readme, changelog, api-docs        |\n| Code Quality    | review, lint, refactor, best-practices   |\n| Design          | ui, ux, design-system, accessibility     |\n| Productivity    | workflow, automation, git                |\n\n## Search Tips\n\n- Use specific keyword combinations\n- Try alternative terminology\n- Check popular sources like vercel-labs and ComposioHQ\n\n## Fallback Approach\n\nWhen no skills match:\n- Offer direct assistance using general capabilities\n- Suggest creating custom skills via `npx skills init`\n",
+    "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.\"\ntags:\n  - 스킬\n  - 검색\n  - CLI\n---\n\n# 스킬 검색\n\n이 스킬은 Skills CLI(`npx skills`)를 사용하여 오픈 에이전트 스킬 생태계에서 패키지를 검색하고 설치하는 과정을 안내합니다.\n\n## 주요 사용 사례\n\n다음과 같은 경우에 활성화됩니다:\n- \"X를 어떻게 하나요\"라고 질문할 때\n- 스킬 검색을 요청할 때\n- 특정 기능에 대해 질문할 때\n- 기능 확장에 관심을 표현할 때\n\n## 핵심 명령어\n\n- `npx skills find [검색어]` - 대화형 또는 키워드 기반 검색\n- `npx skills add <패키지>` - GitHub에서 스킬 설치\n- `npx skills check` - 업데이트 확인\n- `npx skills update` - 설치된 스킬 업데이트\n\n## 검색 프로세스\n\n1. 도메인과 특정 작업 식별\n2. 관련 키워드로 검색 쿼리 실행\n3. 설치 명령어와 skill.sh 링크와 함께 옵션 제시\n4. `-g -y` 플래그로 전역 설치 제안\n\n## 주요 카테고리\n\n- 웹 개발\n- 테스팅\n- DevOps\n- 문서화\n- 코드 품질\n- 디자인\n- 생산성 도구\n\n## 검색 팁\n\n- 구체적인 키워드 조합 사용\n- 대체 용어 시도\n- vercel-labs, ComposioHQ 같은 인기 소스 확인\n\n## 대안 접근법\n\n일치하는 스킬이 없을 때:\n- 직접 지원 제공\n- `npx skills init`을 통한 커스텀 스킬 생성 제안\n",
     "notes": []
   }
 }

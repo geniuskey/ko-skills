@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 75,
-    "slug": "nx-run-generator",
-    "title": "nx-run-generator",
-    "title_ko": "생성기 실행",
-    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
-    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
-    "source_url": "https://github.com/nrwl/nx",
-    "repo_url": "https://github.com/nrwl/nx",
-    "author": "Nx",
+    "slug": "rustfs-rust-daily",
+    "title": "rust-daily",
+    "title_ko": "일일 Rust 작업",
+    "description": "Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog",
+    "description_ko": "Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog",
+    "source_url": "https://github.com/rustfs/rustfs",
+    "repo_url": "https://github.com/rustfs/rustfs",
+    "author": "RustFS",
     "license": "MIT",
-    "stars": 28029,
+    "stars": 20679,
     "tags": [
-      "빌드",
-      "Nx"
+      "작성",
+      "Rust"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
-    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: rust-daily\ndescription: \"Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust Daily Report\n\nFetch Rust community updates, filtered by time range.\n\n## Data Sources\n\n| Category | Sources |\n|----------|---------|\n| Ecosystem | Reddit r/rust, This Week in Rust |\n| Official | blog.rust-lang.org, Inside Rust |\n| Foundation | rustfoundation.org (news, blog, events) |\n\n## Parameters\n\n- `time_range`: day | week | month (default: week)\n- `category`: all | ecosystem | official | foundation\n\n## Output Format\n\n```markdown\n# Rust {Weekly|Daily|Monthly} Report\n\n**Time Range:** {start} - {end}\n\n## Ecosystem\n| Score | Title | Link |\n\n## Official\n| Date | Title | Summary |\n\n## Foundation\n| Date | Title | Summary |\n```\n\n## Validation\n\n- Each source should have at least 1 result, otherwise mark \"No updates\"\n- On fetch failure, retry with alternative tool\n",
+    "content_ko": "---\nname: 일일 Rust 작업\ndescription: \"Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust 일일 리포트\n\n시간 범위별로 필터링된 Rust 커뮤니티 업데이트를 가져옵니다.\n\n## 데이터 소스\n\n| 카테고리 | 소스 |\n|----------|---------|\n| 에코시스템 | Reddit r/rust, This Week in Rust |\n| 공식 | blog.rust-lang.org, Inside Rust |\n| 재단 | rustfoundation.org (뉴스, 블로그, 이벤트) |\n\n## 파라미터\n\n- `time_range`: day | week | month (기본값: week)\n- `category`: all | ecosystem | official | foundation\n\n## 출력 형식\n\n```markdown\n# Rust {주간|일간|월간} 리포트\n\n**기간:** {시작} - {끝}\n\n## 에코시스템\n| 점수 | 제목 | 링크 |\n\n## 공식\n| 날짜 | 제목 | 요약 |\n\n## 재단\n| 날짜 | 제목 | 요약 |\n```\n\n## 검증\n\n- 각 소스에서 최소 1개의 결과가 있어야 하며, 그렇지 않으면 \"업데이트 없음\" 표시\n- 가져오기 실패 시, 대체 도구로 재시도\n",
     "notes": []
   }
 }

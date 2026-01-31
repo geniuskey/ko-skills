@@ -192,6 +192,15 @@ const repoMappings = {
   // coreyhaines31/marketingskills
   'seo-audit': { repo: 'coreyhaines31/marketingskills', author: 'Corey Haines' },
   'copywriting': { repo: 'coreyhaines31/marketingskills', author: 'Corey Haines' },
+  // antfu/skills - additional
+  'slidev': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'pnpm': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'turborepo': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  'vitepress': { repo: 'antfu/skills', author: 'Anthony Fu' },
+  // OthmanAdi/planning-with-files
+  'planning-with-files': { repo: 'OthmanAdi/planning-with-files', author: 'Othman Adi' },
+  // kepano/obsidian-skills
+  'obsidian-markdown': { repo: 'kepano/obsidian-skills', author: 'Steph Ango' },
 };
 
 // Default repo for skills without explicit mapping
@@ -266,6 +275,15 @@ const skillTags = {
   // coreyhaines31/marketingskills
   'seo-audit': ['SEO', '마케팅', '감사'],
   'copywriting': ['카피라이팅', '마케팅', '콘텐츠'],
+  // antfu/skills - additional
+  'slidev': ['Slidev', '프레젠테이션', 'Vue'],
+  'pnpm': ['pnpm', '패키지매니저', 'Node.js'],
+  'turborepo': ['Turborepo', '모노레포', '빌드'],
+  'vitepress': ['VitePress', '문서화', 'Vite'],
+  // OthmanAdi/planning-with-files
+  'planning-with-files': ['계획', '워크플로우', '프로젝트관리'],
+  // kepano/obsidian-skills
+  'obsidian-markdown': ['Obsidian', 'Markdown', '노트테이킹'],
   'skill-creator': ['스킬', '생성'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
@@ -416,6 +434,8 @@ const FALLBACK_STARS = {
   'remotion-dev/skills': 500,
   'antfu/skills': 2430,
   'coreyhaines31/marketingskills': 5443,
+  'OthmanAdi/planning-with-files': 11910,
+  'kepano/obsidian-skills': 8750,
 };
 
 /**

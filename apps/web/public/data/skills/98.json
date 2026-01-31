@@ -1,29 +1,29 @@
 {
   "data": {
     "id": 98,
-    "slug": "react-best-practices",
-    "title": "React Best Practices",
-    "title_ko": "React 모범 사례",
-    "description": "React and Next.js performance optimization guidelines from Vercel Engineering. Contains 57 rules across 8 categories, prioritized by impact.",
-    "description_ko": "Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.",
-    "source_url": "https://github.com/vercel-labs/agent-skills",
-    "repo_url": "https://github.com/vercel-labs/agent-skills",
-    "author": "Vercel",
+    "slug": "planning-with-files",
+    "title": "Planning with Files",
+    "title_ko": "파일 기반 계획",
+    "description": "Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.",
+    "description_ko": "복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.",
+    "source_url": "https://github.com/OthmanAdi/planning-with-files",
+    "repo_url": "https://github.com/OthmanAdi/planning-with-files",
+    "author": "Othman Adi",
     "license": "MIT",
-    "stars": 18145,
+    "stars": 11910,
     "tags": [
-      "React",
-      "Next.js",
-      "성능"
+      "계획",
+      "워크플로우",
+      "프로젝트관리"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: React Best Practices\ndescription: \"React and Next.js performance optimization guidelines from Vercel Engineering. Contains 57 rules across 8 categories, prioritized by impact.\"\ntags:\n  - React\n  - Next.js\n  - Performance\n---\n\n# Vercel React Best Practices\n\nComprehensive performance optimization guide for React and Next.js applications, maintained by Vercel.\n\n## When to Apply\n\n- Writing new React components or Next.js pages\n- Implementing data fetching (client or server-side)\n- Reviewing code for performance issues\n- Refactoring existing React/Next.js code\n- Optimizing bundle size or load times\n\n## Rule Categories by Priority\n\n| Priority | Category                    | Impact      | Prefix      |\n| -------- | --------------------------- | ----------- | ----------- |\n| 1        | Eliminating Waterfalls      | CRITICAL    | `async-`    |\n| 2        | Bundle Size Optimization    | CRITICAL    | `bundle-`   |\n| 3        | Server-Side Performance     | HIGH        | `server-`   |\n| 4        | Client-Side Data Fetching   | MEDIUM-HIGH | `client-`   |\n| 5        | Re-render Optimization      | MEDIUM      | `rerender-` |\n| 6        | Rendering Performance       | MEDIUM      | `rendering-`|\n| 7        | JavaScript Performance      | LOW-MEDIUM  | `js-`       |\n| 8        | Advanced Patterns           | LOW         | `advanced-` |\n\n## Quick Reference\n\n### 1. Eliminating Waterfalls (CRITICAL)\n\n- `async-defer-await` - Move await into branches where actually used\n- `async-parallel` - Use Promise.all() for independent operations\n- `async-suspense-boundaries` - Use Suspense to stream content\n\n### 2. Bundle Size Optimization (CRITICAL)\n\n- `bundle-barrel-imports` - Import directly, avoid barrel files\n- `bundle-dynamic-imports` - Use next/dynamic for heavy components\n- `bundle-defer-third-party` - Load analytics/logging after hydration\n\n### 3. Server-Side Performance (HIGH)\n\n- `server-auth-actions` - Authenticate server actions like API routes\n- `server-cache-react` - Use React.cache() for per-request deduplication\n- `server-parallel-fetching` - Restructure components to parallelize fetches\n\n### 4. Client-Side Data Fetching (MEDIUM-HIGH)\n\n- `client-swr-dedup` - Use SWR for automatic request deduplication\n- `client-passive-event-listeners` - Use passive listeners for scroll\n\n### 5. Re-render Optimization (MEDIUM)\n\n- `rerender-memo` - Extract expensive work into memoized components\n- `rerender-derived-state` - Subscribe to derived booleans, not raw values\n- `rerender-transitions` - Use startTransition for non-urgent updates\n\n### 6. Rendering Performance (MEDIUM)\n\n- `rendering-content-visibility` - Use content-visibility for long lists\n- `rendering-hoist-jsx` - Extract static JSX outside components\n- `rendering-conditional-render` - Use ternary, not && for conditionals\n\n### 7. JavaScript Performance (LOW-MEDIUM)\n\n- `js-index-maps` - Build Map for repeated lookups\n- `js-set-map-lookups` - Use Set/Map for O(1) lookups\n- `js-early-exit` - Return early from functions\n\n### 8. Advanced Patterns (LOW)\n\n- `advanced-event-handler-refs` - Store event handlers in refs\n- `advanced-use-latest` - useLatest for stable callback refs\n\nEach rule file contains incorrect/correct code examples with explanations.\n",
-    "content_ko": "---\nname: React 모범 사례\ndescription: \"Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성.\"\ntags:\n  - React\n  - Next.js\n  - 성능\n---\n\n# Vercel React 모범 사례\n\nReact 및 Next.js 성능 최적화 가이드라인입니다.\n\n## 주요 구조\n\n영향도별로 최적화 전략을 구성:\n\n1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결\n2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소\n3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화\n4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선\n5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화\n6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상\n7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법\n8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식\n\n## 주요 사용 사례\n\n- 새 React 컴포넌트 또는 Next.js 페이지 생성 시\n- 데이터 페칭 전략 구현 시\n- 성능 코드 리뷰 수행 시\n- 기존 애플리케이션 리팩토링 시\n- 번들 크기 축소 또는 로드 시간 개선 시\n\n각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Planning with Files\ndescription: \"Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md for multi-step projects.\"\ntags:\n  - Planning\n  - Workflow\n  - Project Management\n---\n\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## When to Use\n\n- Complex multi-step tasks\n- Research projects\n- Any task requiring >5 tool calls\n- Projects needing session recovery\n\n## Core Files\n\n### task_plan.md\n\nThe master plan with phases and tasks:\n\n```md\n# Task Plan\n\n## Objective\n[Clear statement of what we're building]\n\n## Phases\n\n### Phase 1: Setup\n- [ ] Task 1.1\n- [ ] Task 1.2\n\n### Phase 2: Implementation\n- [ ] Task 2.1\n- [ ] Task 2.2\n\n## Current Status\nPhase 1 in progress\n\n## Blockers\nNone\n```\n\n### findings.md\n\nResearch and discoveries:\n\n```md\n# Findings\n\n## Key Discoveries\n\n### [Topic 1]\n- Finding 1\n- Finding 2\n\n### [Topic 2]\n- Finding A\n- Finding B\n\n## Questions to Resolve\n- Question 1?\n- Question 2?\n```\n\n### progress.md\n\nSession log and progress:\n\n```md\n# Progress Log\n\n## Session [Date]\n\n### Completed\n- Task 1.1 ✓\n- Task 1.2 ✓\n\n### In Progress\n- Task 2.1\n\n### Notes\n- Important observation\n```\n\n## Workflow\n\n1. **Start**: Create task_plan.md with phases\n2. **Research**: Log discoveries in findings.md\n3. **Execute**: Update progress.md as you work\n4. **Complete**: Check off tasks in task_plan.md\n\n## Session Recovery\n\nAfter `/clear` or new session:\n1. Read existing planning files\n2. Check git diff for unsynced changes\n3. Update planning files\n4. Continue from last state\n\n## Best Practices\n\n- Update task_plan.md status after each phase\n- Log all important findings immediately\n- Keep progress.md current for recovery\n- Use clear task descriptions\n",
+    "content_ko": "---\nname: 파일 기반 계획\ndescription: \"복잡한 작업을 위한 Manus 스타일 파일 기반 계획. 멀티 스텝 프로젝트를 위해 task_plan.md, findings.md, progress.md 생성.\"\ntags:\n  - 계획\n  - 워크플로우\n  - 프로젝트관리\n---\n\n# 파일 기반 계획\n\nManus처럼 작업하기: 영구적인 마크다운 파일을 \"디스크 위의 작업 메모리\"로 사용합니다.\n\n## 사용 시점\n\n- 복잡한 멀티 스텝 작업\n- 리서치 프로젝트\n- 5회 이상의 도구 호출이 필요한 작업\n- 세션 복구가 필요한 프로젝트\n\n## 핵심 파일\n\n### task_plan.md\n\n단계와 작업이 포함된 마스터 계획:\n\n```md\n# 작업 계획\n\n## 목표\n[무엇을 만들지 명확한 설명]\n\n## 단계\n\n### 1단계: 설정\n- [ ] 작업 1.1\n- [ ] 작업 1.2\n\n### 2단계: 구현\n- [ ] 작업 2.1\n- [ ] 작업 2.2\n\n## 현재 상태\n1단계 진행 중\n\n## 차단 요소\n없음\n```\n\n### findings.md\n\n리서치와 발견:\n\n```md\n# 발견 사항\n\n## 주요 발견\n\n### [주제 1]\n- 발견 1\n- 발견 2\n\n### [주제 2]\n- 발견 A\n- 발견 B\n\n## 해결할 질문\n- 질문 1?\n- 질문 2?\n```\n\n### progress.md\n\n세션 로그와 진행 상황:\n\n```md\n# 진행 로그\n\n## 세션 [날짜]\n\n### 완료됨\n- 작업 1.1 ✓\n- 작업 1.2 ✓\n\n### 진행 중\n- 작업 2.1\n\n### 메모\n- 중요한 관찰\n```\n\n## 워크플로우\n\n1. **시작**: 단계가 포함된 task_plan.md 생성\n2. **리서치**: findings.md에 발견 사항 기록\n3. **실행**: 작업하면서 progress.md 업데이트\n4. **완료**: task_plan.md에서 작업 체크\n\n## 세션 복구\n\n`/clear` 또는 새 세션 후:\n1. 기존 계획 파일 읽기\n2. git diff로 동기화되지 않은 변경 확인\n3. 계획 파일 업데이트\n4. 마지막 상태에서 계속\n\n## 모범 사례\n\n- 각 단계 후 task_plan.md 상태 업데이트\n- 중요한 발견 사항 즉시 기록\n- 복구를 위해 progress.md 최신 유지\n- 명확한 작업 설명 사용\n",
     "notes": []
   }
 }

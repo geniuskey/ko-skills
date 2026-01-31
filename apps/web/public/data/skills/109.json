@@ -1,29 +1,30 @@
 {
   "data": {
     "id": 109,
-    "slug": "unocss",
-    "title": "UnoCSS Best Practices",
-    "title_ko": "UnoCSS 모범 사례",
-    "description": "UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, or shortcuts.",
-    "description_ko": "UnoCSS 즉각적인 아토믹 CSS 엔진, Tailwind CSS의 상위 집합. UnoCSS 설정, 유틸리티 규칙, 단축키 작성 시 사용.",
+    "slug": "nuxt",
+    "title": "Nuxt Best Practices",
+    "title_ko": "Nuxt 모범 사례",
+    "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.",
+    "description_ko": "SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.",
     "source_url": "https://github.com/antfu/skills",
     "repo_url": "https://github.com/antfu/skills",
     "author": "Anthony Fu",
     "license": "MIT",
     "stars": 2430,
     "tags": [
-      "UnoCSS",
-      "CSS",
-      "Tailwind"
+      "Nuxt",
+      "Vue",
+      "SSR",
+      "Full-stack"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: UnoCSS Best Practices\ndescription: \"UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, or shortcuts.\"\ntags:\n  - UnoCSS\n  - CSS\n  - Tailwind\n  - Atomic CSS\n---\n\n# UnoCSS Best Practices\n\nUnoCSS is an instant atomic CSS engine designed to be flexible and extensible. The core is un-opinionated - all CSS utilities are provided via presets. It's a superset of Tailwind CSS.\n\n> Based on UnoCSS 66.x\n\n**Important:** Before writing UnoCSS code, check for `uno.config.*` or `unocss.config.*` files to understand available presets, rules, and shortcuts.\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Configuration | Config file setup and all configuration options |\n| Rules | Static and dynamic rules for generating CSS utilities |\n| Shortcuts | Combine multiple rules into single shorthands |\n| Theme | Theming system for colors, breakpoints, and design tokens |\n| Variants | Apply variations like hover:, dark:, responsive to rules |\n| Extracting | How UnoCSS extracts utilities from source code |\n\n## Main Presets\n\n| Preset | Description |\n|--------|-------------|\n| Preset Wind3 | Tailwind CSS v3 / Windi CSS compatible (most common) |\n| Preset Wind4 | Tailwind CSS v4 compatible with modern CSS features |\n| Preset Mini | Minimal preset with essential utilities |\n\n## Feature Presets\n\n| Preset | Description |\n|--------|-------------|\n| Preset Icons | Pure CSS icons using Iconify with any icon set |\n| Preset Attributify | Group utilities in HTML attributes instead of class |\n| Preset Typography | Prose classes for typographic defaults |\n| Preset Web Fonts | Easy Google Fonts integration |\n\n## Transformers\n\n- **Variant Group**: Shorthand for grouping utilities with common prefixes\n- **Directives**: CSS directives: @apply, @screen, theme(), icon()\n- **Compile Class**: Compile multiple classes into one hashed class\n\n## Integrations\n\n- **Vite Integration**: Setting up UnoCSS with Vite\n- **Nuxt Integration**: UnoCSS module for Nuxt applications\n",
-    "content_ko": "---\nname: UnoCSS 모범 사례\ndescription: \"UnoCSS 즉각적인 아토믹 CSS 엔진, Tailwind CSS의 상위 집합. UnoCSS 설정, 유틸리티 규칙, 단축키 작성 시 사용.\"\ntags:\n  - UnoCSS\n  - CSS\n  - Tailwind\n  - Atomic CSS\n---\n\n# UnoCSS 모범 사례\n\nUnoCSS는 유연하고 확장 가능하게 설계된 즉각적인 아토믹 CSS 엔진입니다. 코어는 비의견적(un-opinionated)이며 모든 CSS 유틸리티는 프리셋을 통해 제공됩니다. Tailwind CSS의 상위 집합입니다.\n\n> UnoCSS 66.x 기반\n\n**중요:** UnoCSS 코드를 작성하기 전에 `uno.config.*` 또는 `unocss.config.*` 파일을 확인하여 사용 가능한 프리셋, 규칙, 단축키를 파악하세요.\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 설정 | 설정 파일 구성 및 모든 설정 옵션 |\n| 규칙 | CSS 유틸리티 생성을 위한 정적 및 동적 규칙 |\n| 단축키 | 여러 규칙을 하나의 단축키로 결합 |\n| 테마 | 색상, 브레이크포인트, 디자인 토큰을 위한 테마 시스템 |\n| 변형 | hover:, dark:, 반응형 같은 변형 적용 |\n| 추출 | UnoCSS가 소스 코드에서 유틸리티를 추출하는 방법 |\n\n## 주요 프리셋\n\n| 프리셋 | 설명 |\n|--------|------|\n| Preset Wind3 | Tailwind CSS v3 / Windi CSS 호환 (가장 일반적) |\n| Preset Wind4 | 모던 CSS 기능이 있는 Tailwind CSS v4 호환 |\n| Preset Mini | 필수 유틸리티만 있는 미니멀 프리셋 |\n\n## 기능 프리셋\n\n| 프리셋 | 설명 |\n|--------|------|\n| Preset Icons | Iconify를 사용한 순수 CSS 아이콘 |\n| Preset Attributify | class 대신 HTML 속성에 유틸리티 그룹화 |\n| Preset Typography | 타이포그래피 기본값을 위한 prose 클래스 |\n| Preset Web Fonts | 쉬운 Google Fonts 통합 |\n\n## 트랜스포머\n\n- **Variant Group**: 공통 접두사를 가진 유틸리티 그룹화 단축키\n- **Directives**: CSS 지시자: @apply, @screen, theme(), icon()\n- **Compile Class**: 여러 클래스를 하나의 해시된 클래스로 컴파일\n\n## 통합\n\n- **Vite 통합**: Vite와 UnoCSS 설정\n- **Nuxt 통합**: Nuxt 애플리케이션용 UnoCSS 모듈\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Nuxt Best Practices\ndescription: \"Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt Best Practices\n\nNuxt is a full-stack Vue framework that provides server-side rendering, file-based routing, auto-imports, and a powerful module system. It uses Nitro as its server engine.\n\n> Based on Nuxt 3.x\n\n## Core Concepts\n\n| Topic | Description |\n|-------|-------------|\n| Directory Structure | Project folder structure, conventions, file organization |\n| Configuration | nuxt.config.ts, app.config.ts, runtime config, environment variables |\n| Routing | File-based routing, dynamic routes, navigation, middleware, layouts |\n| Data Fetching | useFetch, useAsyncData, $fetch, caching, refresh |\n| Modules | Creating and using Nuxt modules, Nuxt Kit utilities |\n| Deployment | Platform-agnostic deployment with Nitro |\n\n## Features\n\n- **Composables Auto-imports**: Vue APIs, Nuxt composables, custom composables\n- **Components Auto-imports**: Component naming, lazy loading, hydration strategies\n- **Built-in Components**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **State Management**: useState composable, SSR-friendly state, Pinia integration\n- **Server Routes**: API routes, server middleware, Nitro server engine\n\n## Rendering Modes\n\n- Universal (SSR)\n- Client-side (SPA)\n- Hybrid rendering\n- Route rules\n\n## Best Practices\n\n- **Data Fetching Patterns**: Efficient fetching, caching, parallel requests, error handling\n- **SSR & Hydration**: Avoiding context leaks, hydration mismatches, composable patterns\n\n## Advanced\n\n- **Layers**: Extending applications with reusable layers\n- **Lifecycle Hooks**: Build-time, runtime, and server hooks\n- **Module Authoring**: Creating publishable Nuxt modules with Nuxt Kit\n",
+    "content_ko": "---\nname: Nuxt 모범 사례\ndescription: \"SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt 모범 사례\n\nNuxt는 서버 사이드 렌더링, 파일 기반 라우팅, 자동 import, 강력한 모듈 시스템을 제공하는 풀스택 Vue 프레임워크입니다. 서버 엔진으로 Nitro를 사용합니다.\n\n> Nuxt 3.x 기반\n\n## 핵심 개념\n\n| 주제 | 설명 |\n|------|------|\n| 디렉토리 구조 | 프로젝트 폴더 구조, 규칙, 파일 구성 |\n| 설정 | nuxt.config.ts, app.config.ts, 런타임 설정, 환경 변수 |\n| 라우팅 | 파일 기반 라우팅, 동적 라우트, 네비게이션, 미들웨어, 레이아웃 |\n| 데이터 페칭 | useFetch, useAsyncData, $fetch, 캐싱, 새로고침 |\n| 모듈 | Nuxt 모듈 생성 및 사용, Nuxt Kit 유틸리티 |\n| 배포 | Nitro를 통한 플랫폼 독립적 배포 |\n\n## 기능\n\n- **컴포저블 자동 import**: Vue API, Nuxt 컴포저블, 커스텀 컴포저블\n- **컴포넌트 자동 import**: 컴포넌트 네이밍, 지연 로딩, 하이드레이션 전략\n- **내장 컴포넌트**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **상태 관리**: useState 컴포저블, SSR 친화적 상태, Pinia 통합\n- **서버 라우트**: API 라우트, 서버 미들웨어, Nitro 서버 엔진\n\n## 렌더링 모드\n\n- 유니버설 (SSR)\n- 클라이언트 사이드 (SPA)\n- 하이브리드 렌더링\n- 라우트 규칙\n\n## 모범 사례\n\n- **데이터 페칭 패턴**: 효율적인 페칭, 캐싱, 병렬 요청, 에러 처리\n- **SSR & 하이드레이션**: 컨텍스트 누수 방지, 하이드레이션 불일치, 컴포저블 패턴\n\n## 고급\n\n- **레이어**: 재사용 가능한 레이어로 앱 확장\n- **생명주기 훅**: 빌드 타임, 런타임, 서버 훅\n- **모듈 작성**: Nuxt Kit으로 배포 가능한 Nuxt 모듈 생성\n",
     "notes": []
   }
 }

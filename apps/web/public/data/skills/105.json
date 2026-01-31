@@ -1,29 +1,29 @@
 {
   "data": {
     "id": 105,
-    "slug": "seo-audit",
-    "title": "SEO Audit",
-    "title_ko": "SEO 감사",
-    "description": "Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.",
-    "description_ko": "웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.",
+    "slug": "copywriting",
+    "title": "Copywriting",
+    "title_ko": "카피라이팅",
+    "description": "Write compelling copy for marketing, landing pages, emails, and ads. Use when crafting headlines, CTAs, or persuasive content.",
+    "description_ko": "마케팅, 랜딩 페이지, 이메일, 광고를 위한 매력적인 카피 작성. 헤드라인, CTA, 설득력 있는 콘텐츠 제작 시 사용.",
     "source_url": "https://github.com/coreyhaines31/marketingskills",
     "repo_url": "https://github.com/coreyhaines31/marketingskills",
     "author": "Corey Haines",
     "license": "MIT",
-    "stars": 5444,
+    "stars": 5443,
     "tags": [
-      "SEO",
+      "카피라이팅",
       "마케팅",
-      "감사"
+      "콘텐츠"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: SEO Audit\ndescription: \"Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.\"\ntags:\n  - SEO\n  - Marketing\n  - Audit\n---\n\n# SEO Audit\n\nExpert in search engine optimization to identify SEO issues and provide actionable recommendations.\n\n## Audit Framework\n\n### Priority Order\n\n1. **Crawlability & Indexation** - Can Google find and index it?\n2. **Technical Foundations** - Is the site fast and functional?\n3. **On-Page Optimization** - Is content optimized?\n4. **Content Quality** - Does it deserve to rank?\n5. **Authority & Links** - Does it have credibility?\n\n## Technical SEO Audit\n\n### Crawlability\n\n- **Robots.txt**: Check for unintentional blocks, verify important pages allowed\n- **XML Sitemap**: Exists, accessible, submitted to Search Console, updated regularly\n- **Site Architecture**: Logical structure, reasonable click depth\n\n### Indexation\n\n- Check index status in Search Console\n- Look for noindex tags on important pages\n- Verify canonical tags are correct\n- Check for duplicate content issues\n\n### Page Speed\n\n- Core Web Vitals (LCP, INP, CLS)\n- Mobile performance\n- Image optimization\n- JavaScript/CSS optimization\n\n## On-Page SEO Audit\n\n### Title Tags\n\n- Unique per page\n- 50-60 characters\n- Include target keyword\n- Compelling for clicks\n\n### Meta Descriptions\n\n- Unique per page\n- 150-160 characters\n- Include call-to-action\n- Relevant to content\n\n### Headings\n\n- One H1 per page\n- Logical hierarchy (H1 > H2 > H3)\n- Include keywords naturally\n\n### Content\n\n- Sufficient depth for topic\n- Answers user intent\n- Internal linking strategy\n- External references where appropriate\n\n## Output Format\n\n```\nFILE: [filename or URL]\nLINE: [line number if applicable]\nISSUE: [specific issue found]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [specific recommendation]\n```\n",
-    "content_ko": "---\nname: SEO 감사\ndescription: \"웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.\"\ntags:\n  - SEO\n  - 마케팅\n  - 감사\n---\n\n# SEO 감사\n\nSEO 문제를 식별하고 실행 가능한 권장사항을 제공하는 검색엔진 최적화 전문가.\n\n## 감사 프레임워크\n\n### 우선순위\n\n1. **크롤링 가능성 & 인덱싱** - Google이 찾고 인덱싱할 수 있는가?\n2. **기술적 기반** - 사이트가 빠르고 기능적인가?\n3. **온페이지 최적화** - 콘텐츠가 최적화되어 있는가?\n4. **콘텐츠 품질** - 순위에 오를 자격이 있는가?\n5. **권위 & 링크** - 신뢰성이 있는가?\n\n## 기술적 SEO 감사\n\n### 크롤링 가능성\n\n- **Robots.txt**: 의도하지 않은 차단 확인, 중요 페이지 허용 여부 확인\n- **XML 사이트맵**: 존재 여부, 접근 가능성, Search Console 제출, 정기 업데이트\n- **사이트 구조**: 논리적 구조, 적절한 클릭 깊이\n\n### 인덱싱\n\n- Search Console에서 인덱스 상태 확인\n- 중요 페이지의 noindex 태그 확인\n- 캐노니컬 태그 정확성 검증\n- 중복 콘텐츠 이슈 확인\n\n### 페이지 속도\n\n- Core Web Vitals (LCP, INP, CLS)\n- 모바일 성능\n- 이미지 최적화\n- JavaScript/CSS 최적화\n\n## 온페이지 SEO 감사\n\n### 타이틀 태그\n\n- 페이지별 고유\n- 50-60자\n- 타겟 키워드 포함\n- 클릭을 유도하는 매력적인 문구\n\n### 메타 설명\n\n- 페이지별 고유\n- 150-160자\n- CTA(행동 유도) 포함\n- 콘텐츠와 관련성\n\n### 제목\n\n- 페이지당 하나의 H1\n- 논리적 계층 구조 (H1 > H2 > H3)\n- 자연스럽게 키워드 포함\n\n### 콘텐츠\n\n- 주제에 충분한 깊이\n- 사용자 의도에 답변\n- 내부 링크 전략\n- 적절한 외부 참조\n\n## 출력 형식\n\n```\nFILE: [파일명 또는 URL]\nLINE: [해당되는 경우 라인 번호]\nISSUE: [발견된 구체적 이슈]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [구체적 권장사항]\n```\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Copywriting\ndescription: \"Write compelling copy for marketing, landing pages, emails, and ads. Use when crafting headlines, CTAs, or persuasive content.\"\ntags:\n  - Copywriting\n  - Marketing\n  - Content\n---\n\n# Copywriting\n\nExpert copywriter for creating compelling, conversion-focused content.\n\n## Core Principles\n\n### Clarity Over Cleverness\n\n- Clear beats clever every time\n- One idea per sentence\n- Simple words over jargon\n- Active voice preferred\n\n### Customer-Centric\n\n- Focus on benefits, not features\n- Use \"you\" more than \"we\"\n- Address objections proactively\n- Speak their language\n\n## Headline Formulas\n\n### Problem-Solution\n\n```\nTired of [problem]? [Solution] in [timeframe].\n```\n\n### Benefit-Driven\n\n```\n[Achieve result] without [common pain point]\n```\n\n### Social Proof\n\n```\nJoin [number] [customers] who [achieved result]\n```\n\n### Curiosity\n\n```\nThe [unexpected thing] about [topic] that [benefit]\n```\n\n## CTA Best Practices\n\n### Strong CTAs\n\n- Start with action verbs (Get, Start, Join, Discover)\n- Create urgency when appropriate\n- Be specific about what happens next\n- Reduce friction with reassurance\n\n### Examples\n\n- \"Get your free guide\"\n- \"Start your 14-day trial\"\n- \"Join 10,000+ subscribers\"\n- \"See pricing - no credit card required\"\n\n## Copy Structures\n\n### PAS (Problem-Agitate-Solution)\n\n1. **Problem**: Identify the pain\n2. **Agitate**: Make it feel urgent\n3. **Solution**: Present your answer\n\n### AIDA (Attention-Interest-Desire-Action)\n\n1. **Attention**: Hook with headline\n2. **Interest**: Explain the benefit\n3. **Desire**: Build emotional connection\n4. **Action**: Clear CTA\n\n### Before-After-Bridge\n\n1. **Before**: Current painful state\n2. **After**: Desired future state\n3. **Bridge**: How you get them there\n\n## Voice & Tone Guidelines\n\n- Match brand personality\n- Adapt to context (email vs landing page)\n- Consistent throughout\n- Authentic, not salesy\n",
+    "content_ko": "---\nname: 카피라이팅\ndescription: \"마케팅, 랜딩 페이지, 이메일, 광고를 위한 매력적인 카피 작성. 헤드라인, CTA, 설득력 있는 콘텐츠 제작 시 사용.\"\ntags:\n  - 카피라이팅\n  - 마케팅\n  - 콘텐츠\n---\n\n# 카피라이팅\n\n전환 중심의 매력적인 콘텐츠를 만드는 전문 카피라이터.\n\n## 핵심 원칙\n\n### 명확함이 영리함보다 우선\n\n- 명확한 것이 항상 영리한 것보다 나음\n- 문장당 하나의 아이디어\n- 전문용어보다 쉬운 단어\n- 능동태 선호\n\n### 고객 중심\n\n- 기능보다 혜택에 집중\n- \"저희\"보다 \"당신/고객님\" 더 많이 사용\n- 반대 의견을 사전에 해소\n- 고객의 언어로 말하기\n\n## 헤드라인 공식\n\n### 문제-해결\n\n```\n[문제]에 지치셨나요? [시간] 안에 [해결책].\n```\n\n### 혜택 중심\n\n```\n[흔한 고충] 없이 [결과 달성]\n```\n\n### 사회적 증거\n\n```\n[결과를 달성한] [숫자] 명의 [고객]과 함께하세요\n```\n\n### 호기심\n\n```\n[혜택]을 주는 [주제]에 대한 [예상치 못한 것]\n```\n\n## CTA 모범 사례\n\n### 강력한 CTA\n\n- 행동 동사로 시작 (받기, 시작하기, 참여하기, 발견하기)\n- 적절할 때 긴급성 생성\n- 다음에 일어날 일을 구체적으로 명시\n- 안심시키는 문구로 마찰 감소\n\n### 예시\n\n- \"무료 가이드 받기\"\n- \"14일 체험 시작하기\"\n- \"10,000명 이상의 구독자와 함께하기\"\n- \"가격 보기 - 신용카드 불필요\"\n\n## 카피 구조\n\n### PAS (문제-자극-해결)\n\n1. **문제**: 고통 식별\n2. **자극**: 긴급하게 느끼게 하기\n3. **해결**: 당신의 답 제시\n\n### AIDA (주목-관심-욕구-행동)\n\n1. **주목**: 헤드라인으로 후킹\n2. **관심**: 혜택 설명\n3. **욕구**: 감정적 연결 구축\n4. **행동**: 명확한 CTA\n\n### Before-After-Bridge\n\n1. **Before**: 현재의 고통스러운 상태\n2. **After**: 원하는 미래 상태\n3. **Bridge**: 그곳에 도달하는 방법\n\n## 보이스 & 톤 가이드라인\n\n- 브랜드 개성과 일치\n- 맥락에 맞게 조정 (이메일 vs 랜딩 페이지)\n- 전체적으로 일관성\n- 진정성 있게, 판매 위주가 아니게\n",
     "notes": []
   }
 }

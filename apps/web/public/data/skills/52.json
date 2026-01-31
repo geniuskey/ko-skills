@@ -15,12 +15,12 @@
       "Git",
       "PR"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
     "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
     "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []

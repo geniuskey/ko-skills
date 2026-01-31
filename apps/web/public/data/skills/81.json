@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 81,
-    "slug": "rustfs-rust-daily",
-    "title": "rust-daily",
-    "title_ko": "일일 Rust 작업",
-    "description": "Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog",
-    "description_ko": "Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog",
-    "source_url": "https://github.com/rustfs/rustfs",
-    "repo_url": "https://github.com/rustfs/rustfs",
-    "author": "RustFS",
+    "slug": "azure-role-selector",
+    "title": "azure-role-selector",
+    "title_ko": "Azure 역할 선택기",
+    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
+    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 20678,
+    "stars": 19671,
     "tags": [
-      "작성",
-      "Rust"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: rust-daily\ndescription: \"Use for Rust news and daily/weekly/monthly reports. Triggers on: rust news, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust Daily Report\n\nFetch Rust community updates, filtered by time range.\n\n## Data Sources\n\n| Category | Sources |\n|----------|---------|\n| Ecosystem | Reddit r/rust, This Week in Rust |\n| Official | blog.rust-lang.org, Inside Rust |\n| Foundation | rustfoundation.org (news, blog, events) |\n\n## Parameters\n\n- `time_range`: day | week | month (default: week)\n- `category`: all | ecosystem | official | foundation\n\n## Output Format\n\n```markdown\n# Rust {Weekly|Daily|Monthly} Report\n\n**Time Range:** {start} - {end}\n\n## Ecosystem\n| Score | Title | Link |\n\n## Official\n| Date | Title | Summary |\n\n## Foundation\n| Date | Title | Summary |\n```\n\n## Validation\n\n- Each source should have at least 1 result, otherwise mark \"No updates\"\n- On fetch failure, retry with alternative tool\n",
-    "content_ko": "---\nname: 일일 Rust 작업\ndescription: \"Rust 뉴스와 일간/주간/월간 리포트에 사용하세요. 트리거: rust 뉴스, rust daily, rust weekly, TWIR, rust blog\"\n---\n\n# Rust 일일 리포트\n\n시간 범위별로 필터링된 Rust 커뮤니티 업데이트를 가져옵니다.\n\n## 데이터 소스\n\n| 카테고리 | 소스 |\n|----------|---------|\n| 에코시스템 | Reddit r/rust, This Week in Rust |\n| 공식 | blog.rust-lang.org, Inside Rust |\n| 재단 | rustfoundation.org (뉴스, 블로그, 이벤트) |\n\n## 파라미터\n\n- `time_range`: day | week | month (기본값: week)\n- `category`: all | ecosystem | official | foundation\n\n## 출력 형식\n\n```markdown\n# Rust {주간|일간|월간} 리포트\n\n**기간:** {시작} - {끝}\n\n## 에코시스템\n| 점수 | 제목 | 링크 |\n\n## 공식\n| 날짜 | 제목 | 요약 |\n\n## 재단\n| 날짜 | 제목 | 요약 |\n```\n\n## 검증\n\n- 각 소스에서 최소 1개의 결과가 있어야 하며, 그렇지 않으면 \"업데이트 없음\" 표시\n- 가져오기 실패 시, 대체 도구로 재시도\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
+    "content_ko": "---\nname: Azure 역할 선택기\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
     "notes": []
   }
 }

@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 95,
-    "slug": "vscode-ext-commands",
-    "title": "vscode-ext-commands",
-    "title_ko": "VSCode 확장 명령어",
-    "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
-    "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "vercel-deploy",
+    "title": "Vercel Deploy",
+    "title_ko": "Vercel 배포",
+    "description": "Deploy applications and websites to Vercel instantly. No authentication required - returns preview URL and claimable deployment link.",
+    "description_ko": "인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "repo_url": "https://github.com/vercel-labs/agent-skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 19670,
+    "stars": 18147,
     "tags": [
-      "VSCode",
-      "확장"
+      "Vercel",
+      "배포",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: vscode-ext-commands\ndescription: \"Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\"\n---\n\n# VS Code Extension Command Contribution\n\nThis skill provides guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\n\n## Command Types & Attributes\n\nThe skill outlines distinct patterns for different command categories:\n\n### 1. Regular Commands\n\n- Should be accessible through the Command Palette by default\n- Require a `category` definition\n- Don't need icons unless used in the Side Bar\n\n### 2. Side Bar Commands\n\n- Follow a specific naming pattern beginning with underscore and suffixed with `#sideBar`\n  - Example: `_extensionId.someCommand#sideBar`\n- Must include an `icon`\n- May include `enablement` rules\n- Side Bar exclusive commands should not be visible in the Command Palette\n\n## Universal Requirements\n\nAll VS Code commands must define a `title` regardless of category, visibility, or location.\n\nWhen contributing to `view/title` or `view/item/context`:\n- Specify positioning information\n- Use conditional visibility rules (`when` clauses) as best practice\n\n## Best Practices\n\n- Use meaningful command IDs that reflect the action\n- Provide clear, concise titles\n- Include appropriate icons for visual context\n- Define proper `when` clauses for conditional visibility\n- Follow VS Code's naming conventions consistently\n",
-    "content_ko": "---\nname: VSCode 확장 명령어\ndescription: \"VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\"\n---\n\n# VS Code 확장 명령 기여\n\n이 스킬은 VS Code 확장에 명령을 기여하기 위한 가이드라인을 제공하며, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\n\n## 명령 유형 및 속성\n\n이 스킬은 다른 명령 카테고리에 대한 구별되는 패턴을 설명합니다:\n\n### 1. 일반 명령\n\n- 기본적으로 명령 팔레트를 통해 접근 가능해야 함\n- `category` 정의 필요\n- 사이드바에서 사용하지 않는 한 아이콘 필요 없음\n\n### 2. 사이드바 명령\n\n- 밑줄로 시작하고 `#sideBar`로 접미사가 붙는 특정 명명 패턴을 따름\n  - 예: `_extensionId.someCommand#sideBar`\n- `icon`을 반드시 포함해야 함\n- `enablement` 규칙을 포함할 수 있음\n- 사이드바 전용 명령은 명령 팔레트에 표시되지 않아야 함\n\n## 보편적 요구 사항\n\n모든 VS Code 명령은 카테고리, 가시성 또는 위치에 관계없이 `title`을 정의해야 합니다.\n\n`view/title` 또는 `view/item/context`에 기여할 때:\n- 위치 정보 지정\n- 모범 사례로 조건부 가시성 규칙(`when` 절) 사용\n\n## 모범 사례\n\n- 작업을 반영하는 의미 있는 명령 ID 사용\n- 명확하고 간결한 제목 제공\n- 시각적 컨텍스트를 위한 적절한 아이콘 포함\n- 조건부 가시성을 위한 적절한 `when` 절 정의\n- VS Code의 명명 규칙을 일관되게 따름\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Vercel Deploy\ndescription: \"Deploy applications and websites to Vercel instantly. No authentication required - returns preview URL and claimable deployment link.\"\ntags:\n  - Vercel\n  - Deploy\n  - Cloud\n---\n\n# Vercel Deploy\n\nDeploy any project to Vercel instantly. No authentication required.\n\n## How It Works\n\n1. Packages your project into a tarball (excludes `node_modules` and `.git`)\n2. Auto-detects framework from `package.json`\n3. Uploads to deployment service\n4. Returns **Preview URL** (live site) and **Claim URL** (transfer to your Vercel account)\n\n## Usage\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n\n**Arguments:**\n- `path` - Directory to deploy, or a `.tgz` file (defaults to current directory)\n\n**Examples:**\n\n```bash\n# Deploy current directory\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh\n\n# Deploy specific project\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project\n\n# Deploy existing tarball\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project.tgz\n```\n\n## Output\n\n```\nPreparing deployment...\nDetected framework: nextjs\nCreating deployment package...\nDeploying...\nDeployment successful!\n\nPreview URL: https://skill-deploy-abc123.vercel.app\nClaim URL:   https://vercel.com/claim-deployment?code=...\n```\n\nJSON output for programmatic use:\n\n```json\n{\n  \"previewUrl\": \"https://skill-deploy-abc123.vercel.app\",\n  \"claimUrl\": \"https://vercel.com/claim-deployment?code=...\",\n  \"deploymentId\": \"dpl_...\",\n  \"projectId\": \"prj_...\"\n}\n```\n\n## Framework Detection\n\nAuto-detects frameworks from `package.json`:\n\n- **React**: Next.js, Gatsby, Create React App, Remix\n- **Vue**: Nuxt, Vitepress, Vuepress\n- **Svelte**: SvelteKit, Svelte\n- **Other**: Astro, Solid Start, Angular, Express, Hono, Vite, and more\n\nFor static HTML projects (no `package.json`), framework is set to `null`.\n",
+    "content_ko": "---\nname: Vercel 배포\ndescription: \"인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공.\"\ntags:\n  - Vercel\n  - 배포\n  - 클라우드\n---\n\n# Vercel 배포 스킬\n\n인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.\n\n## 주요 기능\n\n- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)\n- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환\n- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용\n- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리\n\n## 배포 프로세스\n\n1. 프로젝트 패키징 (`node_modules`, `.git` 제외)\n2. 배포 서비스에 업로드\n3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환\n\n## 출력 정보\n\n- 라이브 배포 접근을 위한 미리보기 URL\n- Vercel 계정으로 소유권 이전을 위한 클레임 URL\n- JSON 형식의 배포 및 프로젝트 ID\n\n## 사용 명령어\n\n```bash\nbash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]\n```\n",
     "notes": []
   }
 }

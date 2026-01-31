@@ -1,28 +1,29 @@
 {
   "data": {
     "id": 91,
-    "slug": "microsoft-code-reference",
-    "title": "microsoft-code-reference",
-    "title_ko": "Microsoft 코드 레퍼런스",
-    "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
-    "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
-    "source_url": "https://github.com/github/awesome-copilot",
-    "repo_url": "https://github.com/github/awesome-copilot",
-    "author": "GitHub",
+    "slug": "web-design-guidelines",
+    "title": "Web Design Guidelines",
+    "title_ko": "웹 디자인 가이드라인",
+    "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, or audit design.",
+    "description_ko": "Web Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구. 최신 가이드라인을 가져와 코드를 분석하고 결과를 보고합니다.",
+    "source_url": "https://github.com/vercel-labs/agent-skills",
+    "repo_url": "https://github.com/vercel-labs/agent-skills",
+    "author": "Vercel",
     "license": "MIT",
-    "stars": 19670,
+    "stars": 18147,
     "tags": [
-      "VSCode",
-      "레퍼런스"
+      "디자인",
+      "UI",
+      "코드리뷰"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: microsoft-code-reference\ndescription: \"Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\"\ncompatibility: Requires Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft Code Reference\n\nThis MCP skill enables developers to access official Microsoft API documentation, code samples, and SDK references. It's designed to prevent hallucinated methods and verify correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.\n\n## Key Capabilities\n\nThe skill provides three main tools:\n\n- **`microsoft_docs_search`**: Locate API methods, classes, and packages with namespace precision\n- **`microsoft_code_sample_search`**: Retrieve official working code examples across multiple languages (C#, Python, JavaScript)\n- **`microsoft_docs_fetch`**: Access complete API reference pages for detailed signatures and overloads\n\n## Primary Use Cases\n\nVerify Microsoft SDK code when:\n- Method name seems \"too convenient\"\n- You're mixing SDK versions\n- The skill catches common issues like deprecated patterns and incorrect method signatures\n\n## Validation Approach\n\nThe recommended workflow involves three steps:\n1. Confirm the method exists\n2. Fetch full details if needed\n3. Find a working sample\n\nThis prevents errors from outdated patterns and ensures code matches current SDK specifications.\n\n## Requirements\n\n- Microsoft Learn MCP Server\n- Operates across Azure services, .NET frameworks, and Microsoft Graph APIs\n",
-    "content_ko": "---\nname: Microsoft 코드 레퍼런스\ndescription: \"공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.\"\ncompatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft 코드 참조\n\n이 MCP 스킬은 개발자가 공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근할 수 있게 합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증하도록 설계되었습니다.\n\n## 주요 기능\n\n이 스킬은 세 가지 주요 도구를 제공합니다:\n\n- **`microsoft_docs_search`**: 네임스페이스 정밀도로 API 메서드, 클래스 및 패키지 찾기\n- **`microsoft_code_sample_search`**: 여러 언어(C#, Python, JavaScript)에서 공식 작동 코드 예제 검색\n- **`microsoft_docs_fetch`**: 자세한 시그니처 및 오버로드를 위한 전체 API 참조 페이지 접근\n\n## 주요 사용 사례\n\n다음과 같은 경우 Microsoft SDK 코드를 검증합니다:\n- 메서드 이름이 \"너무 편리해\" 보일 때\n- SDK 버전을 혼합하고 있을 때\n- 이 스킬은 더 이상 사용되지 않는 패턴 및 잘못된 메서드 시그니처와 같은 일반적인 문제를 포착합니다\n\n## 검증 접근 방식\n\n권장 워크플로우는 세 단계로 구성됩니다:\n1. 메서드가 존재하는지 확인\n2. 필요한 경우 전체 세부 정보 가져오기\n3. 작동하는 샘플 찾기\n\n이는 오래된 패턴으로 인한 오류를 방지하고 코드가 현재 SDK 사양과 일치하도록 보장합니다.\n\n## 요구 사항\n\n- Microsoft Learn MCP Server\n- Azure 서비스, .NET 프레임워크 및 Microsoft Graph API에서 작동\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: Web Design Guidelines\ndescription: \"Review UI code for Web Interface Guidelines compliance. Use when asked to review UI, check accessibility, or audit design.\"\ntags:\n  - Design\n  - UI\n  - Code Review\n---\n\n# Web Design Guidelines\n\nReview files for compliance with Web Interface Guidelines.\n\n## How It Works\n\n1. Fetch the latest guidelines from the source URL below\n2. Read the specified files (or prompt user for files/pattern)\n3. Check against all rules in the fetched guidelines\n4. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\nFetch fresh guidelines before each review:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\nUse WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Fetch guidelines from the source URL above\n2. Read the specified files\n3. Apply all rules from the fetched guidelines\n4. Output findings using the format specified in the guidelines\n\n## Use Cases\n\n- \"Review my UI\"\n- \"Check accessibility\"\n- \"Audit design\"\n- Other compliance-related queries\n\nIf no files specified, ask the user which files to review.\n",
+    "content_ko": "---\nname: 웹 디자인 가이드라인\ndescription: \"Web Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구. 최신 가이드라인을 가져와 코드를 분석하고 결과를 보고합니다.\"\ntags:\n  - 디자인\n  - UI\n  - 코드리뷰\n---\n\n# 웹 디자인 가이드라인 도구\n\nWeb Interface Guidelines 표준에 따라 UI 코드를 감사하는 도구입니다.\n\n## 핵심 기능\n\n3단계 프로세스로 작동:\n\n1. **최신 가이드라인 가져오기** - 감사 전 Vercel Labs 저장소에서 최신 규칙셋 가져옴\n2. **대상 파일 분석** - 지정된 코드 파일 검사 또는 사용자 입력으로 파일 선택\n3. **결과 보고** - `파일:라인` 형식으로 결과 전달\n\n## 가이드라인 소스\n\n가이드라인은 다음에서 동적으로 가져옵니다:\n`https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md`\n\n## 사용 사례\n\n- \"내 UI 리뷰해줘\"\n- \"접근성 확인해줘\"\n- \"디자인 감사해줘\"\n- 기타 규정 준수 관련 쿼리\n",
     "notes": []
   }
 }

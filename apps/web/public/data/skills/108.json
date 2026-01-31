@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 108,
-    "slug": "pinia",
-    "title": "Pinia Best Practices",
-    "title_ko": "Pinia 모범 사례",
-    "description": "Pinia official Vue state management library, type-safe and extensible. Use when defining stores in Vue apps.",
-    "description_ko": "Pinia 공식 Vue 상태관리 라이브러리, 타입 안전하고 확장 가능. Vue 앱에서 스토어 정의 시 사용.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "anthropic-cookbook-audit",
+    "title": "anthropic-cookbook-audit",
+    "title_ko": "쿡북 감사",
+    "description": "Audit an Anthropic Cookbook notebook based on a rubric. Use whenever a notebook review or audit is requested.",
+    "description_ko": "루브릭 기반 Anthropic Cookbook 노트북 감사. 노트북 리뷰나 감사가 요청될 때 사용하세요.",
+    "source_url": "https://github.com/anthropics/claude-cookbooks",
+    "repo_url": "https://github.com/anthropics/claude-cookbooks",
+    "author": "Anthropic",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 3000,
     "tags": [
-      "Pinia",
-      "Vue",
-      "상태관리"
+      "문서",
+      "감사"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: Pinia Best Practices\ndescription: \"Pinia official Vue state management library, type-safe and extensible. Use when defining stores in Vue apps.\"\ntags:\n  - Pinia\n  - Vue\n  - State Management\n---\n\n# Pinia Best Practices\n\nPinia is the official state management library for Vue, designed to be intuitive and type-safe. It supports both Options API and Composition API styles.\n\n> Based on Pinia v3.x\n\n## Key Recommendations\n\n- **Prefer Setup Stores** for complex logic, composables, and watchers\n- **Use `storeToRefs()`** when destructuring state/getters to preserve reactivity\n- **Actions can be destructured directly** - they're bound to the store\n- **Call stores inside functions** not at module scope, especially for SSR\n- **Add HMR support** to each store for better development experience\n- **Use `@pinia/testing`** for component tests with mocked stores\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Stores | Defining stores, state, getters, actions, storeToRefs, subscriptions |\n| Plugins | Extend stores with custom properties, state, and behavior |\n| Composables | Using Vue composables within stores (VueUse, etc.) |\n| Composing Stores | Store-to-store communication, avoiding circular dependencies |\n\n## Best Practices\n\n| Topic | Description |\n|-------|-------------|\n| Testing | Unit testing with @pinia/testing, mocking, stubbing |\n| Outside Components | Using stores in navigation guards, plugins, middlewares |\n\n## Advanced\n\n- **SSR**: Server-side rendering, state hydration\n- **Nuxt**: Nuxt integration, auto-imports, SSR best practices\n- **HMR**: Hot module replacement for development\n\n## Example Store\n\n```ts\nimport { defineStore } from 'pinia'\nimport { ref, computed } from 'vue'\n\nexport const useCounterStore = defineStore('counter', () => {\n  const count = ref(0)\n  const doubleCount = computed(() => count.value * 2)\n\n  function increment() {\n    count.value++\n  }\n\n  return { count, doubleCount, increment }\n})\n```\n",
-    "content_ko": "---\nname: Pinia 모범 사례\ndescription: \"Pinia 공식 Vue 상태관리 라이브러리, 타입 안전하고 확장 가능. Vue 앱에서 스토어 정의 시 사용.\"\ntags:\n  - Pinia\n  - Vue\n  - 상태관리\n---\n\n# Pinia 모범 사례\n\nPinia는 Vue의 공식 상태관리 라이브러리로, 직관적이고 타입 안전하게 설계되었습니다. Options API와 Composition API 스타일 모두 지원합니다.\n\n> Pinia v3.x 기반\n\n## 핵심 권장사항\n\n- 복잡한 로직, 컴포저블, 워처에는 **Setup 스토어 선호**\n- 반응성 유지를 위해 state/getters 구조분해 시 **`storeToRefs()` 사용**\n- **액션은 직접 구조분해 가능** - 스토어에 바인딩됨\n- 특히 SSR에서 모듈 스코프가 아닌 **함수 내부에서 스토어 호출**\n- 더 나은 개발 경험을 위해 각 스토어에 **HMR 지원 추가**\n- 컴포넌트 테스트에서 모킹된 스토어를 위해 **`@pinia/testing` 사용**\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 스토어 | 스토어 정의, state, getters, actions, storeToRefs, 구독 |\n| 플러그인 | 커스텀 속성, state, 동작으로 스토어 확장 |\n| 컴포저블 | 스토어 내에서 Vue 컴포저블 사용 (VueUse 등) |\n| 스토어 조합 | 스토어 간 통신, 순환 의존성 피하기 |\n\n## 모범 사례\n\n| 주제 | 설명 |\n|------|------|\n| 테스팅 | @pinia/testing으로 단위 테스트, 모킹, 스터빙 |\n| 컴포넌트 외부 | 네비게이션 가드, 플러그인, 미들웨어에서 스토어 사용 |\n\n## 고급\n\n- **SSR**: 서버 사이드 렌더링, 상태 하이드레이션\n- **Nuxt**: Nuxt 통합, 자동 import, SSR 모범 사례\n- **HMR**: 개발을 위한 핫 모듈 교체\n\n## 스토어 예제\n\n```ts\nimport { defineStore } from 'pinia'\nimport { ref, computed } from 'vue'\n\nexport const useCounterStore = defineStore('counter', () => {\n  const count = ref(0)\n  const doubleCount = computed(() => count.value * 2)\n\n  function increment() {\n    count.value++\n  }\n\n  return { count, doubleCount, increment }\n})\n```\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: anthropic-cookbook-audit\ndescription: Audit an Anthropic Cookbook notebook based on a rubric. Use whenever a notebook review or audit is requested.\nauthor: anthropics\nrepo_url: https://github.com/anthropics/claude-cookbooks\n---\n\n# Cookbook Audit\n\n## Instructions\n\nReview the requested Cookbook notebook using the style guide and rubric. Provide a score based on scoring guidelines and recommendations on improving the cookbook.\n\n## Workflow\n\n1. **Identify the notebook**: Ask user for path if not provided\n2. **Run automated checks**: Use validation script to catch technical issues\n3. **Review markdown output**: Check generated markdown for easier review\n4. **Manual review**: Evaluate against style guide and rubric\n5. **Score each dimension**: Apply scoring guidelines objectively\n6. **Generate report**: Follow the audit report format\n7. **Provide specific examples**: Show concrete improvements\n\n## Audit Report Format\n\n### Executive Summary\n- **Overall Score**: X/20\n- **Key Strengths** (2-3 bullet points)\n- **Critical Issues** (2-3 bullet points)\n\n### Detailed Scoring\n\n#### 1. Narrative Quality: X/5\n[Brief justification with specific examples]\n\n#### 2. Code Quality: X/5\n[Brief justification with specific examples]\n\n#### 3. Technical Accuracy: X/5\n[Brief justification with specific examples]\n\n#### 4. Actionability & Understanding: X/5\n[Brief justification with specific examples]\n\n### Specific Recommendations\n[Prioritized, actionable list of improvements]\n\n## Quick Reference Checklist\n\n**Introduction**\n- [ ] Hooks with the problem being solved\n- [ ] Explains why it matters\n- [ ] Lists learning objectives as bullet points\n- [ ] Focuses on value delivered, not machinery built\n\n**Prerequisites & Setup**\n- [ ] Lists required knowledge clearly\n- [ ] Uses %%capture for pip install\n- [ ] Uses dotenv.load_dotenv() not os.environ\n- [ ] Defines MODEL constant at top\n\n**Code Quality**\n- [ ] All code blocks have explanatory text before them\n- [ ] No hardcoded API keys\n- [ ] Comments explain \"why\" not \"what\"\n- [ ] Model name defined as constant\n\n**Conclusion**\n- [ ] Maps back to learning objectives\n- [ ] Summarizes what was accomplished\n- [ ] Suggests ways to apply lessons\n\n## Content Philosophy\n\nCookbooks are primarily action-oriented:\n- **Practical focus**: Show users how to accomplish specific tasks\n- **Problem-first framing**: Lead with the problem being solved\n- **Builder's perspective**: Written from the user's point of view\n- **Transferable knowledge**: Teach patterns that apply beyond the example\n",
+    "content_ko": "---\nname: 쿡북 감사\ndescription: 루브릭 기반 Anthropic Cookbook 노트북 감사. 노트북 리뷰나 감사가 요청될 때 사용하세요.\nauthor: anthropics\nrepo_url: https://github.com/anthropics/claude-cookbooks\n---\n\n# Cookbook 감사\n\n## 지침\n\n스타일 가이드와 루브릭을 사용하여 요청된 Cookbook 노트북을 검토합니다. 점수 가이드라인에 따른 점수와 cookbook 개선 권장 사항을 제공합니다.\n\n## 워크플로우\n\n1. **노트북 식별**: 경로가 제공되지 않으면 사용자에게 요청\n2. **자동화된 검사 실행**: 검증 스크립트로 기술적 문제 포착\n3. **마크다운 출력 검토**: 생성된 마크다운으로 쉽게 검토\n4. **수동 검토**: 스타일 가이드와 루브릭에 대해 평가\n5. **각 차원 점수화**: 점수 가이드라인을 객관적으로 적용\n6. **보고서 생성**: 감사 보고서 형식 따르기\n7. **구체적인 예시 제공**: 구체적인 개선 사항 표시\n\n## 감사 보고서 형식\n\n### 요약\n- **전체 점수**: X/20\n- **주요 강점** (2-3개 항목)\n- **중요 문제** (2-3개 항목)\n\n### 상세 점수\n\n#### 1. 서술 품질: X/5\n[구체적인 예시와 함께 간단한 정당화]\n\n#### 2. 코드 품질: X/5\n[구체적인 예시와 함께 간단한 정당화]\n\n#### 3. 기술적 정확성: X/5\n[구체적인 예시와 함께 간단한 정당화]\n\n#### 4. 실행 가능성 및 이해도: X/5\n[구체적인 예시와 함께 간단한 정당화]\n\n### 구체적인 권장 사항\n[우선순위가 매겨진 실행 가능한 개선 목록]\n\n## 빠른 참조 체크리스트\n\n**서론**\n- [ ] 해결되는 문제로 시작\n- [ ] 왜 중요한지 설명\n- [ ] 학습 목표를 글머리 기호로 나열\n- [ ] 구축되는 메커니즘이 아닌 전달되는 가치에 집중\n\n**전제 조건 및 설정**\n- [ ] 필요한 지식을 명확히 나열\n- [ ] pip install에 %%capture 사용\n- [ ] os.environ이 아닌 dotenv.load_dotenv() 사용\n- [ ] 상단에 MODEL 상수 정의\n\n**코드 품질**\n- [ ] 모든 코드 블록 앞에 설명 텍스트 있음\n- [ ] 하드코딩된 API 키 없음\n- [ ] 주석이 \"무엇\"이 아닌 \"왜\"를 설명\n- [ ] 모델 이름이 상수로 정의됨\n\n**결론**\n- [ ] 학습 목표로 다시 매핑\n- [ ] 달성한 것을 요약\n- [ ] 교훈을 적용할 방법 제안\n",
     "notes": []
   }
 }

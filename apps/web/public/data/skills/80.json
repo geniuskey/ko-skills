@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 80,
-    "slug": "resume-matcher-tailwind-patterns",
-    "title": "resume-matcher-tailwind-patterns",
-    "title_ko": "Tailwind 패턴",
-    "description": "Production-ready Tailwind CSS patterns for common website components including responsive layouts, cards, navigation, forms, and typography.",
-    "description_ko": "반응형 레이아웃, 카드, 네비게이션, 폼, 타이포그래피를 포함한 일반적인 웹사이트 컴포넌트를 위한 프로덕션 준비 Tailwind CSS 패턴.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "azure-resource-visualizer",
+    "title": "azure-resource-visualizer",
+    "title_ko": "Azure 리소스 시각화",
+    "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
+    "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 25836,
+    "stars": 19671,
     "tags": [
-      "Tailwind",
-      "CSS"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: resume-matcher-tailwind-patterns\ndescription: Production-ready Tailwind CSS patterns for common website components including responsive layouts, cards, navigation, forms, and typography.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Tailwind CSS Component Patterns\n\n## Essential Patterns\n\n```tsx\n// Section Container\n<section className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24\">\n\n// Card Base\n<div className=\"bg-card text-card-foreground rounded-lg border border-border p-6\">\n\n// Button Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90 transition-colors\">\n\n// Responsive Grid\n<div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n```\n\n## Spacing Scale\n\n| Usage | Classes | Output |\n|-------|---------|--------|\n| Tight spacing | `gap-2 p-2` | 8px |\n| Standard | `gap-4 p-4` | 16px |\n| Comfortable | `gap-6 p-6` | 24px |\n| Loose | `gap-8 p-8` | 32px |\n| Section spacing | `py-16 sm:py-24` | 64px/96px |\n\n## Responsive Breakpoints\n\n| Breakpoint | Min Width | Example |\n|------------|-----------|---------|\n| Base | 0px | `text-base` |\n| sm | 640px | `sm:text-lg` |\n| md | 768px | `md:grid-cols-2` |\n| lg | 1024px | `lg:px-8` |\n| xl | 1280px | `xl:max-w-7xl` |\n\n## Button Patterns\n\n```tsx\n// Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90\">\n\n// Secondary\n<button className=\"bg-secondary text-secondary-foreground px-4 py-2 rounded-md hover:bg-secondary/80\">\n\n// Outline\n<button className=\"border border-border bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n\n// Ghost\n<button className=\"bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n```\n\n## Form Input\n\n```tsx\n<input\n  className=\"w-full px-3 py-2 bg-background border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary\"\n  placeholder=\"Enter text...\"\n/>\n```\n\n## Critical Rules\n\n### Always Do\n1. Use semantic color tokens (`bg-card`, `text-foreground`)\n2. Apply mobile-first responsive design\n3. Use consistent spacing scale\n4. Add `transition-*` classes for interactions\n\n### Never Do\n1. Use raw Tailwind colors (`bg-blue-500`)\n2. Skip responsive prefixes\n3. Mix spacing scales randomly\n4. Use fixed px values for text\n",
-    "content_ko": "---\nname: Tailwind 패턴\ndescription: 반응형 레이아웃, 카드, 네비게이션, 폼, 타이포그래피를 포함한 일반적인 웹사이트 컴포넌트를 위한 프로덕션 준비 Tailwind CSS 패턴.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Tailwind CSS 컴포넌트 패턴\n\n## 필수 패턴\n\n```tsx\n// 섹션 컨테이너\n<section className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24\">\n\n// 카드 기본\n<div className=\"bg-card text-card-foreground rounded-lg border border-border p-6\">\n\n// 버튼 Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90 transition-colors\">\n\n// 반응형 그리드\n<div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n```\n\n## 간격 스케일\n\n| 용도 | 클래스 | 결과 |\n|------|--------|------|\n| 좁은 간격 | `gap-2 p-2` | 8px |\n| 표준 | `gap-4 p-4` | 16px |\n| 편안한 | `gap-6 p-6` | 24px |\n| 넓은 | `gap-8 p-8` | 32px |\n| 섹션 간격 | `py-16 sm:py-24` | 64px/96px |\n\n## 반응형 브레이크포인트\n\n| 브레이크포인트 | 최소 너비 | 예시 |\n|----------------|-----------|------|\n| Base | 0px | `text-base` |\n| sm | 640px | `sm:text-lg` |\n| md | 768px | `md:grid-cols-2` |\n| lg | 1024px | `lg:px-8` |\n| xl | 1280px | `xl:max-w-7xl` |\n\n## 버튼 패턴\n\n```tsx\n// Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90\">\n\n// Secondary\n<button className=\"bg-secondary text-secondary-foreground px-4 py-2 rounded-md hover:bg-secondary/80\">\n\n// Outline\n<button className=\"border border-border bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n\n// Ghost\n<button className=\"bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n```\n\n## 폼 인풋\n\n```tsx\n<input\n  className=\"w-full px-3 py-2 bg-background border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary\"\n  placeholder=\"텍스트 입력...\"\n/>\n```\n\n## 핵심 규칙\n\n### 항상 해야 할 것\n1. 시맨틱 색상 토큰 사용 (`bg-card`, `text-foreground`)\n2. 모바일 우선 반응형 디자인 적용\n3. 일관된 간격 스케일 사용\n4. 인터랙션에 `transition-*` 클래스 추가\n\n### 절대 하지 말 것\n1. 원시 Tailwind 색상 사용 (`bg-blue-500`)\n2. 반응형 접두사 생략\n3. 간격 스케일 무작위 혼합\n4. 텍스트에 고정 px 값 사용\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: azure-resource-visualizer\ndescription: \"Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources\"\n---\n\n# Azure Resource Visualizer\n\nThis skill examines Azure resource groups and generates detailed Mermaid architecture diagrams showing the relationships between individual resources.\n\n## When to use this skill\n\nUse this skill when you need to understand and document Azure infrastructure through visual diagrams.\n\n## Core Process\n\nThe workflow follows four main steps:\n\n1. **Resource Group Selection** - Discover and list available groups, awaiting user confirmation before proceeding\n2. **Resource Analysis** - Query all resources and map their configurations, dependencies, and connections\n3. **Diagram Construction** - Create Mermaid diagrams organized by logical layers (Network, Compute, Data, Security)\n4. **Documentation** - Generate markdown files with embedded diagrams and detailed relationship explanations\n\n## Key Requirements\n\n- Analyze ALL resources without omission\n- Include configuration details in node labels (SKUs, tiers, runtimes)\n- Group logically using subgraphs\n- Label connections with descriptive context\n- Never modify or delete resources (read-only operations only)\n\n## Output Standards\n\nDiagrams use Mermaid syntax with top-to-bottom or left-to-right layouts. Documentation follows a structured format including:\n- Resource inventories\n- Architecture diagrams\n- Relationship details\n- Architectural notes\n\nThe skill is designed to help users understand complex Azure deployments through comprehensive visualization and professional documentation.\n",
+    "content_ko": "---\nname: Azure 리소스 시각화\ndescription: \"Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다\"\n---\n\n# Azure 리소스 시각화 도구\n\n이 스킬은 Azure 리소스 그룹을 검사하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다.\n\n## 이 스킬을 사용할 때\n\n시각적 다이어그램을 통해 Azure 인프라를 이해하고 문서화해야 할 때 이 스킬을 사용합니다.\n\n## 핵심 프로세스\n\n워크플로우는 네 가지 주요 단계를 따릅니다:\n\n1. **리소스 그룹 선택** - 사용 가능한 그룹을 검색하고 나열한 후, 진행하기 전에 사용자 확인을 기다립니다\n2. **리소스 분석** - 모든 리소스를 쿼리하고 구성, 종속성, 연결을 매핑합니다\n3. **다이어그램 구성** - 논리적 계층(네트워크, 컴퓨팅, 데이터, 보안)으로 구성된 Mermaid 다이어그램을 생성합니다\n4. **문서화** - 내장된 다이어그램과 상세한 관계 설명이 포함된 마크다운 파일을 생성합니다\n\n## 주요 요구 사항\n\n- 누락 없이 모든 리소스 분석\n- 노드 레이블에 구성 세부 정보 포함 (SKU, 티어, 런타임)\n- 서브그래프를 사용하여 논리적으로 그룹화\n- 설명적인 컨텍스트로 연결에 레이블 지정\n- 리소스를 수정하거나 삭제하지 않음 (읽기 전용 작업만)\n\n## 출력 표준\n\n다이어그램은 위에서 아래로 또는 왼쪽에서 오른쪽으로 레이아웃의 Mermaid 구문을 사용합니다. 문서화는 다음을 포함하는 구조화된 형식을 따릅니다:\n- 리소스 인벤토리\n- 아키텍처 다이어그램\n- 관계 세부 정보\n- 아키텍처 노트\n\n이 스킬은 포괄적인 시각화와 전문적인 문서화를 통해 사용자가 복잡한 Azure 배포를 이해하도록 설계되었습니다.\n",
     "notes": []
   }
 }

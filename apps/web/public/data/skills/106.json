@@ -1,29 +1,29 @@
 {
   "data": {
     "id": 106,
-    "slug": "find-skills",
-    "title": "Find Skills",
-    "title_ko": "스킬 검색",
-    "description": "Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.",
-    "description_ko": "사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.",
-    "source_url": "https://github.com/vercel-labs/skills",
-    "repo_url": "https://github.com/vercel-labs/skills",
-    "author": "Vercel",
+    "slug": "seo-audit",
+    "title": "SEO Audit",
+    "title_ko": "SEO 감사",
+    "description": "Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.",
+    "description_ko": "웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.",
+    "source_url": "https://github.com/coreyhaines31/marketingskills",
+    "repo_url": "https://github.com/coreyhaines31/marketingskills",
+    "author": "Corey Haines",
     "license": "MIT",
-    "stars": 3730,
+    "stars": 5443,
     "tags": [
-      "스킬",
-      "검색",
-      "CLI"
+      "SEO",
+      "마케팅",
+      "감사"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: Find Skills\ndescription: \"Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.\"\ntags:\n  - Skills\n  - Search\n  - CLI\n---\n\n# Find Skills\n\nThis skill guides users through discovering and installing packages from the open agent skills ecosystem using the Skills CLI (`npx skills`).\n\n## When to Use\n\nActivate when users:\n- Ask \"how do I do X\" where X might have an existing skill\n- Say \"find a skill for X\" or \"is there a skill for X\"\n- Ask \"can you do X\" where X is a specialized capability\n- Express interest in extending agent capabilities\n- Want to search for tools, templates, or workflows\n\n## Core Commands\n\n- `npx skills find [query]` - Interactive or keyword-based searches\n- `npx skills add <package>` - Install skills from GitHub\n- `npx skills check` - Check for updates\n- `npx skills update` - Update installed skills\n\nBrowse skills at: https://skills.sh/\n\n## Discovery Process\n\n1. Identify the domain and specific task\n2. Run search queries with relevant keywords\n3. Present options with installation commands and skills.sh links\n4. Offer to install globally with `-g -y` flags\n\n## Common Categories\n\n| Category        | Example Queries                          |\n| --------------- | ---------------------------------------- |\n| Web Development | react, nextjs, typescript, css, tailwind |\n| Testing         | testing, jest, playwright, e2e           |\n| DevOps          | deploy, docker, kubernetes, ci-cd        |\n| Documentation   | docs, readme, changelog, api-docs        |\n| Code Quality    | review, lint, refactor, best-practices   |\n| Design          | ui, ux, design-system, accessibility     |\n| Productivity    | workflow, automation, git                |\n\n## Search Tips\n\n- Use specific keyword combinations\n- Try alternative terminology\n- Check popular sources like vercel-labs and ComposioHQ\n\n## Fallback Approach\n\nWhen no skills match:\n- Offer direct assistance using general capabilities\n- Suggest creating custom skills via `npx skills init`\n",
-    "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.\"\ntags:\n  - 스킬\n  - 검색\n  - CLI\n---\n\n# 스킬 검색\n\n이 스킬은 Skills CLI(`npx skills`)를 사용하여 오픈 에이전트 스킬 생태계에서 패키지를 검색하고 설치하는 과정을 안내합니다.\n\n## 주요 사용 사례\n\n다음과 같은 경우에 활성화됩니다:\n- \"X를 어떻게 하나요\"라고 질문할 때\n- 스킬 검색을 요청할 때\n- 특정 기능에 대해 질문할 때\n- 기능 확장에 관심을 표현할 때\n\n## 핵심 명령어\n\n- `npx skills find [검색어]` - 대화형 또는 키워드 기반 검색\n- `npx skills add <패키지>` - GitHub에서 스킬 설치\n- `npx skills check` - 업데이트 확인\n- `npx skills update` - 설치된 스킬 업데이트\n\n## 검색 프로세스\n\n1. 도메인과 특정 작업 식별\n2. 관련 키워드로 검색 쿼리 실행\n3. 설치 명령어와 skill.sh 링크와 함께 옵션 제시\n4. `-g -y` 플래그로 전역 설치 제안\n\n## 주요 카테고리\n\n- 웹 개발\n- 테스팅\n- DevOps\n- 문서화\n- 코드 품질\n- 디자인\n- 생산성 도구\n\n## 검색 팁\n\n- 구체적인 키워드 조합 사용\n- 대체 용어 시도\n- vercel-labs, ComposioHQ 같은 인기 소스 확인\n\n## 대안 접근법\n\n일치하는 스킬이 없을 때:\n- 직접 지원 제공\n- `npx skills init`을 통한 커스텀 스킬 생성 제안\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: SEO Audit\ndescription: \"Audit, review, or diagnose SEO issues on websites. Use for technical SEO, on-page SEO, meta tags review, or SEO health check.\"\ntags:\n  - SEO\n  - Marketing\n  - Audit\n---\n\n# SEO Audit\n\nExpert in search engine optimization to identify SEO issues and provide actionable recommendations.\n\n## Audit Framework\n\n### Priority Order\n\n1. **Crawlability & Indexation** - Can Google find and index it?\n2. **Technical Foundations** - Is the site fast and functional?\n3. **On-Page Optimization** - Is content optimized?\n4. **Content Quality** - Does it deserve to rank?\n5. **Authority & Links** - Does it have credibility?\n\n## Technical SEO Audit\n\n### Crawlability\n\n- **Robots.txt**: Check for unintentional blocks, verify important pages allowed\n- **XML Sitemap**: Exists, accessible, submitted to Search Console, updated regularly\n- **Site Architecture**: Logical structure, reasonable click depth\n\n### Indexation\n\n- Check index status in Search Console\n- Look for noindex tags on important pages\n- Verify canonical tags are correct\n- Check for duplicate content issues\n\n### Page Speed\n\n- Core Web Vitals (LCP, INP, CLS)\n- Mobile performance\n- Image optimization\n- JavaScript/CSS optimization\n\n## On-Page SEO Audit\n\n### Title Tags\n\n- Unique per page\n- 50-60 characters\n- Include target keyword\n- Compelling for clicks\n\n### Meta Descriptions\n\n- Unique per page\n- 150-160 characters\n- Include call-to-action\n- Relevant to content\n\n### Headings\n\n- One H1 per page\n- Logical hierarchy (H1 > H2 > H3)\n- Include keywords naturally\n\n### Content\n\n- Sufficient depth for topic\n- Answers user intent\n- Internal linking strategy\n- External references where appropriate\n\n## Output Format\n\n```\nFILE: [filename or URL]\nLINE: [line number if applicable]\nISSUE: [specific issue found]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [specific recommendation]\n```\n",
+    "content_ko": "---\nname: SEO 감사\ndescription: \"웹사이트의 SEO 이슈를 감사, 검토, 진단. 기술적 SEO, 온페이지 SEO, 메타 태그 검토, SEO 상태 점검에 사용.\"\ntags:\n  - SEO\n  - 마케팅\n  - 감사\n---\n\n# SEO 감사\n\nSEO 문제를 식별하고 실행 가능한 권장사항을 제공하는 검색엔진 최적화 전문가.\n\n## 감사 프레임워크\n\n### 우선순위\n\n1. **크롤링 가능성 & 인덱싱** - Google이 찾고 인덱싱할 수 있는가?\n2. **기술적 기반** - 사이트가 빠르고 기능적인가?\n3. **온페이지 최적화** - 콘텐츠가 최적화되어 있는가?\n4. **콘텐츠 품질** - 순위에 오를 자격이 있는가?\n5. **권위 & 링크** - 신뢰성이 있는가?\n\n## 기술적 SEO 감사\n\n### 크롤링 가능성\n\n- **Robots.txt**: 의도하지 않은 차단 확인, 중요 페이지 허용 여부 확인\n- **XML 사이트맵**: 존재 여부, 접근 가능성, Search Console 제출, 정기 업데이트\n- **사이트 구조**: 논리적 구조, 적절한 클릭 깊이\n\n### 인덱싱\n\n- Search Console에서 인덱스 상태 확인\n- 중요 페이지의 noindex 태그 확인\n- 캐노니컬 태그 정확성 검증\n- 중복 콘텐츠 이슈 확인\n\n### 페이지 속도\n\n- Core Web Vitals (LCP, INP, CLS)\n- 모바일 성능\n- 이미지 최적화\n- JavaScript/CSS 최적화\n\n## 온페이지 SEO 감사\n\n### 타이틀 태그\n\n- 페이지별 고유\n- 50-60자\n- 타겟 키워드 포함\n- 클릭을 유도하는 매력적인 문구\n\n### 메타 설명\n\n- 페이지별 고유\n- 150-160자\n- CTA(행동 유도) 포함\n- 콘텐츠와 관련성\n\n### 제목\n\n- 페이지당 하나의 H1\n- 논리적 계층 구조 (H1 > H2 > H3)\n- 자연스럽게 키워드 포함\n\n### 콘텐츠\n\n- 주제에 충분한 깊이\n- 사용자 의도에 답변\n- 내부 링크 전략\n- 적절한 외부 참조\n\n## 출력 형식\n\n```\nFILE: [파일명 또는 URL]\nLINE: [해당되는 경우 라인 번호]\nISSUE: [발견된 구체적 이슈]\nPRIORITY: [Critical/High/Medium/Low]\nFIX: [구체적 권장사항]\n```\n",
     "notes": []
   }
 }

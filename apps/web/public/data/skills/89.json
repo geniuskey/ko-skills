@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 89,
-    "slug": "github-issues",
-    "title": "github-issues",
-    "title_ko": "GitHub 이슈 관리",
-    "description": "Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.",
-    "description_ko": "Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.",
+    "slug": "vscode-ext-commands",
+    "title": "vscode-ext-commands",
+    "title_ko": "VSCode 확장 명령어",
+    "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
+    "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
     "source_url": "https://github.com/github/awesome-copilot",
     "repo_url": "https://github.com/github/awesome-copilot",
     "author": "GitHub",
     "license": "MIT",
-    "stars": 19670,
+    "stars": 19671,
     "tags": [
-      "Git",
-      "Issue"
+      "VSCode",
+      "확장"
     ],
-    "last_updated_at": "2026-01-31T12:31:05.456Z",
+    "last_updated_at": "2026-01-31T12:46:42.589Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T12:31:05.456Z",
-    "updated_at": "2026-01-31T12:31:05.456Z",
-    "content": "---\nname: github-issues\ndescription: \"Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.\"\n---\n\n# GitHub Issues\n\nThis skill enables management of GitHub issues through the Model Context Protocol (MCP).\n\n## Core Capabilities\n\nThe skill provides six MCP tools for issue management:\n- Creating new issues\n- Updating existing ones\n- Fetching details\n- Searching issues\n- Adding comments\n- Listing repository issues\n\n## Key Workflow Steps\n\n1. Identify the action type\n2. Gather repository context\n3. Structure content using appropriate templates\n4. Execute the MCP tool call\n5. Confirm results with the user\n\n## Creating Issues\n\n**Required fields:**\n- Repository owner\n- Repository name\n- Clear title\n- Structured markdown body content\n\n**Optional parameters:**\n- Labels\n- Assignees\n- Milestone tracking\n\n### Title Recommendations\n\n- Start with type prefixes like [Bug] or [Feature]\n- Be specific and actionable\n- Stay under 72 characters\n\n### Body Structure\n\nChoose templates based on issue type:\n- Bug reports\n- Feature requests\n- Tasks\n\n## Updating and Querying\n\nThe update tool modifies specific fields without affecting unchanged data:\n- Title\n- Body\n- State\n- Labels\n- Assignees\n- Milestone\n\nSearch and list functions help locate existing issues.\n\n## Standard Labels\n\nSuggested common labels for consistent issue categorization:\n- `bug`\n- `enhancement`\n- `documentation`\n- `good first issue`\n- `help wanted`\n- `high-priority`\n\n## Best Practices\n\n- Always confirm repository context before creation\n- Request missing information rather than assuming details\n- Link related issues when applicable\n- Fetch current issue state before updating to preserve existing data\n",
-    "content_ko": "---\nname: GitHub 이슈 관리\ndescription: \"Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.\"\n---\n\n# GitHub 이슈\n\n이 스킬은 Model Context Protocol(MCP)을 통해 GitHub 이슈를 관리할 수 있게 합니다.\n\n## 핵심 기능\n\n이 스킬은 이슈 관리를 위한 6가지 MCP 도구를 제공합니다:\n- 새 이슈 생성\n- 기존 이슈 업데이트\n- 세부 정보 조회\n- 이슈 검색\n- 댓글 추가\n- 리포지토리 이슈 목록 조회\n\n## 주요 워크플로우 단계\n\n1. 작업 유형 식별\n2. 리포지토리 컨텍스트 수집\n3. 적절한 템플릿을 사용하여 콘텐츠 구조화\n4. MCP 도구 호출 실행\n5. 사용자에게 결과 확인\n\n## 이슈 생성\n\n**필수 필드:**\n- 리포지토리 소유자\n- 리포지토리 이름\n- 명확한 제목\n- 구조화된 마크다운 본문 콘텐츠\n\n**선택적 매개변수:**\n- 레이블\n- 담당자\n- 마일스톤 추적\n\n### 제목 권장 사항\n\n- [Bug] 또는 [Feature]와 같은 유형 접두사로 시작\n- 구체적이고 실행 가능하게 작성\n- 72자 이하로 유지\n\n### 본문 구조\n\n이슈 유형에 따라 템플릿 선택:\n- 버그 리포트\n- 기능 요청\n- 작업\n\n## 업데이트 및 쿼리\n\n업데이트 도구는 변경되지 않은 데이터에 영향을 주지 않고 특정 필드를 수정합니다:\n- 제목\n- 본문\n- 상태\n- 레이블\n- 담당자\n- 마일스톤\n\n검색 및 목록 기능은 기존 이슈를 찾는 데 도움이 됩니다.\n\n## 표준 레이블\n\n일관된 이슈 분류를 위한 권장 공통 레이블:\n- `bug`\n- `enhancement`\n- `documentation`\n- `good first issue`\n- `help wanted`\n- `high-priority`\n\n## 모범 사례\n\n- 생성 전에 항상 리포지토리 컨텍스트 확인\n- 세부 정보를 가정하지 말고 누락된 정보 요청\n- 해당되는 경우 관련 이슈 연결\n- 기존 데이터를 보존하기 위해 업데이트 전에 현재 이슈 상태 조회\n",
+    "created_at": "2026-01-31T12:46:42.589Z",
+    "updated_at": "2026-01-31T12:46:42.589Z",
+    "content": "---\nname: vscode-ext-commands\ndescription: \"Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\"\n---\n\n# VS Code Extension Command Contribution\n\nThis skill provides guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.\n\n## Command Types & Attributes\n\nThe skill outlines distinct patterns for different command categories:\n\n### 1. Regular Commands\n\n- Should be accessible through the Command Palette by default\n- Require a `category` definition\n- Don't need icons unless used in the Side Bar\n\n### 2. Side Bar Commands\n\n- Follow a specific naming pattern beginning with underscore and suffixed with `#sideBar`\n  - Example: `_extensionId.someCommand#sideBar`\n- Must include an `icon`\n- May include `enablement` rules\n- Side Bar exclusive commands should not be visible in the Command Palette\n\n## Universal Requirements\n\nAll VS Code commands must define a `title` regardless of category, visibility, or location.\n\nWhen contributing to `view/title` or `view/item/context`:\n- Specify positioning information\n- Use conditional visibility rules (`when` clauses) as best practice\n\n## Best Practices\n\n- Use meaningful command IDs that reflect the action\n- Provide clear, concise titles\n- Include appropriate icons for visual context\n- Define proper `when` clauses for conditional visibility\n- Follow VS Code's naming conventions consistently\n",
+    "content_ko": "---\nname: VSCode 확장 명령어\ndescription: \"VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\"\n---\n\n# VS Code 확장 명령 기여\n\n이 스킬은 VS Code 확장에 명령을 기여하기 위한 가이드라인을 제공하며, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.\n\n## 명령 유형 및 속성\n\n이 스킬은 다른 명령 카테고리에 대한 구별되는 패턴을 설명합니다:\n\n### 1. 일반 명령\n\n- 기본적으로 명령 팔레트를 통해 접근 가능해야 함\n- `category` 정의 필요\n- 사이드바에서 사용하지 않는 한 아이콘 필요 없음\n\n### 2. 사이드바 명령\n\n- 밑줄로 시작하고 `#sideBar`로 접미사가 붙는 특정 명명 패턴을 따름\n  - 예: `_extensionId.someCommand#sideBar`\n- `icon`을 반드시 포함해야 함\n- `enablement` 규칙을 포함할 수 있음\n- 사이드바 전용 명령은 명령 팔레트에 표시되지 않아야 함\n\n## 보편적 요구 사항\n\n모든 VS Code 명령은 카테고리, 가시성 또는 위치에 관계없이 `title`을 정의해야 합니다.\n\n`view/title` 또는 `view/item/context`에 기여할 때:\n- 위치 정보 지정\n- 모범 사례로 조건부 가시성 규칙(`when` 절) 사용\n\n## 모범 사례\n\n- 작업을 반영하는 의미 있는 명령 ID 사용\n- 명확하고 간결한 제목 제공\n- 시각적 컨텍스트를 위한 적절한 아이콘 포함\n- 조건부 가시성을 위한 적절한 `when` 절 정의\n- VS Code의 명명 규칙을 일관되게 따름\n",
     "notes": []
   }
 }
