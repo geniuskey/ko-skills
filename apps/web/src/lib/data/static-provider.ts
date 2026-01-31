@@ -97,26 +97,52 @@ export const staticProvider: DataProvider = {
 
   async searchSkills(q: string, page = 1, limit = 20): Promise<SearchResult> {
     const skills = await loadSkills();
-    const query = q.toLowerCase();
+    const query = q.toLowerCase().trim();
+    const queryTokens = query.split(/\s+/).filter(t => t.length > 0);
 
-    // Search in title, title_ko, description, description_ko, slug
-    const filtered = skills.filter(skill => {
+    // Score and filter skills
+    const scored = skills.map(skill => {
       const title = (skill.title || '').toLowerCase();
       const titleKo = (skill.title_ko || '').toLowerCase();
       const desc = (skill.description || '').toLowerCase();
       const descKo = (skill.description_ko || '').toLowerCase();
       const author = (skill.author || '').toLowerCase();
       const slug = ((skill as Skill & { slug?: string }).slug || '').toLowerCase();
+      const tags = ((skill as Skill & { tags?: string[] }).tags || []).map(t => t.toLowerCase());
 
-      return (
-        title.includes(query) ||
-        titleKo.includes(query) ||
-        desc.includes(query) ||
-        descKo.includes(query) ||
-        author.includes(query) ||
-        slug.includes(query)
-      );
+      let score = 0;
+
+      // Check each token
+      for (const token of queryTokens) {
+        // Exact title match (highest priority)
+        if (titleKo === token || title === token) score += 100;
+        // Title starts with query
+        else if (titleKo.startsWith(token) || title.startsWith(token)) score += 50;
+        // Title contains query
+        else if (titleKo.includes(token) || title.includes(token)) score += 30;
+        // Tag exact match
+        else if (tags.includes(token)) score += 25;
+        // Author match
+        else if (author.includes(token)) score += 20;
+        // Slug match
+        else if (slug.includes(token)) score += 15;
+        // Description match
+        else if (descKo.includes(token) || desc.includes(token)) score += 10;
+        // Tag partial match
+        else if (tags.some(t => t.includes(token))) score += 5;
+      }
+
+      return { skill, score };
     });
+
+    // Filter out zero scores and sort by score (desc), then by stars (desc)
+    const filtered = scored
+      .filter(item => item.score > 0)
+      .sort((a, b) => {
+        if (b.score !== a.score) return b.score - a.score;
+        return b.skill.stars - a.skill.stars;
+      })
+      .map(item => item.skill);
 
     const start = (page - 1) * limit;
     const paginatedSkills = filtered.slice(start, start + limit);
