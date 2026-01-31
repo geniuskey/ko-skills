@@ -237,7 +237,7 @@ function SkillDetailContent() {
             {skill.tags.map((tag) => (
               <Link
                 key={tag}
-                href={`/?tag=${encodeURIComponent(tag)}`}
+                href={`/tag?name=${encodeURIComponent(tag)}`}
                 className="px-2 py-1 text-xs bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 rounded hover:bg-blue-100 hover:text-blue-600 dark:hover:bg-blue-900/30 dark:hover:text-blue-400 transition-colors"
               >
                 {tag}

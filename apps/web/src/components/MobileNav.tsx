@@ -27,6 +27,20 @@ const navItems: NavItem[] = [
     ),
   },
   {
+    href: '/tag',
+    label: '태그',
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+      </svg>
+    ),
+    activeIcon: (
+      <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+        <path fillRule="evenodd" d="M5.25 2.25a3 3 0 00-3 3v4.318a3 3 0 00.879 2.121l9.58 9.581c.92.92 2.39.92 3.31 0l4.908-4.908a2.25 2.25 0 000-3.182l-9.58-9.581A3 3 0 008.568 2.25H5.25zM6.75 6a.75.75 0 100 1.5.75.75 0 000-1.5z" clipRule="evenodd" />
+      </svg>
+    ),
+  },
+  {
     href: '/bookmarks',
     label: '북마크',
     icon: (

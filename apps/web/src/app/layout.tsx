@@ -229,6 +229,12 @@ export default function RootLayout({
                   </div>
                   <div className="flex items-center gap-4 ml-auto">
                     <Link
+                      href="/tag"
+                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
+                    >
+                      태그
+                    </Link>
+                    <Link
                       href="/bookmarks"
                       className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
                     >
