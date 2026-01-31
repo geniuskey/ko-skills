@@ -1,30 +1,12 @@
-'use client';
+import { Suspense } from 'react';
+import HomeClient from '@/components/HomeClient';
 
-import { Suspense, useState, useEffect } from 'react';
-import { useSearchParams } from 'next/navigation';
-import SkillList from '@/components/SkillList';
-import RepoBadges from '@/components/RepoBadges';
-import TagFilter from '@/components/TagFilter';
-import MobileSearch from '@/components/MobileSearch';
-
-function HomeContent() {
-  const searchParams = useSearchParams();
-  const searchQuery = searchParams.get('q') || undefined;
-  const tagFromUrl = searchParams.get('tag');
-  const [selectedRepo, setSelectedRepo] = useState<string | null>(null);
-  const [selectedTags, setSelectedTags] = useState<string[]>([]);
-
-  // Initialize tags from URL parameter
-  useEffect(() => {
-    if (tagFromUrl) {
-      setSelectedTags([tagFromUrl]);
-    }
-  }, [tagFromUrl]);
-
+// SEO: H1과 주요 콘텐츠를 서버 사이드에서 렌더링
+export default function Home() {
   return (
     <div className="space-y-4">
-      {/* Compact Hero Section */}
-      <div className="relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-800 dark:to-indigo-800 rounded-xl p-4 text-white">
+      {/* Hero Section - Server Rendered for SEO */}
+      <section className="relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-800 dark:to-indigo-800 rounded-xl p-4 text-white">
         <div className="flex items-center justify-between gap-3">
           <h1 className="text-lg md:text-xl font-bold flex items-center gap-2">
             한국어 에이전트 스킬
@@ -34,48 +16,34 @@ function HomeContent() {
             Claude, ChatGPT, Gemini를 위한 고품질 AI 스킬
           </p>
         </div>
-        {/* Mobile search */}
-        <div className="mt-3 md:hidden">
-          <Suspense fallback={<div className="h-10 bg-white/10 rounded-lg animate-pulse" />}>
-            <MobileSearch />
-          </Suspense>
-        </div>
-        <div className="mt-3">
-          <RepoBadges selectedRepo={selectedRepo} onRepoSelect={setSelectedRepo} />
-        </div>
-      </div>
+        {/* SEO: 검색엔진을 위한 숨겨진 설명 텍스트 */}
+        <p className="sr-only">
+          한국어 에이전트 스킬 라이브러리입니다. Claude Code, ChatGPT, Gemini, Cursor 등
+          AI 에이전트를 위한 120개 이상의 고품질 스킬을 무료로 제공합니다.
+          프론트엔드 디자인, MCP 서버 개발, 코드 리뷰, PDF/Excel/PowerPoint 문서 처리,
+          Git 워크플로우 등 다양한 AI 스킬을 검색하고 활용하세요.
+        </p>
+      </section>
 
-      {/* Tag filter */}
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-4">
-        <TagFilter selectedTags={selectedTags} onTagsChange={setSelectedTags} />
-      </div>
-
-      <SkillList searchQuery={searchQuery} repoFilter={selectedRepo} tagFilters={selectedTags} />
+      {/* Client-side interactive content */}
+      <Suspense
+        fallback={
+          <div className="space-y-4">
+            <div className="h-12 bg-gray-200 dark:bg-gray-700 rounded-lg animate-pulse" />
+            <div className="h-16 bg-gray-200 dark:bg-gray-700 rounded-lg animate-pulse" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[...Array(6)].map((_, i) => (
+                <div
+                  key={i}
+                  className="bg-gray-200 dark:bg-gray-700 rounded-lg h-32 animate-pulse"
+                />
+              ))}
+            </div>
+          </div>
+        }
+      >
+        <HomeClient />
+      </Suspense>
     </div>
-  );
-}
-
-export default function Home() {
-  return (
-    <Suspense
-      fallback={
-        <div className="space-y-6">
-          <div className="text-center space-y-4">
-            <div className="h-9 bg-gray-200 dark:bg-gray-700 rounded w-64 mx-auto animate-pulse" />
-            <div className="h-5 bg-gray-200 dark:bg-gray-700 rounded w-80 mx-auto animate-pulse" />
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {[...Array(6)].map((_, i) => (
-              <div
-                key={i}
-                className="bg-gray-200 dark:bg-gray-700 rounded-lg h-32 animate-pulse"
-              />
-            ))}
-          </div>
-        </div>
-      }
-    >
-      <HomeContent />
-    </Suspense>
   );
 }
