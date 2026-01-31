@@ -10,7 +10,6 @@ import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
 import MobileNav from '@/components/MobileNav';
 import KeyboardShortcuts from '@/components/KeyboardShortcuts';
-import InstallPrompt from '@/components/InstallPrompt';
 import './globals.css';
 
 const GA_TRACKING_ID = 'G-HP75SY6RD2';
@@ -175,15 +174,6 @@ export default function RootLayout({
           crossOrigin="anonymous"
           strategy="afterInteractive"
         />
-        {/* PWA Meta Tags */}
-        <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#3b82f6" />
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-        <meta name="apple-mobile-web-app-title" content="Ko-Skills" />
-        <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="msapplication-TileColor" content="#3b82f6" />
-        <meta name="msapplication-tap-highlight" content="no" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify([websiteJsonLd, softwareJsonLd, itemListJsonLd]) }}
@@ -229,6 +219,12 @@ export default function RootLayout({
                   </div>
                   <div className="flex items-center gap-4 ml-auto">
                     <Link
+                      href="/repo"
+                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
+                    >
+                      저장소
+                    </Link>
+                    <Link
                       href="/tag"
                       className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
                     >
@@ -255,7 +251,6 @@ export default function RootLayout({
             <ToastContainer />
             <ScrollToTop />
             <KeyboardShortcuts />
-            <InstallPrompt />
           </ToastProvider>
         </ThemeProvider>
       </body>
