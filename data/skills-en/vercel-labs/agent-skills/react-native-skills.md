@@ -1,29 +1,83 @@
 ---
-name: React Native 스킬
-description: "React Native 및 Expo 애플리케이션을 위한 개발 모범 사례. 8개 우선순위 카테고리로 구성된 가이드라인."
+name: React Native Skills
+description: "React Native and Expo best practices for building performant mobile apps. Covers list performance, animations, navigation, and UI patterns."
 tags:
   - React Native
   - Expo
-  - 모바일
+  - Mobile
 ---
 
-# React Native 스킬 가이드
+# React Native Skills
 
-React Native 및 Expo 애플리케이션을 위한 개발 모범 사례입니다.
+Comprehensive best practices for React Native and Expo applications.
 
-## 주요 카테고리
+## When to Apply
 
-영향도별 가이드라인:
+- Building React Native or Expo apps
+- Optimizing list and scroll performance
+- Implementing animations with Reanimated
+- Working with images and media
+- Configuring native modules or fonts
+- Structuring monorepo projects with native dependencies
 
-1. **리스트 성능** (Critical) - FlashList 가상화, 리스트 아이템 메모이제이션, 콜백 안정화
-2. **애니메이션** (High) - GPU 가속 속성 및 제스처 핸들링
-3. **네비게이션** (High) - JavaScript 대안보다 네이티브 스택 네비게이터 권장
-4. **UI 패턴** (High) - expo-image, 네이티브 모달, Pressable 컴포넌트 활용
-5. **상태 관리** (Medium) - 구독 최적화 및 React Compiler 호환성
-6. **렌더링** (Medium) - 텍스트 래핑 및 조건부 렌더링 패턴
-7. **모노레포** (Medium) - 패키지 간 의존성 구성
-8. **설정** (Low) - 폰트 및 import 구성
+## Rule Categories by Priority
 
-## 리소스 구조
+| Priority | Category         | Impact   | Prefix               |
+| -------- | ---------------- | -------- | -------------------- |
+| 1        | List Performance | CRITICAL | `list-performance-`  |
+| 2        | Animation        | HIGH     | `animation-`         |
+| 3        | Navigation       | HIGH     | `navigation-`        |
+| 4        | UI Patterns      | HIGH     | `ui-`                |
+| 5        | State Management | MEDIUM   | `react-state-`       |
+| 6        | Rendering        | MEDIUM   | `rendering-`         |
+| 7        | Monorepo         | MEDIUM   | `monorepo-`          |
+| 8        | Configuration    | LOW      | `fonts-`, `imports-` |
 
-각 규칙에는 설명, 잘못된/올바른 코드 예제, 컨텍스트 참조가 포함되어 있습니다.
+## Quick Reference
+
+### 1. List Performance (CRITICAL)
+
+- `list-performance-virtualize` - Use FlashList for large lists
+- `list-performance-item-memo` - Memoize list item components
+- `list-performance-callbacks` - Stabilize callback references
+- `list-performance-inline-objects` - Avoid inline style objects
+
+### 2. Animation (HIGH)
+
+- `animation-gpu-properties` - Animate only transform and opacity
+- `animation-derived-value` - Use useDerivedValue for computed animations
+- `animation-gesture-detector-press` - Use Gesture.Tap instead of Pressable
+
+### 3. Navigation (HIGH)
+
+- `navigation-native-navigators` - Use native stack and native tabs over JS navigators
+
+### 4. UI Patterns (HIGH)
+
+- `ui-expo-image` - Use expo-image for all images
+- `ui-pressable` - Use Pressable over TouchableOpacity
+- `ui-native-modals` - Use native modals when possible
+- `ui-styling` - Use StyleSheet.create or Nativewind
+
+### 5. State Management (MEDIUM)
+
+- `react-state-minimize` - Minimize state subscriptions
+- `react-state-dispatcher` - Use dispatcher pattern for callbacks
+- `react-compiler-destructure-functions` - Destructure for React Compiler
+
+### 6. Rendering (MEDIUM)
+
+- `rendering-text-in-text-component` - Wrap text in Text components
+- `rendering-no-falsy-and` - Avoid falsy && for conditional rendering
+
+### 7. Monorepo (MEDIUM)
+
+- `monorepo-native-deps-in-app` - Keep native dependencies in app package
+- `monorepo-single-dependency-versions` - Use single versions across packages
+
+### 8. Configuration (LOW)
+
+- `fonts-config-plugin` - Use config plugins for custom fonts
+- `imports-design-system-folder` - Organize design system imports
+
+Each rule file contains incorrect/correct code examples with explanations.

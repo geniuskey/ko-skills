@@ -1,35 +1,83 @@
 ---
-name: React 모범 사례
-description: "Vercel 엔지니어링팀의 React 및 Next.js 성능 최적화 가이드라인. 8개 카테고리에 57개 규칙을 우선순위 기반으로 구성."
+name: React Best Practices
+description: "React and Next.js performance optimization guidelines from Vercel Engineering. Contains 57 rules across 8 categories, prioritized by impact."
 tags:
   - React
   - Next.js
-  - 성능
+  - Performance
 ---
 
-# Vercel React 모범 사례
+# Vercel React Best Practices
 
-React 및 Next.js 성능 최적화 가이드라인입니다.
+Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel.
 
-## 주요 구조
+## When to Apply
 
-영향도별로 최적화 전략을 구성:
+- Writing new React components or Next.js pages
+- Implementing data fetching (client or server-side)
+- Reviewing code for performance issues
+- Refactoring existing React/Next.js code
+- Optimizing bundle size or load times
 
-1. **워터폴 제거** (CRITICAL) - 순차적 비동기 작업 해결
-2. **번들 크기 최적화** (CRITICAL) - JavaScript 페이로드 축소
-3. **서버 사이드 성능** (HIGH) - SSR 및 캐싱 최적화
-4. **클라이언트 사이드 데이터 페칭** (MEDIUM-HIGH) - 클라이언트 데이터 패턴 개선
-5. **리렌더 최적화** (MEDIUM) - 불필요한 컴포넌트 업데이트 최소화
-6. **렌더링 성능** (MEDIUM) - 시각적 렌더링 효율성 향상
-7. **JavaScript 성능** (LOW-MEDIUM) - 일반 코드 최적화 기법
-8. **고급 패턴** (LOW) - 전문적인 아키텍처 접근 방식
+## Rule Categories by Priority
 
-## 주요 사용 사례
+| Priority | Category                    | Impact      | Prefix      |
+| -------- | --------------------------- | ----------- | ----------- |
+| 1        | Eliminating Waterfalls      | CRITICAL    | `async-`    |
+| 2        | Bundle Size Optimization    | CRITICAL    | `bundle-`   |
+| 3        | Server-Side Performance     | HIGH        | `server-`   |
+| 4        | Client-Side Data Fetching   | MEDIUM-HIGH | `client-`   |
+| 5        | Re-render Optimization      | MEDIUM      | `rerender-` |
+| 6        | Rendering Performance       | MEDIUM      | `rendering-`|
+| 7        | JavaScript Performance      | LOW-MEDIUM  | `js-`       |
+| 8        | Advanced Patterns           | LOW         | `advanced-` |
 
-- 새 React 컴포넌트 또는 Next.js 페이지 생성 시
-- 데이터 페칭 전략 구현 시
-- 성능 코드 리뷰 수행 시
-- 기존 애플리케이션 리팩토링 시
-- 번들 크기 축소 또는 로드 시간 개선 시
+## Quick Reference
 
-각 규칙에는 잘못된 구현과 올바른 구현을 보여주는 코드 예제가 포함되어 있습니다.
+### 1. Eliminating Waterfalls (CRITICAL)
+
+- `async-defer-await` - Move await into branches where actually used
+- `async-parallel` - Use Promise.all() for independent operations
+- `async-suspense-boundaries` - Use Suspense to stream content
+
+### 2. Bundle Size Optimization (CRITICAL)
+
+- `bundle-barrel-imports` - Import directly, avoid barrel files
+- `bundle-dynamic-imports` - Use next/dynamic for heavy components
+- `bundle-defer-third-party` - Load analytics/logging after hydration
+
+### 3. Server-Side Performance (HIGH)
+
+- `server-auth-actions` - Authenticate server actions like API routes
+- `server-cache-react` - Use React.cache() for per-request deduplication
+- `server-parallel-fetching` - Restructure components to parallelize fetches
+
+### 4. Client-Side Data Fetching (MEDIUM-HIGH)
+
+- `client-swr-dedup` - Use SWR for automatic request deduplication
+- `client-passive-event-listeners` - Use passive listeners for scroll
+
+### 5. Re-render Optimization (MEDIUM)
+
+- `rerender-memo` - Extract expensive work into memoized components
+- `rerender-derived-state` - Subscribe to derived booleans, not raw values
+- `rerender-transitions` - Use startTransition for non-urgent updates
+
+### 6. Rendering Performance (MEDIUM)
+
+- `rendering-content-visibility` - Use content-visibility for long lists
+- `rendering-hoist-jsx` - Extract static JSX outside components
+- `rendering-conditional-render` - Use ternary, not && for conditionals
+
+### 7. JavaScript Performance (LOW-MEDIUM)
+
+- `js-index-maps` - Build Map for repeated lookups
+- `js-set-map-lookups` - Use Set/Map for O(1) lookups
+- `js-early-exit` - Return early from functions
+
+### 8. Advanced Patterns (LOW)
+
+- `advanced-event-handler-refs` - Store event handlers in refs
+- `advanced-use-latest` - useLatest for stable callback refs
+
+Each rule file contains incorrect/correct code examples with explanations.

@@ -1,37 +1,76 @@
 ---
-name: Vercel 배포
-description: "인증 없이 애플리케이션과 웹사이트를 Vercel에 즉시 배포. 프레임워크 자동 감지, 미리보기 URL 및 클레임 가능한 배포 링크 제공."
+name: Vercel Deploy
+description: "Deploy applications and websites to Vercel instantly. No authentication required - returns preview URL and claimable deployment link."
 tags:
   - Vercel
-  - 배포
-  - 클라우드
+  - Deploy
+  - Cloud
 ---
 
-# Vercel 배포 스킬
+# Vercel Deploy
 
-인증 없이 Vercel에 즉시 배포할 수 있는 스킬입니다.
+Deploy any project to Vercel instantly. No authentication required.
 
-## 주요 기능
+## How It Works
 
-- **자동 프레임워크 감지** - `package.json`에서 프레임워크 식별 (Next.js, React, Vue, Svelte, Express 등)
-- **인증 불필요** - 미리보기 및 클레임 URL 즉시 반환
-- **유연한 입력** - 디렉토리 또는 기존 `.tgz` 파일 허용
-- **정적 사이트 지원** - `package.json` 없는 HTML 프로젝트 처리
+1. Packages your project into a tarball (excludes `node_modules` and `.git`)
+2. Auto-detects framework from `package.json`
+3. Uploads to deployment service
+4. Returns **Preview URL** (live site) and **Claim URL** (transfer to your Vercel account)
 
-## 배포 프로세스
-
-1. 프로젝트 패키징 (`node_modules`, `.git` 제외)
-2. 배포 서비스에 업로드
-3. 사람이 읽을 수 있는 형식과 JSON 형식으로 배포 정보 반환
-
-## 출력 정보
-
-- 라이브 배포 접근을 위한 미리보기 URL
-- Vercel 계정으로 소유권 이전을 위한 클레임 URL
-- JSON 형식의 배포 및 프로젝트 ID
-
-## 사용 명령어
+## Usage
 
 ```bash
 bash /mnt/skills/user/vercel-deploy/scripts/deploy.sh [path]
 ```
+
+**Arguments:**
+- `path` - Directory to deploy, or a `.tgz` file (defaults to current directory)
+
+**Examples:**
+
+```bash
+# Deploy current directory
+bash /mnt/skills/user/vercel-deploy/scripts/deploy.sh
+
+# Deploy specific project
+bash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project
+
+# Deploy existing tarball
+bash /mnt/skills/user/vercel-deploy/scripts/deploy.sh /path/to/project.tgz
+```
+
+## Output
+
+```
+Preparing deployment...
+Detected framework: nextjs
+Creating deployment package...
+Deploying...
+Deployment successful!
+
+Preview URL: https://skill-deploy-abc123.vercel.app
+Claim URL:   https://vercel.com/claim-deployment?code=...
+```
+
+JSON output for programmatic use:
+
+```json
+{
+  "previewUrl": "https://skill-deploy-abc123.vercel.app",
+  "claimUrl": "https://vercel.com/claim-deployment?code=...",
+  "deploymentId": "dpl_...",
+  "projectId": "prj_..."
+}
+```
+
+## Framework Detection
+
+Auto-detects frameworks from `package.json`:
+
+- **React**: Next.js, Gatsby, Create React App, Remix
+- **Vue**: Nuxt, Vitepress, Vuepress
+- **Svelte**: SvelteKit, Svelte
+- **Other**: Astro, Solid Start, Angular, Express, Hono, Vite, and more
+
+For static HTML projects (no `package.json`), framework is set to `null`.

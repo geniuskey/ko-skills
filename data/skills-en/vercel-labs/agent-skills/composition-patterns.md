@@ -1,29 +1,55 @@
 ---
-name: React 컴포지션 패턴
-description: "확장 가능한 React 컴포넌트를 구축하기 위한 프레임워크. Boolean prop 남용 문제를 해결하고 컴파운드 컴포넌트, 컨텍스트 프로바이더 등의 아키텍처 접근 방식을 제안합니다."
+name: React Composition Patterns
+description: "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs."
 tags:
   - React
-  - 아키텍처
+  - Architecture
   - Frontend
 ---
 
-# React 컴포지션 패턴 가이드
+# React Composition Patterns
 
-확장 가능한 React 컴포넌트를 구축하기 위한 프레임워크입니다.
+Composition patterns for building flexible, maintainable React components. Avoid boolean prop proliferation by using compound components, lifting state, and composing internals.
 
-## 핵심 목적
+## When to Apply
 
-개발자들이 직면하는 "boolean prop 남용" 문제를 해결합니다. 컴포넌트가 여러 개의 true/false 플래그를 축적하는 대신, 컴파운드 컴포넌트와 컨텍스트 프로바이더 같은 아키텍처 접근 방식을 권장합니다.
+- Refactoring components with many boolean props
+- Building reusable component libraries
+- Designing flexible component APIs
+- Reviewing component architecture
+- Working with compound components or context providers
 
-## 우선순위별 규칙
+## Rule Categories by Priority
 
-4단계로 구성된 가이드라인:
+| Priority | Category                | Impact | Prefix          |
+| -------- | ----------------------- | ------ | --------------- |
+| 1        | Component Architecture  | HIGH   | `architecture-` |
+| 2        | State Management        | MEDIUM | `state-`        |
+| 3        | Implementation Patterns | MEDIUM | `patterns-`     |
+| 4        | React 19 APIs           | MEDIUM | `react19-`      |
 
-1. **컴포넌트 아키텍처** (최고 우선순위) - "동작을 커스터마이즈하기 위해 boolean prop을 추가하지 말고 컴포지션을 사용하라"
-2. **상태 관리** - 구현 세부 사항 분리 및 프로바이더 레이어로 상태 끌어올리기
-3. **구현 패턴** - 명시적 변형 컴포넌트와 children 기반 컴포지션 권장
-4. **React 19 API** - `forwardRef` 대신 새로운 패턴 사용 등 최신 React 업데이트
+## Quick Reference
 
-## 실용적 구조
+### 1. Component Architecture (HIGH)
 
-각 규칙에는 설명, 안티패턴과 이유, 개선된 예제, 추가 컨텍스트가 포함되어 있습니다.
+- `architecture-avoid-boolean-props` - Don't add boolean props to customize behavior; use composition
+- `architecture-compound-components` - Structure complex components with shared context
+
+### 2. State Management (MEDIUM)
+
+- `state-decouple-implementation` - Provider is the only place that knows how state is managed
+- `state-context-interface` - Define generic interface with state, actions, meta for dependency injection
+- `state-lift-state` - Move state into provider components for sibling access
+
+### 3. Implementation Patterns (MEDIUM)
+
+- `patterns-explicit-variants` - Create explicit variant components instead of boolean modes
+- `patterns-children-over-render-props` - Use children for composition instead of renderX props
+
+### 4. React 19 APIs (MEDIUM)
+
+> **React 19+ only.** Skip this section if using React 18 or earlier.
+
+- `react19-no-forwardref` - Don't use `forwardRef`; use `use()` instead of `useContext()`
+
+Each rule file contains brief explanation, incorrect/correct code examples, and additional context.
