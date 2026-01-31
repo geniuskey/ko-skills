@@ -18,6 +18,9 @@ const ADSENSE_CLIENT_ID = 'ca-pub-8875229970706467';
 const siteUrl = 'https://ko-skills.pages.dev';
 
 export const metadata: Metadata = {
+  verification: {
+    google: 'jOhglnvv7biXUeT_5XWUEQXSaVsvEyFkGVN0ULz7j80',
+  },
   title: {
     default: '한국어 에이전트 스킬 - Ko-Skills | AI 스킬 라이브러리',
     template: '%s | Ko-Skills - 한국어 에이전트 스킬',
