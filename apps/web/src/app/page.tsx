@@ -27,11 +27,11 @@ function HomeContent() {
       <div className="relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-800 dark:to-indigo-800 rounded-xl p-4 text-white">
         <div className="flex items-center justify-between gap-3">
           <h1 className="text-lg md:text-xl font-bold flex items-center gap-2">
-            에이전트 스킬 라이브러리
-            <span className="text-xs font-normal px-2 py-0.5 bg-white/20 rounded-full">76개</span>
+            한국어 에이전트 스킬
+            <span className="text-xs font-normal px-2 py-0.5 bg-white/20 rounded-full">120개</span>
           </h1>
           <p className="text-white/70 text-sm hidden md:block">
-            AI 에이전트를 위한 고품질 한국어 스킬
+            Claude, ChatGPT, Gemini를 위한 고품질 AI 스킬
           </p>
         </div>
         {/* Mobile search */}
