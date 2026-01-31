@@ -1,21 +1,21 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { getTags, type TagInfo } from '@/lib/api';
+
+const MAX_VISIBLE = 10;
 
 interface TagFilterProps {
   selectedTags: string[];
   onTagsChange: (tags: string[]) => void;
-  maxVisible?: number;
 }
 
 export default function TagFilter({
   selectedTags,
   onTagsChange,
-  maxVisible = 15,
 }: TagFilterProps) {
   const [tags, setTags] = useState<TagInfo[]>([]);
-  const [showAll, setShowAll] = useState(false);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -50,8 +50,8 @@ export default function TagFilter({
     );
   }
 
-  const visibleTags = showAll ? tags : tags.slice(0, maxVisible);
-  const hasMore = tags.length > maxVisible;
+  const visibleTags = tags.slice(0, MAX_VISIBLE);
+  const hasMore = tags.length > MAX_VISIBLE;
 
   return (
     <div className="space-y-3">
@@ -117,12 +117,12 @@ export default function TagFilter({
           );
         })}
         {hasMore && (
-          <button
-            onClick={() => setShowAll(!showAll)}
+          <Link
+            href="/tag"
             className="text-sm text-blue-500 hover:text-blue-600 dark:hover:text-blue-400"
           >
-            {showAll ? '접기' : `+${tags.length - maxVisible}개 더보기`}
-          </button>
+            +{tags.length - MAX_VISIBLE}개 더보기
+          </Link>
         )}
       </div>
     </div>

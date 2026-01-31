@@ -1,7 +1,10 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { getRepos, type RepoInfo } from '@/lib/api';
+
+const MAX_VISIBLE = 10;
 
 interface RepoBadgesProps {
   selectedRepo: string | null;
@@ -44,6 +47,9 @@ export default function RepoBadges({ selectedRepo, onRepoSelect }: RepoBadgesPro
     return null;
   }
 
+  const visibleRepos = repos.slice(0, MAX_VISIBLE);
+  const hasMore = repos.length > MAX_VISIBLE;
+
   return (
     <div className="flex flex-wrap gap-2 justify-center">
       <button
@@ -56,7 +62,7 @@ export default function RepoBadges({ selectedRepo, onRepoSelect }: RepoBadgesPro
       >
         <span>All</span>
       </button>
-      {repos.map((repo) => (
+      {visibleRepos.map((repo) => (
         <button
           key={repo.repo_url}
           onClick={() => onRepoSelect(repo.repo_name)}
@@ -73,6 +79,14 @@ export default function RepoBadges({ selectedRepo, onRepoSelect }: RepoBadgesPro
           <span className="text-xs opacity-70">({repo.skill_count})</span>
         </button>
       ))}
+      {hasMore && (
+        <Link
+          href="/repo"
+          className="inline-flex items-center px-3 py-1 text-sm text-blue-500 hover:text-blue-600 dark:hover:text-blue-400"
+        >
+          +{repos.length - MAX_VISIBLE}개 더보기
+        </Link>
+      )}
     </div>
   );
 }
