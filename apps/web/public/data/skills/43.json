@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 43,
-    "slug": "metabase-typescript-review",
-    "title": "metabase-typescript-review",
-    "title_ko": "TypeScript 코드 리뷰",
-    "description": "Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.",
-    "description_ko": "Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "remotion-writing-docs",
+    "title": "remotion-writing-docs",
+    "title_ko": "문서 작성",
+    "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.",
+    "description_ko": "Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.",
+    "source_url": "https://github.com/remotion-dev/remotion",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "author": "Remotion",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 22000,
     "tags": [
-      "코드리뷰",
-      "TypeScript"
+      "문서",
+      "작성"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: metabase-typescript-review\ndescription: \"Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.\"\n---\n\n# Metabase TypeScript Code Review\n\nReview TypeScript/JavaScript code against Metabase standards.\n\n## Review Focus Areas\n\n### 1. Standards Compliance\n- Project coding conventions\n- Consistent patterns\n- Proper file organization\n\n### 2. Code Quality\n- Clean code principles\n- DRY (Don't Repeat Yourself)\n- SOLID principles\n- Clear naming\n\n### 3. Documentation\n- JSDoc comments present and clear\n- Complex logic explained\n- Public API documented\n\n### 4. Type Safety\n- Proper TypeScript usage\n- No unnecessary `any`\n- Correct generic usage\n- React best practices (if applicable)\n\n## Review Checklist\n\n```markdown\n- [ ] Types properly defined\n- [ ] No implicit any\n- [ ] Null checks present\n- [ ] Error handling complete\n- [ ] Tests cover edge cases\n- [ ] Naming is descriptive\n- [ ] No unused code\n- [ ] Imports organized\n```\n\n## Feedback Format\n\n```\n**[Severity]** file.ts:line\nCategory: [Type Safety | Code Quality | ...]\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n\n## Severity Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Must fix before merge |\n| High | Should fix |\n| Medium | Recommended |\n| Low | Nice to have |\n",
-    "content_ko": "---\nname: TypeScript 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase TypeScript 코드 리뷰\n\nMetabase 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다.\n\n## 리뷰 집중 영역\n\n### 1. 표준 준수\n- 프로젝트 코딩 규칙\n- 일관된 패턴\n- 적절한 파일 구성\n\n### 2. 코드 품질\n- 클린 코드 원칙\n- DRY (반복하지 않기)\n- SOLID 원칙\n- 명확한 명명\n\n### 3. 문서화\n- JSDoc 코멘트 존재 및 명확성\n- 복잡한 로직 설명\n- Public API 문서화\n\n### 4. 타입 안전성\n- 적절한 TypeScript 사용\n- 불필요한 `any` 없음\n- 올바른 제네릭 사용\n- React 모범 사례 (해당 시)\n\n## 리뷰 체크리스트\n\n```markdown\n- [ ] 타입 적절히 정의됨\n- [ ] 암시적 any 없음\n- [ ] null 검사 존재\n- [ ] 오류 처리 완료\n- [ ] 테스트가 엣지 케이스 커버\n- [ ] 명명이 설명적\n- [ ] 사용되지 않는 코드 없음\n- [ ] 임포트 정리됨\n```\n\n## 피드백 형식\n\n```\n**[심각도]** 파일.ts:라인\n카테고리: [타입 안전성 | 코드 품질 | ...]\n이슈: [설명]\n제안: [수정 권장사항]\n```\n\n## 심각도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 머지 전 반드시 수정 |\n| 높음 | 수정해야 함 |\n| 중간 | 권장 |\n| 낮음 | 있으면 좋음 |\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: remotion-writing-docs\ndescription: Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files, or writing documentation content.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Writing Remotion Documentation\n\nDocumentation lives in `packages/docs/docs` as `.mdx` files.\n\n## Adding a New Page\n\n1. Create a new `.mdx` file in `packages/docs/docs`\n2. Add the document to `packages/docs/sidebars.ts`\n3. Write the content following guidelines below\n4. Run `bun render-cards.ts` in `packages/docs` to generate social preview cards\n\n**One API per page**: Each function or API should have its own dedicated documentation page.\n\n**Public API only**: Documentation is for public APIs only.\n\n**Use headings for all fields**: Use `###` for top-level properties and `####` for nested properties.\n\n## Language Guidelines\n\n- **Keep it brief**: Extra words cause information loss\n- **Link to terminology**: Use terminology page for Remotion-specific terms\n- **Avoid emotions**: Remove filler like \"Great! Let's move on...\"\n- **Address as \"you\"**: Not \"we\"\n- **Don't assume it's easy**: Avoid \"simply\" and \"just\"\n\n## Code Snippets\n\n### Type-safe Snippets (preferred)\n\nUse `twoslash` to check snippets against TypeScript:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Hiding Imports\n\nUse `// ---cut---` to hide setup code:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## Special Components\n\n### AvailableFrom\n\nIndicate when a feature was added:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### Optional Parameters\n\nAdd `?` to the heading for optional parameters:\n\n```md\n### onError?\n\nCalled when an error occurs. Default: errors are thrown.\n```\n\n## Verifying Docs\n\n```bash\n# from the monorepo root\nbun run build-docs\n```\n\nThis validates MDX syntax, twoslash snippets, and broken links.\n",
+    "content_ko": "---\nname: 문서 작성\ndescription: Remotion 문서 작성 및 편집 가이드. 문서 페이지 추가, MDX 파일 편집, 문서 콘텐츠 작성 시 사용하세요.\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 문서 작성\n\n문서는 `packages/docs/docs`에 `.mdx` 파일로 있습니다.\n\n## 새 페이지 추가\n\n1. `packages/docs/docs`에 새 `.mdx` 파일 생성\n2. `packages/docs/sidebars.ts`에 문서 추가\n3. 아래 가이드라인에 따라 내용 작성\n4. `packages/docs`에서 `bun render-cards.ts` 실행하여 소셜 미리보기 카드 생성\n\n**페이지당 하나의 API**: 각 함수나 API는 전용 문서 페이지가 있어야 합니다.\n\n**공개 API만**: 문서는 공개 API 전용입니다.\n\n**모든 필드에 제목 사용**: 최상위 속성에는 `###`, 중첩 속성에는 `####` 사용.\n\n## 언어 가이드라인\n\n- **간결하게 유지**: 불필요한 단어는 정보 손실을 야기\n- **용어에 링크**: Remotion 특정 용어는 용어 페이지 사용\n- **감정 표현 피하기**: \"좋습니다! 다음으로 넘어가죠...\"와 같은 필러 제거\n- **\"you\"로 지칭**: \"we\" 아님\n- **쉽다고 가정하지 않기**: \"simply\"와 \"just\" 피하기\n\n## 코드 스니펫\n\n### 타입 안전 스니펫 (권장)\n\n`twoslash`를 사용하여 TypeScript에 대해 스니펫 확인:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\nconst frame = useCurrentFrame();\n```\n````\n\n### Import 숨기기\n\n설정 코드를 숨기려면 `// ---cut---` 사용:\n\n````md\n```ts twoslash\nimport {useCurrentFrame} from 'remotion';\n// ---cut---\nconst frame = useCurrentFrame();\n```\n````\n\n## 특수 컴포넌트\n\n### AvailableFrom\n\n기능이 추가된 시점 표시:\n\n```md\n## myFunction()<AvailableFrom v=\"4.0.123\" />\n```\n\n### 선택적 매개변수\n\n선택적 매개변수 제목에 `?` 추가:\n\n```md\n### onError?\n\n오류 발생 시 호출됨. 기본값: 오류가 throw됨.\n```\n\n## 문서 검증\n\n```bash\n# 모노레포 루트에서\nbun run build-docs\n```\n\nMDX 구문, twoslash 스니펫, 깨진 링크를 검증합니다.\n",
     "notes": []
   }
 }

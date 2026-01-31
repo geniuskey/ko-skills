@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 44,
-    "slug": "metabase-typescript-write",
-    "title": "metabase-typescript-write",
-    "title_ko": "TypeScript 코드 작성",
-    "description": "Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.",
-    "description_ko": "Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "remotion-web-renderer-test",
+    "title": "remotion-web-renderer-test",
+    "title_ko": "웹 렌더러 테스트",
+    "description": "Add a test case to the Remotion web renderer using visual snapshot testing",
+    "description_ko": "비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가",
+    "source_url": "https://github.com/remotion-dev/remotion",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "author": "Remotion",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 22000,
     "tags": [
-      "작성",
-      "TypeScript"
+      "테스트",
+      "비디오"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: metabase-typescript-write\ndescription: \"Write TypeScript/JavaScript code following Metabase coding standards and best practices. Use when developing or refactoring TS/JS code.\"\n---\n\n# Metabase TypeScript Development\n\nWrite TypeScript/JavaScript following Metabase conventions.\n\n## Development Workflow\n\n1. Understand requirements\n2. Review existing patterns in codebase\n3. Write type definitions first\n4. Implement with proper error handling\n5. Add tests\n6. Document public APIs\n\n## TypeScript Best Practices\n\n### Type Definitions\n```typescript\n// Prefer interfaces for object shapes\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// Use type for unions and complex types\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### Avoid `any`\n```typescript\n// Bad\nfunction process(data: any) { ... }\n\n// Good\nfunction process<T>(data: T) { ... }\n```\n\n### Null Safety\n```typescript\n// Use optional chaining\nconst name = user?.profile?.name;\n\n// Use nullish coalescing\nconst value = input ?? defaultValue;\n```\n\n## Code Organization\n\n| Element | Location |\n|---------|----------|\n| Types | `types/` directory |\n| Components | `components/` by feature |\n| Utilities | `lib/` or `utils/` |\n| API calls | `services/` |\n\n## Testing\n\n- Write tests alongside implementation\n- Cover edge cases\n- Mock external dependencies\n- Use descriptive test names\n",
-    "content_ko": "---\nname: TypeScript 코드 작성\ndescription: \"Metabase 코딩 표준과 모범 사례를 따르는 TypeScript/JavaScript 코드 작성입니다. TS/JS 코드 개발 또는 리팩토링 시 사용합니다.\"\n---\n\n# Metabase TypeScript 개발\n\nMetabase 규칙을 따르는 TypeScript/JavaScript 작성입니다.\n\n## 개발 워크플로우\n\n1. 요구사항 이해\n2. 코드베이스의 기존 패턴 검토\n3. 타입 정의 먼저 작성\n4. 적절한 오류 처리로 구현\n5. 테스트 추가\n6. Public API 문서화\n\n## TypeScript 모범 사례\n\n### 타입 정의\n```typescript\n// 객체 모양에는 인터페이스 선호\ninterface User {\n  id: string;\n  name: string;\n  email: string;\n}\n\n// 유니온과 복잡한 타입에는 type 사용\ntype Status = 'pending' | 'active' | 'inactive';\n```\n\n### `any` 피하기\n```typescript\n// 나쁨\nfunction process(data: any) { ... }\n\n// 좋음\nfunction process<T>(data: T) { ... }\n```\n\n### Null 안전성\n```typescript\n// 옵셔널 체이닝 사용\nconst name = user?.profile?.name;\n\n// null 병합 연산자 사용\nconst value = input ?? defaultValue;\n```\n\n## 코드 구성\n\n| 요소 | 위치 |\n|------|------|\n| 타입 | `types/` 디렉토리 |\n| 컴포넌트 | 기능별 `components/` |\n| 유틸리티 | `lib/` 또는 `utils/` |\n| API 호출 | `services/` |\n\n## 테스팅\n\n- 구현과 함께 테스트 작성\n- 엣지 케이스 커버\n- 외부 의존성 모킹\n- 설명적인 테스트 이름 사용\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: remotion-web-renderer-test\ndescription: Add a test case to the Remotion web renderer using visual snapshot testing\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Web Renderer Test\n\nThe web renderer is in `packages/web-renderer` and the test suite is in `packages/web-renderer/src/test`.\n\nIt uses visual snapshot testing using vitest. A test file can be executed using:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## Example Fixture\n\nEach test is powered by a fixture in `packages/web-renderer/src/test/fixtures`.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## Corresponding Test\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## Adding a New Test\n\n1. Add a new fixture in `packages/web-renderer/src/test/fixtures`\n2. **Important**: Add the fixture to `packages/web-renderer/src/test/Root.tsx` to add a way to preview it\n3. Add a new test in `packages/web-renderer/src/test`\n4. Run `bunx vitest src/test/video.test.tsx` to execute the test\n",
+    "content_ko": "---\nname: 웹 렌더러 테스트\ndescription: 비주얼 스냅샷 테스팅을 사용하여 Remotion 웹 렌더러에 테스트 케이스 추가\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion 웹 렌더러 테스트\n\n웹 렌더러는 `packages/web-renderer`에 있고 테스트 스위트는 `packages/web-renderer/src/test`에 있습니다.\n\nvitest를 사용한 비주얼 스냅샷 테스팅을 사용합니다. 테스트 파일은 다음으로 실행:\n\n```bash\nbunx vitest src/test/video.test.tsx\n```\n\n## 예시 픽스처\n\n각 테스트는 `packages/web-renderer/src/test/fixtures`의 픽스처로 구동됩니다.\n\n```tsx\nimport {AbsoluteFill} from 'remotion';\n\nconst Component: React.FC = () => {\n  return (\n    <AbsoluteFill\n      style={{\n        justifyContent: 'center',\n        alignItems: 'center',\n      }}\n    >\n      <div\n        style={{\n          backgroundColor: 'red',\n          width: 100,\n          height: 100,\n          borderRadius: 20,\n        }}\n      />\n    </AbsoluteFill>\n  );\n};\n\nexport const backgroundColor = {\n  component: Component,\n  id: 'background-color',\n  width: 200,\n  height: 200,\n  fps: 25,\n  durationInFrames: 1,\n} as const;\n```\n\n## 해당 테스트\n\n```tsx\nimport {test} from 'vitest';\nimport {renderStillOnWeb} from '../render-still-on-web';\nimport {backgroundColor} from './fixtures/background-color';\nimport {testImage} from './utils';\n\ntest('should render background-color', async () => {\n  const blob = await renderStillOnWeb({\n    licenseKey: 'free-license',\n    composition: backgroundColor,\n    frame: 0,\n    inputProps: {},\n    imageFormat: 'png',\n  });\n\n  await testImage({blob, testId: 'background-color'});\n});\n```\n\n## 새 테스트 추가\n\n1. `packages/web-renderer/src/test/fixtures`에 새 픽스처 추가\n2. **중요**: 미리보기 방법을 추가하려면 `packages/web-renderer/src/test/Root.tsx`에 픽스처 추가\n3. `packages/web-renderer/src/test`에 새 테스트 추가\n4. `bunx vitest src/test/video.test.tsx`로 테스트 실행\n",
     "notes": []
   }
 }

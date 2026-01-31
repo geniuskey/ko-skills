@@ -38,14 +38,18 @@
     },
     {
       "name": "스킬",
-      "count": 4
+      "count": 5
     },
     {
-      "name": "Web",
+      "name": "검색",
       "count": 4
     },
     {
       "name": "데이터베이스",
+      "count": 4
+    },
+    {
+      "name": "Web",
       "count": 4
     },
     {
@@ -61,15 +65,11 @@
       "count": 3
     },
     {
-      "name": "검색",
+      "name": "생성",
       "count": 3
     },
     {
       "name": "자동화",
-      "count": 3
-    },
-    {
-      "name": "생성",
       "count": 3
     },
     {
@@ -78,10 +78,6 @@
     },
     {
       "name": "학습",
-      "count": 2
-    },
-    {
-      "name": "AI",
       "count": 2
     },
     {
@@ -113,11 +109,15 @@
       "count": 2
     },
     {
-      "name": "클라우드",
+      "name": "CLI",
       "count": 2
     },
     {
       "name": "Python",
+      "count": 2
+    },
+    {
+      "name": "클라우드",
       "count": 2
     },
     {
@@ -126,6 +126,10 @@
     },
     {
       "name": "에이전트",
+      "count": 2
+    },
+    {
+      "name": "AI",
       "count": 2
     },
     {
@@ -166,62 +170,6 @@
     },
     {
       "name": "SEO",
-      "count": 1
-    },
-    {
-      "name": "커뮤니케이션",
-      "count": 1
-    },
-    {
-      "name": "협업",
-      "count": 1
-    },
-    {
-      "name": "브랜딩",
-      "count": 1
-    },
-    {
-      "name": "아트",
-      "count": 1
-    },
-    {
-      "name": "알고리즘",
-      "count": 1
-    },
-    {
-      "name": "빌더",
-      "count": 1
-    },
-    {
-      "name": "Canvas",
-      "count": 1
-    },
-    {
-      "name": "테마",
-      "count": 1
-    },
-    {
-      "name": "Excel",
-      "count": 1
-    },
-    {
-      "name": "MCP",
-      "count": 1
-    },
-    {
-      "name": "PDF",
-      "count": 1
-    },
-    {
-      "name": "PowerPoint",
-      "count": 1
-    },
-    {
-      "name": "Slack",
-      "count": 1
-    },
-    {
-      "name": "Word",
       "count": 1
     },
     {
@@ -273,30 +221,6 @@
       "count": 1
     },
     {
-      "name": "Microsoft",
-      "count": 1
-    },
-    {
-      "name": "레퍼런스",
-      "count": 1
-    },
-    {
-      "name": "NuGet",
-      "count": 1
-    },
-    {
-      "name": "Snowflake",
-      "count": 1
-    },
-    {
-      "name": "확장",
-      "count": 1
-    },
-    {
-      "name": "CLI",
-      "count": 1
-    },
-    {
       "name": "UI",
       "count": 1
     },
@@ -333,11 +257,43 @@
       "count": 1
     },
     {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "확장",
+      "count": 1
+    },
+    {
       "name": "실행",
       "count": 1
     },
     {
+      "name": "커뮤니케이션",
+      "count": 1
+    },
+    {
+      "name": "협업",
+      "count": 1
+    },
+    {
       "name": "병렬처리",
+      "count": 1
+    },
+    {
+      "name": "브랜딩",
       "count": 1
     },
     {
@@ -353,6 +309,14 @@
       "count": 1
     },
     {
+      "name": "아트",
+      "count": 1
+    },
+    {
+      "name": "알고리즘",
+      "count": 1
+    },
+    {
       "name": "검증",
       "count": 1
     },
@@ -361,11 +325,23 @@
       "count": 1
     },
     {
+      "name": "빌더",
+      "count": 1
+    },
+    {
       "name": "디버깅",
       "count": 1
     },
     {
+      "name": "Canvas",
+      "count": 1
+    },
+    {
       "name": "피드백",
+      "count": 1
+    },
+    {
+      "name": "테마",
       "count": 1
     },
     {
@@ -377,7 +353,19 @@
       "count": 1
     },
     {
+      "name": "Excel",
+      "count": 1
+    },
+    {
       "name": "Worktree",
+      "count": 1
+    },
+    {
+      "name": "MCP",
+      "count": 1
+    },
+    {
+      "name": "PDF",
       "count": 1
     },
     {
@@ -386,6 +374,18 @@
     },
     {
       "name": "Supabase",
+      "count": 1
+    },
+    {
+      "name": "PowerPoint",
+      "count": 1
+    },
+    {
+      "name": "Slack",
+      "count": 1
+    },
+    {
+      "name": "Word",
       "count": 1
     }
   ]

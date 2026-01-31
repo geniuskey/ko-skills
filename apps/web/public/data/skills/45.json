@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 45,
-    "slug": "tldraw-write-unit-tests",
-    "title": "tldraw-write-unit-tests",
-    "title_ko": "단위 테스트 작성",
-    "description": "Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.",
-    "description_ko": "Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.",
-    "source_url": "https://github.com/tldraw/tldraw",
-    "repo_url": "https://github.com/tldraw/tldraw",
-    "author": "tldraw",
+    "slug": "remotion-make-pr",
+    "title": "remotion-make-pr",
+    "title_ko": "PR 생성",
+    "description": "Open a pull request for the current feature in Remotion project",
+    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
+    "source_url": "https://github.com/remotion-dev/remotion",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "author": "Remotion",
     "license": "MIT",
-    "stars": 40000,
+    "stars": 22000,
     "tags": [
-      "테스트",
-      "단위테스트"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: tldraw-write-unit-tests\ndescription: \"Write unit and integration tests for tldraw SDK using Vitest. Covers TestEditor usage, assertion patterns, and workspace organization.\"\n---\n\n# tldraw Unit Testing with Vitest\n\nWrite unit and integration tests for tldraw SDK.\n\n## Test Organization\n\n- Unit tests: alongside source with `.test.ts`\n- Integration tests: `src/test/` directories\n\n## Workspace Selection\n\n| Workspace | Use For |\n|-----------|---------|\n| `packages/editor` | Core functionality, geometry, managers |\n| `packages/tldraw` | Tests requiring default shapes/tools |\n\n## TestEditor Usage\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## Common Methods\n\n### Pointer Simulation\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### Keyboard Events\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### State Assertions\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## Assertion Patterns\n\n```typescript\n// Partial matching\nexpect(shape).toMatchObject({ x: 100 })\n\n// Floating-point comparison\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## Mocking\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... test\nspy.mockRestore()\n```\n\n## Execution\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
-    "content_ko": "---\nname: 단위 테스트 작성\ndescription: \"Vitest를 사용한 tldraw SDK 유닛 및 통합 테스트 작성입니다. TestEditor 사용법, 어설션 패턴, 워크스페이스 구성을 다룹니다.\"\n---\n\n# tldraw 유닛 테스팅 (Vitest)\n\ntldraw SDK용 유닛 및 통합 테스트 작성입니다.\n\n## 테스트 구성\n\n- 유닛 테스트: 소스 옆에 `.test.ts`\n- 통합 테스트: `src/test/` 디렉토리\n\n## 워크스페이스 선택\n\n| 워크스페이스 | 용도 |\n|-------------|------|\n| `packages/editor` | 코어 기능, 지오메트리, 매니저 |\n| `packages/tldraw` | 기본 셰이프/도구가 필요한 테스트 |\n\n## TestEditor 사용법\n\n```typescript\nimport { TestEditor } from '../TestEditor'\n\ndescribe('Feature', () => {\n  let editor: TestEditor\n\n  beforeEach(() => {\n    editor = new TestEditor()\n  })\n\n  afterEach(() => {\n    editor.dispose()\n  })\n\n  it('creates shapes', () => {\n    editor.createShapes([{ type: 'geo' }])\n    expect(editor.currentPageShapes.length).toBe(1)\n  })\n})\n```\n\n## 일반 메서드\n\n### 포인터 시뮬레이션\n```typescript\neditor.pointerDown(100, 100)\neditor.pointerMove(200, 200)\neditor.pointerUp()\n```\n\n### 키보드 이벤트\n```typescript\neditor.keyDown('Shift')\neditor.keyUp('Shift')\n```\n\n### 상태 어설션\n```typescript\neditor.expectToBeIn('select.idle')\n```\n\n## 어설션 패턴\n\n```typescript\n// 부분 매칭\nexpect(shape).toMatchObject({ x: 100 })\n\n// 부동소수점 비교\nexpect(value).toCloselyMatchObject({ x: 100.001 }, 0.01)\n```\n\n## 모킹\n\n```typescript\nconst spy = vi.spyOn(editor, 'method')\n// ... 테스트\nspy.mockRestore()\n```\n\n## 실행\n\n```bash\ncd packages/tldraw && yarn test run\nyarn test -- --grep \"pattern\"\n```\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
+    "content_ko": "---\nname: PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
     "notes": []
   }
 }

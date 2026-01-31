@@ -43,12 +43,6 @@
       "total_stars": 65000
     },
     {
-      "repo_url": "https://github.com/anthropics/skills",
-      "repo_name": "anthropics/skills",
-      "skill_count": 15,
-      "total_stars": 51945
-    },
-    {
       "repo_url": "https://github.com/TryGhost/Ghost",
       "repo_name": "TryGhost/Ghost",
       "skill_count": 1,
@@ -109,12 +103,6 @@
       "total_stars": 22000
     },
     {
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "repo_name": "github/awesome-copilot",
-      "skill_count": 13,
-      "total_stars": 18816
-    },
-    {
       "repo_url": "https://github.com/teambit/bit",
       "repo_name": "teambit/bit",
       "skill_count": 1,
@@ -133,6 +121,12 @@
       "total_stars": 5000
     },
     {
+      "repo_url": "https://github.com/vercel-labs/skills",
+      "repo_name": "vercel-labs/skills",
+      "skill_count": 1,
+      "total_stars": 3700
+    },
+    {
       "repo_url": "https://github.com/agno-agi/agno",
       "repo_name": "agno-agi/agno",
       "skill_count": 2,
@@ -145,6 +139,12 @@
       "total_stars": 3000
     },
     {
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "repo_name": "github/awesome-copilot",
+      "skill_count": 13,
+      "total_stars": 2000
+    },
+    {
       "repo_url": "https://github.com/upstash/context7",
       "repo_name": "upstash/context7",
       "skill_count": 1,
@@ -154,6 +154,12 @@
       "repo_url": "https://github.com/obra/superpowers",
       "repo_name": "obra/superpowers",
       "skill_count": 11,
+      "total_stars": 500
+    },
+    {
+      "repo_url": "https://github.com/anthropics/skills",
+      "repo_name": "anthropics/skills",
+      "skill_count": 15,
       "total_stars": 500
     },
     {

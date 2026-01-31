@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 64,
-    "slug": "azure-resource-visualizer",
-    "title": "azure-resource-visualizer",
-    "title_ko": "Azure 리소스 시각화",
-    "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
-    "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
+    "slug": "microsoft-docs",
+    "title": "microsoft-docs",
+    "title_ko": "Microsoft 문서",
+    "description": "Query official Microsoft documentation to understand concepts, find tutorials, and learn how services work. Use for Azure, .NET, Microsoft 365, Windows, Power Platform, and all Microsoft technologies. Get accurate, current information from learn.microsoft.com and other official Microsoft websites—architecture overviews, quickstarts, configuration guides, limits, and best practices.",
+    "description_ko": "공식 Microsoft 문서를 쿼리하여 개념을 이해하고, 튜토리얼을 찾고, 서비스 작동 방식을 배웁니다. Azure, .NET, Microsoft 365, Windows, Power Platform 및 모든 Microsoft 기술에 사용합니다. learn.microsoft.com 및 기타 공식 Microsoft 웹사이트에서 정확하고 최신 정보를 얻습니다—아키텍처 개요, 빠른 시작, 구성 가이드, 제한 및 모범 사례.",
     "source_url": "https://github.com/github/awesome-copilot",
     "repo_url": "https://github.com/github/awesome-copilot",
     "author": "GitHub",
     "license": "MIT",
-    "stars": 18816,
+    "stars": 2000,
     "tags": [
-      "Azure",
-      "클라우드"
+      "문서",
+      "Microsoft"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: azure-resource-visualizer\ndescription: \"Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources\"\n---\n\n# Azure Resource Visualizer\n\nThis skill examines Azure resource groups and generates detailed Mermaid architecture diagrams showing the relationships between individual resources.\n\n## When to use this skill\n\nUse this skill when you need to understand and document Azure infrastructure through visual diagrams.\n\n## Core Process\n\nThe workflow follows four main steps:\n\n1. **Resource Group Selection** - Discover and list available groups, awaiting user confirmation before proceeding\n2. **Resource Analysis** - Query all resources and map their configurations, dependencies, and connections\n3. **Diagram Construction** - Create Mermaid diagrams organized by logical layers (Network, Compute, Data, Security)\n4. **Documentation** - Generate markdown files with embedded diagrams and detailed relationship explanations\n\n## Key Requirements\n\n- Analyze ALL resources without omission\n- Include configuration details in node labels (SKUs, tiers, runtimes)\n- Group logically using subgraphs\n- Label connections with descriptive context\n- Never modify or delete resources (read-only operations only)\n\n## Output Standards\n\nDiagrams use Mermaid syntax with top-to-bottom or left-to-right layouts. Documentation follows a structured format including:\n- Resource inventories\n- Architecture diagrams\n- Relationship details\n- Architectural notes\n\nThe skill is designed to help users understand complex Azure deployments through comprehensive visualization and professional documentation.\n",
-    "content_ko": "---\nname: Azure 리소스 시각화\ndescription: \"Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다\"\n---\n\n# Azure 리소스 시각화 도구\n\n이 스킬은 Azure 리소스 그룹을 검사하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다.\n\n## 이 스킬을 사용할 때\n\n시각적 다이어그램을 통해 Azure 인프라를 이해하고 문서화해야 할 때 이 스킬을 사용합니다.\n\n## 핵심 프로세스\n\n워크플로우는 네 가지 주요 단계를 따릅니다:\n\n1. **리소스 그룹 선택** - 사용 가능한 그룹을 검색하고 나열한 후, 진행하기 전에 사용자 확인을 기다립니다\n2. **리소스 분석** - 모든 리소스를 쿼리하고 구성, 종속성, 연결을 매핑합니다\n3. **다이어그램 구성** - 논리적 계층(네트워크, 컴퓨팅, 데이터, 보안)으로 구성된 Mermaid 다이어그램을 생성합니다\n4. **문서화** - 내장된 다이어그램과 상세한 관계 설명이 포함된 마크다운 파일을 생성합니다\n\n## 주요 요구 사항\n\n- 누락 없이 모든 리소스 분석\n- 노드 레이블에 구성 세부 정보 포함 (SKU, 티어, 런타임)\n- 서브그래프를 사용하여 논리적으로 그룹화\n- 설명적인 컨텍스트로 연결에 레이블 지정\n- 리소스를 수정하거나 삭제하지 않음 (읽기 전용 작업만)\n\n## 출력 표준\n\n다이어그램은 위에서 아래로 또는 왼쪽에서 오른쪽으로 레이아웃의 Mermaid 구문을 사용합니다. 문서화는 다음을 포함하는 구조화된 형식을 따릅니다:\n- 리소스 인벤토리\n- 아키텍처 다이어그램\n- 관계 세부 정보\n- 아키텍처 노트\n\n이 스킬은 포괄적인 시각화와 전문적인 문서화를 통해 사용자가 복잡한 Azure 배포를 이해하도록 설계되었습니다.\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: microsoft-docs\ndescription: \"Query official Microsoft documentation to understand concepts, find tutorials, and learn how services work. Use for Azure, .NET, Microsoft 365, Windows, Power Platform, and all Microsoft technologies. Get accurate, current information from learn.microsoft.com and other official Microsoft websites—architecture overviews, quickstarts, configuration guides, limits, and best practices.\"\ncompatibility: Requires Microsoft Learn MCP Server (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft Docs\n\n## Tools\n\n| Tool | Use For |\n|------|---------|\n| `microsoft_docs_search` | Find documentation—concepts, guides, tutorials, configuration |\n| `microsoft_docs_fetch` | Get full page content (when search excerpts aren't enough) |\n\n## When to Use\n\n- **Understanding concepts** — \"How does Cosmos DB partitioning work?\"\n- **Learning a service** — \"Azure Functions overview\", \"Container Apps architecture\"\n- **Finding tutorials** — \"quickstart\", \"getting started\", \"step-by-step\"\n- **Configuration options** — \"App Service configuration settings\"\n- **Limits & quotas** — \"Azure OpenAI rate limits\", \"Service Bus quotas\"\n- **Best practices** — \"Azure security best practices\"\n\n## Query Effectiveness\n\nGood queries are specific:\n\n```\n# ❌ Too broad\n\"Azure Functions\"\n\n# ✅ Specific\n\"Azure Functions Python v2 programming model\"\n\"Cosmos DB partition key design best practices\"\n\"Container Apps scaling rules KEDA\"\n```\n\nInclude context:\n- **Version** when relevant (`.NET 8`, `EF Core 8`)\n- **Task intent** (`quickstart`, `tutorial`, `overview`, `limits`)\n- **Platform** for multi-platform docs (`Linux`, `Windows`)\n\n## When to Fetch Full Page\n\nFetch after search when:\n- **Tutorials** — need complete step-by-step instructions\n- **Configuration guides** — need all options listed\n- **Deep dives** — user wants comprehensive coverage\n- **Search excerpt is cut off** — full context needed\n\n## Why Use This\n\n- **Accuracy** — live docs, not training data that may be outdated\n- **Completeness** — tutorials have all steps, not fragments\n- **Authority** — official Microsoft documentation\n",
+    "content_ko": "---\nname: Microsoft 문서\ndescription: \"공식 Microsoft 문서를 쿼리하여 개념을 이해하고, 튜토리얼을 찾고, 서비스 작동 방식을 배웁니다. Azure, .NET, Microsoft 365, Windows, Power Platform 및 모든 Microsoft 기술에 사용합니다. learn.microsoft.com 및 기타 공식 Microsoft 웹사이트에서 정확하고 최신 정보를 얻습니다—아키텍처 개요, 빠른 시작, 구성 가이드, 제한 및 모범 사례.\"\ncompatibility: Microsoft Learn MCP Server 필요 (https://learn.microsoft.com/api/mcp)\n---\n\n# Microsoft 문서\n\n## 도구\n\n| 도구 | 용도 |\n|------|---------|\n| `microsoft_docs_search` | 문서 찾기—개념, 가이드, 튜토리얼, 구성 |\n| `microsoft_docs_fetch` | 전체 페이지 콘텐츠 가져오기 (검색 발췌가 충분하지 않을 때) |\n\n## 사용 시기\n\n- **개념 이해** — \"Cosmos DB 파티셔닝은 어떻게 작동하나요?\"\n- **서비스 학습** — \"Azure Functions 개요\", \"Container Apps 아키텍처\"\n- **튜토리얼 찾기** — \"빠른 시작\", \"시작하기\", \"단계별\"\n- **구성 옵션** — \"App Service 구성 설정\"\n- **제한 및 할당량** — \"Azure OpenAI 속도 제한\", \"Service Bus 할당량\"\n- **모범 사례** — \"Azure 보안 모범 사례\"\n\n## 쿼리 효과\n\n좋은 쿼리는 구체적입니다:\n\n```\n# ❌ 너무 광범위\n\"Azure Functions\"\n\n# ✅ 구체적\n\"Azure Functions Python v2 프로그래밍 모델\"\n\"Cosmos DB 파티션 키 설계 모범 사례\"\n\"Container Apps 스케일링 규칙 KEDA\"\n```\n\n컨텍스트 포함:\n- 관련된 경우 **버전** (`.NET 8`, `EF Core 8`)\n- **작업 의도** (`빠른 시작`, `튜토리얼`, `개요`, `제한`)\n- 다중 플랫폼 문서의 경우 **플랫폼** (`Linux`, `Windows`)\n\n## 전체 페이지를 가져올 때\n\n다음과 같은 경우 검색 후 가져오기:\n- **튜토리얼** — 완전한 단계별 지침 필요\n- **구성 가이드** — 모든 옵션 나열 필요\n- **심층 분석** — 사용자가 포괄적인 내용 원함\n- **검색 발췌가 잘림** — 전체 컨텍스트 필요\n\n## 이 스킬을 사용하는 이유\n\n- **정확성** — 오래될 수 있는 학습 데이터가 아닌 실시간 문서\n- **완전성** — 튜토리얼에 조각이 아닌 모든 단계 포함\n- **권위** — 공식 Microsoft 문서\n",
     "notes": []
   }
 }

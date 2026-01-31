@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 48,
-    "slug": "tldraw-write-issue",
-    "title": "tldraw-write-issue",
-    "title_ko": "이슈 작성",
-    "description": "Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.",
-    "description_ko": "tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.",
-    "source_url": "https://github.com/tldraw/tldraw",
-    "repo_url": "https://github.com/tldraw/tldraw",
-    "author": "tldraw",
+    "slug": "resume-matcher-navigator",
+    "title": "resume-matcher-navigator",
+    "title_ko": "코드베이스 탐색",
+    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
+    "description_ko": "Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 40000,
+    "stars": 6000,
     "tags": [
-      "Git",
-      "Issue"
+      "탐색",
+      "구조"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: tldraw-write-issue\ndescription: \"Create and manage GitHub issues for tldraw repository. Covers title guidelines, issue types, labels, and triage process.\"\n---\n\n# tldraw GitHub Issue Management\n\nStandards for managing GitHub issues in tldraw repository.\n\n## Title Guidelines\n\n- Sentence case (no ALL CAPS)\n- No type prefixes like \"Bug:\" or \"[Feature]\"\n- Enhancement: imperative mood (\"Add padding option\")\n- Bug: describe symptoms\n- Specific and understandable without reading body\n\n## Issue Types\n\n| Type | Description |\n|------|-------------|\n| Bug | Non-functional behavior |\n| Feature | New capabilities |\n| Example | SDK demonstrations |\n| Task | Internal work |\n\n## Label Usage\n\nKeep minimal (1-2 per issue).\n\nCommon labels:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## Issue Body Structure\n\n### Bug Reports\n- Reproduction steps\n- Environment details\n- Expected vs actual behavior\n\n### Feature Requests\n- Problem statement\n- Proposed solution\n- Alternatives considered\n\n### Example Requests\n- API patterns to demonstrate\n- Use case description\n\n## Triage Process\n\n1. Verify new issues\n2. Apply appropriate type\n3. Clean up titles\n4. Review stale issues\n5. Apply \"keep\" labels for retention\n\n## Restrictions\n\n- No type prefixes in titles\n- Don't apply automation labels manually\n- No \"Generated with Claude Code\" in unrelated PRs\n",
-    "content_ko": "---\nname: 이슈 작성\ndescription: \"tldraw 저장소용 GitHub 이슈 생성 및 관리 가이드입니다. 제목 가이드라인, 이슈 유형, 라벨, 트리아지 프로세스를 다룹니다.\"\n---\n\n# tldraw GitHub 이슈 관리\n\ntldraw 저장소에서 GitHub 이슈 관리 표준입니다.\n\n## 제목 가이드라인\n\n- 문장 대문자 (모두 대문자 금지)\n- \"Bug:\" 또는 \"[Feature]\" 같은 유형 접두사 금지\n- 개선: 명령형 (\"Add padding option\")\n- 버그: 증상 설명\n- 본문 없이도 이해할 수 있게 구체적으로\n\n## 이슈 유형\n\n| 유형 | 설명 |\n|------|------|\n| Bug | 비정상 동작 |\n| Feature | 새 기능 |\n| Example | SDK 시연 |\n| Task | 내부 작업 |\n\n## 라벨 사용\n\n최소화 유지 (이슈당 1-2개).\n\n일반 라벨:\n- `good first issue`\n- `More Info Needed`\n- `sdk`\n- `dotcom`\n- `a11y`\n- `performance`\n- `api`\n\n## 이슈 본문 구조\n\n### 버그 리포트\n- 재현 단계\n- 환경 상세\n- 예상 vs 실제 동작\n\n### 기능 요청\n- 문제 진술\n- 제안 솔루션\n- 고려한 대안\n\n### 예제 요청\n- 시연할 API 패턴\n- 사용 사례 설명\n\n## 트리아지 프로세스\n\n1. 새 이슈 검증\n2. 적절한 유형 적용\n3. 제목 정리\n4. 오래된 이슈 검토\n5. 유지 필요 시 \"keep\" 라벨 적용\n\n## 제한사항\n\n- 제목에 유형 접두사 금지\n- 자동화 라벨 수동 적용 금지\n- 관련 없는 PR에 \"Generated with Claude Code\" 금지\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
+    "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
     "notes": []
   }
 }

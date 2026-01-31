@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 78,
-    "slug": "resume-matcher-nextjs-performance",
-    "title": "resume-matcher-nextjs-performance",
-    "title_ko": "Next.js 성능",
-    "description": "Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.",
-    "description_ko": "Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "superpowers-brainstorming",
+    "title": "superpowers-brainstorming",
+    "title_ko": "브레인스토밍",
+    "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+    "description_ko": "모든 창작 작업 전에 반드시 사용 - 기능 생성, 컴포넌트 구축, 기능 추가, 동작 수정. 구현 전에 사용자 의도, 요구사항, 디자인을 탐색합니다.",
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 500,
     "tags": [
-      "Next.js",
-      "성능"
+      "브레인스토밍",
+      "디자인"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: resume-matcher-nextjs-performance\ndescription: Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 Performance\n\n## Critical Rules (always apply)\n\n### Waterfalls\n- Use `Promise.all()` for independent fetches\n- Wrap slow data in `<Suspense>` boundaries\n- Defer `await` into branches where needed\n\n### Bundle Size\n- NO barrel imports: `import X from 'lucide-react'` ❌\n- YES direct imports: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- Use `next/dynamic` for heavy components (editors, charts, PDF viewers)\n- Defer analytics with `ssr: false`\n\n### Server Actions\n- ALWAYS check auth INSIDE the action, not just middleware\n- Verify resource ownership before mutations\n\n### Production Build\n- Users run `npm run build && npm run start`, NOT `npm run dev`\n- Docker must use standalone output, not dev mode\n\n## Quick Check Before PR\n\n```\n[ ] No sequential awaits for independent data\n[ ] Icons imported directly\n[ ] Heavy components use next/dynamic\n[ ] Server Actions have auth inside\n[ ] Suspense around slow fetches\n```\n\n## Common Patterns\n\n### Parallel Data Fetching\n```typescript\n// BAD - Sequential\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// GOOD - Parallel\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### Dynamic Imports\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
-    "content_ko": "---\nname: Next.js 성능\ndescription: Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 성능\n\n## 핵심 규칙 (항상 적용)\n\n### 워터폴\n- 독립적인 fetch에는 `Promise.all()` 사용\n- 느린 데이터는 `<Suspense>` 경계로 감싸기\n- 필요한 분기에서만 `await` 지연\n\n### 번들 크기\n- barrel import 금지: `import X from 'lucide-react'` ❌\n- 직접 import 사용: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- 무거운 컴포넌트(에디터, 차트, PDF 뷰어)에 `next/dynamic` 사용\n- `ssr: false`로 분석 도구 지연 로드\n\n### Server Actions\n- 미들웨어가 아닌 액션 내부에서 항상 인증 확인\n- 변경 전 리소스 소유권 확인\n\n### 프로덕션 빌드\n- 사용자는 `npm run build && npm run start` 실행, `npm run dev` 아님\n- Docker는 dev 모드가 아닌 standalone 출력 사용해야 함\n\n## PR 전 빠른 확인\n\n```\n[ ] 독립 데이터에 대한 순차적 await 없음\n[ ] 아이콘 직접 import\n[ ] 무거운 컴포넌트는 next/dynamic 사용\n[ ] Server Actions 내부에 인증 있음\n[ ] 느린 fetch 주변에 Suspense 있음\n```\n\n## 일반적인 패턴\n\n### 병렬 데이터 페칭\n```typescript\n// 나쁨 - 순차적\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// 좋음 - 병렬\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### 동적 Import\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: superpowers-brainstorming\ndescription: You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Brainstorming Ideas Into Designs\n\n## Overview\n\nHelp turn ideas into fully formed designs and specs through natural collaborative dialogue.\n\nStart by understanding the current project context, then ask questions one at a time to refine the idea. Once you understand what you're building, present the design in small sections (200-300 words), checking after each section whether it looks right so far.\n\n## The Process\n\n**Understanding the idea:**\n- Check out the current project state first (files, docs, recent commits)\n- Ask questions one at a time to refine the idea\n- Prefer multiple choice questions when possible, but open-ended is fine too\n- Only one question per message - if a topic needs more exploration, break it into multiple questions\n- Focus on understanding: purpose, constraints, success criteria\n\n**Exploring approaches:**\n- Propose 2-3 different approaches with trade-offs\n- Present options conversationally with your recommendation and reasoning\n- Lead with your recommended option and explain why\n\n**Presenting the design:**\n- Once you believe you understand what you're building, present the design\n- Break it into sections of 200-300 words\n- Ask after each section whether it looks right so far\n- Cover: architecture, components, data flow, error handling, testing\n- Be ready to go back and clarify if something doesn't make sense\n\n## After the Design\n\n**Documentation:**\n- Write the validated design to `docs/plans/YYYY-MM-DD-<topic>-design.md`\n- Commit the design document to git\n\n**Implementation (if continuing):**\n- Ask: \"Ready to set up for implementation?\"\n- Use git worktrees to create isolated workspace\n- Create detailed implementation plan\n\n## Key Principles\n\n- **One question at a time** - Don't overwhelm with multiple questions\n- **Multiple choice preferred** - Easier to answer than open-ended when possible\n- **YAGNI ruthlessly** - Remove unnecessary features from all designs\n- **Explore alternatives** - Always propose 2-3 approaches before settling\n- **Incremental validation** - Present design in sections, validate each\n- **Be flexible** - Go back and clarify when something doesn't make sense\n",
+    "content_ko": "---\nname: 브레인스토밍\ndescription: 모든 창작 작업 전에 반드시 사용 - 기능 생성, 컴포넌트 구축, 기능 추가, 동작 수정. 구현 전에 사용자 의도, 요구사항, 디자인을 탐색합니다.\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 아이디어를 디자인으로 브레인스토밍\n\n## 개요\n\n자연스러운 협업 대화를 통해 아이디어를 완전한 디자인과 스펙으로 전환하는 것을 도와줍니다.\n\n현재 프로젝트 컨텍스트를 이해하는 것으로 시작한 다음, 아이디어를 다듬기 위해 한 번에 하나씩 질문합니다. 무엇을 만들고 있는지 이해하면, 각 섹션 후에 지금까지 맞는지 확인하며 디자인을 작은 섹션(200-300 단어)으로 제시합니다.\n\n## 프로세스\n\n**아이디어 이해:**\n- 먼저 현재 프로젝트 상태 확인 (파일, 문서, 최근 커밋)\n- 아이디어를 다듬기 위해 한 번에 하나씩 질문\n- 가능하면 객관식 질문 선호, 개방형도 괜찮음\n- 메시지당 하나의 질문만 - 주제에 더 많은 탐색이 필요하면 여러 질문으로 나누기\n- 이해에 집중: 목적, 제약, 성공 기준\n\n**접근 방식 탐색:**\n- 트레이드오프와 함께 2-3가지 다른 접근 방식 제안\n- 추천 사항과 이유를 대화식으로 옵션 제시\n- 추천 옵션을 먼저 제시하고 이유 설명\n\n**디자인 제시:**\n- 무엇을 만들고 있는지 이해했다고 믿으면 디자인 제시\n- 200-300 단어 섹션으로 나누기\n- 각 섹션 후 지금까지 맞는지 확인\n- 다룰 내용: 아키텍처, 컴포넌트, 데이터 흐름, 오류 처리, 테스팅\n- 뭔가 이해가 안 되면 돌아가서 명확히 할 준비\n\n## 디자인 후\n\n**문서화:**\n- 검증된 디자인을 `docs/plans/YYYY-MM-DD-<topic>-design.md`에 작성\n- 디자인 문서를 git에 커밋\n\n**구현 (계속하는 경우):**\n- 질문: \"구현 준비가 되셨나요?\"\n- git worktree를 사용하여 격리된 작업 공간 생성\n- 상세한 구현 계획 작성\n\n## 핵심 원칙\n\n- **한 번에 하나의 질문** - 여러 질문으로 압도하지 않기\n- **객관식 선호** - 가능하면 개방형보다 답하기 쉬움\n- **YAGNI 철저히** - 모든 디자인에서 불필요한 기능 제거\n- **대안 탐색** - 결정 전에 항상 2-3가지 접근 방식 제안\n- **점진적 검증** - 디자인을 섹션으로 제시하고 각각 검증\n- **유연하게** - 뭔가 이해가 안 되면 돌아가서 명확히\n",
     "notes": []
   }
 }

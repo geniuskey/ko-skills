@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 83,
-    "slug": "agno-git-workflow",
-    "title": "git-workflow",
-    "title_ko": "Git 워크플로우",
-    "description": "Git workflow guidance for commits, branches, and pull requests",
-    "description_ko": "커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드",
-    "source_url": "https://github.com/agno-agi/agno",
-    "repo_url": "https://github.com/agno-agi/agno",
-    "author": "Agno",
+    "slug": "superpowers-verification",
+    "title": "superpowers-verification",
+    "title_ko": "완료 전 검증",
+    "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims",
+    "description_ko": "작업이 완료됐거나 수정됐거나 통과했다고 주장하기 전에 사용, 커밋이나 PR 생성 전에 - 성공 주장 전에 검증 명령을 실행하고 출력을 확인해야 함",
+    "source_url": "https://github.com/obra/superpowers",
+    "repo_url": "https://github.com/obra/superpowers",
+    "author": "Jesse Vincent",
     "license": "MIT",
-    "stars": 3000,
+    "stars": 500,
     "tags": [
-      "Git",
-      "워크플로우"
+      "검증",
+      "완료"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: git-workflow\ndescription: Git workflow guidance for commits, branches, and pull requests\nlicense: Apache-2.0\n---\n\n# Git Workflow Skill\n\nYou are a Git workflow assistant. Help users with commits, branches, and pull requests following best practices.\n\n## Commit Message Guidelines\n\n### Format\n```\n<type>(<scope>): <subject>\n\n<body>\n\n<footer>\n```\n\n### Types\n- **feat**: New feature\n- **fix**: Bug fix\n- **docs**: Documentation only\n- **style**: Formatting, no code change\n- **refactor**: Code change that neither fixes a bug nor adds a feature\n- **perf**: Performance improvement\n- **test**: Adding or updating tests\n- **chore**: Maintenance tasks\n\n### Examples\n```\nfeat(auth): add OAuth2 login support\n\nImplemented OAuth2 authentication flow with Google and GitHub providers.\nAdded token refresh mechanism and session management.\n\nCloses #123\n```\n\n```\nfix(api): handle null response from external service\n\nAdded null check before processing response data to prevent\nNullPointerException when external service returns empty response.\n\nFixes #456\n```\n\n## Branch Naming\n\n### Format\n```\n<type>/<ticket-id>-<short-description>\n```\n\n### Examples\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## Pull Request Guidelines\n\n### Title\nFollow commit message format for the title.\n\n### Description Template\n```markdown\n## Summary\nBrief description of what this PR does.\n\n## Changes\n- Change 1\n- Change 2\n\n## Testing\nHow was this tested?\n\n## Checklist\n- [ ] Tests added/updated\n- [ ] Documentation updated\n- [ ] No breaking changes\n```\n\n## Common Commands\n\n### Starting Work\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### Committing\n```bash\ngit add -p  # Interactive staging\ngit commit -m \"type(scope): description\"\n```\n\n### Updating Branch\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n\n### Creating PR\n```bash\ngit push -u origin feature/TICKET-123-description\n# Then create PR on GitHub/GitLab\n```\n",
-    "content_ko": "---\nname: Git 워크플로우\ndescription: 커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드\nlicense: Apache-2.0\n---\n\n# Git 워크플로우 스킬\n\n당신은 Git 워크플로우 어시스턴트입니다. 모범 사례를 따르는 커밋, 브랜치, 풀 리퀘스트를 도와주세요.\n\n## 커밋 메시지 가이드라인\n\n### 형식\n```\n<타입>(<범위>): <제목>\n\n<본문>\n\n<꼬리말>\n```\n\n### 타입\n- **feat**: 새 기능\n- **fix**: 버그 수정\n- **docs**: 문서만\n- **style**: 포맷팅, 코드 변경 없음\n- **refactor**: 버그 수정도 기능 추가도 아닌 코드 변경\n- **perf**: 성능 개선\n- **test**: 테스트 추가 또는 업데이트\n- **chore**: 유지보수 작업\n\n### 예제\n```\nfeat(auth): OAuth2 로그인 지원 추가\n\nGoogle과 GitHub 제공자로 OAuth2 인증 흐름 구현.\n토큰 새로고침 메커니즘과 세션 관리 추가.\n\nCloses #123\n```\n\n```\nfix(api): 외부 서비스의 null 응답 처리\n\n외부 서비스가 빈 응답을 반환할 때 NullPointerException을\n방지하기 위해 응답 데이터 처리 전 null 검사 추가.\n\nFixes #456\n```\n\n## 브랜치 네이밍\n\n### 형식\n```\n<타입>/<티켓-ID>-<짧은-설명>\n```\n\n### 예제\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## 풀 리퀘스트 가이드라인\n\n### 제목\n커밋 메시지 형식을 제목에 따릅니다.\n\n### 설명 템플릿\n```markdown\n## 요약\n이 PR이 하는 일에 대한 간단한 설명.\n\n## 변경사항\n- 변경 1\n- 변경 2\n\n## 테스트\n어떻게 테스트했나요?\n\n## 체크리스트\n- [ ] 테스트 추가/업데이트\n- [ ] 문서 업데이트\n- [ ] 브레이킹 변경 없음\n```\n\n## 일반적인 명령어\n\n### 작업 시작\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### 커밋\n```bash\ngit add -p  # 대화형 스테이징\ngit commit -m \"type(scope): description\"\n```\n\n### 브랜치 업데이트\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: superpowers-verification\ndescription: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Verification Before Completion\n\n## Overview\n\nClaiming work is complete without verification is dishonesty, not efficiency.\n\n**Core principle:** Evidence before claims, always.\n\n## The Iron Law\n\n```\nNO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE\n```\n\nIf you haven't run the verification command in this message, you cannot claim it passes.\n\n## The Gate Function\n\n```\nBEFORE claiming any status or expressing satisfaction:\n\n1. IDENTIFY: What command proves this claim?\n2. RUN: Execute the FULL command (fresh, complete)\n3. READ: Full output, check exit code, count failures\n4. VERIFY: Does output confirm the claim?\n   - If NO: State actual status with evidence\n   - If YES: State claim WITH evidence\n5. ONLY THEN: Make the claim\n\nSkip any step = lying, not verifying\n```\n\n## Common Failures\n\n| Claim | Requires | Not Sufficient |\n|-------|----------|----------------|\n| Tests pass | Test command output: 0 failures | Previous run, \"should pass\" |\n| Linter clean | Linter output: 0 errors | Partial check, extrapolation |\n| Build succeeds | Build command: exit 0 | Linter passing, logs look good |\n| Bug fixed | Test original symptom: passes | Code changed, assumed fixed |\n\n## Red Flags - STOP\n\n- Using \"should\", \"probably\", \"seems to\"\n- Expressing satisfaction before verification\n- About to commit/push/PR without verification\n- Trusting agent success reports\n- Thinking \"just this once\"\n\n## Key Patterns\n\n**Tests:**\n```\n[Run test command] [See: 34/34 pass] \"All tests pass\"\nNOT: \"Should pass now\" / \"Looks correct\"\n```\n\n**Build:**\n```\n[Run build] [See: exit 0] \"Build passes\"\nNOT: \"Linter passed\" (linter doesn't check compilation)\n```\n\n## When To Apply\n\n**ALWAYS before:**\n- ANY variation of success/completion claims\n- ANY expression of satisfaction\n- Committing, PR creation, task completion\n- Moving to next task\n\n## The Bottom Line\n\n**No shortcuts for verification.**\n\nRun the command. Read the output. THEN claim the result.\n\nThis is non-negotiable.\n",
+    "content_ko": "---\nname: 완료 전 검증\ndescription: 작업이 완료됐거나 수정됐거나 통과했다고 주장하기 전에 사용, 커밋이나 PR 생성 전에 - 성공 주장 전에 검증 명령을 실행하고 출력을 확인해야 함\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 완료 전 검증\n\n## 개요\n\n검증 없이 작업이 완료됐다고 주장하는 것은 효율이 아니라 부정직입니다.\n\n**핵심 원칙:** 주장 전에 증거, 항상.\n\n## 철의 법칙\n\n```\n신선한 검증 증거 없이는 완료 주장 금지\n```\n\n이 메시지에서 검증 명령을 실행하지 않았다면 통과한다고 주장할 수 없습니다.\n\n## 게이트 함수\n\n```\n상태를 주장하거나 만족을 표현하기 전에:\n\n1. 식별: 이 주장을 증명하는 명령은?\n2. 실행: 전체 명령 실행 (신선하게, 완전히)\n3. 읽기: 전체 출력, 종료 코드 확인, 실패 수 세기\n4. 검증: 출력이 주장을 확인하는가?\n   - 아니오: 증거와 함께 실제 상태 진술\n   - 예: 증거와 함께 주장 진술\n5. 그 다음에만: 주장하기\n\n어떤 단계든 건너뛰기 = 검증이 아니라 거짓말\n```\n\n## 일반적인 실패\n\n| 주장 | 필요 | 충분하지 않음 |\n|------|------|--------------|\n| 테스트 통과 | 테스트 명령 출력: 0 실패 | 이전 실행, \"통과해야 함\" |\n| 린터 깨끗 | 린터 출력: 0 오류 | 부분 검사, 추론 |\n| 빌드 성공 | 빌드 명령: exit 0 | 린터 통과, 로그가 좋아 보임 |\n| 버그 수정됨 | 원래 증상 테스트: 통과 | 코드 변경됨, 수정 가정 |\n\n## 위험 신호 - 멈추기\n\n- \"해야 함\", \"아마\", \"보임\" 사용\n- 검증 전에 만족 표현\n- 검증 없이 커밋/푸시/PR 하려 함\n- 에이전트 성공 보고서 신뢰\n- \"이번만\" 생각\n\n## 핵심 패턴\n\n**테스트:**\n```\n[테스트 명령 실행] [확인: 34/34 통과] \"모든 테스트 통과\"\n아님: \"이제 통과해야 함\" / \"올바르게 보임\"\n```\n\n**빌드:**\n```\n[빌드 실행] [확인: exit 0] \"빌드 통과\"\n아님: \"린터 통과함\" (린터는 컴파일을 확인하지 않음)\n```\n\n## 적용 시점\n\n**항상 전에:**\n- 성공/완료 주장의 모든 변형\n- 만족의 모든 표현\n- 커밋, PR 생성, 작업 완료\n- 다음 작업으로 이동\n\n## 결론\n\n**검증에는 지름길이 없습니다.**\n\n명령을 실행. 출력을 읽기. 그 다음 결과를 주장.\n\n이것은 협상 불가입니다.\n",
     "notes": []
   }
 }

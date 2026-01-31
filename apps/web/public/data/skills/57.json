@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 57,
-    "slug": "nx-run-generator",
-    "title": "nx-run-generator",
-    "title_ko": "생성기 실행",
-    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
-    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
-    "source_url": "https://github.com/nrwl/nx",
-    "repo_url": "https://github.com/nrwl/nx",
-    "author": "Nx",
+    "slug": "web-design-reviewer",
+    "title": "web-design-reviewer",
+    "title_ko": "웹 디자인 리뷰어",
+    "description": "Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.",
+    "description_ko": "시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 25000,
+    "stars": 2000,
     "tags": [
-      "빌드",
-      "Nx"
+      "코드리뷰",
+      "디자인"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
-    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: web-design-reviewer\ndescription: \"Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\"\n---\n\n# Web Design Reviewer\n\nThis skill enables professionals to identify and fix design issues through systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\n\n## Key Workflow Phases\n\nThe process follows four sequential stages:\n\n1. **Information Gathering** - Understand the target website and its technology stack\n2. **Visual Inspection** - Systematically inspect the website for design issues\n3. **Issue Fixing** - Apply fixes programmatically\n4. **Re-verification** - Confirm fixes and check for regressions\n\nThe workflow includes an iteration loop that returns to inspection if issues remain after fixes.\n\n## Assessment Framework\n\nIssues are categorized across multiple dimensions:\n\n- **Layout problems** - overflow, overlap, alignment\n- **Responsive design concerns** - mobile friendliness, breakpoint handling\n- **Accessibility gaps** - contrast, focus states, alt text\n- **Visual consistency** - typography, color schemes, spacing\n\n## Testing Viewports\n\nTesting occurs across viewport sizes:\n- 375px (mobile)\n- 768px (tablet)\n- 1280px (desktop)\n- 1920px (wide displays)\n\n## Implementation Approach\n\nThe specification prioritizes:\n- Minimal changes\n- Respecting existing code patterns\n\nFixes target framework-specific solutions (React, Vue, Angular, etc.) with HTML/CSS/JS modifications directly at the source level.\n\n## Required Tools\n\nBrowser automation capabilities are essential, with Playwright MCP cited as the reference implementation. The skill requires:\n- Navigation\n- Screenshot capture\n- DOM retrieval\n- File editing access\n\n## Quality Controls\n\n- Three-attempt limit exists before consulting users on persistent issues\n- Before/after screenshots document all changes\n- Regression testing confirms fixes haven't broken adjacent functionality\n",
+    "content_ko": "---\nname: 웹 디자인 리뷰어\ndescription: \"시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\"\n---\n\n# 웹 디자인 리뷰어\n\n이 스킬은 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 통해 전문가가 디자인 문제를 식별하고 수정할 수 있게 합니다. 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\n\n## 주요 워크플로우 단계\n\n프로세스는 네 가지 순차적 단계를 따릅니다:\n\n1. **정보 수집** - 대상 웹사이트와 기술 스택 이해\n2. **시각적 검사** - 디자인 문제에 대해 웹사이트를 체계적으로 검사\n3. **문제 수정** - 프로그래밍 방식으로 수정 적용\n4. **재검증** - 수정 확인 및 회귀 확인\n\n워크플로우에는 수정 후에도 문제가 남아 있으면 검사로 돌아가는 반복 루프가 포함됩니다.\n\n## 평가 프레임워크\n\n문제는 여러 차원에 걸쳐 분류됩니다:\n\n- **레이아웃 문제** - 오버플로우, 중첩, 정렬\n- **반응형 디자인 문제** - 모바일 친화성, 브레이크포인트 처리\n- **접근성 격차** - 대비, 포커스 상태, 대체 텍스트\n- **시각적 일관성** - 타이포그래피, 색상 구성표, 간격\n\n## 테스트 뷰포트\n\n다음 뷰포트 크기에서 테스트 수행:\n- 375px (모바일)\n- 768px (태블릿)\n- 1280px (데스크톱)\n- 1920px (와이드 디스플레이)\n\n## 구현 접근 방식\n\n사양은 다음을 우선시합니다:\n- 최소한의 변경\n- 기존 코드 패턴 존중\n\n수정은 소스 수준에서 HTML/CSS/JS 수정을 통해 프레임워크별 솔루션(React, Vue, Angular 등)을 대상으로 합니다.\n\n## 필요한 도구\n\n브라우저 자동화 기능이 필수이며, Playwright MCP가 참조 구현으로 인용됩니다. 이 스킬에는 다음이 필요합니다:\n- 탐색\n- 스크린샷 캡처\n- DOM 검색\n- 파일 편집 접근\n\n## 품질 관리\n\n- 지속적인 문제에 대해 사용자에게 상담하기 전 세 번 시도 제한\n- 전후 스크린샷으로 모든 변경 사항 문서화\n- 회귀 테스트로 수정이 인접 기능을 손상시키지 않았는지 확인\n",
     "notes": []
   }
 }

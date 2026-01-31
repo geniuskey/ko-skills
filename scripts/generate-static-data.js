@@ -172,6 +172,8 @@ const repoMappings = {
   'resume-matcher-navigator': { repo: 'srbhr/Resume-Matcher', author: 'Resume Matcher' },
   // supabase/agent-skills
   'supabase-postgres-best-practices': { repo: 'supabase/agent-skills', author: 'Supabase' },
+  // vercel-labs/skills
+  'find-skills': { repo: 'vercel-labs/skills', author: 'Vercel' },
 };
 
 // Default repo for skills without explicit mapping
@@ -229,6 +231,7 @@ const skillTags = {
   // Prompts & Skills
   'prompt-lookup': ['프롬프트', '검색'],
   'skill-lookup': ['스킬', '검색'],
+  'find-skills': ['스킬', '검색', 'CLI'],
   'skill-creator': ['스킬', '생성'],
   'gemini-skill-creator': ['스킬', '생성'],
   'claude-flow-skill-builder': ['스킬', '생성'],
@@ -374,6 +377,7 @@ const FALLBACK_STARS = {
   'nrwl/nx': 25000,
   'srbhr/Resume-Matcher': 6000,
   'supabase/agent-skills': 500,
+  'vercel-labs/skills': 3700,
 };
 
 /**

@@ -15,12 +15,12 @@
       "JavaScript",
       "SEO"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
     "content": "---\nname: js-seo-review\ndescription: \"Audit JavaScript concept documentation for search visibility. Evaluates title tags, meta descriptions, keyword placement, content structure, and internal linking.\"\n---\n\n# JavaScript SEO Audit\n\nSystematic SEO audit for JavaScript concept documentation.\n\n## Scoring Categories (30 points)\n\n| Category | Points |\n|----------|--------|\n| Title Tag | 4 |\n| Meta Description | 4 |\n| Keyword Placement | 5 |\n| Content Structure | 6 |\n| Featured Snippets | 4 |\n| Internal Linking | 4 |\n| Technical SEO | 3 |\n\n## Title Tag Standards (50-60 chars)\n\nFormula: `[Concept]: [What You'll Understand] in JavaScript`\n\nRequirements:\n- Primary keyword in opening half\n- \"in JavaScript\" at end\n- Compelling value proposition\n\n## Meta Description (150-160 chars)\n\n- Start with action verb (Learn/Understand/Discover)\n- Include primary + secondary keywords\n- Promise specific learnable outcomes\n\n## Content Structure\n\n- Opening questions\n- Early code examples (within 200 words)\n- \"What you'll learn\" info box\n- Concise paragraphs (2-4 sentences)\n- Minimum 1,500 words\n- Bolded terms on first mention\n\n## Featured Snippet Optimization\n\n| Type | Format |\n|------|--------|\n| Definition | 40-60 word paragraph under H2 |\n| How-to | Numbered steps |\n| Comparison | Table with clear headers |\n\n## Internal Linking\n\n- 3-5 body links to related concepts\n- Descriptive anchor text\n- Prerequisite warnings with links\n- Four-card Related Concepts section\n\n## Technical Requirements\n\n- Single H1 tag\n- Keywords in URL slug\n- Lowercase hyphenated URLs\n- Connected via at least one other page\n",
     "content_ko": "---\nname: JS SEO 리뷰\ndescription: \"JavaScript 개념 문서의 검색 가시성 감사입니다. 제목 태그, 메타 설명, 키워드 배치, 콘텐츠 구조, 내부 링크를 평가합니다.\"\n---\n\n# JavaScript SEO 감사\n\nJavaScript 개념 문서를 위한 체계적인 SEO 감사입니다.\n\n## 점수 카테고리 (30점)\n\n| 카테고리 | 점수 |\n|---------|------|\n| 제목 태그 | 4 |\n| 메타 설명 | 4 |\n| 키워드 배치 | 5 |\n| 콘텐츠 구조 | 6 |\n| 추천 스니펫 | 4 |\n| 내부 링크 | 4 |\n| 기술 SEO | 3 |\n\n## 제목 태그 표준 (50-60자)\n\n공식: `[개념]: [이해할 내용] in JavaScript`\n\n요구사항:\n- 주요 키워드는 앞부분에\n- 끝에 \"in JavaScript\"\n- 설득력 있는 가치 제안\n\n## 메타 설명 (150-160자)\n\n- 행동 동사로 시작 (Learn/Understand/Discover)\n- 주요 + 보조 키워드 포함\n- 구체적인 학습 결과 약속\n\n## 콘텐츠 구조\n\n- 오프닝 질문\n- 초기 코드 예제 (200단어 이내)\n- \"배울 내용\" 정보 박스\n- 간결한 단락 (2-4문장)\n- 최소 1,500단어\n- 첫 언급 시 용어 굵게\n\n## 추천 스니펫 최적화\n\n| 유형 | 형식 |\n|------|------|\n| 정의 | H2 아래 40-60단어 단락 |\n| 방법 | 번호 매긴 단계 |\n| 비교 | 명확한 헤더가 있는 테이블 |\n\n## 내부 링크\n\n- 관련 개념으로 3-5개 본문 링크\n- 설명적 앵커 텍스트\n- 링크가 포함된 선행 요구사항 경고\n- 4개 카드 관련 개념 섹션\n\n## 기술 요구사항\n\n- 단일 H1 태그\n- URL 슬러그에 키워드\n- 소문자 하이픈 URL\n- 최소 하나의 다른 페이지에서 연결\n",
     "notes": []

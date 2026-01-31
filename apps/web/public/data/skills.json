@@ -16,12 +16,12 @@
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 2,
@@ -39,12 +39,12 @@
         "Frontend",
         "디자인"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 3,
@@ -62,12 +62,12 @@
         "문서",
         "Next.js"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 4,
@@ -85,12 +85,12 @@
         "빌드",
         "Next.js"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 5,
@@ -108,12 +108,12 @@
         "Frontend",
         "React"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 6,
@@ -131,12 +131,12 @@
         "스킬",
         "검색"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 7,
@@ -154,12 +154,12 @@
         "프롬프트",
         "검색"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 8,
@@ -177,12 +177,12 @@
         "빌드",
         "Electron"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 9,
@@ -200,12 +200,12 @@
         "Frontend",
         "리팩토링"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 10,
@@ -223,12 +223,12 @@
         "코드리뷰",
         "Frontend"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 11,
@@ -246,12 +246,12 @@
         "테스트",
         "Frontend"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 12,
@@ -269,12 +269,12 @@
         "API",
         "Contract"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 13,
@@ -292,12 +292,12 @@
         "빌드",
         "Bun"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 14,
@@ -315,12 +315,12 @@
         "JavaScript",
         "학습"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 15,
@@ -338,12 +338,12 @@
         "JavaScript",
         "작성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 16,
@@ -361,12 +361,12 @@
         "JavaScript",
         "리소스"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 17,
@@ -384,12 +384,12 @@
         "테스트",
         "JavaScript"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 18,
@@ -407,12 +407,12 @@
         "JavaScript",
         "학습"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 19,
@@ -430,360 +430,15 @@
         "JavaScript",
         "SEO"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 20,
-      "slug": "internal-comms",
-      "title": "internal-comms",
-      "title_ko": "내부 커뮤니케이션",
-      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
-      "description_ko": "회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "자동화",
-        "커뮤니케이션"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 21,
-      "slug": "doc-coauthoring",
-      "title": "doc-coauthoring",
-      "title_ko": "문서 공동 작성",
-      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
-      "description_ko": "문서 공동 작성을 위한 구조화된 워크플로우를 통해 사용자를 안내합니다. 사용자가 문서, 제안서, 기술 스펙, 결정 문서 또는 유사한 구조화된 콘텐츠를 작성하고자 할 때 사용합니다. 이 워크플로우는 사용자가 효율적으로 맥락을 전달하고, 반복을 통해 콘텐츠를 다듬고, 문서가 독자에게 작동하는지 확인하도록 돕습니다. 사용자가 문서 작성, 제안서 생성, 스펙 초안 작성 또는 유사한 문서 작업을 언급할 때 트리거됩니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "문서",
-        "협업"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 22,
-      "slug": "brand-guidelines",
-      "title": "brand-guidelines",
-      "title_ko": "브랜드 가이드라인",
-      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-      "description_ko": "Anthropic의 공식 브랜드 색상과 타이포그래피를 Anthropic의 룩앤필이 필요한 모든 종류의 아티팩트에 적용합니다. 브랜드 색상이나 스타일 가이드라인, 시각적 서식, 회사 디자인 표준이 적용될 때 사용합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "디자인",
-        "브랜딩"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 23,
-      "slug": "skill-creator",
-      "title": "skill-creator",
-      "title_ko": "스킬 생성기",
-      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations.",
-      "description_ko": "효과적인 스킬을 만들기 위한 가이드입니다. 사용자가 특수한 지식, 워크플로우 또는 도구 통합으로 Claude의 기능을 확장하는 새 스킬을 만들거나 기존 스킬을 업데이트하려고 할 때 이 스킬을 사용해야 합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "스킬",
-        "생성"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 24,
-      "slug": "algorithmic-art",
-      "title": "algorithmic-art",
-      "title_ko": "알고리즘 아트",
-      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
-      "description_ko": "시드 랜덤성과 인터랙티브 파라미터 탐색을 사용하여 p5.js로 알고리즘 아트를 만듭니다. 사용자가 코드로 아트 만들기, 제너레이티브 아트, 알고리즘 아트, 플로우 필드 또는 파티클 시스템을 요청할 때 사용합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 알고리즘 아트를 만드세요.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "아트",
-        "알고리즘"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 25,
-      "slug": "web-artifacts-builder",
-      "title": "web-artifacts-builder",
-      "title_ko": "웹 아티팩트 빌더",
-      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
-      "description_ko": "현대 프론트엔드 웹 기술(React, Tailwind CSS, shadcn/ui)을 사용하여 정교한 다중 컴포넌트 claude.ai HTML 아티팩트를 만들기 위한 도구 모음입니다. 상태 관리, 라우팅 또는 shadcn/ui 컴포넌트가 필요한 복잡한 아티팩트에 사용합니다 - 간단한 단일 파일 HTML/JSX 아티팩트에는 사용하지 마세요.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "Web",
-        "빌더"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 26,
-      "slug": "webapp-testing",
-      "title": "webapp-testing",
-      "title_ko": "웹앱 테스팅",
-      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-      "description_ko": "Playwright를 사용하여 로컬 웹 애플리케이션과 상호작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 확인, UI 동작 디버깅, 브라우저 스크린샷 캡처, 브라우저 로그 보기를 지원합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "테스트",
-        "Web"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 27,
-      "slug": "canvas-design",
-      "title": "canvas-design",
-      "title_ko": "캔버스 디자인",
-      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
-      "description_ko": "디자인 철학을 사용하여 .png 및 .pdf 문서로 아름다운 비주얼 아트를 만듭니다. 사용자가 포스터, 아트 작품, 디자인 또는 기타 정적 작품을 만들어 달라고 요청할 때 이 스킬을 사용해야 합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 비주얼 디자인을 만드세요.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "디자인",
-        "Canvas"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 28,
-      "slug": "theme-factory",
-      "title": "theme-factory",
-      "title_ko": "테마 팩토리",
-      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-      "description_ko": "아티팩트에 테마를 적용하기 위한 툴킷입니다. 이러한 아티팩트에는 슬라이드, 문서, 보고서, HTML 랜딩 페이지 등이 포함됩니다. 색상/글꼴이 포함된 10가지 프리셋 테마를 생성된 아티팩트에 적용하거나 즉석에서 새 테마를 생성할 수 있습니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "디자인",
-        "테마"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 29,
-      "slug": "xlsx",
-      "title": "xlsx",
-      "title_ko": "Excel 문서 처리",
-      "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas",
-      "description_ko": "수식, 서식, 데이터 분석, 시각화를 지원하는 종합 스프레드시트 생성, 편집 및 분석 도구입니다. Claude가 스프레드시트(.xlsx, .xlsm, .csv, .tsv 등)로 다음 작업을 수행해야 할 때 사용합니다: (1) 수식과 서식이 있는 새 스프레드시트 생성, (2) 데이터 읽기 또는 분석, (3) 수식을 유지하면서 기존 스프레드시트 수정, (4) 스프레드시트에서 데이터 분석 및 시각화, 또는 (5) 수식 재계산",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "문서",
-        "Excel"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 30,
-      "slug": "mcp-builder",
-      "title": "mcp-builder",
-      "title_ko": "MCP 빌더",
-      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
-      "description_ko": "LLM이 잘 설계된 도구를 통해 외부 서비스와 상호작용할 수 있게 하는 고품질 MCP (Model Context Protocol) 서버를 만들기 위한 가이드입니다. Python (FastMCP) 또는 Node/TypeScript (MCP SDK)로 외부 API나 서비스를 통합하기 위한 MCP 서버를 빌드할 때 사용합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "MCP",
-        "AI"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 31,
-      "slug": "pdf",
-      "title": "pdf",
-      "title_ko": "PDF 문서 처리",
-      "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
-      "description_ko": "텍스트 및 테이블 추출, 새 PDF 생성, 문서 병합/분할, 양식 처리를 위한 종합 PDF 조작 툴킷입니다. Claude가 PDF 양식을 작성하거나 프로그래밍 방식으로 PDF 문서를 대규모로 처리, 생성, 분석해야 할 때 사용합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "문서",
-        "PDF"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 32,
-      "slug": "pptx",
-      "title": "pptx",
-      "title_ko": "PowerPoint 처리",
-      "description": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
-      "description_ko": "프레젠테이션 생성, 편집 및 분석. Claude가 프레젠테이션(.pptx 파일)으로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 프레젠테이션 생성, (2) 콘텐츠 수정 또는 편집, (3) 레이아웃 작업, (4) 주석 또는 발표자 노트 추가, 또는 기타 프레젠테이션 작업",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "문서",
-        "PowerPoint"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 33,
-      "slug": "slack-gif-creator",
-      "title": "slack-gif-creator",
-      "title_ko": "Slack GIF 생성기",
-      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
-      "description_ko": "Slack에 최적화된 애니메이션 GIF 생성을 위한 지식과 유틸리티입니다. 제약 조건, 검증 도구, 애니메이션 개념을 제공합니다. \"Slack용으로 X가 Y하는 GIF 만들어줘\" 같은 요청 시 사용합니다.",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "자동화",
-        "Slack"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 34,
-      "slug": "docx",
-      "title": "docx",
-      "title_ko": "Word 문서 처리",
-      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
-      "description_ko": "변경 내용 추적, 주석, 서식 유지, 텍스트 추출을 지원하는 종합 문서 생성, 편집 및 분석 도구입니다. Claude가 전문 문서(.docx 파일)로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 문서 생성, (2) 콘텐츠 수정 또는 편집, (3) 변경 내용 추적 작업, (4) 주석 추가, 또는 기타 문서 작업",
-      "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
-      "repo_url": "https://github.com/anthropics/skills",
-      "author": "anthropics",
-      "license": "MIT",
-      "stars": 51945,
-      "tags": [
-        "문서",
-        "Word"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 35,
       "slug": "ghost-database-migration",
       "title": "ghost-database-migration",
       "title_ko": "데이터베이스 마이그레이션",
@@ -798,15 +453,15 @@
         "데이터베이스",
         "마이그레이션"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 36,
+      "id": 21,
       "slug": "metabase-docs-review",
       "title": "metabase-docs-review",
       "title_ko": "문서 리뷰",
@@ -821,15 +476,15 @@
         "문서",
         "리뷰"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 37,
+      "id": 22,
       "slug": "metabase-docs-write",
       "title": "metabase-docs-write",
       "title_ko": "문서 작성",
@@ -844,15 +499,15 @@
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 38,
+      "id": 23,
       "slug": "metabase-analytics-events",
       "title": "metabase-analytics-events",
       "title_ko": "분석 이벤트",
@@ -867,15 +522,15 @@
         "분석",
         "이벤트"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 39,
+      "id": 24,
       "slug": "metabase-clojure-review",
       "title": "metabase-clojure-review",
       "title_ko": "Clojure 코드 리뷰",
@@ -890,15 +545,15 @@
         "코드리뷰",
         "Clojure"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 40,
+      "id": 25,
       "slug": "metabase-clojure-write",
       "title": "metabase-clojure-write",
       "title_ko": "Clojure 코드 작성",
@@ -913,15 +568,15 @@
         "작성",
         "Clojure"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 41,
+      "id": 26,
       "slug": "metabase-malli-schemas",
       "title": "metabase-malli-schemas",
       "title_ko": "Malli 스키마",
@@ -936,15 +591,15 @@
         "데이터베이스",
         "스키마"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 42,
+      "id": 27,
       "slug": "sentry-migration",
       "title": "sentry-migration",
       "title_ko": "Sentry 마이그레이션",
@@ -959,15 +614,15 @@
         "마이그레이션",
         "모니터링"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 43,
+      "id": 28,
       "slug": "metabase-typescript-review",
       "title": "metabase-typescript-review",
       "title_ko": "TypeScript 코드 리뷰",
@@ -982,15 +637,15 @@
         "코드리뷰",
         "TypeScript"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 44,
+      "id": 29,
       "slug": "metabase-typescript-write",
       "title": "metabase-typescript-write",
       "title_ko": "TypeScript 코드 작성",
@@ -1005,15 +660,15 @@
         "작성",
         "TypeScript"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 45,
+      "id": 30,
       "slug": "tldraw-write-unit-tests",
       "title": "tldraw-write-unit-tests",
       "title_ko": "단위 테스트 작성",
@@ -1028,15 +683,15 @@
         "테스트",
         "단위테스트"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 46,
+      "id": 31,
       "slug": "tldraw-write-docs",
       "title": "tldraw-write-docs",
       "title_ko": "문서 작성",
@@ -1051,15 +706,15 @@
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 47,
+      "id": 32,
       "slug": "tldraw-write-example",
       "title": "tldraw-write-example",
       "title_ko": "예제 작성",
@@ -1074,15 +729,15 @@
         "작성",
         "예제"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 48,
+      "id": 33,
       "slug": "tldraw-write-issue",
       "title": "tldraw-write-issue",
       "title_ko": "이슈 작성",
@@ -1097,15 +752,15 @@
         "Git",
         "Issue"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 49,
+      "id": 34,
       "slug": "tldraw-write-e2e-tests",
       "title": "tldraw-write-e2e-tests",
       "title_ko": "E2E 테스트 작성",
@@ -1120,15 +775,15 @@
         "테스트",
         "E2E"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 50,
+      "id": 35,
       "slug": "tldraw-write-pr",
       "title": "tldraw-write-pr",
       "title_ko": "PR 작성",
@@ -1143,15 +798,15 @@
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 51,
+      "id": 36,
       "slug": "gemini-skill-creator",
       "title": "gemini-skill-creator",
       "title_ko": "스킬 생성기",
@@ -1166,15 +821,15 @@
         "스킬",
         "생성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 52,
+      "id": 37,
       "slug": "frontend-design",
       "title": "frontend-design",
       "title_ko": "프론트엔드 디자인",
@@ -1189,15 +844,15 @@
         "Frontend",
         "디자인"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 53,
+      "id": 38,
       "slug": "payload-translations",
       "title": "payload-translations",
       "title_ko": "Payload 번역",
@@ -1212,15 +867,15 @@
         "다국어",
         "CMS"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 54,
+      "id": 39,
       "slug": "cockroachdb-backport-assistant",
       "title": "cockroachdb-backport-assistant",
       "title_ko": "백포트 어시스턴트",
@@ -1235,15 +890,15 @@
         "Git",
         "Backport"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 55,
+      "id": 40,
       "slug": "cockroachdb-commit-helper",
       "title": "cockroachdb-commit-helper",
       "title_ko": "커밋 헬퍼",
@@ -1258,15 +913,15 @@
         "Git",
         "Commit"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 56,
+      "id": 41,
       "slug": "browser-use",
       "title": "browser-use",
       "title_ko": "브라우저 자동화",
@@ -1281,15 +936,15 @@
         "자동화",
         "브라우저"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 57,
+      "id": 42,
       "slug": "nx-run-generator",
       "title": "nx-run-generator",
       "title_ko": "생성기 실행",
@@ -1304,15 +959,15 @@
         "빌드",
         "Nx"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 58,
+      "id": 43,
       "slug": "remotion-writing-docs",
       "title": "remotion-writing-docs",
       "title_ko": "문서 작성",
@@ -1327,15 +982,15 @@
         "문서",
         "작성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 59,
+      "id": 44,
       "slug": "remotion-web-renderer-test",
       "title": "remotion-web-renderer-test",
       "title_ko": "웹 렌더러 테스트",
@@ -1350,15 +1005,15 @@
         "테스트",
         "비디오"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 60,
+      "id": 45,
       "slug": "remotion-make-pr",
       "title": "remotion-make-pr",
       "title_ko": "PR 생성",
@@ -1373,314 +1028,15 @@
         "Git",
         "PR"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 61,
-      "slug": "web-design-reviewer",
-      "title": "web-design-reviewer",
-      "title_ko": "웹 디자인 리뷰어",
-      "description": "Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.",
-      "description_ko": "시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "코드리뷰",
-        "디자인"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 62,
-      "slug": "copilot-webapp-testing",
-      "title": "copilot-webapp-testing",
-      "title_ko": "웹앱 테스팅",
-      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-      "description_ko": "Playwright를 사용하여 로컬 웹 애플리케이션과 상호 작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 검증, UI 동작 디버깅, 브라우저 스크린샷 캡처 및 브라우저 로그 보기를 지원합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "테스트",
-        "Web"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 63,
-      "slug": "appinsights-instrumentation",
-      "title": "appinsights-instrumentation",
-      "title_ko": "App Insights 계측",
-      "description": "Instrument a webapp to send useful telemetry data to Azure App Insights",
-      "description_ko": "웹앱에 Azure App Insights로 유용한 텔레메트리 데이터를 전송하도록 계측합니다",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "Azure",
-        "모니터링"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 64,
-      "slug": "azure-resource-visualizer",
-      "title": "azure-resource-visualizer",
-      "title_ko": "Azure 리소스 시각화",
-      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
-      "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "Azure",
-        "클라우드"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 65,
-      "slug": "azure-role-selector",
-      "title": "azure-role-selector",
-      "title_ko": "Azure 역할 선택기",
-      "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
-      "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "Azure",
-        "클라우드"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 66,
-      "slug": "azure-static-web-apps",
-      "title": "azure-static-web-apps",
-      "title_ko": "Azure 정적 웹앱",
-      "description": "Helps create, configure, and deploy Azure Static Web Apps using the SWA CLI. Use when deploying static sites to Azure, setting up SWA local development, configuring staticwebapp.config.json, adding Azure Functions APIs to SWA, or setting up GitHub Actions CI/CD for Static Web Apps.",
-      "description_ko": "SWA CLI를 사용하여 Azure Static Web Apps를 생성, 구성 및 배포하는 것을 돕습니다. 정적 사이트를 Azure에 배포하거나, SWA 로컬 개발을 설정하거나, staticwebapp.config.json을 구성하거나, SWA에 Azure Functions API를 추가하거나, Static Web Apps용 GitHub Actions CI/CD를 설정할 때 사용합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "Azure",
-        "Web"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 67,
-      "slug": "github-issues",
-      "title": "github-issues",
-      "title_ko": "GitHub 이슈 관리",
-      "description": "Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.",
-      "description_ko": "Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "Git",
-        "Issue"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 68,
-      "slug": "microsoft-docs",
-      "title": "microsoft-docs",
-      "title_ko": "Microsoft 문서",
-      "description": "Query official Microsoft documentation to understand concepts, find tutorials, and learn how services work. Use for Azure, .NET, Microsoft 365, Windows, Power Platform, and all Microsoft technologies. Get accurate, current information from learn.microsoft.com and other official Microsoft websites—architecture overviews, quickstarts, configuration guides, limits, and best practices.",
-      "description_ko": "공식 Microsoft 문서를 쿼리하여 개념을 이해하고, 튜토리얼을 찾고, 서비스 작동 방식을 배웁니다. Azure, .NET, Microsoft 365, Windows, Power Platform 및 모든 Microsoft 기술에 사용합니다. learn.microsoft.com 및 기타 공식 Microsoft 웹사이트에서 정확하고 최신 정보를 얻습니다—아키텍처 개요, 빠른 시작, 구성 가이드, 제한 및 모범 사례.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "문서",
-        "Microsoft"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 69,
-      "slug": "microsoft-code-reference",
-      "title": "microsoft-code-reference",
-      "title_ko": "Microsoft 코드 레퍼런스",
-      "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
-      "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "VSCode",
-        "레퍼런스"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 70,
-      "slug": "nuget-manager",
-      "title": "nuget-manager",
-      "title_ko": "NuGet 패키지 관리",
-      "description": "Manage NuGet packages in .NET projects/solutions. Use this skill when adding, removing, or updating NuGet package versions. It enforces using `dotnet` CLI for package management and provides strict procedures for direct file edits only when updating versions.",
-      "description_ko": ".NET 프로젝트/솔루션에서 NuGet 패키지를 관리합니다. NuGet 패키지 버전을 추가, 제거 또는 업데이트할 때 이 스킬을 사용합니다. 패키지 관리에 `dotnet` CLI 사용을 강제하고 버전 업데이트 시에만 직접 파일 편집을 위한 엄격한 절차를 제공합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "빌드",
-        "NuGet"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 71,
-      "slug": "snowflake-semanticview",
-      "title": "snowflake-semanticview",
-      "title_ko": "Snowflake 시맨틱 뷰",
-      "description": "Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow). Use when asked to build or troubleshoot semantic views/semantic layer definitions with CREATE/ALTER SEMANTIC VIEW, to validate semantic-view DDL against Snowflake via CLI, or to guide Snowflake CLI installation and connection setup.",
-      "description_ko": "Snowflake CLI(snow)를 사용하여 Snowflake 시맨틱 뷰를 생성, 변경 및 검증합니다. CREATE/ALTER SEMANTIC VIEW로 시맨틱 뷰/시맨틱 레이어 정의를 빌드하거나 문제를 해결하거나, CLI를 통해 Snowflake에 대해 시맨틱 뷰 DDL을 검증하거나, Snowflake CLI 설치 및 연결 설정을 안내할 때 사용합니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "데이터베이스",
-        "Snowflake"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 72,
-      "slug": "vscode-ext-localization",
-      "title": "vscode-ext-localization",
-      "title_ko": "VSCode 확장 다국어",
-      "description": "Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices",
-      "description_ko": "VS Code 확장 개발 가이드라인, 라이브러리 및 모범 사례를 따르는 VS Code 확장의 적절한 지역화를 위한 가이드라인",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "VSCode",
-        "다국어"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 73,
-      "slug": "vscode-ext-commands",
-      "title": "vscode-ext-commands",
-      "title_ko": "VSCode 확장 명령어",
-      "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
-      "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
-      "source_url": "https://github.com/github/awesome-copilot",
-      "repo_url": "https://github.com/github/awesome-copilot",
-      "author": "GitHub",
-      "license": "MIT",
-      "stars": 18816,
-      "tags": [
-        "VSCode",
-        "확장"
-      ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
-      "language_declared": "ko",
-      "is_korean": true,
-      "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
-    },
-    {
-      "id": 74,
+      "id": 46,
       "slug": "bit-cli",
       "title": "bit-cli",
       "title_ko": "Bit CLI",
@@ -1695,15 +1051,15 @@
         "빌드",
         "CLI"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 75,
+      "id": 47,
       "slug": "resume-matcher-design-principles",
       "title": "resume-matcher-design-principles",
       "title_ko": "디자인 원칙",
@@ -1718,15 +1074,15 @@
         "디자인",
         "UI"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 76,
+      "id": 48,
       "slug": "resume-matcher-navigator",
       "title": "resume-matcher-navigator",
       "title_ko": "코드베이스 탐색",
@@ -1741,15 +1097,15 @@
         "탐색",
         "구조"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 77,
+      "id": 49,
       "slug": "resume-matcher-fastapi",
       "title": "resume-matcher-fastapi",
       "title_ko": "FastAPI 개발",
@@ -1764,15 +1120,15 @@
         "Python",
         "FastAPI"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 78,
+      "id": 50,
       "slug": "resume-matcher-nextjs-performance",
       "title": "resume-matcher-nextjs-performance",
       "title_ko": "Next.js 성능",
@@ -1787,15 +1143,15 @@
         "Next.js",
         "성능"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 79,
+      "id": 51,
       "slug": "resume-matcher-tailwind-patterns",
       "title": "resume-matcher-tailwind-patterns",
       "title_ko": "Tailwind 패턴",
@@ -1810,15 +1166,15 @@
         "Tailwind",
         "CSS"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 80,
+      "id": 52,
       "slug": "gemini-code-reviewer",
       "title": "code-reviewer",
       "title_ko": "코드 리뷰어",
@@ -1832,15 +1188,39 @@
       "tags": [
         "코드리뷰"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 81,
+      "id": 53,
+      "slug": "find-skills",
+      "title": "find-skills",
+      "title_ko": "스킬 검색",
+      "description": "Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.",
+      "description_ko": "사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.",
+      "source_url": "https://github.com/vercel-labs/skills",
+      "repo_url": "https://github.com/vercel-labs/skills",
+      "author": "Vercel",
+      "license": "MIT",
+      "stars": 3700,
+      "tags": [
+        "스킬",
+        "검색",
+        "CLI"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 54,
       "slug": "agno-code-review",
       "title": "code-review",
       "title_ko": "코드 리뷰",
@@ -1855,15 +1235,15 @@
         "코드리뷰",
         "Python"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 82,
+      "id": 55,
       "slug": "anthropic-cookbook-audit",
       "title": "anthropic-cookbook-audit",
       "title_ko": "쿡북 감사",
@@ -1878,15 +1258,15 @@
         "문서",
         "감사"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 83,
+      "id": 56,
       "slug": "agno-git-workflow",
       "title": "git-workflow",
       "title_ko": "Git 워크플로우",
@@ -1901,15 +1281,314 @@
         "Git",
         "워크플로우"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 84,
+      "id": 57,
+      "slug": "web-design-reviewer",
+      "title": "web-design-reviewer",
+      "title_ko": "웹 디자인 리뷰어",
+      "description": "Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.",
+      "description_ko": "시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "코드리뷰",
+        "디자인"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 58,
+      "slug": "copilot-webapp-testing",
+      "title": "copilot-webapp-testing",
+      "title_ko": "웹앱 테스팅",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "description_ko": "Playwright를 사용하여 로컬 웹 애플리케이션과 상호 작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 검증, UI 동작 디버깅, 브라우저 스크린샷 캡처 및 브라우저 로그 보기를 지원합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "테스트",
+        "Web"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 59,
+      "slug": "appinsights-instrumentation",
+      "title": "appinsights-instrumentation",
+      "title_ko": "App Insights 계측",
+      "description": "Instrument a webapp to send useful telemetry data to Azure App Insights",
+      "description_ko": "웹앱에 Azure App Insights로 유용한 텔레메트리 데이터를 전송하도록 계측합니다",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "Azure",
+        "모니터링"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 60,
+      "slug": "azure-resource-visualizer",
+      "title": "azure-resource-visualizer",
+      "title_ko": "Azure 리소스 시각화",
+      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
+      "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "Azure",
+        "클라우드"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 61,
+      "slug": "azure-role-selector",
+      "title": "azure-role-selector",
+      "title_ko": "Azure 역할 선택기",
+      "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
+      "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "Azure",
+        "클라우드"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 62,
+      "slug": "azure-static-web-apps",
+      "title": "azure-static-web-apps",
+      "title_ko": "Azure 정적 웹앱",
+      "description": "Helps create, configure, and deploy Azure Static Web Apps using the SWA CLI. Use when deploying static sites to Azure, setting up SWA local development, configuring staticwebapp.config.json, adding Azure Functions APIs to SWA, or setting up GitHub Actions CI/CD for Static Web Apps.",
+      "description_ko": "SWA CLI를 사용하여 Azure Static Web Apps를 생성, 구성 및 배포하는 것을 돕습니다. 정적 사이트를 Azure에 배포하거나, SWA 로컬 개발을 설정하거나, staticwebapp.config.json을 구성하거나, SWA에 Azure Functions API를 추가하거나, Static Web Apps용 GitHub Actions CI/CD를 설정할 때 사용합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "Azure",
+        "Web"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 63,
+      "slug": "github-issues",
+      "title": "github-issues",
+      "title_ko": "GitHub 이슈 관리",
+      "description": "Management of GitHub issues through the Model Context Protocol (MCP). Provides tools for creating, updating, fetching, searching, commenting on, and listing repository issues.",
+      "description_ko": "Model Context Protocol(MCP)을 통한 GitHub 이슈 관리. 이슈 생성, 업데이트, 조회, 검색, 댓글 추가, 리포지토리 이슈 목록 조회를 위한 도구를 제공합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "Git",
+        "Issue"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 64,
+      "slug": "microsoft-docs",
+      "title": "microsoft-docs",
+      "title_ko": "Microsoft 문서",
+      "description": "Query official Microsoft documentation to understand concepts, find tutorials, and learn how services work. Use for Azure, .NET, Microsoft 365, Windows, Power Platform, and all Microsoft technologies. Get accurate, current information from learn.microsoft.com and other official Microsoft websites—architecture overviews, quickstarts, configuration guides, limits, and best practices.",
+      "description_ko": "공식 Microsoft 문서를 쿼리하여 개념을 이해하고, 튜토리얼을 찾고, 서비스 작동 방식을 배웁니다. Azure, .NET, Microsoft 365, Windows, Power Platform 및 모든 Microsoft 기술에 사용합니다. learn.microsoft.com 및 기타 공식 Microsoft 웹사이트에서 정확하고 최신 정보를 얻습니다—아키텍처 개요, 빠른 시작, 구성 가이드, 제한 및 모범 사례.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "문서",
+        "Microsoft"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 65,
+      "slug": "microsoft-code-reference",
+      "title": "microsoft-code-reference",
+      "title_ko": "Microsoft 코드 레퍼런스",
+      "description": "Access official Microsoft API documentation, code samples, and SDK references. Prevents hallucinated methods and verifies correct usage of Azure SDKs, .NET libraries, and Microsoft APIs.",
+      "description_ko": "공식 Microsoft API 문서, 코드 샘플 및 SDK 참조에 접근합니다. 환각된 메서드를 방지하고 Azure SDK, .NET 라이브러리 및 Microsoft API의 올바른 사용을 검증합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "VSCode",
+        "레퍼런스"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 66,
+      "slug": "nuget-manager",
+      "title": "nuget-manager",
+      "title_ko": "NuGet 패키지 관리",
+      "description": "Manage NuGet packages in .NET projects/solutions. Use this skill when adding, removing, or updating NuGet package versions. It enforces using `dotnet` CLI for package management and provides strict procedures for direct file edits only when updating versions.",
+      "description_ko": ".NET 프로젝트/솔루션에서 NuGet 패키지를 관리합니다. NuGet 패키지 버전을 추가, 제거 또는 업데이트할 때 이 스킬을 사용합니다. 패키지 관리에 `dotnet` CLI 사용을 강제하고 버전 업데이트 시에만 직접 파일 편집을 위한 엄격한 절차를 제공합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "빌드",
+        "NuGet"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 67,
+      "slug": "snowflake-semanticview",
+      "title": "snowflake-semanticview",
+      "title_ko": "Snowflake 시맨틱 뷰",
+      "description": "Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow). Use when asked to build or troubleshoot semantic views/semantic layer definitions with CREATE/ALTER SEMANTIC VIEW, to validate semantic-view DDL against Snowflake via CLI, or to guide Snowflake CLI installation and connection setup.",
+      "description_ko": "Snowflake CLI(snow)를 사용하여 Snowflake 시맨틱 뷰를 생성, 변경 및 검증합니다. CREATE/ALTER SEMANTIC VIEW로 시맨틱 뷰/시맨틱 레이어 정의를 빌드하거나 문제를 해결하거나, CLI를 통해 Snowflake에 대해 시맨틱 뷰 DDL을 검증하거나, Snowflake CLI 설치 및 연결 설정을 안내할 때 사용합니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "데이터베이스",
+        "Snowflake"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 68,
+      "slug": "vscode-ext-localization",
+      "title": "vscode-ext-localization",
+      "title_ko": "VSCode 확장 다국어",
+      "description": "Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices",
+      "description_ko": "VS Code 확장 개발 가이드라인, 라이브러리 및 모범 사례를 따르는 VS Code 확장의 적절한 지역화를 위한 가이드라인",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "VSCode",
+        "다국어"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 69,
+      "slug": "vscode-ext-commands",
+      "title": "vscode-ext-commands",
+      "title_ko": "VSCode 확장 명령어",
+      "description": "Guidelines for contributing commands to VS Code extensions, covering naming conventions, visibility settings, localization, and alignment with VS Code extension development best practices.",
+      "description_ko": "VS Code 확장에 명령을 기여하기 위한 가이드라인으로, 명명 규칙, 가시성 설정, 지역화 및 VS Code 확장 개발 모범 사례와의 정렬을 다룹니다.",
+      "source_url": "https://github.com/github/awesome-copilot",
+      "repo_url": "https://github.com/github/awesome-copilot",
+      "author": "GitHub",
+      "license": "MIT",
+      "stars": 2000,
+      "tags": [
+        "VSCode",
+        "확장"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 70,
       "slug": "context7-docs-lookup",
       "title": "context7-docs-lookup",
       "title_ko": "문서 검색",
@@ -1924,15 +1603,15 @@
         "문서",
         "검색"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 85,
+      "id": 71,
       "slug": "superpowers-executing-plans",
       "title": "superpowers-executing-plans",
       "title_ko": "계획 실행",
@@ -1947,15 +1626,15 @@
         "계획",
         "실행"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 86,
+      "id": 72,
       "slug": "superpowers-writing-plans",
       "title": "superpowers-writing-plans",
       "title_ko": "계획 작성",
@@ -1970,15 +1649,61 @@
         "계획",
         "작성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 87,
+      "id": 73,
+      "slug": "internal-comms",
+      "title": "internal-comms",
+      "title_ko": "내부 커뮤니케이션",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
+      "description_ko": "회사 내부 커뮤니케이션 작성을 돕는 리소스 모음입니다. 회사에서 사용하는 형식에 맞춰 작성합니다. Claude는 내부 커뮤니케이션(상태 보고서, 리더십 업데이트, 3P 업데이트, 회사 뉴스레터, FAQ, 인시던트 보고서, 프로젝트 업데이트 등) 작성 요청 시 이 스킬을 사용합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "자동화",
+        "커뮤니케이션"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 74,
+      "slug": "doc-coauthoring",
+      "title": "doc-coauthoring",
+      "title_ko": "문서 공동 작성",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "description_ko": "문서 공동 작성을 위한 구조화된 워크플로우를 통해 사용자를 안내합니다. 사용자가 문서, 제안서, 기술 스펙, 결정 문서 또는 유사한 구조화된 콘텐츠를 작성하고자 할 때 사용합니다. 이 워크플로우는 사용자가 효율적으로 맥락을 전달하고, 반복을 통해 콘텐츠를 다듬고, 문서가 독자에게 작동하는지 확인하도록 돕습니다. 사용자가 문서 작성, 제안서 생성, 스펙 초안 작성 또는 유사한 문서 작업을 언급할 때 트리거됩니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "문서",
+        "협업"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 75,
       "slug": "superpowers-dispatching-parallel-agents",
       "title": "superpowers-dispatching-parallel-agents",
       "title_ko": "병렬 에이전트 디스패치",
@@ -1993,15 +1718,38 @@
         "에이전트",
         "병렬처리"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 88,
+      "id": 76,
+      "slug": "brand-guidelines",
+      "title": "brand-guidelines",
+      "title_ko": "브랜드 가이드라인",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "description_ko": "Anthropic의 공식 브랜드 색상과 타이포그래피를 Anthropic의 룩앤필이 필요한 모든 종류의 아티팩트에 적용합니다. 브랜드 색상이나 스타일 가이드라인, 시각적 서식, 회사 디자인 표준이 적용될 때 사용합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "디자인",
+        "브랜딩"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 77,
       "slug": "superpowers-finishing-branch",
       "title": "superpowers-finishing-branch",
       "title_ko": "브랜치 마무리",
@@ -2016,15 +1764,15 @@
         "Git",
         "브랜치"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 89,
+      "id": 78,
       "slug": "superpowers-brainstorming",
       "title": "superpowers-brainstorming",
       "title_ko": "브레인스토밍",
@@ -2039,15 +1787,15 @@
         "브레인스토밍",
         "디자인"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 90,
+      "id": 79,
       "slug": "superpowers-subagent-development",
       "title": "superpowers-subagent-development",
       "title_ko": "서브에이전트 개발",
@@ -2062,15 +1810,15 @@
         "에이전트",
         "개발"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 91,
+      "id": 80,
       "slug": "claude-flow-skill-builder",
       "title": "Skill Builder",
       "title_ko": "스킬 빌더",
@@ -2085,15 +1833,61 @@
         "스킬",
         "생성"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 92,
+      "id": 81,
+      "slug": "skill-creator",
+      "title": "skill-creator",
+      "title_ko": "스킬 생성기",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "description_ko": "효과적인 스킬을 만들기 위한 가이드입니다. 사용자가 특수한 지식, 워크플로우 또는 도구 통합으로 Claude의 기능을 확장하는 새 스킬을 만들거나 기존 스킬을 업데이트하려고 할 때 이 스킬을 사용해야 합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "스킬",
+        "생성"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 82,
+      "slug": "algorithmic-art",
+      "title": "algorithmic-art",
+      "title_ko": "알고리즘 아트",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "description_ko": "시드 랜덤성과 인터랙티브 파라미터 탐색을 사용하여 p5.js로 알고리즘 아트를 만듭니다. 사용자가 코드로 아트 만들기, 제너레이티브 아트, 알고리즘 아트, 플로우 필드 또는 파티클 시스템을 요청할 때 사용합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 알고리즘 아트를 만드세요.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "아트",
+        "알고리즘"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 83,
       "slug": "superpowers-verification",
       "title": "superpowers-verification",
       "title_ko": "완료 전 검증",
@@ -2108,15 +1902,61 @@
         "검증",
         "완료"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 93,
+      "id": 84,
+      "slug": "web-artifacts-builder",
+      "title": "web-artifacts-builder",
+      "title_ko": "웹 아티팩트 빌더",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "description_ko": "현대 프론트엔드 웹 기술(React, Tailwind CSS, shadcn/ui)을 사용하여 정교한 다중 컴포넌트 claude.ai HTML 아티팩트를 만들기 위한 도구 모음입니다. 상태 관리, 라우팅 또는 shadcn/ui 컴포넌트가 필요한 복잡한 아티팩트에 사용합니다 - 간단한 단일 파일 HTML/JSX 아티팩트에는 사용하지 마세요.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "Web",
+        "빌더"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 85,
+      "slug": "webapp-testing",
+      "title": "webapp-testing",
+      "title_ko": "웹앱 테스팅",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "description_ko": "Playwright를 사용하여 로컬 웹 애플리케이션과 상호작용하고 테스트하기 위한 툴킷입니다. 프론트엔드 기능 확인, UI 동작 디버깅, 브라우저 스크린샷 캡처, 브라우저 로그 보기를 지원합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "테스트",
+        "Web"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 86,
       "slug": "superpowers-systematic-debugging",
       "title": "superpowers-systematic-debugging",
       "title_ko": "체계적 디버깅",
@@ -2131,15 +1971,38 @@
         "디버깅",
         "분석"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 94,
+      "id": 87,
+      "slug": "canvas-design",
+      "title": "canvas-design",
+      "title_ko": "캔버스 디자인",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "description_ko": "디자인 철학을 사용하여 .png 및 .pdf 문서로 아름다운 비주얼 아트를 만듭니다. 사용자가 포스터, 아트 작품, 디자인 또는 기타 정적 작품을 만들어 달라고 요청할 때 이 스킬을 사용해야 합니다. 저작권 침해를 방지하기 위해 기존 아티스트의 작품을 복사하지 말고 독창적인 비주얼 디자인을 만드세요.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "디자인",
+        "Canvas"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 88,
       "slug": "superpowers-code-review",
       "title": "superpowers-code-review",
       "title_ko": "코드 리뷰",
@@ -2154,15 +2017,38 @@
         "코드리뷰",
         "피드백"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 95,
+      "id": 89,
+      "slug": "theme-factory",
+      "title": "theme-factory",
+      "title_ko": "테마 팩토리",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "description_ko": "아티팩트에 테마를 적용하기 위한 툴킷입니다. 이러한 아티팩트에는 슬라이드, 문서, 보고서, HTML 랜딩 페이지 등이 포함됩니다. 색상/글꼴이 포함된 10가지 프리셋 테마를 생성된 아티팩트에 적용하거나 즉석에서 새 테마를 생성할 수 있습니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "디자인",
+        "테마"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 90,
       "slug": "superpowers-tdd",
       "title": "superpowers-tdd",
       "title_ko": "테스트 주도 개발 (TDD)",
@@ -2177,15 +2063,15 @@
         "테스트",
         "TDD"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 96,
+      "id": 91,
       "slug": "claude-flow-pair-programming",
       "title": "Pair Programming",
       "title_ko": "페어 프로그래밍",
@@ -2200,15 +2086,38 @@
         "AI",
         "페어프로그래밍"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 97,
+      "id": 92,
+      "slug": "xlsx",
+      "title": "xlsx",
+      "title_ko": "Excel 문서 처리",
+      "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing data, (3) Modify existing spreadsheets while preserving formulas, (4) Data analysis and visualization in spreadsheets, or (5) Recalculating formulas",
+      "description_ko": "수식, 서식, 데이터 분석, 시각화를 지원하는 종합 스프레드시트 생성, 편집 및 분석 도구입니다. Claude가 스프레드시트(.xlsx, .xlsm, .csv, .tsv 등)로 다음 작업을 수행해야 할 때 사용합니다: (1) 수식과 서식이 있는 새 스프레드시트 생성, (2) 데이터 읽기 또는 분석, (3) 수식을 유지하면서 기존 스프레드시트 수정, (4) 스프레드시트에서 데이터 분석 및 시각화, 또는 (5) 수식 재계산",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "문서",
+        "Excel"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 93,
       "slug": "superpowers-git-worktrees",
       "title": "superpowers-git-worktrees",
       "title_ko": "Git Worktree 관리",
@@ -2223,15 +2132,61 @@
         "Git",
         "Worktree"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 98,
+      "id": 94,
+      "slug": "mcp-builder",
+      "title": "mcp-builder",
+      "title_ko": "MCP 빌더",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "description_ko": "LLM이 잘 설계된 도구를 통해 외부 서비스와 상호작용할 수 있게 하는 고품질 MCP (Model Context Protocol) 서버를 만들기 위한 가이드입니다. Python (FastMCP) 또는 Node/TypeScript (MCP SDK)로 외부 API나 서비스를 통합하기 위한 MCP 서버를 빌드할 때 사용합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "MCP",
+        "AI"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 95,
+      "slug": "pdf",
+      "title": "pdf",
+      "title_ko": "PDF 문서 처리",
+      "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+      "description_ko": "텍스트 및 테이블 추출, 새 PDF 생성, 문서 병합/분할, 양식 처리를 위한 종합 PDF 조작 툴킷입니다. Claude가 PDF 양식을 작성하거나 프로그래밍 방식으로 PDF 문서를 대규모로 처리, 생성, 분석해야 할 때 사용합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "문서",
+        "PDF"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 96,
       "slug": "supabase-postgres-best-practices",
       "title": "Supabase Postgres Best Practices",
       "title_ko": "PostgreSQL 모범 사례",
@@ -2247,15 +2202,84 @@
         "PostgreSQL",
         "Supabase"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 97,
+      "slug": "pptx",
+      "title": "pptx",
+      "title_ko": "PowerPoint 처리",
+      "description": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks",
+      "description_ko": "프레젠테이션 생성, 편집 및 분석. Claude가 프레젠테이션(.pptx 파일)으로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 프레젠테이션 생성, (2) 콘텐츠 수정 또는 편집, (3) 레이아웃 작업, (4) 주석 또는 발표자 노트 추가, 또는 기타 프레젠테이션 작업",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "문서",
+        "PowerPoint"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 98,
+      "slug": "slack-gif-creator",
+      "title": "slack-gif-creator",
+      "title_ko": "Slack GIF 생성기",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
+      "description_ko": "Slack에 최적화된 애니메이션 GIF 생성을 위한 지식과 유틸리티입니다. 제약 조건, 검증 도구, 애니메이션 개념을 제공합니다. \"Slack용으로 X가 Y하는 GIF 만들어줘\" 같은 요청 시 사용합니다.",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "자동화",
+        "Slack"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
       "id": 99,
+      "slug": "docx",
+      "title": "docx",
+      "title_ko": "Word 문서 처리",
+      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks",
+      "description_ko": "변경 내용 추적, 주석, 서식 유지, 텍스트 추출을 지원하는 종합 문서 생성, 편집 및 분석 도구입니다. Claude가 전문 문서(.docx 파일)로 다음 작업을 수행해야 할 때 사용합니다: (1) 새 문서 생성, (2) 콘텐츠 수정 또는 편집, (3) 변경 내용 추적 작업, (4) 주석 추가, 또는 기타 문서 작업",
+      "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "repo_url": "https://github.com/anthropics/skills",
+      "author": "anthropics",
+      "license": "MIT",
+      "stars": 500,
+      "tags": [
+        "문서",
+        "Word"
+      ],
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
+      "language_declared": "ko",
+      "is_korean": true,
+      "content_hash": null,
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
+    },
+    {
+      "id": 100,
       "slug": "rustfs-rust-daily",
       "title": "rust-daily",
       "title_ko": "일일 Rust 작업",
@@ -2270,15 +2294,15 @@
         "작성",
         "Rust"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     },
     {
-      "id": 100,
+      "id": 101,
       "slug": "rustfs-coding-guidelines",
       "title": "coding-guidelines",
       "title_ko": "코딩 가이드라인",
@@ -2293,18 +2317,18 @@
         "작성",
         "Rust"
       ],
-      "last_updated_at": "2026-01-25T00:09:12.960Z",
+      "last_updated_at": "2026-01-31T06:03:15.031Z",
       "language_declared": "ko",
       "is_korean": true,
       "content_hash": null,
-      "created_at": "2026-01-25T00:09:12.960Z",
-      "updated_at": "2026-01-25T00:09:12.960Z"
+      "created_at": "2026-01-31T06:03:15.031Z",
+      "updated_at": "2026-01-31T06:03:15.031Z"
     }
   ],
   "pagination": {
     "page": 1,
-    "limit": 100,
-    "total": 100,
+    "limit": 101,
+    "total": 101,
     "totalPages": 1
   }
 }

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 35,
-    "slug": "ghost-database-migration",
-    "title": "ghost-database-migration",
-    "title_ko": "데이터베이스 마이그레이션",
-    "description": "Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.",
-    "description_ko": "Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.",
-    "source_url": "https://github.com/TryGhost/Ghost",
-    "repo_url": "https://github.com/TryGhost/Ghost",
-    "author": "Ghost",
+    "slug": "tldraw-write-pr",
+    "title": "tldraw-write-pr",
+    "title_ko": "PR 작성",
+    "description": "Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.",
+    "description_ko": "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 48000,
+    "stars": 40000,
     "tags": [
-      "데이터베이스",
-      "마이그레이션"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: ghost-database-migration\ndescription: \"Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.\"\n---\n\n# Ghost Database Migration Guide\n\nHow to create database migrations in Ghost CMS.\n\n## Migration Structure\n\nGhost uses Knex.js for database migrations. Migrations are located in:\n```\ncore/server/data/migrations/versions/\n```\n\n## Creating a Migration\n\n### 1. Create Migration File\n```javascript\n// Format: {version}.{sequence}-{description}.js\n// Example: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. Common Migration Types\n\n**Add Column:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**Drop Column:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**Add Index:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. Run Migrations\n```bash\n# Development\nyarn knex-migrator migrate\n\n# Check status\nyarn knex-migrator health\n```\n\n## Best Practices\n\n1. **Always make migrations reversible** - Include both up and down functions\n2. **Test on both MySQL and SQLite** - Ghost supports both databases\n3. **Keep migrations small** - One change per migration file\n4. **Use provided utilities** - Prefer Ghost's migration helpers over raw Knex\n",
-    "content_ko": "---\nname: 데이터베이스 마이그레이션\ndescription: \"Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.\"\n---\n\n# Ghost 데이터베이스 마이그레이션 가이드\n\nGhost CMS에서 데이터베이스 마이그레이션 생성 방법입니다.\n\n## 마이그레이션 구조\n\nGhost는 데이터베이스 마이그레이션에 Knex.js를 사용합니다. 마이그레이션 위치:\n```\ncore/server/data/migrations/versions/\n```\n\n## 마이그레이션 생성\n\n### 1. 마이그레이션 파일 생성\n```javascript\n// 형식: {version}.{sequence}-{description}.js\n// 예시: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. 일반적인 마이그레이션 유형\n\n**컬럼 추가:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**컬럼 삭제:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**인덱스 추가:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. 마이그레이션 실행\n```bash\n# 개발 환경\nyarn knex-migrator migrate\n\n# 상태 확인\nyarn knex-migrator health\n```\n\n## 모범 사례\n\n1. **항상 마이그레이션을 되돌릴 수 있게 작성** - up과 down 함수 모두 포함\n2. **MySQL과 SQLite 모두에서 테스트** - Ghost는 두 데이터베이스 모두 지원\n3. **마이그레이션을 작게 유지** - 마이그레이션 파일당 하나의 변경\n4. **제공된 유틸리티 사용** - 순수 Knex보다 Ghost의 마이그레이션 헬퍼 선호\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
+    "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []
   }
 }

@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 42,
-    "slug": "sentry-migration",
-    "title": "sentry-migration",
-    "title_ko": "Sentry 마이그레이션",
-    "description": "Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.",
-    "description_ko": "Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.",
-    "source_url": "https://github.com/getsentry/sentry",
-    "repo_url": "https://github.com/getsentry/sentry",
-    "author": "Sentry",
+    "slug": "nx-run-generator",
+    "title": "nx-run-generator",
+    "title_ko": "생성기 실행",
+    "description": "Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.",
+    "description_ko": "workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.",
+    "source_url": "https://github.com/nrwl/nx",
+    "repo_url": "https://github.com/nrwl/nx",
+    "author": "Nx",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 25000,
     "tags": [
-      "마이그레이션",
-      "모니터링"
+      "빌드",
+      "Nx"
     ],
-    "last_updated_at": "2026-01-25T00:09:12.960Z",
+    "last_updated_at": "2026-01-31T06:03:15.031Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-25T00:09:12.960Z",
-    "updated_at": "2026-01-25T00:09:12.960Z",
-    "content": "---\nname: sentry-migration\ndescription: \"Guide for generating Django database migrations in Sentry. Use when adding new models, fields, indexes, or modifying database schema. Covers safe migration practices and conflict resolution.\"\n---\n\n# Sentry Django Migration Guide\n\nHow to generate and manage Django database migrations in Sentry.\n\n## Creating Migrations\n\n### Basic Command\n```bash\nsentry django makemigrations\n```\n\n### Target Specific App\n```bash\nsentry django makemigrations app_name\n```\n\n### Empty Migration (for custom work)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## Important Guidelines\n\n### New Columns\nUse `db_default=<value>` rather than `default=<value>`:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# For nullable columns\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### Index Creation\nFor larger tables, set post-deployment flag to avoid timeout:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # Index creation may exceed 5s timeout\n```\n\n### Safe Field Deletion (Two-Step Process)\n\n**Step 1: Move to pending**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**Step 2: Delete (in next deployment)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### Safe Table Deletion\nUse `SafeDeleteModel` with same two-step approach.\n\n### Renaming\nAvoid direct renaming in PostgreSQL. Instead use:\n- `db_column` for field names\n- `Meta.db_table` for table names\n\n## Conflict Resolution\n\nWhen migration lockfile conflicts occur:\n```bash\nbin/update-migration <migration_name>\n```\n\nThis automatically:\n- Renames migrations\n- Updates dependencies\n- Resolves lockfile issues\n",
-    "content_ko": "---\nname: Sentry 마이그레이션\ndescription: \"Sentry에서 Django 데이터베이스 마이그레이션 생성 가이드입니다. 새 모델, 필드, 인덱스 추가 또는 스키마 수정 시 사용합니다. 안전한 마이그레이션 관행과 충돌 해결을 다룹니다.\"\n---\n\n# Sentry Django 마이그레이션 가이드\n\nSentry에서 Django 데이터베이스 마이그레이션 생성 및 관리 방법입니다.\n\n## 마이그레이션 생성\n\n### 기본 명령\n```bash\nsentry django makemigrations\n```\n\n### 특정 앱 대상\n```bash\nsentry django makemigrations app_name\n```\n\n### 빈 마이그레이션 (커스텀 작업용)\n```bash\nsentry django makemigrations --empty app_name\n```\n\n## 중요 가이드라인\n\n### 새 컬럼\n`default=<value>` 대신 `db_default=<value>` 사용:\n```python\nnew_field = models.CharField(db_default=\"value\")\n# nullable 컬럼의 경우\nnullable_field = models.CharField(null=True, db_default=None)\n```\n\n### 인덱스 생성\n대형 테이블의 경우, 타임아웃 방지를 위해 배포 후 플래그 설정:\n```python\nclass Migration(migrations.Migration):\n    is_post_deployment = True  # 인덱스 생성이 5초 타임아웃 초과 가능\n```\n\n### 안전한 필드 삭제 (2단계 프로세스)\n\n**1단계: 대기 상태로 이동**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.MOVE_TO_PENDING,\n)\n```\n\n**2단계: 삭제 (다음 배포에서)**\n```python\nSafeRemoveField(\n    model_name=\"mymodel\",\n    name=\"field_to_remove\",\n    deletion_action=DeletionAction.DELETE,\n)\n```\n\n### 안전한 테이블 삭제\n동일한 2단계 접근방식으로 `SafeDeleteModel` 사용.\n\n### 이름 변경\nPostgreSQL에서 직접 이름 변경 피하기. 대신 사용:\n- 필드 이름은 `db_column`\n- 테이블 이름은 `Meta.db_table`\n\n## 충돌 해결\n\n마이그레이션 락파일 충돌 발생 시:\n```bash\nbin/update-migration <migration_name>\n```\n\n자동으로 수행되는 작업:\n- 마이그레이션 이름 변경\n- 의존성 업데이트\n- 락파일 이슈 해결\n",
+    "created_at": "2026-01-31T06:03:15.031Z",
+    "updated_at": "2026-01-31T06:03:15.031Z",
+    "content": "---\nname: nx-run-generator\ndescription: Run Nx generators with prioritization for workspace-plugin generators. Use when generating code, scaffolding new features, or automating repetitive tasks in the monorepo.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Run Nx Generator\n\nThis skill helps you execute Nx generators efficiently, with special focus on workspace-plugin generators from your internal tooling.\n\n## Generator Priority List\n\nChoose which generators to run in this priority order:\n\n### Workspace-Plugin Generators (High Priority)\n\nThese are your custom internal tools in `tools/workspace-plugin/`\n\n### Core Nx Generators (Standard)\n\nOnly use these if workspace-plugin generators don't fit:\n\n- `nx generate @nx/devkit:...` - DevKit utilities\n- `nx generate @nx/node:...` - Node.js libraries\n- `nx generate @nx/react:...` - React components and apps\n- Framework-specific generators\n\n## How to Run Generators\n\n1. **List available generators**\n\n2. **Get generator schema** (to see available options):\n   Use the nx_generator_schema tool to get more information\n\n3. **Run the generator**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **Verify the changes**:\n   - Review generated files\n   - Run tests: `nx affected -t test`\n   - Format code: `npx prettier --write [files]`\n\n## Best Practices\n\n- Always check workspace-plugin first - it has your custom solutions\n- Use `--dry-run` flag to preview changes before applying\n- Format generated code immediately with Prettier\n- Test affected projects after generation\n- Commit generator changes separately from manual edits\n\n## Examples\n\n### Bumping Maven Version\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### Creating a New Plugin\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## When to Use This Skill\n\n- Generate new code or projects\n- Scaffold new features or libraries\n- Automate repetitive setup tasks\n- Update internal tools and configurations\n- Create migrations or version updates\n",
+    "content_ko": "---\nname: 생성기 실행\ndescription: workspace-plugin 제너레이터 우선순위로 Nx 제너레이터 실행. 코드 생성, 새 기능 스캐폴딩, 모노레포의 반복 작업 자동화 시 사용하세요.\nauthor: nrwl\nrepo_url: https://github.com/nrwl/nx\n---\n\n# Nx 제너레이터 실행\n\n이 스킬은 내부 도구인 workspace-plugin 제너레이터에 특별히 초점을 맞춰 Nx 제너레이터를 효율적으로 실행하도록 도와줍니다.\n\n## 제너레이터 우선순위 목록\n\n다음 우선순위로 실행할 제너레이터를 선택하세요:\n\n### Workspace-Plugin 제너레이터 (높은 우선순위)\n\n`tools/workspace-plugin/`에 있는 커스텀 내부 도구입니다.\n\n### Core Nx 제너레이터 (표준)\n\nworkspace-plugin 제너레이터가 맞지 않을 때만 사용:\n\n- `nx generate @nx/devkit:...` - DevKit 유틸리티\n- `nx generate @nx/node:...` - Node.js 라이브러리\n- `nx generate @nx/react:...` - React 컴포넌트 및 앱\n- 프레임워크별 제너레이터\n\n## 제너레이터 실행 방법\n\n1. **사용 가능한 제너레이터 목록**\n\n2. **제너레이터 스키마 가져오기** (사용 가능한 옵션 확인):\n   nx_generator_schema 도구로 더 많은 정보 얻기\n\n3. **제너레이터 실행**:\n   ```bash\n   nx generate [generator-path] [options]\n   ```\n\n4. **변경 사항 확인**:\n   - 생성된 파일 검토\n   - 테스트 실행: `nx affected -t test`\n   - 코드 포맷: `npx prettier --write [files]`\n\n## 모범 사례\n\n- 항상 workspace-plugin을 먼저 확인 - 커스텀 솔루션이 있음\n- 적용 전 변경 사항 미리보기에 `--dry-run` 플래그 사용\n- 생성된 코드 즉시 Prettier로 포맷\n- 생성 후 영향받는 프로젝트 테스트\n- 제너레이터 변경과 수동 편집을 별도로 커밋\n\n## 예시\n\n### Maven 버전 업데이트\n\n```bash\nnx generate @nx/workspace-plugin:bump-maven-version \\\n  --newVersion 0.0.10 \\\n  --nxVersion 22.1.0-beta.7\n```\n\n### 새 플러그인 생성\n\n```bash\nnx generate @nx/workspace-plugin:create-nodes-plugin \\\n  --name my-custom-plugin\n```\n\n## 이 스킬 사용 시점\n\n- 새 코드나 프로젝트 생성\n- 새 기능이나 라이브러리 스캐폴딩\n- 반복적인 설정 작업 자동화\n- 내부 도구 및 구성 업데이트\n- 마이그레이션 또는 버전 업데이트 생성\n",
     "notes": []
   }
 }
