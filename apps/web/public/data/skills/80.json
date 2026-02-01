@@ -1,30 +1,28 @@
 {
   "data": {
     "id": 80,
-    "slug": "nuxt",
-    "title": "Nuxt Best Practices",
-    "title_ko": "Nuxt 모범 사례",
-    "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.",
-    "description_ko": "SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "resume-matcher-tailwind-patterns",
+    "title": "resume-matcher-tailwind-patterns",
+    "title_ko": "Tailwind 패턴",
+    "description": "Production-ready Tailwind CSS patterns for common website components including responsive layouts, cards, navigation, forms, and typography.",
+    "description_ko": "반응형 레이아웃, 카드, 네비게이션, 폼, 타이포그래피를 포함한 일반적인 웹사이트 컴포넌트를 위한 프로덕션 준비 Tailwind CSS 패턴.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 25836,
     "tags": [
-      "Nuxt",
-      "Vue",
-      "SSR",
-      "Full-stack"
+      "Tailwind",
+      "CSS"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: Nuxt Best Practices\ndescription: \"Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt Best Practices\n\nNuxt is a full-stack Vue framework that provides server-side rendering, file-based routing, auto-imports, and a powerful module system. It uses Nitro as its server engine.\n\n> Based on Nuxt 3.x\n\n## Core Concepts\n\n| Topic | Description |\n|-------|-------------|\n| Directory Structure | Project folder structure, conventions, file organization |\n| Configuration | nuxt.config.ts, app.config.ts, runtime config, environment variables |\n| Routing | File-based routing, dynamic routes, navigation, middleware, layouts |\n| Data Fetching | useFetch, useAsyncData, $fetch, caching, refresh |\n| Modules | Creating and using Nuxt modules, Nuxt Kit utilities |\n| Deployment | Platform-agnostic deployment with Nitro |\n\n## Features\n\n- **Composables Auto-imports**: Vue APIs, Nuxt composables, custom composables\n- **Components Auto-imports**: Component naming, lazy loading, hydration strategies\n- **Built-in Components**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **State Management**: useState composable, SSR-friendly state, Pinia integration\n- **Server Routes**: API routes, server middleware, Nitro server engine\n\n## Rendering Modes\n\n- Universal (SSR)\n- Client-side (SPA)\n- Hybrid rendering\n- Route rules\n\n## Best Practices\n\n- **Data Fetching Patterns**: Efficient fetching, caching, parallel requests, error handling\n- **SSR & Hydration**: Avoiding context leaks, hydration mismatches, composable patterns\n\n## Advanced\n\n- **Layers**: Extending applications with reusable layers\n- **Lifecycle Hooks**: Build-time, runtime, and server hooks\n- **Module Authoring**: Creating publishable Nuxt modules with Nuxt Kit\n",
-    "content_ko": "---\nname: Nuxt 모범 사례\ndescription: \"SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt 모범 사례\n\nNuxt는 서버 사이드 렌더링, 파일 기반 라우팅, 자동 import, 강력한 모듈 시스템을 제공하는 풀스택 Vue 프레임워크입니다. 서버 엔진으로 Nitro를 사용합니다.\n\n> Nuxt 3.x 기반\n\n## 핵심 개념\n\n| 주제 | 설명 |\n|------|------|\n| 디렉토리 구조 | 프로젝트 폴더 구조, 규칙, 파일 구성 |\n| 설정 | nuxt.config.ts, app.config.ts, 런타임 설정, 환경 변수 |\n| 라우팅 | 파일 기반 라우팅, 동적 라우트, 네비게이션, 미들웨어, 레이아웃 |\n| 데이터 페칭 | useFetch, useAsyncData, $fetch, 캐싱, 새로고침 |\n| 모듈 | Nuxt 모듈 생성 및 사용, Nuxt Kit 유틸리티 |\n| 배포 | Nitro를 통한 플랫폼 독립적 배포 |\n\n## 기능\n\n- **컴포저블 자동 import**: Vue API, Nuxt 컴포저블, 커스텀 컴포저블\n- **컴포넌트 자동 import**: 컴포넌트 네이밍, 지연 로딩, 하이드레이션 전략\n- **내장 컴포넌트**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **상태 관리**: useState 컴포저블, SSR 친화적 상태, Pinia 통합\n- **서버 라우트**: API 라우트, 서버 미들웨어, Nitro 서버 엔진\n\n## 렌더링 모드\n\n- 유니버설 (SSR)\n- 클라이언트 사이드 (SPA)\n- 하이브리드 렌더링\n- 라우트 규칙\n\n## 모범 사례\n\n- **데이터 페칭 패턴**: 효율적인 페칭, 캐싱, 병렬 요청, 에러 처리\n- **SSR & 하이드레이션**: 컨텍스트 누수 방지, 하이드레이션 불일치, 컴포저블 패턴\n\n## 고급\n\n- **레이어**: 재사용 가능한 레이어로 앱 확장\n- **생명주기 훅**: 빌드 타임, 런타임, 서버 훅\n- **모듈 작성**: Nuxt Kit으로 배포 가능한 Nuxt 모듈 생성\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: resume-matcher-tailwind-patterns\ndescription: Production-ready Tailwind CSS patterns for common website components including responsive layouts, cards, navigation, forms, and typography.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Tailwind CSS Component Patterns\n\n## Essential Patterns\n\n```tsx\n// Section Container\n<section className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24\">\n\n// Card Base\n<div className=\"bg-card text-card-foreground rounded-lg border border-border p-6\">\n\n// Button Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90 transition-colors\">\n\n// Responsive Grid\n<div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n```\n\n## Spacing Scale\n\n| Usage | Classes | Output |\n|-------|---------|--------|\n| Tight spacing | `gap-2 p-2` | 8px |\n| Standard | `gap-4 p-4` | 16px |\n| Comfortable | `gap-6 p-6` | 24px |\n| Loose | `gap-8 p-8` | 32px |\n| Section spacing | `py-16 sm:py-24` | 64px/96px |\n\n## Responsive Breakpoints\n\n| Breakpoint | Min Width | Example |\n|------------|-----------|---------|\n| Base | 0px | `text-base` |\n| sm | 640px | `sm:text-lg` |\n| md | 768px | `md:grid-cols-2` |\n| lg | 1024px | `lg:px-8` |\n| xl | 1280px | `xl:max-w-7xl` |\n\n## Button Patterns\n\n```tsx\n// Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90\">\n\n// Secondary\n<button className=\"bg-secondary text-secondary-foreground px-4 py-2 rounded-md hover:bg-secondary/80\">\n\n// Outline\n<button className=\"border border-border bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n\n// Ghost\n<button className=\"bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n```\n\n## Form Input\n\n```tsx\n<input\n  className=\"w-full px-3 py-2 bg-background border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary\"\n  placeholder=\"Enter text...\"\n/>\n```\n\n## Critical Rules\n\n### Always Do\n1. Use semantic color tokens (`bg-card`, `text-foreground`)\n2. Apply mobile-first responsive design\n3. Use consistent spacing scale\n4. Add `transition-*` classes for interactions\n\n### Never Do\n1. Use raw Tailwind colors (`bg-blue-500`)\n2. Skip responsive prefixes\n3. Mix spacing scales randomly\n4. Use fixed px values for text\n",
+    "content_ko": "---\nname: Tailwind 패턴\ndescription: 반응형 레이아웃, 카드, 네비게이션, 폼, 타이포그래피를 포함한 일반적인 웹사이트 컴포넌트를 위한 프로덕션 준비 Tailwind CSS 패턴.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Tailwind CSS 컴포넌트 패턴\n\n## 필수 패턴\n\n```tsx\n// 섹션 컨테이너\n<section className=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24\">\n\n// 카드 기본\n<div className=\"bg-card text-card-foreground rounded-lg border border-border p-6\">\n\n// 버튼 Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90 transition-colors\">\n\n// 반응형 그리드\n<div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n```\n\n## 간격 스케일\n\n| 용도 | 클래스 | 결과 |\n|------|--------|------|\n| 좁은 간격 | `gap-2 p-2` | 8px |\n| 표준 | `gap-4 p-4` | 16px |\n| 편안한 | `gap-6 p-6` | 24px |\n| 넓은 | `gap-8 p-8` | 32px |\n| 섹션 간격 | `py-16 sm:py-24` | 64px/96px |\n\n## 반응형 브레이크포인트\n\n| 브레이크포인트 | 최소 너비 | 예시 |\n|----------------|-----------|------|\n| Base | 0px | `text-base` |\n| sm | 640px | `sm:text-lg` |\n| md | 768px | `md:grid-cols-2` |\n| lg | 1024px | `lg:px-8` |\n| xl | 1280px | `xl:max-w-7xl` |\n\n## 버튼 패턴\n\n```tsx\n// Primary\n<button className=\"bg-primary text-primary-foreground px-4 py-2 rounded-md hover:bg-primary/90\">\n\n// Secondary\n<button className=\"bg-secondary text-secondary-foreground px-4 py-2 rounded-md hover:bg-secondary/80\">\n\n// Outline\n<button className=\"border border-border bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n\n// Ghost\n<button className=\"bg-transparent px-4 py-2 rounded-md hover:bg-accent\">\n```\n\n## 폼 인풋\n\n```tsx\n<input\n  className=\"w-full px-3 py-2 bg-background border border-border rounded-md focus:outline-none focus:ring-2 focus:ring-primary\"\n  placeholder=\"텍스트 입력...\"\n/>\n```\n\n## 핵심 규칙\n\n### 항상 해야 할 것\n1. 시맨틱 색상 토큰 사용 (`bg-card`, `text-foreground`)\n2. 모바일 우선 반응형 디자인 적용\n3. 일관된 간격 스케일 사용\n4. 인터랙션에 `transition-*` 클래스 추가\n\n### 절대 하지 말 것\n1. 원시 Tailwind 색상 사용 (`bg-blue-500`)\n2. 반응형 접두사 생략\n3. 간격 스케일 무작위 혼합\n4. 텍스트에 고정 px 값 사용\n",
     "notes": []
   }
 }

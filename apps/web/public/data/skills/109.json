@@ -1,28 +1,30 @@
 {
   "data": {
     "id": 109,
-    "slug": "superpowers-subagent-development",
-    "title": "superpowers-subagent-development",
-    "title_ko": "서브에이전트 개발",
-    "description": "Use when executing implementation plans with independent tasks in the current session",
-    "description_ko": "현재 세션에서 독립적인 작업이 있는 구현 계획을 실행할 때 사용",
-    "source_url": "https://github.com/obra/superpowers",
-    "repo_url": "https://github.com/obra/superpowers",
-    "author": "Jesse Vincent",
+    "slug": "nuxt",
+    "title": "Nuxt Best Practices",
+    "title_ko": "Nuxt 모범 사례",
+    "description": "Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.",
+    "description_ko": "SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.",
+    "source_url": "https://github.com/antfu/skills",
+    "repo_url": "https://github.com/antfu/skills",
+    "author": "Anthony Fu",
     "license": "MIT",
-    "stars": 500,
+    "stars": 2466,
     "tags": [
-      "에이전트",
-      "개발"
+      "Nuxt",
+      "Vue",
+      "SSR",
+      "Full-stack"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: superpowers-subagent-development\ndescription: Use when executing implementation plans with independent tasks in the current session\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# Subagent-Driven Development\n\nExecute plan by dispatching fresh subagent per task, with two-stage review after each: spec compliance review first, then code quality review.\n\n**Core principle:** Fresh subagent per task + two-stage review (spec then quality) = high quality, fast iteration\n\n## When to Use\n\n- Have implementation plan with mostly independent tasks\n- Want to stay in this session (no context switch)\n- Need fresh context per task (no confusion)\n\n**vs. Executing Plans (parallel session):**\n- Same session (no context switch)\n- Fresh subagent per task (no context pollution)\n- Two-stage review after each task\n- Faster iteration (no human-in-loop between tasks)\n\n## The Process\n\n1. **Read plan, extract all tasks with full text, create TodoWrite**\n\n2. **Per Task:**\n   - Dispatch implementer subagent with full task text + context\n   - Implementer implements, tests, commits, self-reviews\n   - Dispatch spec reviewer subagent\n   - If spec issues found → Implementer fixes → Re-review\n   - Dispatch code quality reviewer subagent\n   - If quality issues found → Implementer fixes → Re-review\n   - Mark task complete\n\n3. **After all tasks:**\n   - Dispatch final code reviewer for entire implementation\n   - Use finishing-a-development-branch skill\n\n## Advantages\n\n**vs. Manual execution:**\n- Subagents follow TDD naturally\n- Fresh context per task (no confusion)\n- Parallel-safe (subagents don't interfere)\n\n**Quality gates:**\n- Self-review catches issues before handoff\n- Two-stage review: spec compliance, then code quality\n- Review loops ensure fixes actually work\n\n## Red Flags\n\n**Never:**\n- Skip reviews (spec compliance OR code quality)\n- Proceed with unfixed issues\n- Dispatch multiple implementation subagents in parallel\n- Make subagent read plan file (provide full text instead)\n- **Start code quality review before spec compliance is approved**\n- Move to next task while either review has open issues\n\n**If subagent asks questions:**\n- Answer clearly and completely\n- Provide additional context if needed\n- Don't rush them into implementation\n\n**If reviewer finds issues:**\n- Implementer (same subagent) fixes them\n- Reviewer reviews again\n- Repeat until approved\n",
-    "content_ko": "---\nname: 서브에이전트 개발\ndescription: 현재 세션에서 독립적인 작업이 있는 구현 계획을 실행할 때 사용\nauthor: obra\nrepo_url: https://github.com/obra/superpowers\n---\n\n# 서브에이전트 기반 개발\n\n작업당 신선한 서브에이전트를 디스패치하여 계획을 실행하고, 각 작업 후 두 단계 검토: 먼저 스펙 준수 검토, 그 다음 코드 품질 검토.\n\n**핵심 원칙:** 작업당 신선한 서브에이전트 + 두 단계 검토 (스펙 후 품질) = 고품질, 빠른 반복\n\n## 사용 시점\n\n- 대부분 독립적인 작업이 있는 구현 계획이 있음\n- 이 세션에 머물고 싶음 (컨텍스트 전환 없음)\n- 작업당 신선한 컨텍스트 필요 (혼란 없음)\n\n**vs. 계획 실행 (병렬 세션):**\n- 같은 세션 (컨텍스트 전환 없음)\n- 작업당 신선한 서브에이전트 (컨텍스트 오염 없음)\n- 각 작업 후 두 단계 검토\n- 더 빠른 반복 (작업 간 인간 개입 없음)\n\n## 프로세스\n\n1. **계획 읽기, 전체 텍스트로 모든 작업 추출, TodoWrite 생성**\n\n2. **작업당:**\n   - 전체 작업 텍스트 + 컨텍스트와 함께 구현자 서브에이전트 디스패치\n   - 구현자가 구현, 테스트, 커밋, 자체 검토\n   - 스펙 검토자 서브에이전트 디스패치\n   - 스펙 문제 발견되면 → 구현자 수정 → 재검토\n   - 코드 품질 검토자 서브에이전트 디스패치\n   - 품질 문제 발견되면 → 구현자 수정 → 재검토\n   - 작업 완료 표시\n\n3. **모든 작업 후:**\n   - 전체 구현에 대해 최종 코드 검토자 디스패치\n   - finishing-a-development-branch 스킬 사용\n\n## 장점\n\n**vs. 수동 실행:**\n- 서브에이전트가 자연스럽게 TDD 따름\n- 작업당 신선한 컨텍스트 (혼란 없음)\n- 병렬 안전 (서브에이전트가 서로 간섭하지 않음)\n\n**품질 게이트:**\n- 자체 검토가 핸드오프 전에 문제 포착\n- 두 단계 검토: 스펙 준수, 그 다음 코드 품질\n- 검토 루프가 수정이 실제로 작동하는지 보장\n\n## 위험 신호\n\n**절대로:**\n- 검토 건너뛰기 (스펙 준수 또는 코드 품질)\n- 수정되지 않은 문제로 진행\n- 여러 구현 서브에이전트를 병렬로 디스패치\n- 서브에이전트가 계획 파일을 읽게 하기 (대신 전체 텍스트 제공)\n- **스펙 준수 승인 전에 코드 품질 검토 시작**\n- 어느 검토든 열린 문제가 있는 동안 다음 작업으로 이동\n\n**서브에이전트가 질문하면:**\n- 명확하고 완전하게 답변\n- 필요하면 추가 컨텍스트 제공\n- 구현으로 서두르지 않기\n\n**검토자가 문제를 찾으면:**\n- 구현자 (같은 서브에이전트)가 수정\n- 검토자가 다시 검토\n- 승인될 때까지 반복\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: Nuxt Best Practices\ndescription: \"Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt Best Practices\n\nNuxt is a full-stack Vue framework that provides server-side rendering, file-based routing, auto-imports, and a powerful module system. It uses Nitro as its server engine.\n\n> Based on Nuxt 3.x\n\n## Core Concepts\n\n| Topic | Description |\n|-------|-------------|\n| Directory Structure | Project folder structure, conventions, file organization |\n| Configuration | nuxt.config.ts, app.config.ts, runtime config, environment variables |\n| Routing | File-based routing, dynamic routes, navigation, middleware, layouts |\n| Data Fetching | useFetch, useAsyncData, $fetch, caching, refresh |\n| Modules | Creating and using Nuxt modules, Nuxt Kit utilities |\n| Deployment | Platform-agnostic deployment with Nitro |\n\n## Features\n\n- **Composables Auto-imports**: Vue APIs, Nuxt composables, custom composables\n- **Components Auto-imports**: Component naming, lazy loading, hydration strategies\n- **Built-in Components**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **State Management**: useState composable, SSR-friendly state, Pinia integration\n- **Server Routes**: API routes, server middleware, Nitro server engine\n\n## Rendering Modes\n\n- Universal (SSR)\n- Client-side (SPA)\n- Hybrid rendering\n- Route rules\n\n## Best Practices\n\n- **Data Fetching Patterns**: Efficient fetching, caching, parallel requests, error handling\n- **SSR & Hydration**: Avoiding context leaks, hydration mismatches, composable patterns\n\n## Advanced\n\n- **Layers**: Extending applications with reusable layers\n- **Lifecycle Hooks**: Build-time, runtime, and server hooks\n- **Module Authoring**: Creating publishable Nuxt modules with Nuxt Kit\n",
+    "content_ko": "---\nname: Nuxt 모범 사례\ndescription: \"SSR, 자동 import, 파일 기반 라우팅을 제공하는 Nuxt 풀스택 Vue 프레임워크. Nuxt 앱 작업 시 사용.\"\ntags:\n  - Nuxt\n  - Vue\n  - SSR\n  - Full-stack\n---\n\n# Nuxt 모범 사례\n\nNuxt는 서버 사이드 렌더링, 파일 기반 라우팅, 자동 import, 강력한 모듈 시스템을 제공하는 풀스택 Vue 프레임워크입니다. 서버 엔진으로 Nitro를 사용합니다.\n\n> Nuxt 3.x 기반\n\n## 핵심 개념\n\n| 주제 | 설명 |\n|------|------|\n| 디렉토리 구조 | 프로젝트 폴더 구조, 규칙, 파일 구성 |\n| 설정 | nuxt.config.ts, app.config.ts, 런타임 설정, 환경 변수 |\n| 라우팅 | 파일 기반 라우팅, 동적 라우트, 네비게이션, 미들웨어, 레이아웃 |\n| 데이터 페칭 | useFetch, useAsyncData, $fetch, 캐싱, 새로고침 |\n| 모듈 | Nuxt 모듈 생성 및 사용, Nuxt Kit 유틸리티 |\n| 배포 | Nitro를 통한 플랫폼 독립적 배포 |\n\n## 기능\n\n- **컴포저블 자동 import**: Vue API, Nuxt 컴포저블, 커스텀 컴포저블\n- **컴포넌트 자동 import**: 컴포넌트 네이밍, 지연 로딩, 하이드레이션 전략\n- **내장 컴포넌트**: NuxtLink, NuxtPage, NuxtLayout, ClientOnly\n- **상태 관리**: useState 컴포저블, SSR 친화적 상태, Pinia 통합\n- **서버 라우트**: API 라우트, 서버 미들웨어, Nitro 서버 엔진\n\n## 렌더링 모드\n\n- 유니버설 (SSR)\n- 클라이언트 사이드 (SPA)\n- 하이브리드 렌더링\n- 라우트 규칙\n\n## 모범 사례\n\n- **데이터 페칭 패턴**: 효율적인 페칭, 캐싱, 병렬 요청, 에러 처리\n- **SSR & 하이드레이션**: 컨텍스트 누수 방지, 하이드레이션 불일치, 컴포저블 패턴\n\n## 고급\n\n- **레이어**: 재사용 가능한 레이어로 앱 확장\n- **생명주기 훅**: 빌드 타임, 런타임, 서버 훅\n- **모듈 작성**: Nuxt Kit으로 배포 가능한 Nuxt 모듈 생성\n",
     "notes": []
   }
 }

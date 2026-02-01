@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 38,
-    "slug": "metabase-analytics-events",
-    "title": "metabase-analytics-events",
-    "title_ko": "분석 이벤트",
-    "description": "Add product analytics events to Metabase frontend. Use when tracking user interactions with Snowplow analytics through typed event schemas.",
-    "description_ko": "Metabase 프론트엔드에 제품 분석 이벤트 추가 가이드입니다. 타입이 지정된 이벤트 스키마를 통해 Snowplow 분석으로 사용자 상호작용을 추적할 때 사용합니다.",
-    "source_url": "https://github.com/metabase/metabase",
-    "repo_url": "https://github.com/metabase/metabase",
-    "author": "Metabase",
+    "slug": "ghost-database-migration",
+    "title": "ghost-database-migration",
+    "title_ko": "데이터베이스 마이그레이션",
+    "description": "Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.",
+    "description_ko": "Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.",
+    "source_url": "https://github.com/TryGhost/Ghost",
+    "repo_url": "https://github.com/TryGhost/Ghost",
+    "author": "Ghost",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 51719,
     "tags": [
-      "분석",
-      "이벤트"
+      "데이터베이스",
+      "마이그레이션"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: metabase-analytics-events\ndescription: \"Add product analytics events to Metabase frontend. Use when tracking user interactions with Snowplow analytics through typed event schemas.\"\n---\n\n# Metabase Analytics Events\n\nAdd Snowplow analytics events to track user interactions in Metabase frontend.\n\n## Core Principle\n\nAll events must be defined in TypeScript types before use.\n\n## Key Files\n\n| File | Purpose |\n|------|---------|\n| `frontend/src/metabase-types/analytics/event.ts` | Event type definitions |\n| `frontend/src/metabase-types/analytics/schema.ts` | Schema registry |\n| `frontend/src/metabase/lib/analytics.ts` | Tracking utilities |\n| Feature `analytics.ts` files | Feature-specific wrappers |\n\n## SimpleEventSchema Fields\n\n```typescript\ninterface SimpleEventSchema {\n  event: string;           // Required: event name\n  target_id?: string;      // Optional: target identifier\n  triggered_from?: string; // Optional: trigger location\n  duration_ms?: number;    // Optional: action duration\n  result?: string;         // Optional: success/failure\n  event_detail?: string;   // Optional: additional context\n}\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Event names | snake_case | `dashboard_viewed` |\n| Type definitions | PascalCase + Event | `DashboardViewedEvent` |\n| Tracking functions | camelCase + track | `trackDashboardViewed` |\n\n## Implementation Steps\n\n1. Define event type in `event.ts`\n2. Add to schema registry\n3. Create tracking function\n4. Call from component\n\n## Critical Constraints\n\n- No custom fields outside SimpleEventSchema\n- Don't track PII or sensitive data\n- Log both success and failure outcomes\n- Feature tracking in dedicated `analytics.ts` files\n- Type definitions consolidated centrally\n\n## Testing\n\nEnable browser console logging to verify event firing during development.\n",
-    "content_ko": "---\nname: 분석 이벤트\ndescription: \"Metabase 프론트엔드에 제품 분석 이벤트 추가 가이드입니다. 타입이 지정된 이벤트 스키마를 통해 Snowplow 분석으로 사용자 상호작용을 추적할 때 사용합니다.\"\n---\n\n# Metabase 분석 이벤트\n\nMetabase 프론트엔드에서 사용자 상호작용을 추적하기 위한 Snowplow 분석 이벤트 추가입니다.\n\n## 핵심 원칙\n\n모든 이벤트는 사용 전 TypeScript 타입으로 정의해야 합니다.\n\n## 주요 파일\n\n| 파일 | 용도 |\n|------|------|\n| `frontend/src/metabase-types/analytics/event.ts` | 이벤트 타입 정의 |\n| `frontend/src/metabase-types/analytics/schema.ts` | 스키마 레지스트리 |\n| `frontend/src/metabase/lib/analytics.ts` | 추적 유틸리티 |\n| 기능별 `analytics.ts` 파일 | 기능별 래퍼 |\n\n## SimpleEventSchema 필드\n\n```typescript\ninterface SimpleEventSchema {\n  event: string;           // 필수: 이벤트 이름\n  target_id?: string;      // 선택: 대상 식별자\n  triggered_from?: string; // 선택: 트리거 위치\n  duration_ms?: number;    // 선택: 작업 지속시간\n  result?: string;         // 선택: 성공/실패\n  event_detail?: string;   // 선택: 추가 컨텍스트\n}\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 이벤트 이름 | snake_case | `dashboard_viewed` |\n| 타입 정의 | PascalCase + Event | `DashboardViewedEvent` |\n| 추적 함수 | camelCase + track | `trackDashboardViewed` |\n\n## 구현 단계\n\n1. `event.ts`에 이벤트 타입 정의\n2. 스키마 레지스트리에 추가\n3. 추적 함수 생성\n4. 컴포넌트에서 호출\n\n## 핵심 제약사항\n\n- SimpleEventSchema 외 커스텀 필드 금지\n- PII 또는 민감한 데이터 추적 금지\n- 성공과 실패 결과 모두 로깅\n- 기능별 추적은 전용 `analytics.ts` 파일에\n- 타입 정의는 중앙에서 통합\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: ghost-database-migration\ndescription: \"Guide for creating database migrations in Ghost CMS. Use when adding new tables, columns, or modifying the database schema in Ghost.\"\n---\n\n# Ghost Database Migration Guide\n\nHow to create database migrations in Ghost CMS.\n\n## Migration Structure\n\nGhost uses Knex.js for database migrations. Migrations are located in:\n```\ncore/server/data/migrations/versions/\n```\n\n## Creating a Migration\n\n### 1. Create Migration File\n```javascript\n// Format: {version}.{sequence}-{description}.js\n// Example: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. Common Migration Types\n\n**Add Column:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**Drop Column:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**Add Index:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. Run Migrations\n```bash\n# Development\nyarn knex-migrator migrate\n\n# Check status\nyarn knex-migrator health\n```\n\n## Best Practices\n\n1. **Always make migrations reversible** - Include both up and down functions\n2. **Test on both MySQL and SQLite** - Ghost supports both databases\n3. **Keep migrations small** - One change per migration file\n4. **Use provided utilities** - Prefer Ghost's migration helpers over raw Knex\n",
+    "content_ko": "---\nname: 데이터베이스 마이그레이션\ndescription: \"Ghost CMS에서 데이터베이스 마이그레이션 생성 가이드입니다. 새 테이블, 컬럼 추가 또는 Ghost의 데이터베이스 스키마 수정 시 사용합니다.\"\n---\n\n# Ghost 데이터베이스 마이그레이션 가이드\n\nGhost CMS에서 데이터베이스 마이그레이션 생성 방법입니다.\n\n## 마이그레이션 구조\n\nGhost는 데이터베이스 마이그레이션에 Knex.js를 사용합니다. 마이그레이션 위치:\n```\ncore/server/data/migrations/versions/\n```\n\n## 마이그레이션 생성\n\n### 1. 마이그레이션 파일 생성\n```javascript\n// 형식: {version}.{sequence}-{description}.js\n// 예시: 5.0/2024-01-15-01-add-new-column.js\n\nconst {createAddColumnMigration} = require('../../utils');\n\nmodule.exports = createAddColumnMigration('table_name', 'column_name', {\n    type: 'string',\n    maxlength: 191,\n    nullable: true,\n    defaultTo: null\n});\n```\n\n### 2. 일반적인 마이그레이션 유형\n\n**컬럼 추가:**\n```javascript\nconst {createAddColumnMigration} = require('../../utils');\nmodule.exports = createAddColumnMigration('posts', 'custom_field', {\n    type: 'text',\n    nullable: true\n});\n```\n\n**컬럼 삭제:**\n```javascript\nconst {createDropColumnMigration} = require('../../utils');\nmodule.exports = createDropColumnMigration('posts', 'deprecated_field');\n```\n\n**인덱스 추가:**\n```javascript\nconst {addIndex} = require('../../utils');\nmodule.exports = addIndex('posts', ['status', 'published_at']);\n```\n\n### 3. 마이그레이션 실행\n```bash\n# 개발 환경\nyarn knex-migrator migrate\n\n# 상태 확인\nyarn knex-migrator health\n```\n\n## 모범 사례\n\n1. **항상 마이그레이션을 되돌릴 수 있게 작성** - up과 down 함수 모두 포함\n2. **MySQL과 SQLite 모두에서 테스트** - Ghost는 두 데이터베이스 모두 지원\n3. **마이그레이션을 작게 유지** - 마이그레이션 파일당 하나의 변경\n4. **제공된 유틸리티 사용** - 순수 Knex보다 Ghost의 마이그레이션 헬퍼 선호\n",
     "notes": []
   }
 }

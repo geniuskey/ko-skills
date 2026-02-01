@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 43,
-    "slug": "metabase-typescript-review",
-    "title": "metabase-typescript-review",
-    "title_ko": "TypeScript 코드 리뷰",
-    "description": "Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.",
-    "description_ko": "Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.",
+    "slug": "metabase-clojure-write",
+    "title": "metabase-clojure-write",
+    "title_ko": "Clojure 코드 작성",
+    "description": "Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.",
+    "description_ko": "Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.",
     "source_url": "https://github.com/metabase/metabase",
     "repo_url": "https://github.com/metabase/metabase",
     "author": "Metabase",
     "license": "MIT",
-    "stars": 42000,
+    "stars": 45768,
     "tags": [
-      "코드리뷰",
-      "TypeScript"
+      "작성",
+      "Clojure"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: metabase-typescript-review\ndescription: \"Review TypeScript/JavaScript code for Metabase coding standards. Use when reviewing PRs or diffs containing TS/JS code for style violations and code quality.\"\n---\n\n# Metabase TypeScript Code Review\n\nReview TypeScript/JavaScript code against Metabase standards.\n\n## Review Focus Areas\n\n### 1. Standards Compliance\n- Project coding conventions\n- Consistent patterns\n- Proper file organization\n\n### 2. Code Quality\n- Clean code principles\n- DRY (Don't Repeat Yourself)\n- SOLID principles\n- Clear naming\n\n### 3. Documentation\n- JSDoc comments present and clear\n- Complex logic explained\n- Public API documented\n\n### 4. Type Safety\n- Proper TypeScript usage\n- No unnecessary `any`\n- Correct generic usage\n- React best practices (if applicable)\n\n## Review Checklist\n\n```markdown\n- [ ] Types properly defined\n- [ ] No implicit any\n- [ ] Null checks present\n- [ ] Error handling complete\n- [ ] Tests cover edge cases\n- [ ] Naming is descriptive\n- [ ] No unused code\n- [ ] Imports organized\n```\n\n## Feedback Format\n\n```\n**[Severity]** file.ts:line\nCategory: [Type Safety | Code Quality | ...]\nIssue: [Description]\nSuggestion: [Fix recommendation]\n```\n\n## Severity Levels\n\n| Level | Description |\n|-------|-------------|\n| Critical | Must fix before merge |\n| High | Should fix |\n| Medium | Recommended |\n| Low | Nice to have |\n",
-    "content_ko": "---\nname: TypeScript 코드 리뷰\ndescription: \"Metabase 코딩 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다. 스타일 위반과 코드 품질을 위해 TS/JS 코드가 포함된 PR이나 diff 리뷰 시 사용합니다.\"\n---\n\n# Metabase TypeScript 코드 리뷰\n\nMetabase 표준에 따른 TypeScript/JavaScript 코드 리뷰입니다.\n\n## 리뷰 집중 영역\n\n### 1. 표준 준수\n- 프로젝트 코딩 규칙\n- 일관된 패턴\n- 적절한 파일 구성\n\n### 2. 코드 품질\n- 클린 코드 원칙\n- DRY (반복하지 않기)\n- SOLID 원칙\n- 명확한 명명\n\n### 3. 문서화\n- JSDoc 코멘트 존재 및 명확성\n- 복잡한 로직 설명\n- Public API 문서화\n\n### 4. 타입 안전성\n- 적절한 TypeScript 사용\n- 불필요한 `any` 없음\n- 올바른 제네릭 사용\n- React 모범 사례 (해당 시)\n\n## 리뷰 체크리스트\n\n```markdown\n- [ ] 타입 적절히 정의됨\n- [ ] 암시적 any 없음\n- [ ] null 검사 존재\n- [ ] 오류 처리 완료\n- [ ] 테스트가 엣지 케이스 커버\n- [ ] 명명이 설명적\n- [ ] 사용되지 않는 코드 없음\n- [ ] 임포트 정리됨\n```\n\n## 피드백 형식\n\n```\n**[심각도]** 파일.ts:라인\n카테고리: [타입 안전성 | 코드 품질 | ...]\n이슈: [설명]\n제안: [수정 권장사항]\n```\n\n## 심각도 수준\n\n| 수준 | 설명 |\n|------|------|\n| 치명적 | 머지 전 반드시 수정 |\n| 높음 | 수정해야 함 |\n| 중간 | 권장 |\n| 낮음 | 있으면 좋음 |\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: metabase-clojure-write\ndescription: \"Write Clojure/ClojureScript code following Metabase conventions. Use REPL-driven development with incremental testing and proper coding practices.\"\n---\n\n# Metabase Clojure Development\n\nWrite Clojure code using REPL-driven development.\n\n## Tool Priority\n\nWhen available, prefer `clojure-mcp` tools:\n- `clojure_eval` - Direct REPL integration\n- `clojure_edit` - Better error handling\n\nBenefits over shell commands:\n- No shell escaping issues\n- Direct REPL integration\n- Better error messages\n\n## REPL-Driven Development\n\n### Approach\n1. Start with small, fundamental functions\n2. Test thoroughly in REPL with edge cases\n3. Build complexity through composition\n4. Test each layer before building upon it\n\n### Evaluation Loop\n1. Write code into files\n2. Load namespace with proper evaluation\n3. Test functions with sample inputs\n4. Convert REPL trials into `deftest`\n5. Compose tested functions into larger tasks\n\n## Critical Editing Rules\n\n| Rule | Requirement |\n|------|-------------|\n| Parentheses | Maintain accurate counts |\n| Readability | Verify with `-check-readable` after changes |\n| File ending | End all files with newlines |\n| Alignment | Keep tabular code columns aligned |\n| Whitespace | Remove trailing spaces |\n\n## Development Flow\n\n```clojure\n;; 1. Define small function\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. Test in REPL\n(process-item {:id 1 :name \"test\"})\n\n;; 3. Add to test file\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
+    "content_ko": "---\nname: Clojure 코드 작성\ndescription: \"Metabase 규칙을 따르는 Clojure/ClojureScript 코드 작성 가이드입니다. 점진적 테스팅과 적절한 코딩 관행을 갖춘 REPL 기반 개발을 사용합니다.\"\n---\n\n# Metabase Clojure 개발\n\nREPL 기반 개발을 사용한 Clojure 코드 작성입니다.\n\n## 도구 우선순위\n\n가능한 경우 `clojure-mcp` 도구 선호:\n- `clojure_eval` - 직접 REPL 통합\n- `clojure_edit` - 더 나은 오류 처리\n\n쉘 명령어 대비 이점:\n- 쉘 이스케이프 이슈 없음\n- 직접 REPL 통합\n- 더 나은 오류 메시지\n\n## REPL 기반 개발\n\n### 접근법\n1. 작고 기본적인 함수부터 시작\n2. 엣지 케이스로 REPL에서 철저히 테스트\n3. 합성을 통해 복잡도 구축\n4. 구축 전 각 레이어 테스트\n\n### 평가 루프\n1. 파일에 코드 작성\n2. 적절한 평가로 네임스페이스 로드\n3. 샘플 입력으로 함수 테스트\n4. REPL 시도를 `deftest`로 변환\n5. 테스트된 함수를 더 큰 작업으로 합성\n\n## 핵심 편집 규칙\n\n| 규칙 | 요구사항 |\n|------|---------|\n| 괄호 | 정확한 개수 유지 |\n| 가독성 | 변경 후 `-check-readable`로 검증 |\n| 파일 끝 | 모든 파일 개행으로 종료 |\n| 정렬 | 표 형식 코드 열 정렬 유지 |\n| 공백 | 후행 공백 제거 |\n\n## 개발 흐름\n\n```clojure\n;; 1. 작은 함수 정의\n(defn process-item [item]\n  (-> item\n      validate\n      transform))\n\n;; 2. REPL에서 테스트\n(process-item {:id 1 :name \"test\"})\n\n;; 3. 테스트 파일에 추가\n(deftest process-item-test\n  (is (= expected (process-item input))))\n```\n",
     "notes": []
   }
 }

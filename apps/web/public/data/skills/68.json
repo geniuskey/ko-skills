@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 68,
-    "slug": "resume-matcher-design-principles",
-    "title": "resume-matcher-design-principles",
-    "title_ko": "디자인 원칙",
-    "description": "Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.",
-    "description_ko": "Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "agno-git-workflow",
+    "title": "git-workflow",
+    "title_ko": "Git 워크플로우",
+    "description": "Git workflow guidance for commits, branches, and pull requests",
+    "description_ko": "커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드",
+    "source_url": "https://github.com/agno-agi/agno",
+    "repo_url": "https://github.com/agno-agi/agno",
+    "author": "Agno",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 37410,
     "tags": [
-      "디자인",
-      "UI"
+      "Git",
+      "워크플로우"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: resume-matcher-design-principles\ndescription: Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Swiss International Style Design\n\n> **Invoke when:** Creating new components, modifying styles, or building new pages.\n> **Skip when:** Backend work, API changes, logic-only changes.\n\n## Critical Rules (Always Apply)\n\n### Colors\n| Name | Hex | Usage |\n|------|-----|-------|\n| Canvas | `#F0F0E8` | Background |\n| Ink | `#000000` | Text, borders |\n| Hyper Blue | `#1D4ED8` | Primary actions |\n| Signal Green | `#15803D` | Success |\n| Alert Red | `#DC2626` | Danger |\n\n### Typography\n```\nfont-serif  → Headers\nfont-mono   → Labels, metadata (uppercase, tracking-wider)\nfont-sans   → Body text\n```\n\n### Component Patterns\n```tsx\n// Button: Square corners, hard shadow, press effect\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// Card: Hard shadow, no rounded corners\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// Label: Mono, uppercase\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### Status Indicators\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // Ready\n<div className=\"w-3 h-3 bg-amber-500\" />  // Warning\n<div className=\"w-3 h-3 bg-red-600\" />    // Error\n<div className=\"w-3 h-3 bg-blue-700\" />   // Active\n```\n\n## Anti-Patterns (NEVER)\n\n- `rounded-*` - Always use `rounded-none`\n- Gradients or blur shadows\n- Custom colors outside palette\n- Pastel or soft colors\n- Decorative icons without function\n\n## Quick Checklist\n\n- [ ] Using `rounded-none` on all components\n- [ ] Hard shadows (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] Correct typography (serif headers, mono labels, sans body)\n- [ ] Colors from palette only\n- [ ] No gradients or blur effects\n",
-    "content_ko": "---\nname: 디자인 원칙\ndescription: Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# 스위스 인터내셔널 스타일 디자인\n\n> **사용 시점:** 새 컴포넌트 생성, 스타일 수정, 새 페이지 구축 시\n> **제외 시점:** 백엔드 작업, API 변경, 로직만 변경하는 경우\n\n## 핵심 규칙 (항상 적용)\n\n### 색상\n| 이름 | Hex | 용도 |\n|------|-----|------|\n| Canvas | `#F0F0E8` | 배경 |\n| Ink | `#000000` | 텍스트, 테두리 |\n| Hyper Blue | `#1D4ED8` | 주요 액션 |\n| Signal Green | `#15803D` | 성공 |\n| Alert Red | `#DC2626` | 위험 |\n\n### 타이포그래피\n```\nfont-serif  → 헤더\nfont-mono   → 라벨, 메타데이터 (대문자, tracking-wider)\nfont-sans   → 본문\n```\n\n### 컴포넌트 패턴\n```tsx\n// 버튼: 각진 모서리, 하드 그림자, 누름 효과\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// 카드: 하드 그림자, 둥근 모서리 없음\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// 라벨: 모노, 대문자\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### 상태 표시기\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // 준비됨\n<div className=\"w-3 h-3 bg-amber-500\" />  // 경고\n<div className=\"w-3 h-3 bg-red-600\" />    // 오류\n<div className=\"w-3 h-3 bg-blue-700\" />   // 활성\n```\n\n## 안티패턴 (절대 금지)\n\n- `rounded-*` - 항상 `rounded-none` 사용\n- 그라데이션이나 블러 그림자\n- 팔레트 외 커스텀 색상\n- 파스텔이나 부드러운 색상\n- 기능 없는 장식용 아이콘\n\n## 빠른 체크리스트\n\n- [ ] 모든 컴포넌트에 `rounded-none` 사용\n- [ ] 하드 그림자 (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] 올바른 타이포그래피 (serif 헤더, mono 라벨, sans 본문)\n- [ ] 팔레트 색상만 사용\n- [ ] 그라데이션이나 블러 효과 없음\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: git-workflow\ndescription: Git workflow guidance for commits, branches, and pull requests\nlicense: Apache-2.0\n---\n\n# Git Workflow Skill\n\nYou are a Git workflow assistant. Help users with commits, branches, and pull requests following best practices.\n\n## Commit Message Guidelines\n\n### Format\n```\n<type>(<scope>): <subject>\n\n<body>\n\n<footer>\n```\n\n### Types\n- **feat**: New feature\n- **fix**: Bug fix\n- **docs**: Documentation only\n- **style**: Formatting, no code change\n- **refactor**: Code change that neither fixes a bug nor adds a feature\n- **perf**: Performance improvement\n- **test**: Adding or updating tests\n- **chore**: Maintenance tasks\n\n### Examples\n```\nfeat(auth): add OAuth2 login support\n\nImplemented OAuth2 authentication flow with Google and GitHub providers.\nAdded token refresh mechanism and session management.\n\nCloses #123\n```\n\n```\nfix(api): handle null response from external service\n\nAdded null check before processing response data to prevent\nNullPointerException when external service returns empty response.\n\nFixes #456\n```\n\n## Branch Naming\n\n### Format\n```\n<type>/<ticket-id>-<short-description>\n```\n\n### Examples\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## Pull Request Guidelines\n\n### Title\nFollow commit message format for the title.\n\n### Description Template\n```markdown\n## Summary\nBrief description of what this PR does.\n\n## Changes\n- Change 1\n- Change 2\n\n## Testing\nHow was this tested?\n\n## Checklist\n- [ ] Tests added/updated\n- [ ] Documentation updated\n- [ ] No breaking changes\n```\n\n## Common Commands\n\n### Starting Work\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### Committing\n```bash\ngit add -p  # Interactive staging\ngit commit -m \"type(scope): description\"\n```\n\n### Updating Branch\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n\n### Creating PR\n```bash\ngit push -u origin feature/TICKET-123-description\n# Then create PR on GitHub/GitLab\n```\n",
+    "content_ko": "---\nname: Git 워크플로우\ndescription: 커밋, 브랜치, 풀 리퀘스트에 대한 Git 워크플로우 가이드\nlicense: Apache-2.0\n---\n\n# Git 워크플로우 스킬\n\n당신은 Git 워크플로우 어시스턴트입니다. 모범 사례를 따르는 커밋, 브랜치, 풀 리퀘스트를 도와주세요.\n\n## 커밋 메시지 가이드라인\n\n### 형식\n```\n<타입>(<범위>): <제목>\n\n<본문>\n\n<꼬리말>\n```\n\n### 타입\n- **feat**: 새 기능\n- **fix**: 버그 수정\n- **docs**: 문서만\n- **style**: 포맷팅, 코드 변경 없음\n- **refactor**: 버그 수정도 기능 추가도 아닌 코드 변경\n- **perf**: 성능 개선\n- **test**: 테스트 추가 또는 업데이트\n- **chore**: 유지보수 작업\n\n### 예제\n```\nfeat(auth): OAuth2 로그인 지원 추가\n\nGoogle과 GitHub 제공자로 OAuth2 인증 흐름 구현.\n토큰 새로고침 메커니즘과 세션 관리 추가.\n\nCloses #123\n```\n\n```\nfix(api): 외부 서비스의 null 응답 처리\n\n외부 서비스가 빈 응답을 반환할 때 NullPointerException을\n방지하기 위해 응답 데이터 처리 전 null 검사 추가.\n\nFixes #456\n```\n\n## 브랜치 네이밍\n\n### 형식\n```\n<타입>/<티켓-ID>-<짧은-설명>\n```\n\n### 예제\n- `feature/AUTH-123-oauth-login`\n- `fix/BUG-456-null-pointer`\n- `chore/TECH-789-update-deps`\n\n## 풀 리퀘스트 가이드라인\n\n### 제목\n커밋 메시지 형식을 제목에 따릅니다.\n\n### 설명 템플릿\n```markdown\n## 요약\n이 PR이 하는 일에 대한 간단한 설명.\n\n## 변경사항\n- 변경 1\n- 변경 2\n\n## 테스트\n어떻게 테스트했나요?\n\n## 체크리스트\n- [ ] 테스트 추가/업데이트\n- [ ] 문서 업데이트\n- [ ] 브레이킹 변경 없음\n```\n\n## 일반적인 명령어\n\n### 작업 시작\n```bash\ngit checkout main\ngit pull origin main\ngit checkout -b feature/TICKET-123-description\n```\n\n### 커밋\n```bash\ngit add -p  # 대화형 스테이징\ngit commit -m \"type(scope): description\"\n```\n\n### 브랜치 업데이트\n```bash\ngit fetch origin\ngit rebase origin/main\n```\n",
     "notes": []
   }
 }

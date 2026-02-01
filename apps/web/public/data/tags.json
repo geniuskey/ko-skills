@@ -41,15 +41,15 @@
       "count": 5
     },
     {
+      "name": "검색",
+      "count": 4
+    },
+    {
       "name": "Next.js",
       "count": 4
     },
     {
       "name": "React",
-      "count": 4
-    },
-    {
-      "name": "검색",
       "count": 4
     },
     {
@@ -61,11 +61,11 @@
       "count": 4
     },
     {
-      "name": "Vue",
+      "name": "Azure",
       "count": 4
     },
     {
-      "name": "Azure",
+      "name": "Vue",
       "count": 4
     },
     {
@@ -89,19 +89,19 @@
       "count": 3
     },
     {
-      "name": "클라우드",
-      "count": 3
-    },
-    {
       "name": "계획",
       "count": 3
     },
     {
-      "name": "Vite",
+      "name": "클라우드",
       "count": 3
     },
     {
       "name": "VSCode",
+      "count": 3
+    },
+    {
+      "name": "Vite",
       "count": 3
     },
     {
@@ -141,10 +141,6 @@
       "count": 2
     },
     {
-      "name": "모니터링",
-      "count": 2
-    },
-    {
       "name": "TypeScript",
       "count": 2
     },
@@ -153,39 +149,7 @@
       "count": 2
     },
     {
-      "name": "다국어",
-      "count": 2
-    },
-    {
-      "name": "비디오",
-      "count": 2
-    },
-    {
-      "name": "UI",
-      "count": 2
-    },
-    {
-      "name": "CLI",
-      "count": 2
-    },
-    {
-      "name": "성능",
-      "count": 2
-    },
-    {
-      "name": "워크플로우",
-      "count": 2
-    },
-    {
-      "name": "Tailwind",
-      "count": 2
-    },
-    {
-      "name": "마케팅",
-      "count": 2
-    },
-    {
-      "name": "감사",
+      "name": "모니터링",
       "count": 2
     },
     {
@@ -193,15 +157,47 @@
       "count": 2
     },
     {
+      "name": "다국어",
+      "count": 2
+    },
+    {
+      "name": "워크플로우",
+      "count": 2
+    },
+    {
+      "name": "비디오",
+      "count": 2
+    },
+    {
+      "name": "감사",
+      "count": 2
+    },
+    {
+      "name": "UI",
+      "count": 2
+    },
+    {
+      "name": "성능",
+      "count": 2
+    },
+    {
+      "name": "Tailwind",
+      "count": 2
+    },
+    {
       "name": "Rust",
       "count": 2
     },
     {
-      "name": "프롬프트",
-      "count": 1
+      "name": "CLI",
+      "count": 2
     },
     {
-      "name": "Electron",
+      "name": "마케팅",
+      "count": 2
+    },
+    {
+      "name": "프롬프트",
       "count": 1
     },
     {
@@ -217,7 +213,15 @@
       "count": 1
     },
     {
+      "name": "Electron",
+      "count": 1
+    },
+    {
       "name": "Bun",
+      "count": 1
+    },
+    {
+      "name": "브라우저",
       "count": 1
     },
     {
@@ -329,6 +333,50 @@
       "count": 1
     },
     {
+      "name": "실행",
+      "count": 1
+    },
+    {
+      "name": "병렬처리",
+      "count": 1
+    },
+    {
+      "name": "브랜치",
+      "count": 1
+    },
+    {
+      "name": "브레인스토밍",
+      "count": 1
+    },
+    {
+      "name": "개발",
+      "count": 1
+    },
+    {
+      "name": "검증",
+      "count": 1
+    },
+    {
+      "name": "완료",
+      "count": 1
+    },
+    {
+      "name": "디버깅",
+      "count": 1
+    },
+    {
+      "name": "피드백",
+      "count": 1
+    },
+    {
+      "name": "TDD",
+      "count": 1
+    },
+    {
+      "name": "Worktree",
+      "count": 1
+    },
+    {
       "name": "CMS",
       "count": 1
     },
@@ -341,11 +389,39 @@
       "count": 1
     },
     {
-      "name": "브라우저",
+      "name": "Nx",
       "count": 1
     },
     {
-      "name": "Nx",
+      "name": "탐색",
+      "count": 1
+    },
+    {
+      "name": "구조",
+      "count": 1
+    },
+    {
+      "name": "FastAPI",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "레퍼런스",
+      "count": 1
+    },
+    {
+      "name": "NuGet",
+      "count": 1
+    },
+    {
+      "name": "Snowflake",
+      "count": 1
+    },
+    {
+      "name": "확장",
       "count": 1
     },
     {
@@ -373,6 +449,10 @@
       "count": 1
     },
     {
+      "name": "페어프로그래밍",
+      "count": 1
+    },
+    {
       "name": "프로젝트관리",
       "count": 1
     },
@@ -386,18 +466,6 @@
     },
     {
       "name": "노트테이킹",
-      "count": 1
-    },
-    {
-      "name": "탐색",
-      "count": 1
-    },
-    {
-      "name": "구조",
-      "count": 1
-    },
-    {
-      "name": "FastAPI",
       "count": 1
     },
     {
@@ -473,71 +541,11 @@
       "count": 1
     },
     {
-      "name": "Microsoft",
+      "name": "Remotion",
       "count": 1
     },
     {
-      "name": "레퍼런스",
-      "count": 1
-    },
-    {
-      "name": "NuGet",
-      "count": 1
-    },
-    {
-      "name": "Snowflake",
-      "count": 1
-    },
-    {
-      "name": "확장",
-      "count": 1
-    },
-    {
-      "name": "실행",
-      "count": 1
-    },
-    {
-      "name": "병렬처리",
-      "count": 1
-    },
-    {
-      "name": "브랜치",
-      "count": 1
-    },
-    {
-      "name": "브레인스토밍",
-      "count": 1
-    },
-    {
-      "name": "개발",
-      "count": 1
-    },
-    {
-      "name": "검증",
-      "count": 1
-    },
-    {
-      "name": "완료",
-      "count": 1
-    },
-    {
-      "name": "디버깅",
-      "count": 1
-    },
-    {
-      "name": "피드백",
-      "count": 1
-    },
-    {
-      "name": "TDD",
-      "count": 1
-    },
-    {
-      "name": "페어프로그래밍",
-      "count": 1
-    },
-    {
-      "name": "Worktree",
+      "name": "애니메이션",
       "count": 1
     },
     {
@@ -546,14 +554,6 @@
     },
     {
       "name": "Supabase",
-      "count": 1
-    },
-    {
-      "name": "Remotion",
-      "count": 1
-    },
-    {
-      "name": "애니메이션",
       "count": 1
     }
   ]

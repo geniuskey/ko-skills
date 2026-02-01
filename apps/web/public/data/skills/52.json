@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 52,
-    "slug": "payload-translations",
-    "title": "payload-translations",
-    "title_ko": "Payload 번역",
-    "description": "Guide for generating translations in Payload CMS. Use when adding new translation strings to core packages or plugins. Covers the translation workflow and scaffolding new plugin translations.",
-    "description_ko": "Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다.",
-    "source_url": "https://github.com/payloadcms/payload",
-    "repo_url": "https://github.com/payloadcms/payload",
-    "author": "Payload",
+    "slug": "tldraw-write-pr",
+    "title": "tldraw-write-pr",
+    "title_ko": "PR 작성",
+    "description": "Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.",
+    "description_ko": "Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.",
+    "source_url": "https://github.com/tldraw/tldraw",
+    "repo_url": "https://github.com/tldraw/tldraw",
+    "author": "tldraw",
     "license": "MIT",
-    "stars": 35000,
+    "stars": 44985,
     "tags": [
-      "다국어",
-      "CMS"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: payload-translations\ndescription: \"Guide for generating translations in Payload CMS. Use when adding new translation strings to core packages or plugins. Covers the translation workflow and scaffolding new plugin translations.\"\n---\n\n# Payload CMS Translation Generation\n\nPayload maintains separate translation systems for core packages and plugins.\n\n## Core Translations\n\nFor core Payload packages (ui, payload, next):\n\n1. **Add English translations**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **Add client key path** (if browser-accessible)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // Use colon notation\n   'namespace:newKey'\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## Plugin Translations\n\nFor plugin packages:\n\n1. **Verify translations folder exists**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **Add English translations** (namespaced under plugin name)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **Generate translations**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## Scaffolding New Plugin Translations\n\nIf a plugin lacks translation infrastructure, create:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # Translation type definitions\n├── index.ts          # Export translations and types\n└── languages/\n    └── en.ts         # English source strings\n```\n\nAlso create:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- Add npm script to `tools/scripts/package.json`\n\n## Requirements\n\n**Environment variable required:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\nThe system uses OpenAI to translate English source strings into other languages automatically.\n",
-    "content_ko": "---\nname: Payload 번역\ndescription: \"Payload CMS에서 번역 생성 가이드입니다. 코어 패키지나 플러그인에 새 번역 문자열 추가 시 사용합니다. 번역 워크플로우와 새 플러그인 번역 스캐폴딩을 다룹니다.\"\n---\n\n# Payload CMS 번역 생성\n\nPayload는 코어 패키지와 플러그인을 위한 별도의 번역 시스템을 유지합니다.\n\n## 코어 번역\n\n코어 Payload 패키지(ui, payload, next)용:\n\n1. **영어 번역 추가**\n   ```typescript\n   // packages/translations/src/languages/en.ts\n   export const en = {\n     newKey: 'New translation string',\n   }\n   ```\n\n2. **클라이언트 키 경로 추가** (브라우저 접근 가능한 경우)\n   ```typescript\n   // packages/translations/src/clientKeys.ts\n   // 콜론 표기법 사용\n   'namespace:newKey'\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:core\n   ```\n\n## 플러그인 번역\n\n플러그인 패키지용:\n\n1. **번역 폴더 존재 확인**\n   ```\n   packages/plugin-{name}/src/translations/\n   ```\n\n2. **영어 번역 추가** (플러그인 이름으로 네임스페이스 지정)\n   ```typescript\n   // packages/plugin-{name}/src/translations/languages/en.ts\n   export const en = {\n     pluginName: {\n       newKey: 'Plugin translation',\n     },\n   }\n   ```\n\n3. **번역 생성**\n   ```bash\n   cd tools/scripts\n   pnpm generateTranslations:plugin-{name}\n   ```\n\n## 새 플러그인 번역 스캐폴딩\n\n플러그인에 번역 인프라가 없는 경우 생성:\n\n```\npackages/plugin-{name}/src/translations/\n├── types.ts          # 번역 타입 정의\n├── index.ts          # 번역 및 타입 내보내기\n└── languages/\n    └── en.ts         # 영어 원본 문자열\n```\n\n추가로 생성:\n- `tools/scripts/src/generateTranslations/plugin-{name}.ts`\n- `tools/scripts/package.json`에 npm 스크립트 추가\n\n## 요구 사항\n\n**환경 변수 필수:**\n```bash\nexport OPENAI_KEY=your_key\n```\n\n시스템은 OpenAI를 사용하여 영어 원본 문자열을 다른 언어로 자동 번역합니다.\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: tldraw-write-pr\ndescription: \"Create pull requests for tldraw following Conventional Commits format. Covers PR title, body structure, and release notes guidelines.\"\n---\n\n# tldraw Pull Request Standards\n\nCreate PRs following tldraw's conventions.\n\n## PR Title Format\n\nUse Conventional Commits: `<type>(<scope>): <description>`\n\n### Types\n\n| Type | Purpose |\n|------|---------|\n| feat | New functionality |\n| fix | Bug fixes |\n| docs | Documentation |\n| refactor | Code restructuring |\n| perf | Performance |\n| test | Testing |\n| chore | Maintenance |\n\n### Examples\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR Body Structure\n\n```markdown\n## Description\n\nIn order to [goal], this PR does [changes].\n\n## Change Type\n\n- [ ] `sdk` — Changes the public SDK\n- [ ] `dotcom` — Changes dotcom\n- [ ] `internal` — Internal changes only\n\n## Test Plan\n\n1. Step to verify\n2. Another step\n\n## Release Notes\n\nAdded undo stack limit configuration to editor options.\n```\n\n## Guidelines\n\n- Description must be specific (no generic phrases)\n- Exactly one change type checkbox\n- Manual testing steps recommended\n- Release notes in imperative mood\n- Omit release notes for internal-only changes\n- Add API section for API changes\n\n## Restrictions\n\n- Never include \"Generated with Claude Code\" unless PR relates to Claude Code\n- Use sentence case, not title case\n",
+    "content_ko": "---\nname: PR 작성\ndescription: \"Conventional Commits 형식을 따르는 tldraw PR 생성 가이드입니다. PR 제목, 본문 구조, 릴리스 노트 가이드라인을 다룹니다.\"\n---\n\n# tldraw Pull Request 표준\n\ntldraw 규칙을 따르는 PR 생성입니다.\n\n## PR 제목 형식\n\nConventional Commits 사용: `<type>(<scope>): <description>`\n\n### 유형\n\n| 유형 | 용도 |\n|------|------|\n| feat | 새 기능 |\n| fix | 버그 수정 |\n| docs | 문서 |\n| refactor | 코드 재구조화 |\n| perf | 성능 |\n| test | 테스팅 |\n| chore | 유지보수 |\n\n### 예시\n```\nfeat(editor): add undo stack limit\nfix(shapes): correct arrow binding position\ndocs(api): update createShapes reference\n```\n\n## PR 본문 구조\n\n```markdown\n## Description\n\n[목표]를 위해 이 PR은 [변경사항]을 수행합니다.\n\n## Change Type\n\n- [ ] `sdk` — public SDK 변경\n- [ ] `dotcom` — dotcom 변경\n- [ ] `internal` — 내부 변경만\n\n## Test Plan\n\n1. 검증 단계\n2. 다른 단계\n\n## Release Notes\n\n에디터 옵션에 undo 스택 제한 설정 추가.\n```\n\n## 가이드라인\n\n- 설명은 구체적으로 (일반적인 문구 금지)\n- 변경 유형 체크박스 정확히 하나\n- 수동 테스트 단계 권장\n- 릴리스 노트는 명령형\n- 내부 전용 변경은 릴리스 노트 생략\n- API 변경 시 API 섹션 추가\n\n## 제한사항\n\n- PR이 Claude Code와 관련되지 않으면 \"Generated with Claude Code\" 금지\n- 제목 대문자가 아닌 문장 대문자 사용\n",
     "notes": []
   }
 }

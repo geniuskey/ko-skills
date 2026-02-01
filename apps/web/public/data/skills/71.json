@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 71,
-    "slug": "resume-matcher-nextjs-performance",
-    "title": "resume-matcher-nextjs-performance",
-    "title_ko": "Next.js 성능",
-    "description": "Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.",
-    "description_ko": "Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.",
-    "source_url": "https://github.com/srbhr/Resume-Matcher",
-    "repo_url": "https://github.com/srbhr/Resume-Matcher",
-    "author": "Resume Matcher",
+    "slug": "remotion-make-pr",
+    "title": "remotion-make-pr",
+    "title_ko": "PR 생성",
+    "description": "Open a pull request for the current feature in Remotion project",
+    "description_ko": "Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기",
+    "source_url": "https://github.com/remotion-dev/remotion",
+    "repo_url": "https://github.com/remotion-dev/remotion",
+    "author": "Remotion",
     "license": "MIT",
-    "stars": 6000,
+    "stars": 34103,
     "tags": [
-      "Next.js",
-      "성능"
+      "Git",
+      "PR"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: resume-matcher-nextjs-performance\ndescription: Next.js 15 critical performance fixes. Use when writing React components, data fetching, Server Actions, or optimizing bundle size.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 Performance\n\n## Critical Rules (always apply)\n\n### Waterfalls\n- Use `Promise.all()` for independent fetches\n- Wrap slow data in `<Suspense>` boundaries\n- Defer `await` into branches where needed\n\n### Bundle Size\n- NO barrel imports: `import X from 'lucide-react'` ❌\n- YES direct imports: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- Use `next/dynamic` for heavy components (editors, charts, PDF viewers)\n- Defer analytics with `ssr: false`\n\n### Server Actions\n- ALWAYS check auth INSIDE the action, not just middleware\n- Verify resource ownership before mutations\n\n### Production Build\n- Users run `npm run build && npm run start`, NOT `npm run dev`\n- Docker must use standalone output, not dev mode\n\n## Quick Check Before PR\n\n```\n[ ] No sequential awaits for independent data\n[ ] Icons imported directly\n[ ] Heavy components use next/dynamic\n[ ] Server Actions have auth inside\n[ ] Suspense around slow fetches\n```\n\n## Common Patterns\n\n### Parallel Data Fetching\n```typescript\n// BAD - Sequential\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// GOOD - Parallel\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### Dynamic Imports\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
-    "content_ko": "---\nname: Next.js 성능\ndescription: Next.js 15 핵심 성능 수정. React 컴포넌트 작성, 데이터 페칭, Server Actions, 번들 크기 최적화 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Next.js 15 성능\n\n## 핵심 규칙 (항상 적용)\n\n### 워터폴\n- 독립적인 fetch에는 `Promise.all()` 사용\n- 느린 데이터는 `<Suspense>` 경계로 감싸기\n- 필요한 분기에서만 `await` 지연\n\n### 번들 크기\n- barrel import 금지: `import X from 'lucide-react'` ❌\n- 직접 import 사용: `import X from 'lucide-react/dist/esm/icons/x'` ✅\n- 무거운 컴포넌트(에디터, 차트, PDF 뷰어)에 `next/dynamic` 사용\n- `ssr: false`로 분석 도구 지연 로드\n\n### Server Actions\n- 미들웨어가 아닌 액션 내부에서 항상 인증 확인\n- 변경 전 리소스 소유권 확인\n\n### 프로덕션 빌드\n- 사용자는 `npm run build && npm run start` 실행, `npm run dev` 아님\n- Docker는 dev 모드가 아닌 standalone 출력 사용해야 함\n\n## PR 전 빠른 확인\n\n```\n[ ] 독립 데이터에 대한 순차적 await 없음\n[ ] 아이콘 직접 import\n[ ] 무거운 컴포넌트는 next/dynamic 사용\n[ ] Server Actions 내부에 인증 있음\n[ ] 느린 fetch 주변에 Suspense 있음\n```\n\n## 일반적인 패턴\n\n### 병렬 데이터 페칭\n```typescript\n// 나쁨 - 순차적\nconst users = await getUsers();\nconst posts = await getPosts();\n\n// 좋음 - 병렬\nconst [users, posts] = await Promise.all([\n  getUsers(),\n  getPosts()\n]);\n```\n\n### 동적 Import\n```typescript\nconst HeavyEditor = dynamic(() => import('./Editor'), {\n  ssr: false,\n  loading: () => <Skeleton />\n});\n```\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: remotion-make-pr\ndescription: Open a pull request for the current feature in Remotion project\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion Make PR\n\n## Workflow\n\nEnsure we are not on the main branch, make a branch if necessary.\n\nFor all packages affected, run Prettier to format the code:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\nCommit the changes, use the following format:\n\n```\n[package-name]: [commit-message]\n```\n\nFor example, `@remotion/shapes: Add heart shape`.\n\nThe package name must be obtained from package.json.\n\nIf multiple packages are affected, use the one that you think is most relevant.\n\nPush the changes to the remote branch.\n\nUse the `gh` CLI to create a pull request and use the same format as above for the title.\n",
+    "content_ko": "---\nname: PR 생성\ndescription: Remotion 프로젝트에서 현재 기능에 대한 풀 리퀘스트 열기\nauthor: remotion-dev\nrepo_url: https://github.com/remotion-dev/remotion\n---\n\n# Remotion PR 생성\n\n## 워크플로우\n\nmain 브랜치에 있지 않은지 확인하고, 필요하면 브랜치를 생성합니다.\n\n영향받는 모든 패키지에 대해 Prettier를 실행하여 코드 포맷:\n\n```bash\nbunx prettier --experimental-cli src --write\n```\n\n다음 형식으로 변경 사항을 커밋:\n\n```\n[패키지-이름]: [커밋-메시지]\n```\n\n예: `@remotion/shapes: Add heart shape`\n\n패키지 이름은 package.json에서 가져와야 합니다.\n\n여러 패키지가 영향받는 경우, 가장 관련 있다고 생각되는 것을 사용합니다.\n\n원격 브랜치에 변경 사항을 푸시합니다.\n\n`gh` CLI를 사용하여 풀 리퀘스트를 생성하고 제목에 위와 같은 형식을 사용합니다.\n",
     "notes": []
   }
 }

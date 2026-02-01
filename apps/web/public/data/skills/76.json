@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 76,
-    "slug": "find-skills",
-    "title": "Find Skills",
-    "title_ko": "스킬 검색",
-    "description": "Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.",
-    "description_ko": "사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.",
-    "source_url": "https://github.com/vercel-labs/skills",
-    "repo_url": "https://github.com/vercel-labs/skills",
-    "author": "Vercel",
+    "slug": "resume-matcher-design-principles",
+    "title": "resume-matcher-design-principles",
+    "title_ko": "디자인 원칙",
+    "description": "Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.",
+    "description_ko": "Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 3700,
+    "stars": 25836,
     "tags": [
-      "스킬",
-      "검색",
-      "CLI"
+      "디자인",
+      "UI"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: Find Skills\ndescription: \"Helps users discover and install agent skills when they ask questions like 'how do I do X', 'find a skill for X', 'is there a skill that can...', or express interest in extending capabilities.\"\ntags:\n  - Skills\n  - Search\n  - CLI\n---\n\n# Find Skills\n\nThis skill guides users through discovering and installing packages from the open agent skills ecosystem using the Skills CLI (`npx skills`).\n\n## When to Use\n\nActivate when users:\n- Ask \"how do I do X\" where X might have an existing skill\n- Say \"find a skill for X\" or \"is there a skill for X\"\n- Ask \"can you do X\" where X is a specialized capability\n- Express interest in extending agent capabilities\n- Want to search for tools, templates, or workflows\n\n## Core Commands\n\n- `npx skills find [query]` - Interactive or keyword-based searches\n- `npx skills add <package>` - Install skills from GitHub\n- `npx skills check` - Check for updates\n- `npx skills update` - Update installed skills\n\nBrowse skills at: https://skills.sh/\n\n## Discovery Process\n\n1. Identify the domain and specific task\n2. Run search queries with relevant keywords\n3. Present options with installation commands and skills.sh links\n4. Offer to install globally with `-g -y` flags\n\n## Common Categories\n\n| Category        | Example Queries                          |\n| --------------- | ---------------------------------------- |\n| Web Development | react, nextjs, typescript, css, tailwind |\n| Testing         | testing, jest, playwright, e2e           |\n| DevOps          | deploy, docker, kubernetes, ci-cd        |\n| Documentation   | docs, readme, changelog, api-docs        |\n| Code Quality    | review, lint, refactor, best-practices   |\n| Design          | ui, ux, design-system, accessibility     |\n| Productivity    | workflow, automation, git                |\n\n## Search Tips\n\n- Use specific keyword combinations\n- Try alternative terminology\n- Check popular sources like vercel-labs and ComposioHQ\n\n## Fallback Approach\n\nWhen no skills match:\n- Offer direct assistance using general capabilities\n- Suggest creating custom skills via `npx skills init`\n",
-    "content_ko": "---\nname: 스킬 검색\ndescription: \"사용자가 'X를 어떻게 하나요', 'X에 대한 스킬 찾아줘', '~할 수 있는 스킬이 있나요' 같은 질문을 하거나 기능 확장에 관심을 표현할 때 에이전트 스킬을 검색하고 설치할 수 있도록 도와줍니다.\"\ntags:\n  - 스킬\n  - 검색\n  - CLI\n---\n\n# 스킬 검색\n\n이 스킬은 Skills CLI(`npx skills`)를 사용하여 오픈 에이전트 스킬 생태계에서 패키지를 검색하고 설치하는 과정을 안내합니다.\n\n## 주요 사용 사례\n\n다음과 같은 경우에 활성화됩니다:\n- \"X를 어떻게 하나요\"라고 질문할 때\n- 스킬 검색을 요청할 때\n- 특정 기능에 대해 질문할 때\n- 기능 확장에 관심을 표현할 때\n\n## 핵심 명령어\n\n- `npx skills find [검색어]` - 대화형 또는 키워드 기반 검색\n- `npx skills add <패키지>` - GitHub에서 스킬 설치\n- `npx skills check` - 업데이트 확인\n- `npx skills update` - 설치된 스킬 업데이트\n\n## 검색 프로세스\n\n1. 도메인과 특정 작업 식별\n2. 관련 키워드로 검색 쿼리 실행\n3. 설치 명령어와 skill.sh 링크와 함께 옵션 제시\n4. `-g -y` 플래그로 전역 설치 제안\n\n## 주요 카테고리\n\n- 웹 개발\n- 테스팅\n- DevOps\n- 문서화\n- 코드 품질\n- 디자인\n- 생산성 도구\n\n## 검색 팁\n\n- 구체적인 키워드 조합 사용\n- 대체 용어 시도\n- vercel-labs, ComposioHQ 같은 인기 소스 확인\n\n## 대안 접근법\n\n일치하는 스킬이 없을 때:\n- 직접 지원 제공\n- `npx skills init`을 통한 커스텀 스킬 생성 제안\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: resume-matcher-design-principles\ndescription: Swiss International Style for Resume Matcher. Invoke when designing new UI components or modifying existing component styles.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Swiss International Style Design\n\n> **Invoke when:** Creating new components, modifying styles, or building new pages.\n> **Skip when:** Backend work, API changes, logic-only changes.\n\n## Critical Rules (Always Apply)\n\n### Colors\n| Name | Hex | Usage |\n|------|-----|-------|\n| Canvas | `#F0F0E8` | Background |\n| Ink | `#000000` | Text, borders |\n| Hyper Blue | `#1D4ED8` | Primary actions |\n| Signal Green | `#15803D` | Success |\n| Alert Red | `#DC2626` | Danger |\n\n### Typography\n```\nfont-serif  → Headers\nfont-mono   → Labels, metadata (uppercase, tracking-wider)\nfont-sans   → Body text\n```\n\n### Component Patterns\n```tsx\n// Button: Square corners, hard shadow, press effect\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// Card: Hard shadow, no rounded corners\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// Label: Mono, uppercase\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### Status Indicators\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // Ready\n<div className=\"w-3 h-3 bg-amber-500\" />  // Warning\n<div className=\"w-3 h-3 bg-red-600\" />    // Error\n<div className=\"w-3 h-3 bg-blue-700\" />   // Active\n```\n\n## Anti-Patterns (NEVER)\n\n- `rounded-*` - Always use `rounded-none`\n- Gradients or blur shadows\n- Custom colors outside palette\n- Pastel or soft colors\n- Decorative icons without function\n\n## Quick Checklist\n\n- [ ] Using `rounded-none` on all components\n- [ ] Hard shadows (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] Correct typography (serif headers, mono labels, sans body)\n- [ ] Colors from palette only\n- [ ] No gradients or blur effects\n",
+    "content_ko": "---\nname: 디자인 원칙\ndescription: Resume Matcher를 위한 스위스 인터내셔널 스타일. 새로운 UI 컴포넌트 디자인이나 기존 컴포넌트 스타일 수정 시 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# 스위스 인터내셔널 스타일 디자인\n\n> **사용 시점:** 새 컴포넌트 생성, 스타일 수정, 새 페이지 구축 시\n> **제외 시점:** 백엔드 작업, API 변경, 로직만 변경하는 경우\n\n## 핵심 규칙 (항상 적용)\n\n### 색상\n| 이름 | Hex | 용도 |\n|------|-----|------|\n| Canvas | `#F0F0E8` | 배경 |\n| Ink | `#000000` | 텍스트, 테두리 |\n| Hyper Blue | `#1D4ED8` | 주요 액션 |\n| Signal Green | `#15803D` | 성공 |\n| Alert Red | `#DC2626` | 위험 |\n\n### 타이포그래피\n```\nfont-serif  → 헤더\nfont-mono   → 라벨, 메타데이터 (대문자, tracking-wider)\nfont-sans   → 본문\n```\n\n### 컴포넌트 패턴\n```tsx\n// 버튼: 각진 모서리, 하드 그림자, 누름 효과\n<button className=\"rounded-none border-2 border-black shadow-[2px_2px_0px_0px_#000000] hover:translate-y-[1px] hover:translate-x-[1px] hover:shadow-none\">\n\n// 카드: 하드 그림자, 둥근 모서리 없음\n<div className=\"bg-white border-2 border-black shadow-[4px_4px_0px_0px_#000000]\">\n\n// 라벨: 모노, 대문자\n<label className=\"font-mono text-sm uppercase tracking-wider\">\n```\n\n### 상태 표시기\n```tsx\n<div className=\"w-3 h-3 bg-green-700\" />  // 준비됨\n<div className=\"w-3 h-3 bg-amber-500\" />  // 경고\n<div className=\"w-3 h-3 bg-red-600\" />    // 오류\n<div className=\"w-3 h-3 bg-blue-700\" />   // 활성\n```\n\n## 안티패턴 (절대 금지)\n\n- `rounded-*` - 항상 `rounded-none` 사용\n- 그라데이션이나 블러 그림자\n- 팔레트 외 커스텀 색상\n- 파스텔이나 부드러운 색상\n- 기능 없는 장식용 아이콘\n\n## 빠른 체크리스트\n\n- [ ] 모든 컴포넌트에 `rounded-none` 사용\n- [ ] 하드 그림자 (`shadow-[Xpx_Xpx_0px_0px_#000000]`)\n- [ ] 올바른 타이포그래피 (serif 헤더, mono 라벨, sans 본문)\n- [ ] 팔레트 색상만 사용\n- [ ] 그라데이션이나 블러 효과 없음\n",
     "notes": []
   }
 }

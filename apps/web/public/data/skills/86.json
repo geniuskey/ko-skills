@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 86,
-    "slug": "vite",
-    "title": "Vite Best Practices",
-    "title_ko": "Vite 모범 사례",
-    "description": "Vite build tool configuration, plugin API, SSR, and modern frontend development. Use when working with Vite projects.",
-    "description_ko": "Vite 빌드 도구 설정, 플러그인 API, SSR 및 모던 프론트엔드 개발. Vite 프로젝트 작업 시 사용.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "azure-resource-visualizer",
+    "title": "azure-resource-visualizer",
+    "title_ko": "Azure 리소스 시각화",
+    "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources",
+    "description_ko": "Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 19718,
     "tags": [
-      "Vite",
-      "빌드",
-      "Frontend"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: Vite Best Practices\ndescription: \"Vite build tool configuration, plugin API, SSR, and modern frontend development. Use when working with Vite projects.\"\ntags:\n  - Vite\n  - Build\n  - Frontend\n---\n\n# Vite Best Practices\n\n> Based on Vite 8 (Rolldown-powered). Uses Rolldown bundler and Oxc transformer.\n\nVite is a next-generation frontend build tool with fast dev server (native ESM + HMR) and optimized production builds.\n\n## Preferences\n\n- Use TypeScript: prefer `vite.config.ts`\n- Always use ESM, avoid CommonJS\n\n## CLI Commands\n\n```bash\nvite              # Start dev server\nvite build        # Production build\nvite preview      # Preview production build\nvite build --ssr  # SSR build\n```\n\n## Common Config\n\n```ts\nimport { defineConfig } from 'vite'\n\nexport default defineConfig({\n  plugins: [],\n  resolve: { alias: { '@': '/src' } },\n  server: { port: 3000, proxy: { '/api': 'http://localhost:8080' } },\n  build: { target: 'esnext', outDir: 'dist' },\n})\n```\n\n## Core Topics\n\n| Topic | Description |\n|-------|-------------|\n| Configuration | `vite.config.ts`, `defineConfig`, conditional configs, `loadEnv` |\n| Features | `import.meta.glob`, asset queries (`?raw`, `?url`), `import.meta.env`, HMR API |\n| Plugin API | Vite-specific hooks, virtual modules, plugin ordering |\n| Build & SSR | Library mode, SSR middleware mode, `ssrLoadModule`, JavaScript API |\n\n## Official Plugins\n\n- `@vitejs/plugin-vue` - Vue 3 SFC support\n- `@vitejs/plugin-vue-jsx` - Vue 3 JSX\n- `@vitejs/plugin-react` - React with Oxc/Babel\n- `@vitejs/plugin-react-swc` - React with SWC\n- `@vitejs/plugin-legacy` - Legacy browser support\n",
-    "content_ko": "---\nname: Vite 모범 사례\ndescription: \"Vite 빌드 도구 설정, 플러그인 API, SSR 및 모던 프론트엔드 개발. Vite 프로젝트 작업 시 사용.\"\ntags:\n  - Vite\n  - 빌드\n  - Frontend\n---\n\n# Vite 모범 사례\n\n> Vite 8 기반 (Rolldown 기반). Rolldown 번들러와 Oxc 트랜스포머 사용.\n\nVite는 빠른 개발 서버(네이티브 ESM + HMR)와 최적화된 프로덕션 빌드를 제공하는 차세대 프론트엔드 빌드 도구입니다.\n\n## 권장 사항\n\n- TypeScript 사용: `vite.config.ts` 선호\n- 항상 ESM 사용, CommonJS 피하기\n\n## CLI 명령어\n\n```bash\nvite              # 개발 서버 시작\nvite build        # 프로덕션 빌드\nvite preview      # 프로덕션 빌드 미리보기\nvite build --ssr  # SSR 빌드\n```\n\n## 일반적인 설정\n\n```ts\nimport { defineConfig } from 'vite'\n\nexport default defineConfig({\n  plugins: [],\n  resolve: { alias: { '@': '/src' } },\n  server: { port: 3000, proxy: { '/api': 'http://localhost:8080' } },\n  build: { target: 'esnext', outDir: 'dist' },\n})\n```\n\n## 핵심 주제\n\n| 주제 | 설명 |\n|------|------|\n| 설정 | `vite.config.ts`, `defineConfig`, 조건부 설정, `loadEnv` |\n| 기능 | `import.meta.glob`, 에셋 쿼리 (`?raw`, `?url`), `import.meta.env`, HMR API |\n| 플러그인 API | Vite 전용 훅, 가상 모듈, 플러그인 순서 |\n| 빌드 & SSR | 라이브러리 모드, SSR 미들웨어 모드, `ssrLoadModule`, JavaScript API |\n\n## 공식 플러그인\n\n- `@vitejs/plugin-vue` - Vue 3 SFC 지원\n- `@vitejs/plugin-vue-jsx` - Vue 3 JSX\n- `@vitejs/plugin-react` - Oxc/Babel을 사용한 React\n- `@vitejs/plugin-react-swc` - SWC를 사용한 React\n- `@vitejs/plugin-legacy` - 레거시 브라우저 지원\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: azure-resource-visualizer\ndescription: \"Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources\"\n---\n\n# Azure Resource Visualizer\n\nThis skill examines Azure resource groups and generates detailed Mermaid architecture diagrams showing the relationships between individual resources.\n\n## When to use this skill\n\nUse this skill when you need to understand and document Azure infrastructure through visual diagrams.\n\n## Core Process\n\nThe workflow follows four main steps:\n\n1. **Resource Group Selection** - Discover and list available groups, awaiting user confirmation before proceeding\n2. **Resource Analysis** - Query all resources and map their configurations, dependencies, and connections\n3. **Diagram Construction** - Create Mermaid diagrams organized by logical layers (Network, Compute, Data, Security)\n4. **Documentation** - Generate markdown files with embedded diagrams and detailed relationship explanations\n\n## Key Requirements\n\n- Analyze ALL resources without omission\n- Include configuration details in node labels (SKUs, tiers, runtimes)\n- Group logically using subgraphs\n- Label connections with descriptive context\n- Never modify or delete resources (read-only operations only)\n\n## Output Standards\n\nDiagrams use Mermaid syntax with top-to-bottom or left-to-right layouts. Documentation follows a structured format including:\n- Resource inventories\n- Architecture diagrams\n- Relationship details\n- Architectural notes\n\nThe skill is designed to help users understand complex Azure deployments through comprehensive visualization and professional documentation.\n",
+    "content_ko": "---\nname: Azure 리소스 시각화\ndescription: \"Azure 리소스 그룹을 분석하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다\"\n---\n\n# Azure 리소스 시각화 도구\n\n이 스킬은 Azure 리소스 그룹을 검사하고 개별 리소스 간의 관계를 보여주는 상세한 Mermaid 아키텍처 다이어그램을 생성합니다.\n\n## 이 스킬을 사용할 때\n\n시각적 다이어그램을 통해 Azure 인프라를 이해하고 문서화해야 할 때 이 스킬을 사용합니다.\n\n## 핵심 프로세스\n\n워크플로우는 네 가지 주요 단계를 따릅니다:\n\n1. **리소스 그룹 선택** - 사용 가능한 그룹을 검색하고 나열한 후, 진행하기 전에 사용자 확인을 기다립니다\n2. **리소스 분석** - 모든 리소스를 쿼리하고 구성, 종속성, 연결을 매핑합니다\n3. **다이어그램 구성** - 논리적 계층(네트워크, 컴퓨팅, 데이터, 보안)으로 구성된 Mermaid 다이어그램을 생성합니다\n4. **문서화** - 내장된 다이어그램과 상세한 관계 설명이 포함된 마크다운 파일을 생성합니다\n\n## 주요 요구 사항\n\n- 누락 없이 모든 리소스 분석\n- 노드 레이블에 구성 세부 정보 포함 (SKU, 티어, 런타임)\n- 서브그래프를 사용하여 논리적으로 그룹화\n- 설명적인 컨텍스트로 연결에 레이블 지정\n- 리소스를 수정하거나 삭제하지 않음 (읽기 전용 작업만)\n\n## 출력 표준\n\n다이어그램은 위에서 아래로 또는 왼쪽에서 오른쪽으로 레이아웃의 Mermaid 구문을 사용합니다. 문서화는 다음을 포함하는 구조화된 형식을 따릅니다:\n- 리소스 인벤토리\n- 아키텍처 다이어그램\n- 관계 세부 정보\n- 아키텍처 노트\n\n이 스킬은 포괄적인 시각화와 전문적인 문서화를 통해 사용자가 복잡한 Azure 배포를 이해하도록 설계되었습니다.\n",
     "notes": []
   }
 }

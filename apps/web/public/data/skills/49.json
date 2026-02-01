@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 49,
-    "slug": "tldraw-write-e2e-tests",
-    "title": "tldraw-write-e2e-tests",
-    "title_ko": "E2E 테스트 작성",
-    "description": "Write Playwright E2E tests for tldraw. Covers test setup, editor manipulation, UI selection, and platform-specific patterns.",
-    "description_ko": "tldraw용 Playwright E2E 테스트 작성 가이드입니다. 테스트 설정, 에디터 조작, UI 선택, 플랫폼별 패턴을 다룹니다.",
+    "slug": "tldraw-write-example",
+    "title": "tldraw-write-example",
+    "title_ko": "예제 작성",
+    "description": "Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.",
+    "description_ko": "특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.",
     "source_url": "https://github.com/tldraw/tldraw",
     "repo_url": "https://github.com/tldraw/tldraw",
     "author": "tldraw",
     "license": "MIT",
-    "stars": 40000,
+    "stars": 44985,
     "tags": [
-      "테스트",
-      "E2E"
+      "작성",
+      "예제"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: tldraw-write-e2e-tests\ndescription: \"Write Playwright E2E tests for tldraw. Covers test setup, editor manipulation, UI selection, and platform-specific patterns.\"\n---\n\n# tldraw E2E Testing with Playwright\n\nWrite end-to-end tests for tldraw using Playwright.\n\n## Test Locations\n\n- `apps/examples/e2e/`\n- `apps/dotcom/client/e2e/`\n\n## Setup Requirements\n\n```typescript\nimport { Editor } from 'tldraw'\ndeclare const editor: Editor\ndeclare const __tldraw_ui_event: { name: string; data?: any }\n```\n\nUse `setupOrReset` in `beforeEach` for efficient test isolation.\n\n## Core Interaction Methods\n\n### Editor Manipulation\n```typescript\n// Execute in browser context - faster than UI\nawait page.evaluate(() => {\n  editor.createShapes([{ type: 'geo', x: 100, y: 100 }])\n})\n```\n\n### UI Selection\n```typescript\n// Use test IDs for toolbar items\nawait page.getByTestId('tools.rectangle').click()\n\n// Or use fixtures\nawait toolbar.tools.rectangle.click()\n```\n\n### Menu Interactions\n```typescript\n// Helper functions for menus\nawait clickMenu(['edit', 'copy'])\nawait withMenu(['context'], async () => {\n  await page.click('text=Delete')\n})\n```\n\n## Testing Patterns\n\n### Data-Driven Tests\n```typescript\nconst shapes = ['rectangle', 'ellipse', 'arrow']\nfor (const shape of shapes) {\n  test(`creates ${shape}`, async () => { ... })\n}\n```\n\n### Platform-Specific\n```typescript\nconst modifier = isMac ? 'Meta' : 'Control'\nawait page.keyboard.press(`${modifier}+C`)\n```\n\n## Helper Utilities\n\n- `getAllShapeTypes()` - Get current shape types\n- `sleep(ms)` - Wait for time\n- `sleepFrames(n)` - Wait for animation frames\n\n## Execution\n\n```bash\nyarn e2e                      # Examples\nyarn e2e-dotcom              # Dotcom\nyarn e2e -- --grep \"pattern\" # Filtered\n```\n",
-    "content_ko": "---\nname: E2E 테스트 작성\ndescription: \"tldraw용 Playwright E2E 테스트 작성 가이드입니다. 테스트 설정, 에디터 조작, UI 선택, 플랫폼별 패턴을 다룹니다.\"\n---\n\n# tldraw E2E 테스팅 (Playwright)\n\nPlaywright를 사용한 tldraw 엔드투엔드 테스트 작성입니다.\n\n## 테스트 위치\n\n- `apps/examples/e2e/`\n- `apps/dotcom/client/e2e/`\n\n## 설정 요구사항\n\n```typescript\nimport { Editor } from 'tldraw'\ndeclare const editor: Editor\ndeclare const __tldraw_ui_event: { name: string; data?: any }\n```\n\n효율적인 테스트 격리를 위해 `beforeEach`에서 `setupOrReset` 사용.\n\n## 핵심 상호작용 메서드\n\n### 에디터 조작\n```typescript\n// 브라우저 컨텍스트에서 실행 - UI보다 빠름\nawait page.evaluate(() => {\n  editor.createShapes([{ type: 'geo', x: 100, y: 100 }])\n})\n```\n\n### UI 선택\n```typescript\n// 툴바 항목에 테스트 ID 사용\nawait page.getByTestId('tools.rectangle').click()\n\n// 또는 fixture 사용\nawait toolbar.tools.rectangle.click()\n```\n\n### 메뉴 상호작용\n```typescript\n// 메뉴용 헬퍼 함수\nawait clickMenu(['edit', 'copy'])\nawait withMenu(['context'], async () => {\n  await page.click('text=Delete')\n})\n```\n\n## 테스팅 패턴\n\n### 데이터 기반 테스트\n```typescript\nconst shapes = ['rectangle', 'ellipse', 'arrow']\nfor (const shape of shapes) {\n  test(`creates ${shape}`, async () => { ... })\n}\n```\n\n### 플랫폼별\n```typescript\nconst modifier = isMac ? 'Meta' : 'Control'\nawait page.keyboard.press(`${modifier}+C`)\n```\n\n## 헬퍼 유틸리티\n\n- `getAllShapeTypes()` - 현재 셰이프 타입 가져오기\n- `sleep(ms)` - 시간 대기\n- `sleepFrames(n)` - 애니메이션 프레임 대기\n\n## 실행\n\n```bash\nyarn e2e                      # Examples\nyarn e2e-dotcom              # Dotcom\nyarn e2e -- --grep \"pattern\" # 필터링\n```\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: tldraw-write-example\ndescription: \"Create examples for tldraw SDK demonstrating specific capabilities. Follow folder structure, naming conventions, and component patterns.\"\n---\n\n# tldraw Example Writing Guide\n\nCreate examples for the tldraw SDK repository.\n\n## Folder Structure\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # Metadata\n    ├── CustomCanvasExample.tsx  # Component\n    └── styles.css          # Optional\n```\n\n## Naming Conventions\n\n| Element | Convention | Example |\n|---------|------------|---------|\n| Folders | kebab-case | `custom-canvas` |\n| Components | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS files | kebab-case | `custom-canvas.css` |\n\n## README Frontmatter\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## Valid Categories\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## Component Implementation\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## Best Practices\n\n- Keep demonstrations minimal and focused\n- Use `TldrawUiButton` for control panels\n- Separate styles into CSS files\n- Use footnote-style numbered comments\n- Import `tldraw/tldraw.css` for styles\n- Must have default export\n",
+    "content_ko": "---\nname: 예제 작성\ndescription: \"특정 기능을 보여주는 tldraw SDK 예제 생성 가이드입니다. 폴더 구조, 명명 규칙, 컴포넌트 패턴을 따릅니다.\"\n---\n\n# tldraw 예제 작성 가이드\n\ntldraw SDK 저장소용 예제를 생성합니다.\n\n## 폴더 구조\n\n```\napps/examples/src/examples/\n└── custom-canvas/\n    ├── README.md           # 메타데이터\n    ├── CustomCanvasExample.tsx  # 컴포넌트\n    └── styles.css          # 선택사항\n```\n\n## 명명 규칙\n\n| 요소 | 규칙 | 예시 |\n|------|------|------|\n| 폴더 | kebab-case | `custom-canvas` |\n| 컴포넌트 | PascalCase + Example | `CustomCanvasExample.tsx` |\n| CSS 파일 | kebab-case | `custom-canvas.css` |\n\n## README 프론트매터\n\n```yaml\n---\ntitle: Custom Canvas\ncomponent: ./CustomCanvasExample.tsx\ncategory: configuration\npriority: 3\nkeywords: [canvas, custom, setup]\n---\n```\n\n## 유효한 카테고리\n\n- getting-started\n- configuration\n- editor-api\n- ui\n- layout\n- events\n- shapes/tools\n- collaboration\n- data/assets\n- use-cases\n\n## 컴포넌트 구현\n\n```tsx\nimport 'tldraw/tldraw.css'\n\nexport default function CustomCanvasExample() {\n  return (\n    <div className=\"tldraw__editor\">\n      <Tldraw />\n    </div>\n  )\n}\n```\n\n## 모범 사례\n\n- 시연을 최소화하고 집중\n- 컨트롤 패널에 `TldrawUiButton` 사용\n- 스타일은 별도 CSS 파일로 분리\n- 각주 스타일의 번호 코멘트 사용\n- 스타일을 위해 `tldraw/tldraw.css` 임포트\n- default export 필수\n",
     "notes": []
   }
 }

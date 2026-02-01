@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 87,
-    "slug": "vitepress",
-    "title": "VitePress Best Practices",
-    "title_ko": "VitePress 모범 사례",
-    "description": "VitePress static site generator powered by Vite and Vue. Use when building documentation sites or writing Markdown with Vue components.",
-    "description_ko": "Vite와 Vue 기반의 VitePress 정적 사이트 생성기. 문서화 사이트 구축이나 Vue 컴포넌트가 포함된 마크다운 작성 시 사용.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "azure-role-selector",
+    "title": "azure-role-selector",
+    "title_ko": "Azure 역할 선택기",
+    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
+    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 19718,
     "tags": [
-      "VitePress",
-      "문서화",
-      "Vite"
+      "Azure",
+      "클라우드"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: VitePress Best Practices\ndescription: \"VitePress static site generator powered by Vite and Vue. Use when building documentation sites or writing Markdown with Vue components.\"\ntags:\n  - VitePress\n  - Documentation\n  - Vite\n  - Vue\n---\n\n# VitePress Best Practices\n\nVitePress is a Static Site Generator (SSG) built on Vite and Vue 3 for documentation, blogs, and marketing sites.\n\n> Based on VitePress 1.x\n\n## Key Features\n\n- File-based routing with `.md` files\n- Vue components work directly in Markdown\n- Fast HMR with instant updates (<100ms)\n- Default theme optimized for documentation\n- Built-in search (local or Algolia)\n\n## Quick Start\n\n```bash\npnpm add -D vitepress\npnpm vitepress init\npnpm run docs:dev\n```\n\n## Project Structure\n\n```\ndocs/\n├── .vitepress/\n│   ├── config.ts      # Site configuration\n│   └── theme/         # Theme customization\n├── index.md           # Home page\n├── guide/\n│   └── getting-started.md\n└── public/            # Static assets\n```\n\n## Configuration\n\n```ts\n// .vitepress/config.ts\nimport { defineConfig } from 'vitepress'\n\nexport default defineConfig({\n  title: 'My Docs',\n  description: 'Documentation site',\n  themeConfig: {\n    nav: [\n      { text: 'Guide', link: '/guide/' }\n    ],\n    sidebar: [\n      {\n        text: 'Guide',\n        items: [\n          { text: 'Getting Started', link: '/guide/getting-started' }\n        ]\n      }\n    ]\n  }\n})\n```\n\n## Markdown Features\n\n### Frontmatter\n\n```md\n---\ntitle: Page Title\ndescription: Page description\n---\n```\n\n### Code Blocks\n\n```md\n​```ts{2-3}\nconst a = 1\nconst b = 2  // highlighted\nconst c = 3  // highlighted\n​```\n```\n\n### Custom Containers\n\n```md\n::: info\nThis is an info box.\n:::\n\n::: warning\nThis is a warning.\n:::\n\n::: danger\nThis is dangerous.\n:::\n```\n\n### Vue in Markdown\n\n```md\n# Hello {{ 1 + 1 }}\n\n<script setup>\nimport CustomComponent from './CustomComponent.vue'\n</script>\n\n<CustomComponent />\n```\n\n## CLI Commands\n\n```bash\nvitepress dev docs     # Development\nvitepress build docs   # Production build\nvitepress preview docs # Preview build\n```\n",
-    "content_ko": "---\nname: VitePress 모범 사례\ndescription: \"Vite와 Vue 기반의 VitePress 정적 사이트 생성기. 문서화 사이트 구축이나 Vue 컴포넌트가 포함된 마크다운 작성 시 사용.\"\ntags:\n  - VitePress\n  - 문서화\n  - Vite\n  - Vue\n---\n\n# VitePress 모범 사례\n\nVitePress는 문서, 블로그, 마케팅 사이트를 위한 Vite와 Vue 3 기반의 정적 사이트 생성기(SSG)입니다.\n\n> VitePress 1.x 기반\n\n## 주요 특징\n\n- `.md` 파일로 파일 기반 라우팅\n- 마크다운에서 직접 Vue 컴포넌트 사용\n- 빠른 HMR로 즉시 업데이트 (<100ms)\n- 문서화에 최적화된 기본 테마\n- 내장 검색 (로컬 또는 Algolia)\n\n## 빠른 시작\n\n```bash\npnpm add -D vitepress\npnpm vitepress init\npnpm run docs:dev\n```\n\n## 프로젝트 구조\n\n```\ndocs/\n├── .vitepress/\n│   ├── config.ts      # 사이트 설정\n│   └── theme/         # 테마 커스터마이징\n├── index.md           # 홈 페이지\n├── guide/\n│   └── getting-started.md\n└── public/            # 정적 에셋\n```\n\n## 설정\n\n```ts\n// .vitepress/config.ts\nimport { defineConfig } from 'vitepress'\n\nexport default defineConfig({\n  title: '내 문서',\n  description: '문서화 사이트',\n  themeConfig: {\n    nav: [\n      { text: '가이드', link: '/guide/' }\n    ],\n    sidebar: [\n      {\n        text: '가이드',\n        items: [\n          { text: '시작하기', link: '/guide/getting-started' }\n        ]\n      }\n    ]\n  }\n})\n```\n\n## 마크다운 기능\n\n### 프론트매터\n\n```md\n---\ntitle: 페이지 제목\ndescription: 페이지 설명\n---\n```\n\n### 코드 블록\n\n```md\n​```ts{2-3}\nconst a = 1\nconst b = 2  // 하이라이트\nconst c = 3  // 하이라이트\n​```\n```\n\n### 커스텀 컨테이너\n\n```md\n::: info\n정보 박스입니다.\n:::\n\n::: warning\n경고입니다.\n:::\n\n::: danger\n위험합니다.\n:::\n```\n\n### 마크다운에서 Vue\n\n```md\n# Hello {{ 1 + 1 }}\n\n<script setup>\nimport CustomComponent from './CustomComponent.vue'\n</script>\n\n<CustomComponent />\n```\n\n## CLI 명령어\n\n```bash\nvitepress dev docs     # 개발\nvitepress build docs   # 프로덕션 빌드\nvitepress preview docs # 빌드 미리보기\n```\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
+    "content_ko": "---\nname: Azure 역할 선택기\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
     "notes": []
   }
 }

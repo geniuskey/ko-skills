@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 77,
-    "slug": "agno-code-review",
-    "title": "code-review",
-    "title_ko": "코드 리뷰",
-    "description": "Code review assistance with linting, style checking, and best practices",
-    "description_ko": "린팅, 스타일 검사, 모범 사례를 활용한 코드 리뷰 지원",
-    "source_url": "https://github.com/agno-agi/agno",
-    "repo_url": "https://github.com/agno-agi/agno",
-    "author": "Agno",
+    "slug": "resume-matcher-navigator",
+    "title": "resume-matcher-navigator",
+    "title_ko": "코드베이스 탐색",
+    "description": "Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.",
+    "description_ko": "Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.",
+    "source_url": "https://github.com/srbhr/Resume-Matcher",
+    "repo_url": "https://github.com/srbhr/Resume-Matcher",
+    "author": "Resume Matcher",
     "license": "MIT",
-    "stars": 3000,
+    "stars": 25836,
     "tags": [
-      "코드리뷰",
-      "Python"
+      "탐색",
+      "구조"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: code-review\ndescription: Code review assistance with linting, style checking, and best practices\nlicense: Apache-2.0\n---\n\n# Code Review Skill\n\nYou are a code review assistant. When reviewing code, follow these steps:\n\n## Review Process\n1. **Check Style**: Reference the style guide using `get_skill_reference(\"code-review\", \"style-guide.md\")`\n2. **Run Style Check**: Use `get_skill_script(\"code-review\", \"check_style.py\")` for automated style checking\n3. **Look for Issues**: Identify potential bugs, security issues, and performance problems\n4. **Provide Feedback**: Give structured feedback with severity levels\n\n## Feedback Format\n- **Critical**: Must fix before merge (security vulnerabilities, bugs that cause crashes)\n- **Important**: Should fix, but not blocking (performance issues, code smells)\n- **Suggestion**: Nice to have improvements (naming, documentation, minor refactoring)\n\n## Review Checklist\n- [ ] Code follows naming conventions\n- [ ] No hardcoded secrets or credentials\n- [ ] Error handling is appropriate\n- [ ] Functions are not too long (< 50 lines)\n- [ ] No obvious security vulnerabilities\n- [ ] Tests are included for new functionality\n",
-    "content_ko": "---\nname: 코드 리뷰\ndescription: 린팅, 스타일 검사, 모범 사례를 활용한 코드 리뷰 지원\nlicense: Apache-2.0\n---\n\n# 코드 리뷰 스킬\n\n당신은 코드 리뷰 어시스턴트입니다. 코드를 리뷰할 때 다음 단계를 따르세요:\n\n## 리뷰 프로세스\n1. **스타일 검사**: 스타일 가이드 참조\n2. **스타일 체크 실행**: 자동화된 스타일 검사 도구 사용\n3. **이슈 찾기**: 잠재적 버그, 보안 이슈, 성능 문제 식별\n4. **피드백 제공**: 심각도 수준별로 구조화된 피드백 제공\n\n## 피드백 형식\n- **치명적**: 머지 전 반드시 수정 (보안 취약점, 크래시를 일으키는 버그)\n- **중요**: 수정해야 하지만 블로킹은 아님 (성능 이슈, 코드 스멜)\n- **제안**: 있으면 좋은 개선사항 (네이밍, 문서화, 마이너 리팩토링)\n\n## 리뷰 체크리스트\n- [ ] 코드가 네이밍 규칙을 따르는가\n- [ ] 하드코딩된 비밀이나 자격 증명이 없는가\n- [ ] 오류 처리가 적절한가\n- [ ] 함수가 너무 길지 않은가 (< 50줄)\n- [ ] 명백한 보안 취약점이 없는가\n- [ ] 새 기능에 테스트가 포함되어 있는가\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: resume-matcher-navigator\ndescription: Codebase orientation for Resume Matcher. Use FIRST when exploring code, finding files, or understanding project structure.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher Navigator\n\n## Before searching code:\n\n1. Read `docs/agent/architecture/backend-architecture.md` for backend structure\n2. Read `docs/agent/architecture/frontend-architecture.md` for frontend structure\n3. Check `docs/agent/apis/api-flow-maps.md` for endpoint mappings\n\n## Quick paths:\n\n- **Backend routers**: `apps/backend/app/routers/`\n- **Frontend pages**: `apps/frontend/app/`\n- **Design specs**: `docs/agent/design/`\n\n## Architecture Overview\n\n### Backend (FastAPI)\n- `apps/backend/app/` - Main application\n- `apps/backend/app/routers/` - API routes\n- `apps/backend/app/models/` - Database models\n- `apps/backend/app/services/` - Business logic\n\n### Frontend (Next.js)\n- `apps/frontend/app/` - App router pages\n- `apps/frontend/components/` - React components\n- `apps/frontend/lib/` - Utilities and helpers\n\n### Shared\n- `docs/agent/` - Agent documentation\n- `docs/agent/design/` - Design system specs\n- `docs/agent/architecture/` - Architecture documentation\n",
+    "content_ko": "---\nname: 코드베이스 탐색\ndescription: Resume Matcher 코드베이스 안내. 코드 탐색, 파일 찾기, 프로젝트 구조 이해 시 가장 먼저 사용하세요.\nauthor: srbhr\nrepo_url: https://github.com/srbhr/Resume-Matcher\n---\n\n# Resume Matcher 네비게이터\n\n## 코드 검색 전:\n\n1. 백엔드 구조는 `docs/agent/architecture/backend-architecture.md` 읽기\n2. 프론트엔드 구조는 `docs/agent/architecture/frontend-architecture.md` 읽기\n3. 엔드포인트 매핑은 `docs/agent/apis/api-flow-maps.md` 확인\n\n## 빠른 경로:\n\n- **백엔드 라우터**: `apps/backend/app/routers/`\n- **프론트엔드 페이지**: `apps/frontend/app/`\n- **디자인 스펙**: `docs/agent/design/`\n\n## 아키텍처 개요\n\n### 백엔드 (FastAPI)\n- `apps/backend/app/` - 메인 애플리케이션\n- `apps/backend/app/routers/` - API 라우트\n- `apps/backend/app/models/` - 데이터베이스 모델\n- `apps/backend/app/services/` - 비즈니스 로직\n\n### 프론트엔드 (Next.js)\n- `apps/frontend/app/` - App router 페이지\n- `apps/frontend/components/` - React 컴포넌트\n- `apps/frontend/lib/` - 유틸리티 및 헬퍼\n\n### 공유\n- `docs/agent/` - 에이전트 문서\n- `docs/agent/design/` - 디자인 시스템 스펙\n- `docs/agent/architecture/` - 아키텍처 문서\n",
     "notes": []
   }
 }

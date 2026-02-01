@@ -1,29 +1,28 @@
 {
   "data": {
     "id": 83,
-    "slug": "slidev",
-    "title": "Slidev Best Practices",
-    "title_ko": "Slidev 모범 사례",
-    "description": "Create and present web-based slides for developers using Markdown, Vue components, code highlighting, and animations.",
-    "description_ko": "마크다운, Vue 컴포넌트, 코드 하이라이팅, 애니메이션을 사용하여 개발자를 위한 웹 기반 슬라이드 제작.",
-    "source_url": "https://github.com/antfu/skills",
-    "repo_url": "https://github.com/antfu/skills",
-    "author": "Anthony Fu",
+    "slug": "web-design-reviewer",
+    "title": "web-design-reviewer",
+    "title_ko": "웹 디자인 리뷰어",
+    "description": "Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.",
+    "description_ko": "시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.",
+    "source_url": "https://github.com/github/awesome-copilot",
+    "repo_url": "https://github.com/github/awesome-copilot",
+    "author": "GitHub",
     "license": "MIT",
-    "stars": 2430,
+    "stars": 19718,
     "tags": [
-      "Slidev",
-      "프레젠테이션",
-      "Vue"
+      "코드리뷰",
+      "디자인"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: Slidev Best Practices\ndescription: \"Create and present web-based slides for developers using Markdown, Vue components, code highlighting, and animations.\"\ntags:\n  - Slidev\n  - Presentation\n  - Markdown\n  - Vue\n---\n\n# Slidev - Presentation Slides for Developers\n\nWeb-based slides maker built on Vite, Vue, and Markdown.\n\n## When to Use\n\n- Technical presentations with live code examples\n- Syntax-highlighted code snippets with animations\n- Interactive demos (Monaco editor, runnable code)\n- Mathematical equations (LaTeX) or diagrams (Mermaid, PlantUML)\n- Record presentations with presenter notes\n- Export to PDF, PPTX, or host as SPA\n\n## Quick Start\n\n```bash\npnpm create slidev    # Create project\npnpm run dev          # Start dev server\npnpm run export       # Export to PDF\n```\n\n## Basic Syntax\n\n```md\n---\ntheme: default\ntitle: My Presentation\n---\n\n# First Slide\n\nContent here\n\n---\n\n# Second Slide\n\n- Point 1\n- Point 2\n\n---\nlayout: center\n---\n\n# Centered Content\n```\n\n## Code Blocks\n\n```md\n# Code Example\n\n​```ts {2-3|5}\nfunction hello() {\n  const msg = 'Hello'\n  console.log(msg)\n\n  return msg\n}\n​```\n```\n\n- `{2-3|5}` - Line highlighting with click steps\n- `{monaco}` - Live editor\n- `{monaco-run}` - Runnable code\n\n## Animations\n\n```md\n<v-click>\n\nThis appears on click\n\n</v-click>\n\n<v-clicks>\n\n- Item 1\n- Item 2\n- Item 3\n\n</v-clicks>\n```\n\n## Layouts\n\n- `default` - Standard layout\n- `center` - Centered content\n- `cover` - Title slide\n- `two-cols` - Two columns\n- `image-right` / `image-left` - Image layouts\n\n## Vue Components\n\n```md\n<Counter :count=\"10\" />\n\n<script setup>\nimport Counter from './Counter.vue'\n</script>\n```\n\n## Export\n\n```bash\nslidev export              # PDF\nslidev export --format pptx # PowerPoint\nslidev build               # SPA\n```\n",
-    "content_ko": "---\nname: Slidev 모범 사례\ndescription: \"마크다운, Vue 컴포넌트, 코드 하이라이팅, 애니메이션을 사용하여 개발자를 위한 웹 기반 슬라이드 제작.\"\ntags:\n  - Slidev\n  - 프레젠테이션\n  - Markdown\n  - Vue\n---\n\n# Slidev - 개발자를 위한 프레젠테이션 슬라이드\n\nVite, Vue, Markdown 기반의 웹 슬라이드 제작 도구입니다.\n\n## 사용 시점\n\n- 라이브 코드 예제가 포함된 기술 프레젠테이션\n- 애니메이션이 있는 구문 하이라이팅 코드 스니펫\n- 인터랙티브 데모 (Monaco 에디터, 실행 가능한 코드)\n- 수학 공식 (LaTeX) 또는 다이어그램 (Mermaid, PlantUML)\n- 발표자 노트와 함께 프레젠테이션 녹화\n- PDF, PPTX 내보내기 또는 SPA로 호스팅\n\n## 빠른 시작\n\n```bash\npnpm create slidev    # 프로젝트 생성\npnpm run dev          # 개발 서버 시작\npnpm run export       # PDF로 내보내기\n```\n\n## 기본 문법\n\n```md\n---\ntheme: default\ntitle: 내 프레젠테이션\n---\n\n# 첫 번째 슬라이드\n\n내용\n\n---\n\n# 두 번째 슬라이드\n\n- 항목 1\n- 항목 2\n\n---\nlayout: center\n---\n\n# 중앙 정렬 콘텐츠\n```\n\n## 코드 블록\n\n```md\n# 코드 예제\n\n​```ts {2-3|5}\nfunction hello() {\n  const msg = 'Hello'\n  console.log(msg)\n\n  return msg\n}\n​```\n```\n\n- `{2-3|5}` - 클릭 단계별 라인 하이라이팅\n- `{monaco}` - 라이브 에디터\n- `{monaco-run}` - 실행 가능한 코드\n\n## 애니메이션\n\n```md\n<v-click>\n\n클릭하면 나타남\n\n</v-click>\n\n<v-clicks>\n\n- 항목 1\n- 항목 2\n- 항목 3\n\n</v-clicks>\n```\n\n## 레이아웃\n\n- `default` - 기본 레이아웃\n- `center` - 중앙 정렬\n- `cover` - 타이틀 슬라이드\n- `two-cols` - 2단 컬럼\n- `image-right` / `image-left` - 이미지 레이아웃\n\n## 내보내기\n\n```bash\nslidev export              # PDF\nslidev export --format pptx # PowerPoint\nslidev build               # SPA\n```\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: web-design-reviewer\ndescription: \"Conduct visual website inspections and fix design issues programmatically. Enables systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\"\n---\n\n# Web Design Reviewer\n\nThis skill enables professionals to identify and fix design issues through systematic visual inspection of websites running locally or remotely, supporting static sites through full-stack frameworks.\n\n## Key Workflow Phases\n\nThe process follows four sequential stages:\n\n1. **Information Gathering** - Understand the target website and its technology stack\n2. **Visual Inspection** - Systematically inspect the website for design issues\n3. **Issue Fixing** - Apply fixes programmatically\n4. **Re-verification** - Confirm fixes and check for regressions\n\nThe workflow includes an iteration loop that returns to inspection if issues remain after fixes.\n\n## Assessment Framework\n\nIssues are categorized across multiple dimensions:\n\n- **Layout problems** - overflow, overlap, alignment\n- **Responsive design concerns** - mobile friendliness, breakpoint handling\n- **Accessibility gaps** - contrast, focus states, alt text\n- **Visual consistency** - typography, color schemes, spacing\n\n## Testing Viewports\n\nTesting occurs across viewport sizes:\n- 375px (mobile)\n- 768px (tablet)\n- 1280px (desktop)\n- 1920px (wide displays)\n\n## Implementation Approach\n\nThe specification prioritizes:\n- Minimal changes\n- Respecting existing code patterns\n\nFixes target framework-specific solutions (React, Vue, Angular, etc.) with HTML/CSS/JS modifications directly at the source level.\n\n## Required Tools\n\nBrowser automation capabilities are essential, with Playwright MCP cited as the reference implementation. The skill requires:\n- Navigation\n- Screenshot capture\n- DOM retrieval\n- File editing access\n\n## Quality Controls\n\n- Three-attempt limit exists before consulting users on persistent issues\n- Before/after screenshots document all changes\n- Regression testing confirms fixes haven't broken adjacent functionality\n",
+    "content_ko": "---\nname: 웹 디자인 리뷰어\ndescription: \"시각적 웹사이트 검사를 수행하고 프로그래밍 방식으로 디자인 문제를 수정합니다. 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 가능하게 하며, 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\"\n---\n\n# 웹 디자인 리뷰어\n\n이 스킬은 로컬 또는 원격으로 실행되는 웹사이트의 체계적인 시각적 검사를 통해 전문가가 디자인 문제를 식별하고 수정할 수 있게 합니다. 정적 사이트부터 풀스택 프레임워크까지 지원합니다.\n\n## 주요 워크플로우 단계\n\n프로세스는 네 가지 순차적 단계를 따릅니다:\n\n1. **정보 수집** - 대상 웹사이트와 기술 스택 이해\n2. **시각적 검사** - 디자인 문제에 대해 웹사이트를 체계적으로 검사\n3. **문제 수정** - 프로그래밍 방식으로 수정 적용\n4. **재검증** - 수정 확인 및 회귀 확인\n\n워크플로우에는 수정 후에도 문제가 남아 있으면 검사로 돌아가는 반복 루프가 포함됩니다.\n\n## 평가 프레임워크\n\n문제는 여러 차원에 걸쳐 분류됩니다:\n\n- **레이아웃 문제** - 오버플로우, 중첩, 정렬\n- **반응형 디자인 문제** - 모바일 친화성, 브레이크포인트 처리\n- **접근성 격차** - 대비, 포커스 상태, 대체 텍스트\n- **시각적 일관성** - 타이포그래피, 색상 구성표, 간격\n\n## 테스트 뷰포트\n\n다음 뷰포트 크기에서 테스트 수행:\n- 375px (모바일)\n- 768px (태블릿)\n- 1280px (데스크톱)\n- 1920px (와이드 디스플레이)\n\n## 구현 접근 방식\n\n사양은 다음을 우선시합니다:\n- 최소한의 변경\n- 기존 코드 패턴 존중\n\n수정은 소스 수준에서 HTML/CSS/JS 수정을 통해 프레임워크별 솔루션(React, Vue, Angular 등)을 대상으로 합니다.\n\n## 필요한 도구\n\n브라우저 자동화 기능이 필수이며, Playwright MCP가 참조 구현으로 인용됩니다. 이 스킬에는 다음이 필요합니다:\n- 탐색\n- 스크린샷 캡처\n- DOM 검색\n- 파일 편집 접근\n\n## 품질 관리\n\n- 지속적인 문제에 대해 사용자에게 상담하기 전 세 번 시도 제한\n- 전후 스크린샷으로 모든 변경 사항 문서화\n- 회귀 테스트로 수정이 인접 기능을 손상시키지 않았는지 확인\n",
     "notes": []
   }
 }

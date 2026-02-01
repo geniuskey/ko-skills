@@ -1,28 +1,28 @@
 {
   "data": {
     "id": 94,
-    "slug": "azure-role-selector",
-    "title": "azure-role-selector",
-    "title_ko": "Azure 역할 선택기",
-    "description": "When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.",
-    "description_ko": "사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.",
+    "slug": "vscode-ext-localization",
+    "title": "vscode-ext-localization",
+    "title_ko": "VSCode 확장 다국어",
+    "description": "Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices",
+    "description_ko": "VS Code 확장 개발 가이드라인, 라이브러리 및 모범 사례를 따르는 VS Code 확장의 적절한 지역화를 위한 가이드라인",
     "source_url": "https://github.com/github/awesome-copilot",
     "repo_url": "https://github.com/github/awesome-copilot",
     "author": "GitHub",
     "license": "MIT",
-    "stars": 2000,
+    "stars": 19718,
     "tags": [
-      "Azure",
-      "클라우드"
+      "VSCode",
+      "다국어"
     ],
-    "last_updated_at": "2026-01-31T13:00:11.329Z",
+    "last_updated_at": "2026-02-01T01:26:37.839Z",
     "language_declared": "ko",
     "is_korean": true,
     "content_hash": null,
-    "created_at": "2026-01-31T13:00:11.329Z",
-    "updated_at": "2026-01-31T13:00:11.329Z",
-    "content": "---\nname: azure-role-selector\ndescription: \"When user is asking for guidance for which role to assign to an identity given desired permissions, this agent helps them understand the role that will meet the requirements with least privilege access and how to apply that role.\"\n---\n\n# Azure Role Selector\n\nUse 'Azure MCP/documentation' tool to find the minimal role definition that matches the desired permissions the user wants to assign to an identity. If no built-in role matches the desired permissions, use 'Azure MCP/extension_cli_generate' tool to create a custom role definition with the desired permissions.\n\nUse 'Azure MCP/extension_cli_generate' tool to generate the CLI commands needed to assign that role to the identity and use the 'Azure MCP/bicepschema' and the 'Azure MCP/get_bestpractices' tool to provide a Bicep code snippet for adding the role assignment.\n\n## Allowed Tools\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## Use Cases\n\nThis skill guides users toward identifying appropriate Azure roles using a least-privilege approach, leveraging:\n- Documentation tools for finding minimal role definitions\n- Custom role creation capabilities when built-in roles don't match\n- Infrastructure-as-code templates for role assignments\n",
-    "content_ko": "---\nname: Azure 역할 선택기\ndescription: \"사용자가 원하는 권한에 따라 ID에 할당할 역할에 대한 가이드를 요청할 때, 최소 권한 액세스로 요구 사항을 충족하는 역할을 이해하고 해당 역할을 적용하는 방법을 안내합니다.\"\n---\n\n# Azure 역할 선택기\n\n'Azure MCP/documentation' 도구를 사용하여 사용자가 ID에 할당하고 싶은 원하는 권한과 일치하는 최소 역할 정의를 찾습니다. 기본 제공 역할이 원하는 권한과 일치하지 않으면, 'Azure MCP/extension_cli_generate' 도구를 사용하여 원하는 권한으로 사용자 정의 역할 정의를 생성합니다.\n\n'Azure MCP/extension_cli_generate' 도구를 사용하여 해당 역할을 ID에 할당하는 데 필요한 CLI 명령을 생성하고, 'Azure MCP/bicepschema' 및 'Azure MCP/get_bestpractices' 도구를 사용하여 역할 할당을 추가하기 위한 Bicep 코드 스니펫을 제공합니다.\n\n## 허용된 도구\n\n- Azure MCP/documentation\n- Azure MCP/bicepschema\n- Azure MCP/extension_cli_generate\n- Azure MCP/get_bestpractices\n\n## 사용 사례\n\n이 스킬은 다음을 활용하여 최소 권한 접근 방식으로 적절한 Azure 역할을 식별하도록 사용자를 안내합니다:\n- 최소 역할 정의를 찾기 위한 문서 도구\n- 기본 제공 역할이 일치하지 않을 때 사용자 정의 역할 생성 기능\n- 역할 할당을 위한 Infrastructure-as-Code 템플릿\n",
+    "created_at": "2026-02-01T01:26:37.839Z",
+    "updated_at": "2026-02-01T01:26:37.839Z",
+    "content": "---\nname: vscode-ext-localization\ndescription: \"Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices\"\n---\n\n# VS Code Extension Localization\n\nThis skill helps you localize every aspect of VS Code extensions.\n\n## When to use this skill\n\nUse this skill when you need to:\n- Localize new or existing contributed configurations (settings), commands, menus, views or walkthroughs\n- Localize new or existing messages or other string resources contained in extension source code that are displayed to the end user\n\n## Instructions\n\nVS Code localization is composed by three different approaches, depending on the resource that is being localized. When a new localizable resource is created or updated, the corresponding localization for all currently available languages must be created/updated.\n\n### 1. Configurations (Settings, Commands, Menus, Views, Walkthroughs)\n\nDefined in `package.json`, localized via exclusive `package.nls.LANGID.json` files.\n\nExample: `package.nls.pt-br.json` for Brazilian Portuguese (`pt-br`) localization\n\n### 2. Walkthrough Content\n\nDefined in Markdown files, localized via exclusive Markdown files per language.\n\nExample: `walkthrough/someStep.pt-br.md` for Brazilian Portuguese localization\n\n### 3. Messages and Strings in Source Code\n\nLocated in JavaScript or TypeScript files, localized via exclusive bundle files.\n\nExample: `bundle.l10n.pt-br.json` for Brazilian Portuguese localization\n\n## File Structure\n\n```\nextension/\n├── package.json\n├── package.nls.json           # Default (English) strings\n├── package.nls.pt-br.json     # Brazilian Portuguese\n├── package.nls.ja.json        # Japanese\n├── l10n/\n│   ├── bundle.l10n.json       # Default source strings\n│   ├── bundle.l10n.pt-br.json # Brazilian Portuguese\n│   └── bundle.l10n.ja.json    # Japanese\n└── walkthrough/\n    ├── step1.md               # Default (English)\n    ├── step1.pt-br.md         # Brazilian Portuguese\n    └── step1.ja.md            # Japanese\n```\n\n## Best Practices\n\n- Always provide translations for all supported languages\n- Keep translations consistent across the extension\n- Use meaningful keys for easy identification\n- Test localized content in different language settings\n",
+    "content_ko": "---\nname: VSCode 확장 다국어\ndescription: \"VS Code 확장 개발 가이드라인, 라이브러리 및 모범 사례를 따르는 VS Code 확장의 적절한 지역화를 위한 가이드라인\"\n---\n\n# VS Code 확장 지역화\n\n이 스킬은 VS Code 확장의 모든 측면을 지역화하는 데 도움을 줍니다.\n\n## 이 스킬을 사용할 때\n\n다음이 필요할 때 이 스킬을 사용합니다:\n- 새로운 또는 기존 기여된 구성(설정), 명령, 메뉴, 뷰 또는 연습 지역화\n- 최종 사용자에게 표시되는 확장 소스 코드에 포함된 새로운 또는 기존 메시지 또는 기타 문자열 리소스 지역화\n\n## 지침\n\nVS Code 지역화는 지역화되는 리소스에 따라 세 가지 다른 접근 방식으로 구성됩니다. 새 지역화 가능한 리소스가 생성되거나 업데이트될 때 현재 사용 가능한 모든 언어에 대한 해당 지역화를 생성/업데이트해야 합니다.\n\n### 1. 구성 (설정, 명령, 메뉴, 뷰, 연습)\n\n`package.json`에 정의되며, 언어별 전용 `package.nls.LANGID.json` 파일을 통해 지역화됩니다.\n\n예: 브라질 포르투갈어(`pt-br`) 지역화를 위한 `package.nls.pt-br.json`\n\n### 2. 연습 콘텐츠\n\n마크다운 파일에 정의되며, 언어별 전용 마크다운 파일을 통해 지역화됩니다.\n\n예: 브라질 포르투갈어 지역화를 위한 `walkthrough/someStep.pt-br.md`\n\n### 3. 소스 코드의 메시지 및 문자열\n\nJavaScript 또는 TypeScript 파일에 위치하며, 전용 번들 파일을 통해 지역화됩니다.\n\n예: 브라질 포르투갈어 지역화를 위한 `bundle.l10n.pt-br.json`\n\n## 파일 구조\n\n```\nextension/\n├── package.json\n├── package.nls.json           # 기본(영어) 문자열\n├── package.nls.pt-br.json     # 브라질 포르투갈어\n├── package.nls.ja.json        # 일본어\n├── l10n/\n│   ├── bundle.l10n.json       # 기본 소스 문자열\n│   ├── bundle.l10n.pt-br.json # 브라질 포르투갈어\n│   └── bundle.l10n.ja.json    # 일본어\n└── walkthrough/\n    ├── step1.md               # 기본(영어)\n    ├── step1.pt-br.md         # 브라질 포르투갈어\n    └── step1.ja.md            # 일본어\n```\n\n## 모범 사례\n\n- 지원되는 모든 언어에 대해 항상 번역 제공\n- 확장 전체에서 번역 일관성 유지\n- 쉬운 식별을 위해 의미 있는 키 사용\n- 다른 언어 설정에서 지역화된 콘텐츠 테스트\n",
     "notes": []
   }
 }
