@@ -95,7 +95,7 @@ export default function BookmarksPage() {
           </p>
           <Link
             href="/"
-            className="mt-4 inline-block px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+            className="mt-4 inline-block px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
           >
             스킬 둘러보기
           </Link>
@@ -132,8 +132,8 @@ export default function BookmarksPage() {
                 </Link>
                 <button
                   onClick={() => handleRemove(skill_id)}
-                  className="ml-4 p-2 text-gray-400 hover:text-red-500"
-                  title="북마크 삭제"
+                  className="ml-4 p-2 text-gray-400 hover:text-red-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 rounded"
+                  aria-label="북마크 삭제"
                 >
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path

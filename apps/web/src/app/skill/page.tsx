@@ -116,7 +116,7 @@ function SkillDetailContent() {
         <p className="text-red-500">{error || 'Skill not found'}</p>
         <button
           onClick={() => router.back()}
-          className="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+          className="mt-4 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
         >
           돌아가기
         </button>
@@ -161,7 +161,7 @@ function SkillDetailContent() {
       {/* Back button */}
       <Link
         href="/"
-        className="inline-flex items-center text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+        className="inline-flex items-center text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
       >
         <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -192,7 +192,8 @@ function SkillDetailContent() {
             <button
               onClick={handleLike}
               disabled={likeLoading}
-              className="flex items-center gap-1 px-3 py-2 rounded-full bg-yellow-50 text-yellow-500 dark:bg-yellow-900/30 dark:text-yellow-400 hover:bg-yellow-100 dark:hover:bg-yellow-900/50 disabled:opacity-50 transition-colors"
+              aria-label={`스타 ${formatStars(skill.stars)}개`}
+              className="flex items-center gap-1 px-3 py-2 rounded-full bg-yellow-50 text-yellow-500 dark:bg-yellow-900/30 dark:text-yellow-400 hover:bg-yellow-100 dark:hover:bg-yellow-900/50 disabled:opacity-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
@@ -206,8 +207,8 @@ function SkillDetailContent() {
                 isBookmarked
                   ? 'bg-yellow-100 text-yellow-600 dark:bg-yellow-900 dark:text-yellow-300'
                   : 'bg-gray-100 text-gray-600 dark:bg-gray-700 dark:text-gray-300'
-              } hover:opacity-80`}
-              title={isBookmarked ? '북마크 해제' : '북마크 추가'}
+              } hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500`}
+              aria-label={isBookmarked ? '북마크 해제' : '북마크 추가'}
             >
               <svg
                 className="w-6 h-6"
@@ -286,7 +287,9 @@ function SkillDetailContent() {
               <div className="flex items-center gap-1 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg">
                 <button
                   onClick={() => setViewMode('preview')}
-                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                  aria-label="미리보기 모드"
+                  aria-pressed={viewMode === 'preview'}
+                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
                     viewMode === 'preview'
                       ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                       : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
@@ -296,7 +299,9 @@ function SkillDetailContent() {
                 </button>
                 <button
                   onClick={() => setViewMode('md')}
-                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                  aria-label="마크다운 모드"
+                  aria-pressed={viewMode === 'md'}
+                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
                     viewMode === 'md'
                       ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                       : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
@@ -310,7 +315,9 @@ function SkillDetailContent() {
                 <div className="flex items-center gap-1 p-1 bg-gray-100 dark:bg-gray-700 rounded-lg">
                   <button
                     onClick={() => setContentLang('ko')}
-                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                    aria-label="한국어로 보기"
+                    aria-pressed={contentLang === 'ko'}
+                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
                       contentLang === 'ko'
                         ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                         : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
@@ -320,7 +327,9 @@ function SkillDetailContent() {
                   </button>
                   <button
                     onClick={() => setContentLang('en')}
-                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                    aria-label="영어로 보기"
+                    aria-pressed={contentLang === 'en'}
+                    className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
                       contentLang === 'en'
                         ? 'bg-white dark:bg-gray-600 text-gray-900 dark:text-white shadow-sm'
                         : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
