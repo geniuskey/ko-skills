@@ -247,6 +247,12 @@ export default function RootLayout({
                     >
                       북마크
                     </Link>
+                    <Link
+                      href="/about"
+                      className="hidden md:block text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
+                    >
+                      소개
+                    </Link>
                     <ThemeToggle />
                   </div>
                 </nav>
