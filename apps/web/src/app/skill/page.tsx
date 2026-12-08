@@ -80,6 +80,16 @@ function SkillDetailContent() {
     fetchSkill();
   }, [fetchSkill]);
 
+  // Every skill shares one static HTML file, so give each its own title and
+  // description once it has loaded.
+  useEffect(() => {
+    if (!skill) return;
+    document.title = `${skill.title_ko || skill.title} | Ko-Skills`;
+    const desc = skill.description_ko || skill.description;
+    const meta = document.head.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (meta && desc) meta.content = desc;
+  }, [skill]);
+
   const handleBookmark = () => {
     if (!skill) return;
     const newState = toggleBookmark(skill.id);

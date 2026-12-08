@@ -10,6 +10,7 @@ import ToastContainer from '@/components/Toast';
 import ScrollToTop from '@/components/ScrollToTop';
 import MobileNav from '@/components/MobileNav';
 import KeyboardShortcuts from '@/components/KeyboardShortcuts';
+import Canonical from '@/components/Canonical';
 import './globals.css';
 
 const GA_TRACKING_ID = 'G-HP75SY6RD2';
@@ -91,9 +92,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  alternates: {
-    canonical: siteUrl,
   },
   category: 'technology',
   classification: 'AI Tools',
@@ -191,6 +189,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-gray-50 dark:bg-gray-900" suppressHydrationWarning>
+        <Suspense fallback={null}>
+          <Canonical />
+        </Suspense>
         <script
           dangerouslySetInnerHTML={{
             __html: `

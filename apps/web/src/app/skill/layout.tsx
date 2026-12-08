@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
 
-const siteUrl = 'https://ko-skills.pages.dev';
-
 export const metadata: Metadata = {
   title: {
     default: '스킬 상세',
@@ -11,9 +9,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'article',
     siteName: 'Ko-Skills',
-  },
-  alternates: {
-    canonical: `${siteUrl}/skill`,
   },
 };
 
